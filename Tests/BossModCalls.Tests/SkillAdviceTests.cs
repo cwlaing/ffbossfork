@@ -136,6 +136,44 @@ public class SkillAdviceTests
     }
 
     [Fact]
+    public void HpToOneMeansHealAfterNotMitigate()
+    {
+        // Kokytos / Abyssal Nox: Temperance's mitigation can't help, Plenary for the heals right after
+        Assert.Equal(W.PlenaryIndulgence.ActionId, W.Advise([new(IncomingKind.Raidwide, 4, HpTo1: true)], Healthy, 90, AllReady)!.Value.ActionId);
+        // and it's never "saved" for a bigger raidwide
+        Assert.Equal(W.PlenaryIndulgence.ActionId, W.Advise([new(IncomingKind.Raidwide, 4, HpTo1: true, NextBigIn: 30)], Healthy, 90, AllReady)!.Value.ActionId);
+        Assert.Equal(W.Temperance.ActionId, W.Advise([new(IncomingKind.Raidwide, 4, HpTo1: true)], Healthy, 90, AllBut(W.PlenaryIndulgence))!.Value.ActionId);
+    }
+
+    // Endwalker, checked against the Console Games Wiki (research/RAIDWIDES-ENDWALKER.md)
+    [Theory]
+    [InlineData(0x7625u, false, false, 8, false)] // Fell Court of Troia: Corruptor's Pitch, 7 weak + 1 strong
+    [InlineData(0x7631u, false, true, 1, false)] // Fell Court of Troia: Cursed Echo bleeds
+    [InlineData(0x6C27u, false, false, 1, true)] // Zodiark: Kokytos, HP to 1
+    [InlineData(0x65BBu, true, false, 1, false)] // Hydaelyn: Exodus
+    [InlineData(0x6B59u, true, false, 1, false)] // Endsinger: Ultimate Fate
+    [InlineData(0x7597u, true, false, 10, false)] // Barbariccia: Knuckle Drum
+    [InlineData(0x7CD2u, true, true, 1, false)] // Rubicante: Blazing Rapture + Burns
+    [InlineData(0x8AF7u, false, false, 1, true)] // Zeromus: Abyssal Nox, HP to 1
+    [InlineData(0x8B1Au, true, false, 7, false)] // Zeromus: Nostalgia, 7 hits
+    [InlineData(0x67F0u, true, true, 1, false)] // Zodiark Ex: Phobos, heavy + bleed
+    [InlineData(0x6C60u, false, false, 1, true)] // Zodiark Ex: Kokytos
+    [InlineData(0x72C3u, false, true, 5, false)] // Endsinger Ex: Telomania, 5 hits, bleed on the last
+    [InlineData(0x8B4Cu, true, true, 1, false)] // Zeromus Ex: Big Bang
+    public void EndwalkerRaidwidesAreClassified(uint id, bool big, bool bleed, int hits, bool hpTo1)
+    {
+        var p = RaidwideProfile.Find(id);
+        Assert.NotNull(p);
+        Assert.Equal(big, p.Value.Big);
+        Assert.Equal(bleed, p.Value.Bleed);
+        Assert.Equal(hits, p.Value.Hits);
+        Assert.Equal(hpTo1, p.Value.HpTo1);
+    }
+
+    [Fact]
+    public void BarbaricciaUpbraidIsNotARaidwide() => Assert.Null(RaidwideProfile.Find(0x75A8)); // a pair stack next to Knuckle Drum on the timeline
+
+    [Fact]
     public void FightDataKnowsDawntrailRaidwides()
     {
         Assert.True(RaidwideProfile.Count > 300);

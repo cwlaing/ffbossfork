@@ -1,685 +1,700 @@
-fight	id	name	big	bleed	hits	next big in	source	checked
-02-arr/dungeon/hullbreaker_isle	89E	Hullbreaker Isle Stool Pelt			1		cactbot	
-02-arr/trial/shiva-ex	BE6	Absolute Zero			1		cactbot	
-02-arr/trial/shiva-hm	99C	Absolute Zero			1		cactbot	
-02-arr/trial/titan-ex	5B9	Tumult			4	31	cactbot	
-02-arr/trial/titan-ex	5C4	Gaoler Tumult			1	67	cactbot	
-02-arr/trial/titan-hm	551	Tumult			2	19	cactbot	
-02-arr/trial/titan-nm	282	Tumult			1	30	cactbot	
-03-hw/dungeon/aetherochemical_research_facility	1109	Shadow Flare			1		cactbot	
-03-hw/dungeon/aetherochemical_research_facility	110A	Annihilation			1		cactbot	
-03-hw/dungeon/fractal_continuum	F7E	Atmospheric Displacement			1		cactbot	
-03-hw/dungeon/fractal_continuum	F8A	Unholy			1		cactbot	
-03-hw/dungeon/the_lost_city_of_amdapor_hard	15E0	Cure IV			1		cactbot	
-03-hw/dungeon/xelphatol	19C8	Long Burst			1		cactbot	
-03-hw/trial/sephirot-ex	1568	Tiferet			1		cactbot	
-03-hw/trial/sephirot-ex	1578	Chesed Gevurah			1		cactbot	
-03-hw/trial/sophia-ex	19C5	Cintamani			2	21	cactbot	
-03-hw/trial/thordan-ex	1485	Ancient Quaga			1		cactbot	
-03-hw/trial/thordan-ex	148E	Ultimate End	big		1		cactbot	
-03-hw/trial/thordan-ex	14B1	Pure Of Soul			1		cactbot	
-03-hw/trial/thordan-ex	14B2	Pure Of Soul			1		cactbot	
-04-sb/dungeon/sirensong_sea	1F5C	Bloodburst			1		cactbot	
-04-sb/dungeon/swallows_compass	2BA3				1		cactbot	
-04-sb/dungeon/temple_of_the_fist	1FDA	Cardinal Shift			1		cactbot	
-04-sb/trial/byakko-ex	27DC	Storm Pulse			1	38	cactbot	
-04-sb/trial/byakko-ex	27FB	Fell Swoop	big		1	76	cactbot	
-04-sb/trial/shinryu-ex	25FA	Judgment Bolt / Hellfire			1		cactbot	
-04-sb/trial/suzaku-ex	32D2	Screams Of The Damned			1		cactbot	
-04-sb/trial/suzaku-ex	32DF	Southron Star			1		cactbot	
-04-sb/trial/tsukuyomi-ex	2BD7	Antitwilight/Perilune			1		cactbot	
-05-shb/dungeon/matoyas_relict	5491	Stone Age			1		cactbot	
-05-shb/dungeon/mt_gulg	3CFC	Cyclone Wing			1		cactbot	
-05-shb/trial/emerald_weapon	5556	Optimized Ultima			1		cactbot	
-05-shb/trial/emerald_weapon-ex	5B10	Optimized Ultima			1		cactbot	
-05-shb/trial/hades-ex	47B8	Quake III			1		cactbot	
-05-shb/trial/hades-ex	47F4	HadesEx Quadrastrike 1			1		cactbot	
-05-shb/trial/hades-ex	47F6	Quadrastrike Tower		bleed	1		cactbot	
-05-shb/trial/shiva-un	5370	Absolute Zero			1		cactbot	
-05-shb/trial/titan-un	58F8	Tumult			4	31	cactbot	
-05-shb/trial/titan-un	5903	Gaoler Tumult			1	67	cactbot	
-06-ew/dungeon/aloalo_island	87BC	Long-lost Light			1		cactbot	
-06-ew/dungeon/aloalo_island	8869	Aloalo Ahool Soundwave			1		cactbot	
-06-ew/dungeon/aloalo_island	887F	Inferno Theorem			1		cactbot	
-06-ew/dungeon/aloalo_island	8929	Aero IV			1		cactbot	
-06-ew/dungeon/aloalo_island	8AA5	Tidal Roar			1		cactbot	
-06-ew/dungeon/aloalo_island	8B94	Made Magic			1		cactbot	
-06-ew/dungeon/another_aloalo_island	88AE	Inferno Theorem			1		cactbot	
-06-ew/dungeon/another_aloalo_island	8949	Aero IV			1		cactbot	
-06-ew/dungeon/another_aloalo_island	8C4E	AAI Islekeeper Ancient Quaga		bleed	1		cactbot	
-06-ew/dungeon/another_aloalo_island-savage	8966	Aero IV			1		cactbot	
-06-ew/dungeon/another_aloalo_island-savage	8AAD	Bubble Net			1		cactbot	
-06-ew/dungeon/another_aloalo_island-savage	8AC5	Bubble Net			1		cactbot	
-06-ew/dungeon/another_aloalo_island-savage	8AD4	Tidal Roar		bleed	1		cactbot	
-06-ew/dungeon/another_aloalo_island-savage	8C05	Inferno Theorem			1		cactbot	
-06-ew/dungeon/another_aloalo_island-savage	8C39	AAIS Islekeeper Ancient Quaga		bleed	1		cactbot	
-06-ew/dungeon/another_mount_rokkon	841A	Enkyo			1		cactbot	
-06-ew/dungeon/another_mount_rokkon	85E0	Kenki Release			1		cactbot	
-06-ew/dungeon/another_mount_rokkon	8654	AMR Shishu Raiko Howl			1		cactbot	
-06-ew/dungeon/another_mount_rokkon	8660	AMR Shishu Kotengu Wrath of the Tengu		bleed	1		cactbot	
-06-ew/dungeon/another_mount_rokkon-savage	8441	Enkyo			1		cactbot	
-06-ew/dungeon/another_mount_rokkon-savage	8534	Unenlightenment		bleed	1		cactbot	
-06-ew/dungeon/another_mount_rokkon-savage	860C	Kenki Release			1		cactbot	
-06-ew/dungeon/another_mount_rokkon-savage	8666	AMRS Shishu Raiko Howl			1		cactbot	
-06-ew/dungeon/another_mount_rokkon-savage	8672	AMRS Shishu Kotengu Wrath of the Tengu		bleed	1		cactbot	
-06-ew/dungeon/another_sildihn_subterrane	74AF	Show of Strength			1		cactbot	
-06-ew/dungeon/another_sildihn_subterrane	7671	Flash of Steel			1		cactbot	
-06-ew/dungeon/another_sildihn_subterrane	7750	Total Wash		bleed	1		cactbot	
-06-ew/dungeon/another_sildihn_subterrane	7969	ASS Infernal Pain		bleed	1		cactbot	
-06-ew/dungeon/another_sildihn_subterrane-savage	76C5	Show of Strength			1		cactbot	
-06-ew/dungeon/another_sildihn_subterrane-savage	7773	Total Wash		bleed	1		cactbot	
-06-ew/dungeon/another_sildihn_subterrane-savage	77B3	Flash of Steel			1		cactbot	
-06-ew/dungeon/another_sildihn_subterrane-savage	7981	ASSS Infernal Pain		bleed	1		cactbot	
-06-ew/dungeon/lapis_manalis	79A1	Tsunami	big		1		cactbot	
-06-ew/dungeon/lapis_manalis	7A9E	Soul Nebula			1		cactbot	
-06-ew/dungeon/mount_rokkon	8042	Flagrant Combustion			1		cactbot	
-06-ew/dungeon/mount_rokkon	83AA	Kuge Rantsui			1		cactbot	
-06-ew/dungeon/mount_rokkon	83F5	Enkyo			1		cactbot	
-06-ew/dungeon/mount_rokkon	84F8	Fighting Spirits?			1	30	cactbot	
-06-ew/dungeon/mount_rokkon	84FD	Biwa Breaker			5		cactbot	
-06-ew/dungeon/mount_rokkon	8500	Unenlightenment			1		cactbot	
-06-ew/dungeon/mount_rokkon	85AD	Kenki Release			1		cactbot	
-06-ew/dungeon/smileton	6752	Violent Discharge			1		cactbot	
-06-ew/dungeon/the_sildihn_subterrane	70EB	Cogwheel			1		cactbot	
-06-ew/dungeon/the_sildihn_subterrane	74AE	Show of Strength			1		cactbot	
-06-ew/dungeon/the_sildihn_subterrane	74C7	Exploding Catapult?			1		cactbot	
-06-ew/dungeon/the_sildihn_subterrane	74D2	Subterranean Shudder			1		cactbot	
-06-ew/dungeon/the_sildihn_subterrane	7656	Flash of Steel			1		cactbot	
-06-ew/dungeon/the_sildihn_subterrane	772C	Total Wash			1		cactbot	
-06-ew/trial/barbariccia	7597	Knuckle Drum	big		1	18	cactbot	
-06-ew/trial/barbariccia-ex	7570	Void Aero IV			1	40	cactbot	
-06-ew/trial/barbariccia-ex	7598	Knuckle Drum	big		1	68	cactbot	
-06-ew/trial/endsinger-ex	6FF6	Elegeia Unforgotten			1	45	cactbot	
-06-ew/trial/endsinger-ex	702E	Telos	big		1	47	cactbot	
-06-ew/trial/golbez-ex	8471	Black Fang	big		1		cactbot	
-06-ew/trial/golbez-ex	84B3	Binding Cold		bleed	1	37	cactbot	
-06-ew/trial/hydaelyn	65BB	Exodus			1		cactbot	
-06-ew/trial/hydaelyn-ex	65A5	Halo			1		cactbot	
-06-ew/trial/hydaelyn-ex	65C0	Magos's Radiance/Mousa's Scorn?			1		cactbot	
-06-ew/trial/hydaelyn-ex	65C1	Heros's Radiance			1		cactbot	
-06-ew/trial/hydaelyn-ex	65C2	Magos's Radiance/Mousa's Scorn?			1		cactbot	
-06-ew/trial/hydaelyn-ex	6B54	HydaelynEx Radiant Halo			1		cactbot	
-06-ew/trial/hydaelyn-ex	6B55	HydaelynEx Exodus			1		cactbot	
-06-ew/trial/rubicante-ex	7D07	Blazing Rapture	big		1		cactbot	
-06-ew/trial/rubicante-ex	7D2C	Inferno			1		cactbot	
-06-ew/trial/sephirot-un	7695	Tiferet			1		cactbot	
-06-ew/trial/sophia-un	7DBF	Cintamani			2	21	cactbot	
-06-ew/trial/thordan-un	89C4	Ancient Quaga			1		cactbot	
-06-ew/trial/thordan-un	89CD	Ultimate End	big		1		cactbot	
-06-ew/trial/thordan-un	89D4	Holiest Of Holy			1		cactbot	
-06-ew/trial/thordan-un	89F0	Pure Of Soul			1		cactbot	
-06-ew/trial/thordan-un	89F1	Pure Of Soul			1		cactbot	
-06-ew/trial/ultima-un	6EF9	Tank Purge	big		1	48	cactbot	
-06-ew/trial/zeromus-ex	8B4C	Big Bang		bleed	1		cactbot	
-06-ew/trial/zeromus-ex	8B4D	Big Crunch		bleed	1		cactbot	
-06-ew/trial/zeromus-ex	8B6B	Nostalgia	big		1	92	cactbot	
-06-ew/trial/zeromus-ex	8C0D	Rend the Rift			1	17	cactbot	
-06-ew/trial/zodiark-ex	67F0	Phobos		bleed	1		cactbot	
-06-ew/trial/zodiark-ex	6C60	Kokytos	big		1		cactbot	
-07-dt/dungeon/alexandria	8DF1	Alexandria Amalgam Electrowave			1		cactbot	
-07-dt/dungeon/alexandria	8FB5	Holo Ark	big		1	10	cactbot	Console Games Wiki: "high party-wide magical damage"
-07-dt/dungeon/alexandria	8FB6	Holo Ark	big		1		cactbot	Console Games Wiki: "high party-wide magical damage"
-07-dt/dungeon/alexandria	8FBB	Elimination			1		cactbot	Console Games Wiki: party-wide magical damage
-07-dt/dungeon/meso-terminal	AB15	Sensory Deprivation			1		cactbot	Console Games Wiki: party-wide magical damage
-07-dt/dungeon/meso-terminal	AB1D	Sterile Sphere/Pungent Aerosol			1		cactbot	
-07-dt/dungeon/meso-terminal	AB1E	Sterile Sphere/Pungent Aerosol			1		cactbot	
-07-dt/dungeon/mistwake	B120	Bio II			1		cactbot	
-07-dt/dungeon/mistwake	B126	Thunder IV			1		cactbot	
-07-dt/dungeon/worqor-zormor	8DAD	Heaving Haymaker			1		cactbot	
-07-dt/dungeon/yuweyawata	9EB7	Sparking Fissure			1	22	cactbot	
-07-dt/dungeon/yuweyawata	9EBF	Free Spirits			1	68	cactbot	
-07-dt/dungeon/yuweyawata	9EC6	Necrohazard	big		1		cactbot	
-07-dt/trial/arkveld	AB5D	Forged Fury		bleed	3		cactbot	Console Games Wiki: raid-wide, 3 hits, Guardian Will damage over time
-07-dt/trial/arkveld-ex	AB9E	Forged Fury		bleed	3		cactbot	BossMod: raidwide x3; DoT as in normal mode (Extreme wiki page empty)
-07-dt/trial/arkveld-ex	ABB2	Forged Fury			3		cactbot	
-07-dt/trial/byakko-un	9BFD	Storm Pulse			1	38	cactbot	
-07-dt/trial/byakko-un	9C1B	Fell Swoop	big		1	76	cactbot	
-07-dt/trial/doomtrain	B232	Lightning Express			1	36	cactbot	Console Games Wiki: party-wide physical damage with knockback
-07-dt/trial/doomtrain	B237	Doomtrain Unlimited Express			1		cactbot	
-07-dt/trial/doomtrain	B24E	Doomtrain Shockwave			1		cactbot	
-07-dt/trial/doomtrain	B263	Windpipe/Lightning Express			1		cactbot	
-07-dt/trial/enuo	C327	Lightless World	big		6		cactbot	Console Games Wiki: "six-hit raid-wide AoE dealing massive damage"
-07-dt/trial/enuo-ex	C36E	Lightless World	big		6		cactbot	Cactbot timeline: x5 + big hit (Extreme wiki page empty; normal: six massive hits)
-07-dt/trial/queen-eternal	8EFC	Aethertithe			3	110	cactbot	Console Games Wiki: continuous damage; BossMod: many repeated raidwides
-07-dt/trial/queen-eternal	8F24	Royal Banishment AoE			5	19	cactbot	
-07-dt/trial/queen-eternal	9A6B	Absolute Authority			5	63	cactbot	Console Games Wiki: boss continually pulses damage; BossMod: 5 raidwide IDs
-07-dt/trial/queen-eternal-ex	7692	World Shatter			1	27	cactbot	
-07-dt/trial/queen-eternal-ex	A00C	Aethertithe			3	44	cactbot	Console Games Wiki: "Constant raidwide damage"
-07-dt/trial/queen-eternal-ex	A019	Virtual Shift	big		1	99	cactbot	
-07-dt/trial/queen-eternal-ex	A01A	Virtual Shift	big		1	99	cactbot	
-07-dt/trial/queen-eternal-ex	A01B	Virtual Shift	big		1	99	cactbot	
-07-dt/trial/queen-eternal-ex	A01C	World Shatter			1	27	cactbot	
-07-dt/trial/queen-eternal-ex	A041	Absolute Authority			3	38	cactbot	Console Games Wiki: periodic raid damage
-07-dt/trial/queen-eternal-ex	A04A	Authority Eternal	big		1		cactbot	Console Games Wiki: "High raidwide damage"
-07-dt/trial/queen-eternal-ex	A04B	Authority Eternal	big		1	40	cactbot	Console Games Wiki: "High raidwide damage"
-07-dt/trial/queen-eternal-ex	A04E	Royal Domain			1	13	cactbot	
-07-dt/trial/queen-eternal-ex	A04F	Radical Shift	big		1	19	cactbot	
-07-dt/trial/queen-eternal-ex	A059	Dying Memory			8	16	cactbot	
-07-dt/trial/queen-eternal-ex	A05A	Royal Banishment			8	32	cactbot	
-07-dt/trial/seiryu-un	ABBA	Fifth Element			1		cactbot	
-07-dt/trial/suzaku-un	A7FC	Screams Of The Damned			1		cactbot	
-07-dt/trial/suzaku-un	A807	Southron Star			1		cactbot	
-07-dt/trial/tsukuyomi-un	B12E	Reprimand			1		cactbot	
-07-dt/trial/valigarmanda	8D41	Skyruin		bleed	1		cactbot	Console Games Wiki: party-wide damage plus a 12 s element DoT
-07-dt/trial/valigarmanda	8D44	Disaster Zone			1	42	cactbot	
-07-dt/trial/valigarmanda	8D46	Disaster Zone			1	42	cactbot	
-07-dt/trial/valigarmanda	8D4A	Hail of Feathers			4		cactbot	Console Games Wiki: 4 hits (4 feathers)
-07-dt/trial/valigarmanda	8D66	Tulidisaster	big	bleed	3		cactbot	Console Games Wiki: 3 hits, leaves a DoT; BossMod: 3x raidwide
-07-dt/trial/valigarmanda	8D67	Tulidisaster	big	bleed	3	9	cactbot	Console Games Wiki: 3 hits, leaves a DoT; BossMod: 3x raidwide
-07-dt/trial/valigarmanda	8D68	Tulidisaster	big	bleed	3	8	cactbot	Console Games Wiki: 3 hits, leaves a DoT; BossMod: 3x raidwide
-07-dt/trial/valigarmanda	95C2	Skyruin		bleed	1		cactbot	Console Games Wiki: party-wide damage plus a 12 s element DoT
-07-dt/trial/valigarmanda-ex	8FD1	Skyruin	big	bleed	1	5	cactbot	Console Games Wiki: "heavy-hitting raidwide" plus a 15 s DoT
-07-dt/trial/valigarmanda-ex	8FD2	Skyruin	big	bleed	1		cactbot	Console Games Wiki: "heavy-hitting raidwide" plus a 15 s DoT
-07-dt/trial/valigarmanda-ex	8FD3	Skyruin	big	bleed	1		cactbot	Console Games Wiki: "heavy-hitting raidwide" plus a 15 s DoT
-07-dt/trial/valigarmanda-ex	8FD4	Skyruin	big	bleed	1		cactbot	Console Games Wiki: "heavy-hitting raidwide" plus a 15 s DoT
-07-dt/trial/valigarmanda-ex	8FD5	Valigarmanda Ex Disaster Zone	big		1		cactbot	
-07-dt/trial/valigarmanda-ex	8FD7	Valigarmanda Ex Disaster Zone	big		1		cactbot	
-07-dt/trial/valigarmanda-ex	8FD9	Valigarmanda Ex Disaster Zone	big		1		cactbot	
-07-dt/trial/valigarmanda-ex	8FE7	Triscourge			1		cactbot	
-07-dt/trial/valigarmanda-ex	9007	Wrath Unfurled			2	60	cactbot	Console Games Wiki: moderate raidwide
-07-dt/trial/valigarmanda-ex	9008	Tulidisaster	big	bleed	3	12	cactbot	Console Games Wiki: "3-hit heavy raidwide", persistent DoT
-07-dt/trial/valigarmanda-ex	9009	Tulidisaster	big	bleed	3		cactbot	Console Games Wiki: "3-hit heavy raidwide", persistent DoT
-07-dt/trial/valigarmanda-ex	900B	Tulidisaster	big	bleed	3	8	cactbot	Console Games Wiki: "3-hit heavy raidwide", persistent DoT
-07-dt/trial/valigarmanda-ex	924C	Tulidisaster	big	bleed	3		cactbot	Console Games Wiki: "3-hit heavy raidwide", persistent DoT
-07-dt/trial/valigarmanda-ex	95C3	Skyruin	big	bleed	1	5	cactbot	Console Games Wiki: "heavy-hitting raidwide" plus a 15 s DoT
-07-dt/trial/valigarmanda-ex	95C4	Skyruin	big	bleed	1	5	cactbot	Console Games Wiki: "heavy-hitting raidwide" plus a 15 s DoT
-07-dt/trial/valigarmanda-ex	9692	Ruin Foretold			1		cactbot	
-07-dt/trial/valigarmanda-ex	9945	Wrath Unfurled			1		cactbot	Console Games Wiki: moderate raidwide
-07-dt/trial/zelenia-ex	A8C6	Valorous Ascension			3		cactbot	Console Games Wiki: raid-wide hits; Cactbot timeline: x3
-07-dt/trial/zoraal-ja-ex	9397	Dawn Of An Age			1		cactbot	
-07-dt/trial/zoraal-ja-ex	9398	Actualize			1		cactbot	
-D06 Alexandria, Eliminator	8FBC	Elimination			1		manual	Console Games Wiki: party-wide magical damage
-D09 Yuweyawata, Lindblum Zaghnal	9EB8	Sparking Fissure	big		1		manual	Console Games Wiki: long cast, several hits of party-wide damage; Cactbot: big
-Dawntrail/Dungeon/D01Ihuykatumu/D011PrimePunutiy.cs	8E8C	Punutiy Press			1		both	
-Dawntrail/Dungeon/D01Ihuykatumu/D013Apollyon.cs	8DF5	High Wind			1		both	
-Dawntrail/Dungeon/D02WorqorZormor/D021RyoqorTerteh.cs	8DB8	Frosting Fracas			1		both	
-Dawntrail/Dungeon/D02WorqorZormor/D022Kahderyor.cs	8DBA	Wind Unbound			1		both	
-Dawntrail/Dungeon/D02WorqorZormor/D023Gurfurlur.cs	8DD3	Great Flood			1		both	
-Dawntrail/Dungeon/D02WorqorZormor/D023Gurfurlur.cs	8DD6	Windswrath			1		both	
-Dawntrail/Dungeon/D02WorqorZormor/D023Gurfurlur.cs	8DE0	Enduring Glory	big		1		both	
-Dawntrail/Dungeon/D02WorqorZormor/D023Gurfurlur.cs	8E17	Heaving Haymaker			1		bossmod	
-Dawntrail/Dungeon/D02WorqorZormor/D023Gurfurlur.cs	98A2	Windswrath			1		both	
-Dawntrail/Dungeon/D03SkydeepCenote/D031FeatherRay.cs	8F77	Troublesome Tail			1		both	
-Dawntrail/Dungeon/D03SkydeepCenote/D031FeatherRay.cs	8F83	Immersion			1		both	
-Dawntrail/Dungeon/D03SkydeepCenote/D032Firearms.cs	8E60	Dynamic Dominance			1		both	
-Dawntrail/Dungeon/D03SkydeepCenote/D033Maulskull.cs	8F67	SkydeepCenote Maulskull Ashlayer			1		both	
-Dawntrail/Dungeon/D03SkydeepCenote/D033Maulskull.cs	8F68	Ashlayer			1		both	
-Dawntrail/Dungeon/D04Vanguard/D041CommanderR8.cs	8EDB	Electrowave			1		both	
-Dawntrail/Dungeon/D04Vanguard/D042Protector.cs	9129	Electrowave			1		both	
-Dawntrail/Dungeon/D04Vanguard/D043Zander.cs	8EF2	Electrothermia			1		both	
-Dawntrail/Dungeon/D04Vanguard/D043Zander.cs	8EF4	Screech			1		both	
-Dawntrail/Dungeon/D05Origenics/D051Herpekaris.cs	8EA7	Strident Shriek			1		both	
-Dawntrail/Dungeon/D05Origenics/D052Deceiver.cs	8E13	Electrowave			1		both	
-Dawntrail/Dungeon/D05Origenics/D053Ambrose.cs	8E54	Psychic Wave			1		both	
-Dawntrail/Dungeon/D06Alexandria/D061AntivirusX.cs	8E23	Cytolysis			1		both	
-Dawntrail/Dungeon/D06Alexandria/D062Amalgam.cs	8DE3	Disassembly			1		both	
-Dawntrail/Dungeon/D06Alexandria/D062Amalgam.cs	8DF2	Electrowave			1		both	
-Dawntrail/Dungeon/D06Alexandria/D063Eliminator.cs	8F9D	Disruption			1	137	both	
-Dawntrail/Dungeon/D07TenderValley/D071Barreltender.cs	9210	Barbed Bellow			1		bossmod	
-Dawntrail/Dungeon/D07TenderValley/D072Anthracite.cs	8ECD	Carbonaceous Combustion			1		bossmod	
-Dawntrail/Dungeon/D07TenderValley/D074GreatestSerpentOfTural.cs	8F89	Greatest Labyrinth			1		bossmod	
-Dawntrail/Dungeon/D07TenderValley/D074GreatestSerpentOfTural.cs	8F8C	Dubious Tulidisaster			1		bossmod	
-Dawntrail/Dungeon/D07TenderValley/D074GreatestSerpentOfTural.cs	8F94	Greatest Flood			1		bossmod	
-Dawntrail/Dungeon/D08StrayboroughDeadwalk/D081HisRoyalHeadnessLeonoggI.cs	8EB1	Malicious Mist			1		both	
-Dawntrail/Dungeon/D08StrayboroughDeadwalk/D082JackInThePot.cs	8F75	Sordid Steam			1		both	
-Dawntrail/Dungeon/D08StrayboroughDeadwalk/D083Träumerei.cs	9130	Malicious Mist		bleed	1		both	
-Dawntrail/Dungeon/D09YuweyawataFieldStation/D091LindblumZaghnal.cs	9EBB	Electrical Overload			1	100	both	
-Dawntrail/Dungeon/D09YuweyawataFieldStation/D091LindblumZaghnal.cs	A12A	Sparking Fissure	big		1		both	Console Games Wiki: long cast, several hits of party-wide damage; Cactbot: big
-Dawntrail/Dungeon/D09YuweyawataFieldStation/D091LindblumZaghnal.cs	A133	Sparking Fissure			1	22	both	
-Dawntrail/Dungeon/D09YuweyawataFieldStation/D092OverseerKanilokka.cs	9EC0	Free Spirits			1	68	both	
-Dawntrail/Dungeon/D09YuweyawataFieldStation/D092OverseerKanilokka.cs	9EC7	Bloodburst			1		both	
-Dawntrail/Dungeon/D09YuweyawataFieldStation/D093Lunipyati.cs	9E9B	Leporine Loaf			1		both	
-Dawntrail/Dungeon/D09YuweyawataFieldStation/D093Lunipyati.cs	9EA2	Beastly Roar			1		both	
-Dawntrail/Dungeon/D09YuweyawataFieldStation/D093Lunipyati.cs	9EAA	Sonic Howl			1		both	
-Dawntrail/Dungeon/D10Underkeep/D101Gargant.cs	A630	Earthsong			1		both	
-Dawntrail/Dungeon/D10Underkeep/D101Gargant.cs	A633	Chilling Chirp			1		both	
-Dawntrail/Dungeon/D10Underkeep/D102SoldierS0.cs	A653	Field of Scorn			1		both	
-Dawntrail/Dungeon/D10Underkeep/D103ValiaPira.cs	A61D	Entropic Sphere			1		both	
-Dawntrail/Dungeon/D11MesoTerminal/D111ChirurgeonGeneral.cs	AB16	Medicine Field			1		both	
-Dawntrail/Dungeon/D11MesoTerminal/D111ChirurgeonGeneral.cs	AB1F	Pungent Aerosol			1		both	
-Dawntrail/Dungeon/D11MesoTerminal/D112FourHeadsmen.cs	AA3B	Head-splitting Roar			1		both	
-Dawntrail/Dungeon/D11MesoTerminal/D113ImmortalRemains.cs	AB2B	Impression KB			1		bossmod	
-Dawntrail/Dungeon/D11MesoTerminal/D113ImmortalRemains.cs	AB31	Recollection			1		both	
-Dawntrail/Dungeon/D12Mistwake/D121TrenoCatoblepas.cs	A93F	Earthquake			1		both	
-Dawntrail/Dungeon/D12Mistwake/D122Amdusias.cs	B121	Bio II			1		bossmod	
-Dawntrail/Dungeon/D12Mistwake/D122Amdusias.cs	B127	Thunder IV			1		bossmod	
-Dawntrail/Dungeon/D12Mistwake/D123ThundergustGriffin.cs	B0EB	Thunderspark			1		both	
-Dawntrail/Dungeon/D13TheClyteum/D131EyeoftheScorpion.cs	BF00	Eyes On Me			1		bossmod	
-Dawntrail/Dungeon/D13TheClyteum/D132Chort.cs	C4E8	Ripples Of Gloom1			1		bossmod	
-Dawntrail/Dungeon/D13TheClyteum/D133Malphas.cs	BF18	Rubbish Disposal			1		bossmod	
-Dawntrail/Extreme/Ex4Zelenia/Ex4Zelenia.cs	A89E	Thorned Catharsis			1	67	both	
-Dawntrail/Extreme/Ex4Zelenia/Ex4Zelenia.cs	A8CD	Perfumed Quietus	big		1		both	
-Dawntrail/Extreme/Ex5Necron/FearOfDeath.cs	AE06	Fear of Death			1	47	both	
-Dawntrail/Extreme/Ex5Necron/GrandCross.cs	AE18	Grand Cross	big		1	111	both	
-Dawntrail/Extreme/Ex5Necron/GrandCross.cs	AE1A	Grand Cross			1	77	both	
-Dawntrail/Extreme/Ex5Necron/GrandCross.cs	AE1F	Neutron Ring			1	67	both	
-Dawntrail/Extreme/Ex5Necron/GrandCross.cs	AE20	Neutron Ring			1		bossmod	
-Dawntrail/Extreme/Ex5Necron/Intermission.cs	AE24	Darkness of Eternity	big		1		both	
-Dawntrail/Extreme/Ex5Necron/Intermission.cs	AE25	Darkness of Eternity			1		both	
-Dawntrail/Extreme/Ex6GuardianArkveld/Ex6GuardianArkveld.cs	AB9F	Forged Fury		bleed	3		both	BossMod: raidwide x3; DoT as in normal mode (Extreme wiki page empty)
-Dawntrail/Extreme/Ex6GuardianArkveld/Ex6GuardianArkveld.cs	ABAE	Roar			1	13	both	
-Dawntrail/Extreme/Ex6GuardianArkveld/Ex6GuardianArkveld.cs	ABAF	Roar			1		both	
-Dawntrail/Extreme/Ex6GuardianArkveld/Ex6GuardianArkveld.cs	AEF8	Forged Fury2			1		bossmod	
-Dawntrail/Extreme/Ex6GuardianArkveld/Ex6GuardianArkveld.cs	AEF9	Forged Fury3			1		bossmod	
-Dawntrail/Extreme/Ex6GuardianArkveld/Ex6GuardianArkveld.cs	B092	Roar			1		both	
-Dawntrail/Extreme/Ex7Doomtrain/Ex7Doomtrain.cs	B270	Unlimited Express			1	28	both	
-Dawntrail/Extreme/Ex7Doomtrain/Intermission.cs	B24D	Runaway Train	big		1		both	Console Games Wiki: "High party-wide physical damage" at the end of the phase
-Dawntrail/Extreme/Ex7Doomtrain/LaterCars.cs	B283	Shockwave			1		both	
-Dawntrail/Extreme/Ex8Enuo/AddsPhase.cs	C66F	Self Destruct			1		bossmod	
-Dawntrail/Extreme/Ex8Enuo/Ex8Enuo.cs	C334	Almagest			1		both	
-Dawntrail/Extreme/Ex8Enuo/Ex8Enuo.cs	C36D	Lightless World	big		6		both	Cactbot timeline: x5 + big hit (Extreme wiki page empty; normal: six massive hits)
-Dawntrail/Extreme/Ex8Enuo/Ex8Enuo.cs	C381	Meteorain			1		both	
-Dawntrail/Trial/T01Valigarmanda/T01Valigarmanda.cs	8D42	Skyruin		bleed	1	117	both	Console Games Wiki: party-wide damage plus a 12 s element DoT
-Dawntrail/Trial/T01Valigarmanda/T01Valigarmanda.cs	8D43	Skyruin		bleed	1	24	both	Console Games Wiki: party-wide damage plus a 12 s element DoT
-Dawntrail/Trial/T01Valigarmanda/T01Valigarmanda.cs	8D45	Disaster Zone1			1		bossmod	
-Dawntrail/Trial/T01Valigarmanda/T01Valigarmanda.cs	8D47	Disaster Zone2			1		bossmod	
-Dawntrail/Trial/T01Valigarmanda/T01Valigarmanda.cs	8D65	Tulidisaster	big	bleed	3		both	Console Games Wiki: 3 hits, leaves a DoT; BossMod: 3x raidwide
-Dawntrail/Trial/T01Valigarmanda/T01Valigarmanda.cs	8E09	Hail of Feathers			4		bossmod	Console Games Wiki: 4 hits (4 feathers)
-Dawntrail/Trial/T01Valigarmanda/T01Valigarmanda.cs	9691	Ruin Foretold			1		both	
-Dawntrail/Trial/T02ZoraalJa/T02ZoraalJa.cs	934B	Soul Overflow			1		both	
-Dawntrail/Trial/T02ZoraalJa/T02ZoraalJa.cs	934C	Calamity's Edge			1	125	both	
-Dawntrail/Trial/T02ZoraalJa/T02ZoraalJa.cs	9370	Soul Overflow	big		1		both	
-Dawntrail/Trial/T02ZoraalJa/T02ZoraalJaP2.cs	9354	Dawn Of An Age			1		both	
-Dawntrail/Trial/T02ZoraalJa/T02ZoraalJaP2.cs	9356	Actualize			1		both	
-Dawntrail/Trial/T03QueenEternal/DownburstPowerfulGust.cs	8F02	Downburst			1	50	both	
-Dawntrail/Trial/T03QueenEternal/DownburstPowerfulGust.cs	8F04	Powerful Gust			1	29	both	
-Dawntrail/Trial/T03QueenEternal/T03QueenEternal.cs	8EFB	Royal Domain			1	34	both	
-Dawntrail/Trial/T03QueenEternal/T03QueenEternal.cs	8EFE	Virtual Shift			1	16	both	
-Dawntrail/Trial/T03QueenEternal/T03QueenEternal.cs	8EFF	Virtual Shift			1	16	both	
-Dawntrail/Trial/T03QueenEternal/T03QueenEternal.cs	8F00	Virtual Shift			1	16	both	
-Dawntrail/Trial/T04Zelenia/T04Zelenia.cs	A877	Thorned Catharsis			1		bossmod	
-Dawntrail/Trial/T04Zelenia/T04Zelenia.cs	A9D7	Roseblood Bloom			1		bossmod	
-Dawntrail/Trial/T04Zelenia/ValorousAscension.cs	A83F	Valorous Ascension			3		bossmod	Console Games Wiki: raid-wide, 3 hits
-Dawntrail/Trial/T05Necron/GrandCross.cs	ADFA	Neutron Ring Visual			1		bossmod	
-Dawntrail/Trial/T05Necron/GrandCross.cs	ADFB	Neutron Ring			1		bossmod	
-Dawntrail/Trial/T05Necron/T05Necron.cs	ADE9	Fear Of Death			1		bossmod	
-Dawntrail/Trial/T05Necron/T05Necron.cs	ADF5	Grand Cross			1		bossmod	
-Dawntrail/Trial/T05Necron/T05Necron.cs	ADF7	Grand Cross Proximity			1		bossmod	
-Dawntrail/Trial/T05Necron/T05Necron.cs	ADFD	Darkness Of Eternity Visual			1		bossmod	
-Dawntrail/Trial/T05Necron/T05Necron.cs	ADFE	Darkness Of Eternity			1		bossmod	
-Dawntrail/Trial/T06Arkveld/T06Arkveld.cs	AB5E	Forged Fury		bleed	3		bossmod	Console Games Wiki: raid-wide, 3 hits, Guardian Will damage over time
-Dawntrail/Trial/T06Arkveld/T06Arkveld.cs	AB6E	Roar			1		both	
-Dawntrail/Trial/T06Arkveld/T06Arkveld.cs	AEF6	Forged Fury Hit2			1		bossmod	
-Dawntrail/Trial/T06Arkveld/T06Arkveld.cs	AEF7	Forged Fury Hit3			1		bossmod	
-Dawntrail/Trial/T06Arkveld/T06Arkveld.cs	B091	Roar			1		both	
-Dawntrail/Trial/T07Doomtrain/T07Doomtrain.cs	B238	Unlimited Express			1	15	both	
-Dawntrail/Trial/T07Doomtrain/T07Doomtrain.cs	B246	Runaway Train	big		1		both	Console Games Wiki: "High party-wide physical damage" at the end of the phase
-Dawntrail/Trial/T07Doomtrain/T07Doomtrain.cs	B24F	Shockwave			1		both	
-Dawntrail/Trial/T08Enuo/T08Enuo.cs	C308	Almagest			1		both	
-Dawntrail/Trial/T08Enuo/T08Enuo.cs	C333	Meteorain			1		both	
-Endwalker/Dungeon/D01TowerOfZot/D013MagusSisters.cs	62B9	Samsara			1		both	
-Endwalker/Dungeon/D02TowerOfBabil/D022Lugae.cs	62FA	Thermal Suppression			1		both	
-Endwalker/Dungeon/D02TowerOfBabil/D023Anima.cs	6300	Mega Graviton			1		both	
-Endwalker/Dungeon/D02TowerOfBabil/D023Anima.cs	630F	Oblivion			1		both	
-Endwalker/Dungeon/D03Vanaspati/D031Snatcher.cs	6238	Note of Despair			1		both	
-Endwalker/Dungeon/D03Vanaspati/D032Wrecker.cs	623B	Aether Spray			1		both	
-Endwalker/Dungeon/D03Vanaspati/D032Wrecker.cs	623C	Aether Spray			1		both	
-Endwalker/Dungeon/D03Vanaspati/D032Wrecker.cs	6241	Meaningless Destruction			1		both	
-Endwalker/Dungeon/D03Vanaspati/D033Svarbhanu.cs	6251	Cosmic Kiss			1		both	
-Endwalker/Dungeon/D03Vanaspati/D033Svarbhanu.cs	6252	Flames of Decay			1		both	
-Endwalker/Dungeon/D04KtisisHyperboreia/D041Lyssa.cs	625D	Frigid Stomp			1		both	
-Endwalker/Dungeon/D04KtisisHyperboreia/D042LadonLord.cs	648D	Intimidation			1		both	
-Endwalker/Dungeon/D04KtisisHyperboreia/D043Hermes.cs	651E	Trismegistos			1		both	
-Endwalker/Dungeon/D05Aitiascope/D051Livia.cs	6448	Frustration			1		both	
-Endwalker/Dungeon/D05Aitiascope/D052Rhitahtyn.cs	6455	Tartarean Impact			1		both	
-Endwalker/Dungeon/D05Aitiascope/D053Amon.cs	6465	Entr'acte			1		both	
-Endwalker/Dungeon/D06DeadEnds/D061CausticGrebuloff.cs	653C	Miasmata			1		both	
-Endwalker/Dungeon/D06DeadEnds/D062Peacekeeper.cs	654B	Eclipsing Exhaust			1		both	
-Endwalker/Dungeon/D06DeadEnds/D062Peacekeeper.cs	6550	Decimation			1		both	
-Endwalker/Dungeon/D06DeadEnds/D063Rala.cs	655E	Warm Glow			1		both	
-Endwalker/Dungeon/D07Smileton/D071Face.cs	6743	Temper's Flare			1		both	
-Endwalker/Dungeon/D07Smileton/D072Frameworker.cs	6745	Circular Saw			1		both	
-Endwalker/Dungeon/D08Stigma/D082ArchLambda.cs	63B4	Atomic Flame			1		both	
-Endwalker/Dungeon/D08Stigma/D083Stigma4.cs	642C	Self Destruct Omega			1		bossmod	
-Endwalker/Dungeon/D08Stigma/D083Stigma4.cs	642F	Self Destruct Dragon			1		bossmod	
-Endwalker/Dungeon/D08Stigma/D083Stigma4.cs	6430	Mindhack			1		both	
-Endwalker/Dungeon/D08Stigma/D083Stigma4.cs	6436	Atomic Ray		bleed	1		both	
-Endwalker/Dungeon/D09AlzadaalsLegacy/D091Ambujam.cs	6F60	Big Wave		bleed	1		both	
-Endwalker/Dungeon/D09AlzadaalsLegacy/D092ArmoredChariot.cs	6F1E	Diffusion Ray			1		both	
-Endwalker/Dungeon/D09AlzadaalsLegacy/D093Kapikulu.cs	6F70	Billowing Bolts			1		both	
-Endwalker/Dungeon/D10FellCourtOfTroia/D102Beatrice.cs	747A	Eye of Troia			1		both	
-Endwalker/Dungeon/D10FellCourtOfTroia/D103Scarmiglione.cs	7625	Corruptor's Pitch			1		both	
-Endwalker/Dungeon/D10FellCourtOfTroia/D103Scarmiglione.cs	7629	Corruptors Pitch3			1		bossmod	
-Endwalker/Dungeon/D10FellCourtOfTroia/D103Scarmiglione.cs	7631			bleed	1		both	
-Endwalker/Dungeon/D11LapisManalis/D110AlbusGriffin.cs	8011	Lapis Manalis Albus Griffin Winds of Winter			1		both	
-Endwalker/Dungeon/D11LapisManalis/D113Cagnazzo.cs	7986				1		both	
-Endwalker/Dungeon/D11LapisManalis/D113Cagnazzo.cs	79A3	Stygian Deluge			1		both	
-Endwalker/Dungeon/D12Aetherfont/D121Lyngbakr.cs	8237	Body Slam			1		both	
-Endwalker/Dungeon/D12Aetherfont/D121Lyngbakr.cs	823A	Upsweep			1		both	
-Endwalker/Dungeon/D12Aetherfont/D122Arkas.cs	8254	Battle Cry			1		both	
-Endwalker/Dungeon/D12Aetherfont/D122Arkas.cs	834F	Electric Eruption			1		both	
-Endwalker/Dungeon/D12Aetherfont/D122Arkas.cs	872D	Battle Cry			1		both	
-Endwalker/Dungeon/D12Aetherfont/D123Octomammoth.cs	824C	Tidal Roar			1		both	
-Endwalker/Dungeon/D13LunarSubterrane/D131DarkElf.cs	87DE	Abyssal Outburst			1		both	
-Endwalker/Dungeon/D13LunarSubterrane/D132DamcyanAntlion.cs	87FD	Sandblast			1		both	
-Endwalker/Dungeon/D13LunarSubterrane/D133Durante.cs	88C2	Arcane Edge			1		both	
-Endwalker/Dungeon/D13LunarSubterrane/D133Durante.cs	88C3	Old Magic			1		both	
-Endwalker/Dungeon/D13LunarSubterrane/D133Durante.cs	8C41	Contrapasso			1		both	
-Endwalker/Extreme/Ex5Rubicante/Flamesent.cs	7D09	Ghastly Torch			1		both	
-Endwalker/Trial/T01Zodiark/T01Zodiark.cs	6C27	Kokytos			1		both	
-Endwalker/Trial/T01Zodiark/T01Zodiark.cs	6C5F	Kokytos			1		both	
-Endwalker/Trial/T02Hydaelyn/Exodus.cs	65D2	Exodus			1		both	
-Endwalker/Trial/T02Hydaelyn/T02Hydaelyn.cs	65D0	Radiant Halo			1		both	
-Endwalker/Trial/T02Hydaelyn/T02Hydaelyn.cs	65D7	Heros's Radiance			1		both	
-Endwalker/Trial/T02Hydaelyn/T02Hydaelyn.cs	65D8	Magos's Radiance			1		both	
-Endwalker/Trial/T03Endsinger/T03Endsinger.cs	662C	Elegeia			1		both	
-Endwalker/Trial/T03Endsinger/T03Endsinger.cs	665B	Katastrophe			1		both	
-Endwalker/Trial/T03Endsinger/T03Endsinger.cs	665E	Telos			1		both	
-Endwalker/Trial/T03Endsinger/T03Endsinger.cs	665F	Telomania (small)			1	72	both	
-Endwalker/Trial/T03Endsinger/T03Endsinger.cs	6682	Elegeia			1		both	
-Endwalker/Trial/T03Endsinger/T03Endsinger.cs	6B59	Ultimate Fate			1		both	
-Endwalker/Trial/T04Barbariccia/T04Barbariccia.cs	75B6	Void Aero IV			1	127	both	
-Endwalker/Trial/T04Barbariccia/T04Barbariccia.cs	75BC	Catabasis			1		bossmod	
-Endwalker/Trial/T05Rubicante/T05Rubicante.cs	7CD2	Blazing Rapture	big		1		both	
-Endwalker/Trial/T05Rubicante/T05Rubicante.cs	7CD4	Ghastly Torch			1		both	
-Endwalker/Trial/T05Rubicante/T05Rubicante.cs	7CEA	Inferno			1		both	
-Endwalker/Trial/T06Golbez/T06Golbez.cs	8473	Black Fang AOE			1		bossmod	
-Endwalker/Trial/T06Golbez/T06Golbez.cs	84B2	Binding Cold		bleed	1	36	both	
-Endwalker/Trial/T07Zeromus/T07Zeromus.cs	8AF7	Abyssal Nox			1		both	
-Endwalker/Trial/T07Zeromus/T07Zeromus.cs	8B03	Big Bang			1		both	
-Endwalker/Trial/T07Zeromus/T07Zeromus.cs	8B04	Big Crunch			1		both	
-Endwalker/Trial/T07Zeromus/T07Zeromus.cs	8B19	Rend the Rift			1	17	both	
-Endwalker/Trial/T07Zeromus/T07Zeromus.cs	8B1A	Nostalgia	big		1	59	both	
-Endwalker/Trial/T08Asura/T08Asura.cs	8C96	Ephemerality			1		both	
-Endwalker/Trial/T08Asura/T08Asura.cs	8CA1	Lower Realm			1		both	
-Ex1 Valigarmanda	900A	Tulidisaster	big	bleed	3		manual	Console Games Wiki: "3-hit heavy raidwide", persistent DoT
-Ex3 Queen Eternal	A00D	Aethertithe			3		manual	Console Games Wiki: "Constant raidwide damage"
-Ex4 Zelenia	A8C7	Valorous Ascension			3		manual	Console Games Wiki: raid-wide hits; Cactbot timeline: x3
-Ex8 Enuo	C36F	Lightless World	big		6		manual	Cactbot timeline: x5 + big hit (Extreme wiki page empty; normal: six massive hits)
-Heavensward/Dungeon/D01DuskVigil/D011ToweringOliphant.cs	E5C	Prehistoric Trumpet			1		bossmod	
-Heavensward/Dungeon/D01DuskVigil/D012SerYuhelmeric.cs	E6B	Brain Drain			1		bossmod	
-Heavensward/Dungeon/D02SohmAl/D021Raskovnik.cs	ED6	Leafstorm			1		both	
-Heavensward/Dungeon/D02SohmAl/D022Myath.cs	EE2	Primordial Roar			1		both	
-Heavensward/Dungeon/D02SohmAl/D022Myath.cs	1383	The Last Song			1		bossmod	
-Heavensward/Dungeon/D02SohmAl/D023Tioman.cs	EE4	Dark Star			1		both	
-Heavensward/Dungeon/D03Aery/D032Gyascutus.cs	7A01	Deafening Bellow			1		bossmod	
-Heavensward/Dungeon/D03Aery/D033Nidhogg.cs	75F7	Touchdown			1		bossmod	
-Heavensward/Dungeon/D03Aery/D033Nidhogg.cs	75FE	Deafening Bellow			1		bossmod	
-Heavensward/Dungeon/D03Aery/D033Nidhogg.cs	75FF	Massacre			1		bossmod	
-Heavensward/Dungeon/D04TheVault/D041SerAdelphel.cs	101E	Holiest Of Holy			1		both	
-Heavensward/Dungeon/D04TheVault/D043SerCharibert.cs	1035	Altar Pyre			1		both	
-Heavensward/Dungeon/D05GreatGubalLibrary/D051DemonTome.cs	F79	Words Of Winter			1		bossmod	
-Heavensward/Dungeon/D06AetherochemicalResearchFacility/D061Regula.cs	10E3	Self-detonate?			1		both	
-Heavensward/Dungeon/D06AetherochemicalResearchFacility/D063LahabreaIgeyorhm.cs	7C8D	Shadow Flare			1		bossmod	
-Heavensward/Dungeon/D06AetherochemicalResearchFacility/D064AscianPrime.cs	7C9C	Universal Manipulation			1		bossmod	
-Heavensward/Dungeon/D06AetherochemicalResearchFacility/D064AscianPrime.cs	7CA6	Shadow Flare1			1		bossmod	
-Heavensward/Dungeon/D06AetherochemicalResearchFacility/D064AscianPrime.cs	7CB5	Shadow Flare2			1		bossmod	
-Heavensward/Dungeon/D06AetherochemicalResearchFacility/D064AscianPrime.cs	8100	Annihilation AOE			1		bossmod	
-Heavensward/Dungeon/D07Neverreap/D073Waukkeon.cs	1014	Turbine			1		bossmod	
-Heavensward/Dungeon/D09SaintMociannesArboretum/D093Belladonna.cs	1465	Soul Vacuum			1		bossmod	
-Heavensward/Dungeon/D10PharosSiriusHard/D102BeGu.cs	14C6	Corrupture			1		bossmod	
-Heavensward/Dungeon/D10PharosSiriusHard/D103Progenitrix.cs	14CE	Big Burst Grey			1		bossmod	
-Heavensward/Dungeon/D10PharosSiriusHard/D103Progenitrix.cs	14D1	Blue Flame			1		bossmod	
-Heavensward/Dungeon/D10PharosSiriusHard/D103Progenitrix.cs	14D3	Big Burst			1		bossmod	
-Heavensward/Dungeon/D11Antitower/D112Ziggy.cs	7C5B	Gyrating Glare			1		bossmod	
-Heavensward/Dungeon/D12LostCityOfAmdaporHard/D121Achamoth.cs	15C5	Neuro Squama			1		both	
-Heavensward/Dungeon/D12LostCityOfAmdaporHard/D122WingedLion.cs	15D6	Ancient Libra			1		bossmod	
-Heavensward/Dungeon/D12LostCityOfAmdaporHard/D122WingedLion.cs	167D	Ancient Libra			1		both	
-Heavensward/Dungeon/D13SohrKhai/D0130Kargas.cs	17DB	Breath Wing			1		bossmod	
-Heavensward/Dungeon/D13SohrKhai/D131ChieftainMoglin.cs	1784	Pom Holy			1		bossmod	
-Heavensward/Dungeon/D13SohrKhai/D133Hraesvelgr.cs	7D7F	Holy Storm			1		bossmod	
-Heavensward/Dungeon/D13SohrKhai/D133Hraesvelgr.cs	7D80	Diamond Storm			1		bossmod	
-Heavensward/Dungeon/D14HullbreakerIsleHard/D142Ymir.cs	17E7	Flash Freeze			1		bossmod	
-Heavensward/Dungeon/D14HullbreakerIsleHard/D142Ymir.cs	17EC	Blanket Thunder			1		bossmod	
-Heavensward/Dungeon/D14HullbreakerIsleHard/D143Slafyrsyn.cs	17F9	Bullet Hell			1		bossmod	
-Heavensward/Dungeon/D15Xelphatol/D150XelphatolSkycaller.cs	19E5	Ixali Aero III			1		bossmod	
-Heavensward/Dungeon/D15Xelphatol/D153TozolHuatotl.cs	19D5	Ixali Aero III			1		both	
-Heavensward/Dungeon/D15Xelphatol/D153TozolHuatotl.cs	19DE	Aerial Blast			1		both	
-Heavensward/Dungeon/D16GreatGubalLibraryHard/D162LiquidFlame.cs	1945	Bibliocide			1		both	
-Heavensward/Dungeon/D16GreatGubalLibraryHard/D163Strix.cs	1955	Properties Of Darkness II			1		both	
-Heavensward/Dungeon/D17BaelsarsWall/D172ArmoredWeapon.cs	1CBC	Launcher			1		both	
-Heavensward/Dungeon/D17BaelsarsWall/D173TheGriffin.cs	1CC3	Beak Of The Griffin			1		both	
-Heavensward/Dungeon/D17BaelsarsWall/D173TheGriffin.cs	1CCA	Lionshead			1		both	
-Heavensward/Dungeon/D18SohmAlHard/D181Leightonward.cs	1C30	Inflammable Fumes			1		both	
-Heavensward/Dungeon/D18SohmAlHard/D181Leightonward.cs	1C31	Inflammable Fumes			1		both	
-Heavensward/Extreme/Ex2Bismarck/Ex2Bismarck.cs	FAA	Cetacean Rage First			1		bossmod	
-Heavensward/Extreme/Ex2Bismarck/Ex2Bismarck.cs	1336	Cetacean Rage			1		bossmod	
-Heavensward/Extreme/Ex2Ravana/Ex2Ravana.cs	EB3	Bloody Fuller			1		bossmod	
-Heavensward/Extreme/Ex3Thordan/Intermission2.cs	1495	Holiest Of Holy			1		both	
-Heavensward/Trial/T01Ravana/T01Ravana.cs	E93	Bloody Fuller			1		bossmod	
-Heavensward/Trial/T01Ravana/T01Ravana.cs	E9A	Pillars Of Heaven			1		bossmod	
-Heavensward/Trial/T03Thordan/T03Thordan.cs	1066	Ancient Quaga			1		bossmod	
-Heavensward/Trial/T03Thordan/T03Thordan.cs	106D	Sacred Cross			1		bossmod	
-Heavensward/Trial/T04Sephirot/T04Sephirot.cs	1579	Chesed Gevurah			1		both	
-Heavensward/Trial/T06Sophia/T06Sophia.cs	1980	Cloudy Heavens			1		bossmod	
-RealmReborn/Dungeon/D08Qarn/D082TempleGuardian.cs	A4FE	Obliterate			1		bossmod	
-RealmReborn/Dungeon/D08Qarn/D083Adjudicator.cs	A502	Self Destruct			1		bossmod	
-RealmReborn/Dungeon/D08Qarn/D083Adjudicator.cs	A507	Creeping Darkness			1		bossmod	
-RealmReborn/Dungeon/D10StoneVigil/D103Isgebind.cs	401	Rime Wreath			1		bossmod	
-RealmReborn/Dungeon/D11DzemaelDarkhold/D111AllSeeingEye.cs	B201	Eyes On Me			1		bossmod	
-RealmReborn/Dungeon/D12AurumVale/D121Locksmith.cs	B2AD	Gold Dust			1		bossmod	
-RealmReborn/Dungeon/D12AurumVale/D123MisersMistress.cs	B3AE	Burr Burrow			1		bossmod	
-RealmReborn/Dungeon/D13CastrumMeridianum/D131BlackEft.cs	7254	Incendiary Support Visual			1		bossmod	
-RealmReborn/Dungeon/D13CastrumMeridianum/D131BlackEft.cs	7255	Incendiary Support			1		bossmod	
-RealmReborn/Dungeon/D13CastrumMeridianum/D133Livia.cs	6D81	Artificial Plasma			1		bossmod	
-RealmReborn/Dungeon/D14Praetorium/D141Colossus.cs	6F3A	Ceruleum Vent			1		bossmod	
-RealmReborn/Dungeon/D14Praetorium/D143Gaius.cs	6F4F	Horrida Bella			1		bossmod	
-RealmReborn/Dungeon/D16Amdapor/D161Psycheflayer.cs	436	Mind Melt			1		bossmod	
-RealmReborn/Dungeon/D16Amdapor/D161Psycheflayer.cs	440	Obliterate			1		bossmod	
-RealmReborn/Dungeon/D17PharosSirius/D172Zu.cs	5D3	Breath Wing			1		bossmod	
-RealmReborn/Dungeon/D17PharosSirius/D172Zu.cs	607	Breath Wing1			1		bossmod	
-RealmReborn/Dungeon/D17PharosSirius/D173Tyrant.cs	688	Aero Blast			1		bossmod	
-RealmReborn/Dungeon/D17PharosSirius/D174Siren.cs	5CD	Lunatic Voice			1		bossmod	
-RealmReborn/Dungeon/D26Snowcloak/D261Wandil.cs	C07	Snow Drift			1		bossmod	
-RealmReborn/Dungeon/D26Snowcloak/D261Wandil.cs	C08	Snow Drift Visual			1		bossmod	
-RealmReborn/Dungeon/D26Snowcloak/D262Yeti.cs	738E	Northerlies			1		bossmod	
-RealmReborn/Dungeon/D26Snowcloak/D263Fenrir.cs	739B	Thousand Year Storm			1		bossmod	
-RealmReborn/Dungeon/D29KeeperOfTheLake/D291Einhander.cs	7259	Aero Blast			1		bossmod	
-RealmReborn/Dungeon/D29KeeperOfTheLake/D293Midgardsormr.cs	7261	Animadversion			1		bossmod	
-RealmReborn/Dungeon/D29KeeperOfTheLake/D293Midgardsormr.cs	74C3	Disgust Visual			1		bossmod	
-RealmReborn/Dungeon/D29KeeperOfTheLake/D293Midgardsormr.cs	74C4	Disgust			1		bossmod	
-RealmReborn/Extreme/Ex1Ultima/TankPurge.cs	5EA	Tank Purge	big		1	48	both	
-RealmReborn/Extreme/Ex2Garuda/Ex2Garuda.cs	568	Mistral Shriek			1		bossmod	
-RealmReborn/Extreme/Ex2Garuda/Ex2Garuda.cs	612	Aerial Blast			1		bossmod	
-RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana1.cs	7144	Aerial Blast AOE			1		bossmod	
-RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana1.cs	7146	Earthen Fury AOE			1		bossmod	
-RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana1.cs	714A	Hellfire AOE			1		bossmod	
-RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana2.cs	715E	Tank Purge			1		bossmod	
-RealmReborn/Trial/T06GarudaH/T06GarudaH.cs	569	Aerial Blast			1		bossmod	
-RealmReborn/Trial/T08ThornmarchH/T08ThornmarchH.cs	721A	Pom Holy Boss			1		bossmod	
-RealmReborn/Trial/T08ThornmarchH/T08ThornmarchH.cs	721B	Pom Holy			1		bossmod	
-RealmReborn/Trial/T08ThornmarchH/T08ThornmarchH.cs	7221	Memento Moogle			1		bossmod	
-Shadowbringers/Dungeon/D01Holminster/D011ForgivenDissonance.cs	3DC5	The Path Of Light			1		both	
-Shadowbringers/Dungeon/D01Holminster/D012TesleentheForgiven.cs	3DD0	Scold's Bridle			1		both	
-Shadowbringers/Dungeon/D01Holminster/D013Philia.cs	3DD8	Scavenger's Daughter			1		both	
-Shadowbringers/Dungeon/D02DohnMheg/D021AencThon.cs	1E8E	Landsblood			1		both	
-Shadowbringers/Dungeon/D02DohnMheg/D022Griaule.cs	22D3	Tiiimbeeer			1		both	
-Shadowbringers/Dungeon/D02DohnMheg/D023AencThon.cs	358C	Virtuosic Capriccio			1		both	
-Shadowbringers/Dungeon/D03QitanaRavel/D031Lozatl.cs	3C8B	Lozatl's Scorn			1		both	
-Shadowbringers/Dungeon/D03QitanaRavel/D032Batsquatch.cs	3C92	Soundwave			1		both	
-Shadowbringers/Dungeon/D03QitanaRavel/D032Batsquatch.cs	3C93	Subsonics			1		both	
-Shadowbringers/Dungeon/D03QitanaRavel/D033Eros.cs	3C9B	Glossolalia			1		both	
-Shadowbringers/Dungeon/D04MalikahsWell/D042AmphibiousTalos.cs	3CEC	High Pressure			1		both	
-Shadowbringers/Dungeon/D04MalikahsWell/D043Storge.cs	3CF1	Intestinal Crank			1		both	
-Shadowbringers/Dungeon/D05MtGulg/D051ForgivenCruelty.cs	3CFD	Cyclone Wing			1		bossmod	
-Shadowbringers/Dungeon/D05MtGulg/D053ForgivenWhimsy.cs	3D0B	Sacrament Of Penance			1		both	
-Shadowbringers/Dungeon/D05MtGulg/D053ForgivenWhimsy.cs	3D0C	Sacrament Of Penance			1		bossmod	
-Shadowbringers/Dungeon/D05MtGulg/D055ForgivenObscenity.cs	3D14	Orison Fortissimo			1		both	
-Shadowbringers/Dungeon/D05MtGulg/D055ForgivenObscenity.cs	3D15	Orison Fortissimo2			1		bossmod	
-Shadowbringers/Dungeon/D06Amaurot/D062Bellwether.cs	3CCF	Shrill Shriek			1		both	
-Shadowbringers/Dungeon/D06Amaurot/D063Therion.cs	3CE3	Shadow Wreck			1		both	
-Shadowbringers/Dungeon/D07Twinning/D071AlphaZaghnal.cs	3D64	Beastly Roar			1		both	
-Shadowbringers/Dungeon/D07Twinning/D073TheTycoon.cs	3DFC	High-Tension Discharger			1		both	
-Shadowbringers/Dungeon/D08AkadaemiaAnyder/D081Cladoselache.cs	3E06	Marine Mayhem			1		both	
-Shadowbringers/Dungeon/D08AkadaemiaAnyder/D082MorbolMarquis.cs	3E17	Arbor Storm			1		both	
-Shadowbringers/Dungeon/D08AkadaemiaAnyder/D083Quetzalcoatl.cs	3E24	Thunderbolt			1		both	
-Shadowbringers/Dungeon/D09GrandCosmos/D091SeekerOfSolitude.cs	49A3	Immortal Anathema			1		both	
-Shadowbringers/Dungeon/D09GrandCosmos/D092LeannanSith.cs	471C	Ode To Lost Love			1		both	
-Shadowbringers/Dungeon/D09GrandCosmos/D093Lugus.cs	4765	Culling Blade			1		both	
-Shadowbringers/Dungeon/D10AnamnesisAnyder/D101Unknown.cs	4B6A	Inscrutability			1		both	
-Shadowbringers/Dungeon/D10AnamnesisAnyder/D101Unknown.cs	4B73	Inscrutability			1		both	
-Shadowbringers/Dungeon/D10AnamnesisAnyder/D102Kyklops.cs	4B58	The Final Verse			1		both	
-Shadowbringers/Dungeon/D10AnamnesisAnyder/D103RukshsDheem.cs	4B7C	Seabed Ceremony			1		bossmod	
-Shadowbringers/Dungeon/D10AnamnesisAnyder/D103RukshsDheem.cs	4B88	Seafoam			1		bossmod	
-Shadowbringers/Dungeon/D11HeroesGauntlet/D111SpectralThief.cs	4FCC	Spectral Whirlwind			1		both	
-Shadowbringers/Dungeon/D11HeroesGauntlet/D112SpectralNecromancer.cs	4F60	Chaos Storm			1		both	
-Shadowbringers/Dungeon/D11HeroesGauntlet/D113SpectralBerserker.cs	5204	Wild Rage Knockback			1		bossmod	
-Shadowbringers/Dungeon/D11HeroesGauntlet/D113SpectralBerserker.cs	520C	Beastly Fury			1		both	
-Shadowbringers/Dungeon/D12MatoyasRelict/D121Mudman.cs	5492	Stone Age			1		bossmod	
-Shadowbringers/Dungeon/D12MatoyasRelict/D123MotherPorxie.cs	5913	Tender Loin			1		both	
-Shadowbringers/Dungeon/D12MatoyasRelict/D123MotherPorxie.cs	5914	Tender Loin			1		bossmod	
-Shadowbringers/Dungeon/D13Paglthan/D131Amhuluk.cs	5C4D	Electric Burst			1		both	
-Shadowbringers/Dungeon/D13Paglthan/D132MagitekFortress.cs	5C9E	Paglthan Defensive Reaction			1		both	
-Shadowbringers/Dungeon/D13Paglthan/D133LunarBahamut.cs	5B47	Twisted Scream			1		both	
-Shadowbringers/Dungeon/D13Paglthan/D133LunarBahamut.cs	5B57	Gigaflare			1		both	
-Shadowbringers/Extreme/Ex1Titania/Ex1Titania.cs	3D33	Being Mortal			1		both	
-Shadowbringers/Extreme/Ex1Titania/Ex1Titania.cs	3D3A	Puck's Caprice			1		both	
-Shadowbringers/Extreme/Ex1Titania/Ex1Titania.cs	3D46	Spring Shower			1		bossmod	
-Shadowbringers/Extreme/Ex1Titania/Ex1Titania.cs	3D4B	Bright Sabbath			1		both	
-Shadowbringers/Extreme/Ex1Titania/Ex1Titania.cs	40E2	Whispering Wind			1		both	
-Shadowbringers/Extreme/Ex2Innocence/Ex2Innocence.cs	3EC8	Scold's Bridle			1		both	
-Shadowbringers/Extreme/Ex2Innocence/Ex2Innocence.cs	3EEA	Shadowreaver			1		both	
-Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47BD	Blizzard Sphere			1		bossmod	
-Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47BE	Fire Sphere			1		bossmod	
-Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47BF	Annihilation			1		both	
-Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47C8	Universal Manipulation			1		both	
-Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47CC	Blight		bleed	1		both	
-Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47D0	Shadow Flare			1		both	
-Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47DB	Chorus Of The Lost			1		bossmod	
-Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47EF	Titanomachy Enrage			1		both	
-Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47F3	Gigantomachy			1		both	
-Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47FC	Shadow Flare Raidwide			1		bossmod	
-Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	4948	Life In Captivity			1		both	
-Shadowbringers/Extreme/Ex4RubyWeapon/Ex4RubyWeapon.cs	4ABE	Optimized Ultima			1		both	
-Shadowbringers/Extreme/Ex4RubyWeapon/Ex4RubyWeapon.cs	4AFC	Change Of Heart			1		both	
-Shadowbringers/Extreme/Ex4RubyWeapon/Ex4RubyWeapon.cs	4B01	Ruby Flare			1		bossmod	
-Shadowbringers/Extreme/Ex4RubyWeapon/Ex4RubyWeapon.cs	4B04	Outrage			1		both	
-Shadowbringers/Extreme/Ex5Varis/Ex5Varis.cs	4CCA	Altius			1		both	
-Shadowbringers/Extreme/Ex5Varis/Ex5Varis.cs	4CEC	Self Detonate			1		bossmod	
-Shadowbringers/Extreme/Ex6WarriorOfLight/Ex6WarriorOfLight.cs	4F09	Terror Unleashed			1		both	
-Shadowbringers/Extreme/Ex6WarriorOfLight/Ex6WarriorOfLight.cs	4F0B	Elddragon Dive			1		both	
-Shadowbringers/Extreme/Ex6WarriorOfLight/Ex6WarriorOfLight.cs	515A	Ultimate Crossover			1		bossmod	
-Shadowbringers/Extreme/Ex7EmeraldWeapon/Ex7EmeraldWeapon.cs	55B1	Optimized Ultima			1		both	
-Shadowbringers/Extreme/Ex7EmeraldWeapon/Ex7EmeraldWeapon.cs	55B2	Optimized Ultima			1		both	
-Shadowbringers/Extreme/Ex7EmeraldWeapon/Ex7EmeraldWeapon.cs	55BE	Magitek Cannon			1		both	
-Shadowbringers/Extreme/Ex7EmeraldWeapon/Ex7EmeraldWeapon.cs	5B02				1		both	
-Shadowbringers/Extreme/Ex8DiamondWeapon/Ex8DiamondWeapon.cs	5FA7	Diamond Rain			1		both	
-Shadowbringers/Extreme/Ex8DiamondWeapon/Ex8DiamondWeapon.cs	5FBC	Outrage			1		both	
-Shadowbringers/Trial/T01Titania/T01Titania.cs	3D51	Being Mortal			1		both	
-Shadowbringers/Trial/T01Titania/T01Titania.cs	3D56	Puck's Caprice			1		both	
-Shadowbringers/Trial/T01Titania/T01Titania.cs	3D5C	Bright Sabbath			1		both	
-Shadowbringers/Trial/T02Innocence/T02Innocence.cs	3E9A	Realmrazer			1		both	
-Shadowbringers/Trial/T02Innocence/T02Innocence.cs	3E9B	Realmrazer1			1		bossmod	
-Shadowbringers/Trial/T02Innocence/T02Innocence.cs	3E9E	Scolds Bridle			1		bossmod	
-Shadowbringers/Trial/T03Hades/T03Hades.cs	415A	Black Cauldron			1	19	both	
-Shadowbringers/Trial/T03Hades/T03Hades.cs	416C	Chorus Of The Lost			1		both	
-Shadowbringers/Trial/T03Hades/T03Hades.cs	4175	Life In Captivity			1	57	both	
-Shadowbringers/Trial/T03Hades/T03Hades.cs	4177	The Dark Devours			5	15	both	
-Shadowbringers/Trial/T03Hades/T03Hades.cs	4180	Titanomachy			1		both	
-Shadowbringers/Trial/T03Hades/T03Hades.cs	4597	Ancient Dark IV			1		both	
-Shadowbringers/Trial/T04WarriorOfLight/T04WarriorOfLightP1.cs	4F27	Terror Unleashed			1		both	
-Shadowbringers/Trial/T04WarriorOfLight/T04WarriorOfLightP1.cs	4F29	Elddragon Dive			1		both	
-Shadowbringers/Trial/T04WarriorOfLight/T04WarriorOfLightP1.cs	4F48	Radiant Sacrament			1		bossmod	
-Shadowbringers/Trial/T04WarriorOfLight/T04WarriorOfLightP1.cs	5331	Ascendance			1		both	
-Shadowbringers/Trial/T04WarriorOfLight/T04WarriorOfLightP1.cs	547C	Ultimate Crossover			1		both	
-Shadowbringers/Trial/T05RubyWeapon/T05RubyWeapon.cs	4AA8	Optimized Ultima			1		both	
-Shadowbringers/Trial/T05RubyWeapon/T05RubyWeapon.cs	4AC1	Ruby Flare			1		bossmod	
-Shadowbringers/Trial/T05RubyWeapon/T05RubyWeapon.cs	4AC8	Outrage			1		both	
-Shadowbringers/Trial/T06EmeraldWeapon/T06EmeraldWeapon.cs	5555	Optimized Ultima			1		both	
-Shadowbringers/Trial/T06EmeraldWeapon/T06EmeraldWeapon.cs	5B0F	Optimized Ultima			1		both	
-Shadowbringers/Trial/T07DiamondWeapon/T07DiamondWeapon.cs	5FD7	Outrage			1		both	
-Stormblood/Dungeon/D01SirensongSea/D011Lugat.cs	1F58	Sea Swallows All			1		both	
-Stormblood/Dungeon/D01SirensongSea/D011Lugat.cs	1F59	Overtow			1		both	
-Stormblood/Dungeon/D01SirensongSea/D013Lorelei.cs	1F67	Somber Melody			1		both	
-Stormblood/Dungeon/D02ShisuiOfTheVioletTides/D023ShisuiYohi.cs	1F80	Thick Fog			1		both	
-Stormblood/Dungeon/D03BardamsMettle/D033Yol.cs	1F0A	Wind Unbound			1		both	
-Stormblood/Dungeon/D05CastrumAbania/D051MagnaRoader.cs	1F16	Magitek Fire III			1		both	
-Stormblood/Dungeon/D05CastrumAbania/D052SubjectNumberXXIV.cs	82A8	Elemental Overload5			1		bossmod	
-Stormblood/Dungeon/D05CastrumAbania/D052SubjectNumberXXIV.cs	82A9	Elemental Overload6			1		bossmod	
-Stormblood/Dungeon/D05CastrumAbania/D052SubjectNumberXXIV.cs	82AA	Elemental Overload1			1		bossmod	
-Stormblood/Dungeon/D05CastrumAbania/D052SubjectNumberXXIV.cs	82AB	Elemental Overload3			1		bossmod	
-Stormblood/Dungeon/D05CastrumAbania/D052SubjectNumberXXIV.cs	82AC	Elemental Overload			1		both	
-Stormblood/Dungeon/D05CastrumAbania/D052SubjectNumberXXIV.cs	82AD	Elemental Overload4			1		bossmod	
-Stormblood/Dungeon/D06AlaMhigo/D061MagitekScorpion.cs	204D	Electromagnetic Field			1		both	
-Stormblood/Dungeon/D06AlaMhigo/D062AulusMalAsina.cs	204F	Mana Burst			1		both	
-Stormblood/Dungeon/D06AlaMhigo/D063ZenosYaeGalvus.cs	206D	Concentrativity			1		both	
-Stormblood/Dungeon/D06AlaMhigo/D063ZenosYaeGalvus.cs	2070	Storm, Swell, Sword			1		both	
-Stormblood/Dungeon/D07KuganeCastle/D071ZuikoMaru.cs	1E93	Kenki Release			1		both	
-Stormblood/Dungeon/D07KuganeCastle/D072DojunMaru.cs	1E9F	Harakiri?			1		both	
-Stormblood/Dungeon/D07KuganeCastle/D073Yojimbo.cs	1EA3	Metta-Giri			1		both	
-Stormblood/Dungeon/D07KuganeCastle/D073Yojimbo.cs	1EA4	Zanmato			1		bossmod	
-Stormblood/Dungeon/D08TempleOfTheFist/D081CoeurlSruti.cs	1FD6	Electric Burst			1		both	
-Stormblood/Dungeon/D08TempleOfTheFist/D083IvonCoeurlfist.cs	1FE7	Spirit Wave			1		both	
-Stormblood/Dungeon/D08TempleOfTheFist/D083IvonCoeurlfist.cs	1FEF	Furious Fists			1		both	
-Stormblood/Dungeon/D08TempleOfTheFist/D083IvonCoeurlfist.cs	1FF0	Rhalgrs Fist			1		bossmod	
-Stormblood/Dungeon/D09DrownedCityOfSkalla/D091Kelpie.cs	2650	Rising Seas			1		both	
-Stormblood/Dungeon/D09DrownedCityOfSkalla/D092TheOldOne.cs	265A	Shifting Light			1		both	
-Stormblood/Dungeon/D09DrownedCityOfSkalla/D092TheOldOne.cs	265B	Order To Detonate?			1		both	
-Stormblood/Dungeon/D10HellsLid/D102Kamaitachi.cs	27CB	Reaper's Gale			1		both	
-Stormblood/Dungeon/D10HellsLid/D103Genbu.cs	27D3	Hell Of Waves			1		both	
-Stormblood/Dungeon/D10HellsLid/D103Genbu.cs	2A7E	Hell Of Waves Visual			1		bossmod	
-Stormblood/Dungeon/D11FractalContinuumHard/D112TheUltimaWarrior.cs	2794	Ceruleum Vent			1		both	
-Stormblood/Dungeon/D11FractalContinuumHard/D113TheUltimaBeast.cs	27B2	Demi Ultima			1		both	
-Stormblood/Dungeon/D12SwallowsCompass/D121Otengu.cs	2B95	Clout Of The Tengu			1		both	
-Stormblood/Dungeon/D12SwallowsCompass/D122Daidarabotchi.cs	2BA4	Mythmaker			1		both	
-Stormblood/Dungeon/D12SwallowsCompass/D123QitianDasheng.cs	2BAA	Mount Huaguo			1		both	
-Stormblood/Dungeon/D12SwallowsCompass/D123QitianDasheng.cs	2BB1	Second Heaven			1		both	
-Stormblood/Dungeon/D12SwallowsCompass/D123QitianDasheng.cs	2D08	Mount Huaguo			1		both	
-Stormblood/Dungeon/D13Burn/D132DefectiveDrone.cs	2D73	Aetherochemical Flame			1		both	
-Stormblood/Dungeon/D13Burn/D133MistDragon.cs	314B	Rime Wreath			1		both	
-Stormblood/Dungeon/D14SaintMociannesArboretumHard/D142Lakhamu.cs	312C	Tectonics			1		both	
-Stormblood/Dungeon/D14SaintMociannesArboretumHard/D143Tokkapchi.cs	338D	Corrupture1			1		bossmod	
-Stormblood/Dungeon/D14SaintMociannesArboretumHard/D143Tokkapchi.cs	33A0	Corrupture2			1		bossmod	
-Stormblood/Dungeon/D15GhimlytDark/D151MarkIIIBMagitekColossus.cs	3773	Ceruleum Vent			1		both	
-Stormblood/Dungeon/D15GhimlytDark/D152Prometheus.cs	3455	Nitrospin			1		both	
-Stormblood/Dungeon/D15GhimlytDark/D153SoranusDuo.cs	3727	Artificial Plasma			1		both	
-Stormblood/Dungeon/D15GhimlytDark/D153SoranusDuo.cs	3728	Artificial Plasma			1		both	
-Stormblood/Extreme/Ex1Susano/Ex1Susano.cs	2036	Ukehi			2	62	both	
-Stormblood/Extreme/Ex2Lakshmi/Ex2LakshmiStates.cs	2149	Divine Denial			1		both	
-Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25DB	Hellfire			1		bossmod	
-Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25DC	Judgment Bolt / Hellfire			1		both	
-Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25DD	Diamond Dust			1		bossmod	
-Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25DE	Earthen Fury			1		both	
-Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25E4	Protostar			1		both	
-Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25E7	Dark Matter			1		both	
-Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25F1	Ice Storm			1		both	
-Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	2616	Tail Spit			1		bossmod	
-Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	264E	Tidal Wave			1		both	
-Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	2718	Judgment Bolt Enrage			1		bossmod	
-Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	2719	Hellfire Enrage			1		bossmod	
-Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	2722	Ice Storm			1		both	
-Stormblood/Extreme/Ex4Tsukuyomi/Ex4Tsukuyomi.cs	2BBA	Reprimand			1		both	
-Stormblood/Extreme/Ex4Tsukuyomi/Ex4Tsukuyomi.cs	2BC7	Nightbloom			1		both	
-Stormblood/Extreme/Ex4Tsukuyomi/Ex4Tsukuyomi.cs	2BD8	Antitwilight/Perilune			1		both	
-Stormblood/Extreme/Ex4Tsukuyomi/Ex4Tsukuyomi.cs	2CAF	Nightbloom			1		both	
-Stormblood/Extreme/Ex4Tsukuyomi/Ex4Tsukuyomi.cs	2CD0	Dance Of The Dead			1		both	
-Stormblood/Extreme/Ex8Seiryu/Cursekeeper.cs	37D3	Karmic Curse			1		bossmod	
-Stormblood/Extreme/Ex8Seiryu/Ex8Seiryu.cs	37C3	Fifth Element			1		both	
-Stormblood/Extreme/Ex8Seiryu/Intermission.cs	37C9	Strength of Spirit			1		both	
-Stormblood/Trial/T01Susano/T01Susano.cs	2021	Sheer Force			1		bossmod	
-Stormblood/Trial/T01Susano/T01Susano.cs	2022	Ame-No-Murakumo			1		both	
-Stormblood/Trial/T01Susano/T01Susano.cs	2026	Ukehi			1		both	
-Stormblood/Trial/T02Lakshmi/T02Lakshmi.cs	2342	Jagadishwari			1		both	
-Stormblood/Trial/T02Lakshmi/T02Lakshmi.cs	2483	Stotram			1		both	
-Stormblood/Trial/T02Lakshmi/T02Lakshmi.cs	249E	Stotram			1		both	
-Stormblood/Trial/T03Shinryu/T03Shinryu.cs	1F8C	Hellfire			1		bossmod	
-Stormblood/Trial/T03Shinryu/T03Shinryu.cs	1F8D	Judgment Bolt			1		bossmod	
-Stormblood/Trial/T03Shinryu/T03Shinryu.cs	1F8E	Diamond Dust			1		bossmod	
-Stormblood/Trial/T03Shinryu/T03Shinryu.cs	1F8F	Earthen Fury			1		bossmod	
-Stormblood/Trial/T03Shinryu/T03Shinryu.cs	1F95	Protostar			1		both	
-Stormblood/Trial/T03Shinryu/T03Shinryu.cs	1F96	Meteor Impact			1		both	
-Stormblood/Trial/T03Shinryu/T03Shinryu.cs	1F98	Dark Matter			1		both	
-Stormblood/Trial/T03Shinryu/T03Shinryu.cs	1FA2	Ice Storm			1		both	
-Stormblood/Trial/T04Tsukuyomi/T04Tsukuyomi.cs	2BE2	Reprimand			1		both	
-Stormblood/Trial/T04Tsukuyomi/T04Tsukuyomi.cs	2BEB	To Ashes			1		bossmod	
-Stormblood/Trial/T04Tsukuyomi/T04Tsukuyomi.cs	2BEE	Nightbloom			1		both	
-Stormblood/Trial/T04Tsukuyomi/T04Tsukuyomi.cs	2BF8	Antitwilight			1		both	
-Stormblood/Trial/T04Tsukuyomi/T04Tsukuyomi.cs	2CB0	Nightbloom			1		both	
-Stormblood/Trial/T04Tsukuyomi/T04Tsukuyomi.cs	2E79	Dance Of The Dead			1		both	
-Stormblood/Trial/T05Yojimbo/T05Yojimbo.cs	3828	Metta-giri			1		both	
-Stormblood/Trial/T05Yojimbo/T05Yojimbo.cs	383D	Ame-no-Murakumo			1		both	
-Stormblood/Trial/T05Yojimbo/T05Yojimbo.cs	3844	Zanma Zanmai			1		both	
-Stormblood/Trial/T07Byakko/T07Byakko.cs	2A2F	Storm Pulse			1	18	both	
-Stormblood/Trial/T07Byakko/T07Byakko.cs	2A4B	The Roar Of Thunder			1		both	
-Stormblood/Trial/T08Suzaku/T08Suzaku.cs	321F	Ashes To Ashes?			1		both	
-Stormblood/Trial/T08Suzaku/T08Suzaku.cs	3221	Screams Of The Damned			1		both	
-Stormblood/Trial/T08Suzaku/T08Suzaku.cs	322C	Scarlet Fever			1		both	
-Stormblood/Trial/T08Suzaku/T08Suzaku.cs	3234	Southron Star			1		both	
-Stormblood/Trial/T09Seiryu/T09Seiryu.cs	37FE	Fifth Element			1		both	
-Stormblood/Trial/T09Seiryu/T09Seiryu.cs	3800	Dragon's Wake			1		both	
-T03 Queen Eternal	8EFD	Aethertithe			3		manual	Console Games Wiki: continuous damage; BossMod: many repeated raidwides
-T04 Zelenia	A83E	Valorous Ascension			3		manual	Console Games Wiki: raid-wide, 3 hits
-T04 Zelenia	A856	Perfumed Quietus	big		1		manual	BossMod: phase transition raidwide (25 s cast); Extreme version is big in Cactbot
-T04 Zelenia	A857	Perfumed Quietus	big		1		manual	BossMod: phase transition raidwide (25 s cast); Extreme version is big in Cactbot
-T08 Enuo	C328	Lightless World	big		6		manual	Console Games Wiki: "six-hit raid-wide AoE dealing massive damage"
-T08 Enuo	C329	Lightless World	big		6		manual	Console Games Wiki: "six-hit raid-wide AoE dealing massive damage"
+fight	id	name	big	bleed	hits	next big in	source	checked	cactbot
+02-arr/dungeon/hullbreaker_isle	89E	Hullbreaker Isle Stool Pelt			1		cactbot		02-arr/dungeon/hullbreaker_isle
+02-arr/trial/shiva-ex	BE6	Absolute Zero			1		cactbot		02-arr/trial/shiva-ex
+02-arr/trial/shiva-hm	99C	Absolute Zero			1		cactbot		02-arr/trial/shiva-hm
+02-arr/trial/titan-ex	5B9	Tumult			4	31	cactbot		02-arr/trial/titan-ex
+02-arr/trial/titan-ex	5C4	Gaoler Tumult			1	67	cactbot		02-arr/trial/titan-ex
+02-arr/trial/titan-hm	551	Tumult			2	19	cactbot		02-arr/trial/titan-hm
+02-arr/trial/titan-nm	282	Tumult			1	30	cactbot		02-arr/trial/titan-nm
+03-hw/dungeon/aetherochemical_research_facility	1109	Shadow Flare			1		cactbot		03-hw/dungeon/aetherochemical_research_facility
+03-hw/dungeon/aetherochemical_research_facility	110A	Annihilation			1		cactbot		03-hw/dungeon/aetherochemical_research_facility
+03-hw/dungeon/fractal_continuum	F7E	Atmospheric Displacement			1		cactbot		03-hw/dungeon/fractal_continuum
+03-hw/dungeon/fractal_continuum	F8A	Unholy			1		cactbot		03-hw/dungeon/fractal_continuum
+03-hw/dungeon/the_lost_city_of_amdapor_hard	15E0	Cure IV			1		cactbot		03-hw/dungeon/the_lost_city_of_amdapor_hard
+03-hw/dungeon/xelphatol	19C8	Long Burst			1		cactbot		03-hw/dungeon/xelphatol
+03-hw/trial/sephirot-ex	1568	Tiferet			1		cactbot		03-hw/trial/sephirot-ex
+03-hw/trial/sephirot-ex	1578	Chesed Gevurah			1		cactbot		03-hw/trial/sephirot-ex
+03-hw/trial/sophia-ex	19C5	Cintamani			2	21	cactbot		03-hw/trial/sophia-ex
+03-hw/trial/thordan-ex	1485	Ancient Quaga			1		cactbot		03-hw/trial/thordan-ex
+03-hw/trial/thordan-ex	148E	Ultimate End	big		1		cactbot		03-hw/trial/thordan-ex
+03-hw/trial/thordan-ex	14B1	Pure Of Soul			1		cactbot		03-hw/trial/thordan-ex
+03-hw/trial/thordan-ex	14B2	Pure Of Soul			1		cactbot		03-hw/trial/thordan-ex
+04-sb/dungeon/sirensong_sea	1F5C	Bloodburst			1		cactbot		04-sb/dungeon/sirensong_sea
+04-sb/dungeon/swallows_compass	2BA3	Mythmaker			1		cactbot		04-sb/dungeon/swallows_compass
+04-sb/dungeon/temple_of_the_fist	1FDA	Cardinal Shift			1		cactbot		04-sb/dungeon/temple_of_the_fist
+04-sb/trial/byakko-ex	27DC	Storm Pulse			1	38	cactbot		04-sb/trial/byakko-ex
+04-sb/trial/byakko-ex	27FB	Fell Swoop	big		1	76	cactbot		04-sb/trial/byakko-ex
+04-sb/trial/shinryu-ex	25FA	Judgment Bolt / Hellfire			1		cactbot		04-sb/trial/shinryu-ex
+04-sb/trial/suzaku-ex	32D2	Screams Of The Damned			1		cactbot		04-sb/trial/suzaku-ex
+04-sb/trial/suzaku-ex	32DF	Southron Star			1		cactbot		04-sb/trial/suzaku-ex
+04-sb/trial/tsukuyomi-ex	2BD7	Antitwilight/Perilune			1		cactbot		04-sb/trial/tsukuyomi-ex
+05-shb/dungeon/matoyas_relict	5491	Stone Age			1		cactbot		05-shb/dungeon/matoyas_relict
+05-shb/dungeon/mt_gulg	3CFC	Cyclone Wing			1		cactbot		05-shb/dungeon/mt_gulg
+05-shb/trial/emerald_weapon	5556	Optimized Ultima			1		cactbot		05-shb/trial/emerald_weapon
+05-shb/trial/emerald_weapon-ex	5B10	Optimized Ultima			1		cactbot		05-shb/trial/emerald_weapon-ex
+05-shb/trial/hades-ex	47B8	Quake III			1		cactbot		05-shb/trial/hades-ex
+05-shb/trial/hades-ex	47F4	HadesEx Quadrastrike 1			1		cactbot		05-shb/trial/hades-ex
+05-shb/trial/hades-ex	47F6	Quadrastrike Tower		bleed	1		cactbot		05-shb/trial/hades-ex
+05-shb/trial/shiva-un	5370	Absolute Zero			1		cactbot		05-shb/trial/shiva-un
+05-shb/trial/titan-un	58F8	Tumult			4	31	cactbot		05-shb/trial/titan-un
+05-shb/trial/titan-un	5903	Gaoler Tumult			1	67	cactbot		05-shb/trial/titan-un
+06-ew/dungeon/aloalo_island	87BC	Long-lost Light			1		cactbot		06-ew/dungeon/aloalo_island
+06-ew/dungeon/aloalo_island	8869	Aloalo Ahool Soundwave			1		cactbot		06-ew/dungeon/aloalo_island
+06-ew/dungeon/aloalo_island	887F	Inferno Theorem			1		cactbot		06-ew/dungeon/aloalo_island
+06-ew/dungeon/aloalo_island	8929	Aero IV			1		cactbot		06-ew/dungeon/aloalo_island
+06-ew/dungeon/aloalo_island	8AA5	Tidal Roar			1		cactbot		06-ew/dungeon/aloalo_island
+06-ew/dungeon/aloalo_island	8B94	Made Magic			1		cactbot		06-ew/dungeon/aloalo_island
+06-ew/dungeon/another_aloalo_island	88AE	Inferno Theorem			1		cactbot		06-ew/dungeon/another_aloalo_island
+06-ew/dungeon/another_aloalo_island	8949	Aero IV			1		cactbot		06-ew/dungeon/another_aloalo_island
+06-ew/dungeon/another_aloalo_island	8C4E	AAI Islekeeper Ancient Quaga		bleed	1		cactbot		06-ew/dungeon/another_aloalo_island
+06-ew/dungeon/another_aloalo_island-savage	8966	Aero IV			1		cactbot		06-ew/dungeon/another_aloalo_island-savage
+06-ew/dungeon/another_aloalo_island-savage	8AAD	Bubble Net			1		cactbot		06-ew/dungeon/another_aloalo_island-savage
+06-ew/dungeon/another_aloalo_island-savage	8AC5	Bubble Net			1		cactbot		06-ew/dungeon/another_aloalo_island-savage
+06-ew/dungeon/another_aloalo_island-savage	8AD4	Tidal Roar		bleed	1		cactbot		06-ew/dungeon/another_aloalo_island-savage
+06-ew/dungeon/another_aloalo_island-savage	8C05	Inferno Theorem			1		cactbot		06-ew/dungeon/another_aloalo_island-savage
+06-ew/dungeon/another_aloalo_island-savage	8C39	AAIS Islekeeper Ancient Quaga		bleed	1		cactbot		06-ew/dungeon/another_aloalo_island-savage
+06-ew/dungeon/another_mount_rokkon	841A	Enkyo			1		cactbot		06-ew/dungeon/another_mount_rokkon
+06-ew/dungeon/another_mount_rokkon	85E0	Kenki Release			1		cactbot		06-ew/dungeon/another_mount_rokkon
+06-ew/dungeon/another_mount_rokkon	8654	AMR Shishu Raiko Howl			1		cactbot		06-ew/dungeon/another_mount_rokkon
+06-ew/dungeon/another_mount_rokkon	8660	AMR Shishu Kotengu Wrath of the Tengu		bleed	1		cactbot		06-ew/dungeon/another_mount_rokkon
+06-ew/dungeon/another_mount_rokkon-savage	8441	Enkyo			1		cactbot		06-ew/dungeon/another_mount_rokkon-savage
+06-ew/dungeon/another_mount_rokkon-savage	8534	Unenlightenment		bleed	1		cactbot		06-ew/dungeon/another_mount_rokkon-savage
+06-ew/dungeon/another_mount_rokkon-savage	860C	Kenki Release			1		cactbot		06-ew/dungeon/another_mount_rokkon-savage
+06-ew/dungeon/another_mount_rokkon-savage	8666	AMRS Shishu Raiko Howl			1		cactbot		06-ew/dungeon/another_mount_rokkon-savage
+06-ew/dungeon/another_mount_rokkon-savage	8672	AMRS Shishu Kotengu Wrath of the Tengu		bleed	1		cactbot		06-ew/dungeon/another_mount_rokkon-savage
+06-ew/dungeon/another_sildihn_subterrane	74AF	Show of Strength			1		cactbot		06-ew/dungeon/another_sildihn_subterrane
+06-ew/dungeon/another_sildihn_subterrane	7671	Flash of Steel			1		cactbot		06-ew/dungeon/another_sildihn_subterrane
+06-ew/dungeon/another_sildihn_subterrane	7750	Total Wash		bleed	1		cactbot		06-ew/dungeon/another_sildihn_subterrane
+06-ew/dungeon/another_sildihn_subterrane	7969	ASS Infernal Pain		bleed	1		cactbot		06-ew/dungeon/another_sildihn_subterrane
+06-ew/dungeon/another_sildihn_subterrane-savage	76C5	Show of Strength			1		cactbot		06-ew/dungeon/another_sildihn_subterrane-savage
+06-ew/dungeon/another_sildihn_subterrane-savage	7773	Total Wash		bleed	1		cactbot		06-ew/dungeon/another_sildihn_subterrane-savage
+06-ew/dungeon/another_sildihn_subterrane-savage	77B3	Flash of Steel			1		cactbot		06-ew/dungeon/another_sildihn_subterrane-savage
+06-ew/dungeon/another_sildihn_subterrane-savage	7981	ASSS Infernal Pain		bleed	1		cactbot		06-ew/dungeon/another_sildihn_subterrane-savage
+06-ew/dungeon/lapis_manalis	79A1	Tsunami	big		1		cactbot		06-ew/dungeon/lapis_manalis
+06-ew/dungeon/lapis_manalis	7A9E	Soul Nebula			1		cactbot		06-ew/dungeon/lapis_manalis
+06-ew/dungeon/mount_rokkon	8042	Flagrant Combustion			1		cactbot		06-ew/dungeon/mount_rokkon
+06-ew/dungeon/mount_rokkon	83AA	Kuge Rantsui			1		cactbot		06-ew/dungeon/mount_rokkon
+06-ew/dungeon/mount_rokkon	83F5	Enkyo			1		cactbot		06-ew/dungeon/mount_rokkon
+06-ew/dungeon/mount_rokkon	84F8	Fighting Spirits?			1	30	cactbot		06-ew/dungeon/mount_rokkon
+06-ew/dungeon/mount_rokkon	84FD	Biwa Breaker			5		cactbot		06-ew/dungeon/mount_rokkon
+06-ew/dungeon/mount_rokkon	8500	Unenlightenment			1		cactbot		06-ew/dungeon/mount_rokkon
+06-ew/dungeon/mount_rokkon	85AD	Kenki Release			1		cactbot		06-ew/dungeon/mount_rokkon
+06-ew/dungeon/smileton	6752	Violent Discharge			1		cactbot		06-ew/dungeon/smileton
+06-ew/dungeon/the_sildihn_subterrane	70EB	Cogwheel			1		cactbot		06-ew/dungeon/the_sildihn_subterrane
+06-ew/dungeon/the_sildihn_subterrane	74AE	Show of Strength			1		cactbot		06-ew/dungeon/the_sildihn_subterrane
+06-ew/dungeon/the_sildihn_subterrane	74C7	Exploding Catapult?			1		cactbot		06-ew/dungeon/the_sildihn_subterrane
+06-ew/dungeon/the_sildihn_subterrane	74D2	Subterranean Shudder			1		cactbot		06-ew/dungeon/the_sildihn_subterrane
+06-ew/dungeon/the_sildihn_subterrane	7656	Flash of Steel			1		cactbot		06-ew/dungeon/the_sildihn_subterrane
+06-ew/dungeon/the_sildihn_subterrane	772C	Total Wash			1		cactbot		06-ew/dungeon/the_sildihn_subterrane
+06-ew/trial/barbariccia-ex	7570	Void Aero IV			1	24	cactbot		06-ew/trial/barbariccia-ex
+06-ew/trial/barbariccia-ex	7597	Knuckle Drum	big		10	18	cactbot	Console Games Wiki: hits several times, increasingly higher damage; BossMod: 10 hits	06-ew/trial/barbariccia-ex
+06-ew/trial/barbariccia-ex	7598	Knuckle Drum	big		10	68	cactbot	Console Games Wiki: "repeated heavy raidwide damage"	06-ew/trial/barbariccia-ex
+06-ew/trial/barbariccia-ex	75B2	Curling Iron	big		1	16	cactbot	Console Games Wiki (Extreme): "massive raidwide damage" when the boss lands	06-ew/trial/barbariccia-ex
+06-ew/trial/barbariccia-ex	75B3	Curling Iron	big		1	16	cactbot	Console Games Wiki: "massive raidwide damage"	06-ew/trial/barbariccia-ex
+06-ew/trial/endsinger-ex	6FF6	Elegeia Unforgotten			1	45	cactbot		06-ew/trial/endsinger-ex
+06-ew/trial/endsinger-ex	702E	Telos	big		1	47	cactbot		06-ew/trial/endsinger-ex
+06-ew/trial/endsinger-ex	72C3	Telomania		bleed	5	10	cactbot	Console Games Wiki: 4 back-to-back raidwide hits and a final one with a bleed	06-ew/trial/endsinger-ex
+06-ew/trial/endsinger-ex	72C5	Telomania		bleed	5	63	cactbot	Console Games Wiki: 4 back-to-back raidwide hits and a final one with a bleed	06-ew/trial/endsinger-ex
+06-ew/trial/golbez-ex	8471	Black Fang	big		1		cactbot		06-ew/trial/golbez-ex
+06-ew/trial/golbez-ex	84B3	Binding Cold		bleed	1	37	cactbot		06-ew/trial/golbez-ex
+06-ew/trial/hydaelyn-ex	65A5	Halo			1		cactbot		06-ew/trial/hydaelyn-ex
+06-ew/trial/hydaelyn-ex	65BB	Exodus	big		1	15	cactbot	Console Games Wiki: "Huge raid-wide AoE"	06-ew/trial/hydaelyn-ex
+06-ew/trial/hydaelyn-ex	65C0	Magos's Radiance/Mousa's Scorn?			1		cactbot		06-ew/trial/hydaelyn-ex
+06-ew/trial/hydaelyn-ex	65C1	Heros's Radiance			1		cactbot		06-ew/trial/hydaelyn-ex
+06-ew/trial/hydaelyn-ex	65C2	Magos's Radiance/Mousa's Scorn?			1		cactbot		06-ew/trial/hydaelyn-ex
+06-ew/trial/hydaelyn-ex	662B	Exodus	big		1		cactbot	Console Games Wiki: Conviction "deals heavy raid-wide damage"	06-ew/trial/hydaelyn-ex
+06-ew/trial/hydaelyn-ex	6B54	HydaelynEx Radiant Halo			1		cactbot		06-ew/trial/hydaelyn-ex
+06-ew/trial/hydaelyn-ex	6B55	HydaelynEx Exodus			1		cactbot		06-ew/trial/hydaelyn-ex
+06-ew/trial/rubicante-ex	7D06	Blazing Rapture	big	bleed	1		cactbot	Console Games Wiki: unavoidable raidwide, party gets Burns	06-ew/trial/rubicante-ex
+06-ew/trial/rubicante-ex	7D07	Blazing Rapture	big	bleed	1		cactbot	Console Games Wiki: unavoidable raidwide, party gets Burns	06-ew/trial/rubicante-ex
+06-ew/trial/rubicante-ex	7D2C	Inferno			1		cactbot		06-ew/trial/rubicante-ex
+06-ew/trial/sephirot-un	7695	Tiferet			1		cactbot		06-ew/trial/sephirot-un
+06-ew/trial/sophia-un	7DBF	Cintamani			2	21	cactbot		06-ew/trial/sophia-un
+06-ew/trial/thordan-un	89C4	Ancient Quaga			1		cactbot		06-ew/trial/thordan-un
+06-ew/trial/thordan-un	89CD	Ultimate End	big		1		cactbot		06-ew/trial/thordan-un
+06-ew/trial/thordan-un	89D4	Holiest Of Holy			1		cactbot		06-ew/trial/thordan-un
+06-ew/trial/thordan-un	89F0	Pure Of Soul			1		cactbot		06-ew/trial/thordan-un
+06-ew/trial/thordan-un	89F1	Pure Of Soul			1		cactbot		06-ew/trial/thordan-un
+06-ew/trial/ultima-un	6EF9	Tank Purge	big		1	48	cactbot		06-ew/trial/ultima-un
+06-ew/trial/zeromus-ex	8B3F	Abyssal Nox	hp1		1	147	cactbot	Console Games Wiki: "Reduces everyone to 1 HP and inflicts Doom"	06-ew/trial/zeromus-ex
+06-ew/trial/zeromus-ex	8B4C	Big Bang	big	bleed	1		cactbot	Console Games Wiki: "deals high raidwide damage", Big Bounce DoT	06-ew/trial/zeromus-ex
+06-ew/trial/zeromus-ex	8B4D	Big Crunch		bleed	1		cactbot	Console Games Wiki: like Big Bang, Big Bounce DoT	06-ew/trial/zeromus-ex
+06-ew/trial/zeromus-ex	8B6B	Nostalgia	big		7	92	cactbot	Console Games Wiki: "Seven hits of raidwide damage"	06-ew/trial/zeromus-ex
+06-ew/trial/zeromus-ex	8C0D	Rend the Rift			1	17	cactbot		06-ew/trial/zeromus-ex
+06-ew/trial/zodiark-ex	67F0	Phobos	big	bleed	1		cactbot	Console Games Wiki: "heavy raidwide damage", strong Bleed	06-ew/trial/zodiark-ex
+06-ew/trial/zodiark-ex	6C60	Kokytos	hp1		1	95	cactbot	Console Games Wiki: "all players will have their HP reduced to one"	06-ew/trial/zodiark-ex
+06-ew/trial/zodiark-ex	6D7B	Apomnemoneumata	big		1		cactbot	Console Games Wiki: "heavy damage" (the version that isn't the instant kill)	06-ew/trial/zodiark-ex
+07-dt/dungeon/alexandria	8DF1	Alexandria Amalgam Electrowave			1		cactbot		07-dt/dungeon/alexandria
+07-dt/dungeon/alexandria	8FB5	Holo Ark	big		1		cactbot	Console Games Wiki: "high party-wide magical damage"	07-dt/dungeon/alexandria
+07-dt/dungeon/alexandria	8FB6	Holo Ark	big		1		cactbot	Console Games Wiki: "high party-wide magical damage"	07-dt/dungeon/alexandria
+07-dt/dungeon/alexandria	8FBB	Elimination			1		cactbot	Console Games Wiki: party-wide magical damage	07-dt/dungeon/alexandria
+07-dt/dungeon/meso-terminal	AB15	Sensory Deprivation			1		cactbot	Console Games Wiki: party-wide magical damage	07-dt/dungeon/meso-terminal
+07-dt/dungeon/meso-terminal	AB1D	Sterile Sphere/Pungent Aerosol			1		cactbot		07-dt/dungeon/meso-terminal
+07-dt/dungeon/meso-terminal	AB1E	Sterile Sphere/Pungent Aerosol			1		cactbot		07-dt/dungeon/meso-terminal
+07-dt/dungeon/mistwake	B120	Bio II			1		cactbot		07-dt/dungeon/mistwake
+07-dt/dungeon/mistwake	B126	Thunder IV			1		cactbot		07-dt/dungeon/mistwake
+07-dt/dungeon/worqor-zormor	8DAD	Heaving Haymaker			1		cactbot		07-dt/dungeon/worqor-zormor
+07-dt/dungeon/yuweyawata	9EB7	Sparking Fissure			1	22	cactbot		07-dt/dungeon/yuweyawata
+07-dt/dungeon/yuweyawata	9EC6	Necrohazard	big		1		cactbot		07-dt/dungeon/yuweyawata
+07-dt/trial/arkveld	AB5D	Forged Fury		bleed	3		cactbot	Console Games Wiki: raid-wide, 3 hits, Guardian Will damage over time	07-dt/trial/arkveld
+07-dt/trial/arkveld-ex	AB9E	Forged Fury		bleed	3		cactbot	BossMod: raidwide x3; DoT as in normal mode (Extreme wiki page empty)	07-dt/trial/arkveld-ex
+07-dt/trial/byakko-un	9BFD	Storm Pulse			1	38	cactbot		07-dt/trial/byakko-un
+07-dt/trial/byakko-un	9C1B	Fell Swoop	big		1	76	cactbot		07-dt/trial/byakko-un
+07-dt/trial/doomtrain	B232	Lightning Express			1	36	cactbot	Console Games Wiki: party-wide physical damage with knockback	07-dt/trial/doomtrain
+07-dt/trial/doomtrain	B237	Doomtrain Unlimited Express			1		cactbot		07-dt/trial/doomtrain
+07-dt/trial/doomtrain	B24E	Doomtrain Shockwave			1		cactbot		07-dt/trial/doomtrain
+07-dt/trial/doomtrain	B263	Windpipe/Lightning Express			1		cactbot		07-dt/trial/doomtrain
+07-dt/trial/enuo	C327	Lightless World	big		6		cactbot	Console Games Wiki: "six-hit raid-wide AoE dealing massive damage"	07-dt/trial/enuo
+07-dt/trial/enuo-ex	C36E	Lightless World	big		6		cactbot	Cactbot timeline: x5 + big hit (Extreme wiki page empty; normal: six massive hits)	07-dt/trial/enuo-ex
+07-dt/trial/queen-eternal	8EFC	Aethertithe			3	110	cactbot	Console Games Wiki: continuous damage; BossMod: many repeated raidwides	07-dt/trial/queen-eternal
+07-dt/trial/queen-eternal	8F24	Royal Banishment AoE			5	19	cactbot		07-dt/trial/queen-eternal
+07-dt/trial/queen-eternal	9A6B	Absolute Authority			5	63	cactbot	Console Games Wiki: boss continually pulses damage; BossMod: 5 raidwide IDs	07-dt/trial/queen-eternal
+07-dt/trial/queen-eternal-ex	7692	World Shatter			1	27	cactbot		07-dt/trial/queen-eternal-ex
+07-dt/trial/queen-eternal-ex	A00C	Aethertithe			3	44	cactbot	Console Games Wiki: "Constant raidwide damage"	07-dt/trial/queen-eternal-ex
+07-dt/trial/queen-eternal-ex	A019	Virtual Shift	big		1	99	cactbot		07-dt/trial/queen-eternal-ex
+07-dt/trial/queen-eternal-ex	A01A	Virtual Shift	big		1	99	cactbot		07-dt/trial/queen-eternal-ex
+07-dt/trial/queen-eternal-ex	A01B	Virtual Shift	big		1	99	cactbot		07-dt/trial/queen-eternal-ex
+07-dt/trial/queen-eternal-ex	A01C	World Shatter			1	27	cactbot		07-dt/trial/queen-eternal-ex
+07-dt/trial/queen-eternal-ex	A041	Absolute Authority			3	38	cactbot	Console Games Wiki: periodic raid damage	07-dt/trial/queen-eternal-ex
+07-dt/trial/queen-eternal-ex	A04A	Authority Eternal	big		1		cactbot	Console Games Wiki: "High raidwide damage"	07-dt/trial/queen-eternal-ex
+07-dt/trial/queen-eternal-ex	A04B	Authority Eternal	big		1	40	cactbot	Console Games Wiki: "High raidwide damage"	07-dt/trial/queen-eternal-ex
+07-dt/trial/queen-eternal-ex	A04E	Royal Domain			1	13	cactbot		07-dt/trial/queen-eternal-ex
+07-dt/trial/queen-eternal-ex	A04F	Radical Shift	big		1	19	cactbot		07-dt/trial/queen-eternal-ex
+07-dt/trial/queen-eternal-ex	A059	Dying Memory			8	16	cactbot		07-dt/trial/queen-eternal-ex
+07-dt/trial/queen-eternal-ex	A05A	Royal Banishment			8	32	cactbot		07-dt/trial/queen-eternal-ex
+07-dt/trial/seiryu-un	ABBA	Fifth Element			1		cactbot		07-dt/trial/seiryu-un
+07-dt/trial/suzaku-un	A7FC	Screams Of The Damned			1		cactbot		07-dt/trial/suzaku-un
+07-dt/trial/suzaku-un	A807	Southron Star			1		cactbot		07-dt/trial/suzaku-un
+07-dt/trial/tsukuyomi-un	B12E	Reprimand			1		cactbot		07-dt/trial/tsukuyomi-un
+07-dt/trial/valigarmanda	8D41	Skyruin		bleed	1		cactbot	Console Games Wiki: party-wide damage plus a 12 s element DoT	07-dt/trial/valigarmanda
+07-dt/trial/valigarmanda	8D44	Disaster Zone			1	42	cactbot		07-dt/trial/valigarmanda
+07-dt/trial/valigarmanda	8D46	Disaster Zone			1	42	cactbot		07-dt/trial/valigarmanda
+07-dt/trial/valigarmanda	8D4A	Hail of Feathers			4		cactbot	Console Games Wiki: 4 hits (4 feathers)	07-dt/trial/valigarmanda
+07-dt/trial/valigarmanda	8D66	Tulidisaster	big	bleed	3		cactbot	Console Games Wiki: 3 hits, leaves a DoT; BossMod: 3x raidwide	07-dt/trial/valigarmanda
+07-dt/trial/valigarmanda	8D67	Tulidisaster	big	bleed	3	9	cactbot	Console Games Wiki: 3 hits, leaves a DoT; BossMod: 3x raidwide	07-dt/trial/valigarmanda
+07-dt/trial/valigarmanda	8D68	Tulidisaster	big	bleed	3	8	cactbot	Console Games Wiki: 3 hits, leaves a DoT; BossMod: 3x raidwide	07-dt/trial/valigarmanda
+07-dt/trial/valigarmanda	95C2	Skyruin		bleed	1		cactbot	Console Games Wiki: party-wide damage plus a 12 s element DoT	07-dt/trial/valigarmanda
+07-dt/trial/valigarmanda-ex	8FD1	Skyruin	big	bleed	1		cactbot	Console Games Wiki: "heavy-hitting raidwide" plus a 15 s DoT	07-dt/trial/valigarmanda-ex
+07-dt/trial/valigarmanda-ex	8FD2	Skyruin	big	bleed	1		cactbot	Console Games Wiki: "heavy-hitting raidwide" plus a 15 s DoT	07-dt/trial/valigarmanda-ex
+07-dt/trial/valigarmanda-ex	8FD3	Skyruin	big	bleed	1		cactbot	Console Games Wiki: "heavy-hitting raidwide" plus a 15 s DoT	07-dt/trial/valigarmanda-ex
+07-dt/trial/valigarmanda-ex	8FD4	Skyruin	big	bleed	1		cactbot	Console Games Wiki: "heavy-hitting raidwide" plus a 15 s DoT	07-dt/trial/valigarmanda-ex
+07-dt/trial/valigarmanda-ex	8FD5	Valigarmanda Ex Disaster Zone	big		1		cactbot		07-dt/trial/valigarmanda-ex
+07-dt/trial/valigarmanda-ex	8FD7	Valigarmanda Ex Disaster Zone	big		1		cactbot		07-dt/trial/valigarmanda-ex
+07-dt/trial/valigarmanda-ex	8FD9	Valigarmanda Ex Disaster Zone	big		1		cactbot		07-dt/trial/valigarmanda-ex
+07-dt/trial/valigarmanda-ex	8FE7	Triscourge			1		cactbot		07-dt/trial/valigarmanda-ex
+07-dt/trial/valigarmanda-ex	9007	Wrath Unfurled			1	60	cactbot	Console Games Wiki: moderate raidwide	07-dt/trial/valigarmanda-ex
+07-dt/trial/valigarmanda-ex	9008	Tulidisaster	big	bleed	3	12	cactbot	Console Games Wiki: "3-hit heavy raidwide", persistent DoT	07-dt/trial/valigarmanda-ex
+07-dt/trial/valigarmanda-ex	9009	Tulidisaster	big	bleed	3		cactbot	Console Games Wiki: "3-hit heavy raidwide", persistent DoT	07-dt/trial/valigarmanda-ex
+07-dt/trial/valigarmanda-ex	900B	Tulidisaster	big	bleed	3	8	cactbot	Console Games Wiki: "3-hit heavy raidwide", persistent DoT	07-dt/trial/valigarmanda-ex
+07-dt/trial/valigarmanda-ex	924C	Tulidisaster	big	bleed	3		cactbot	Console Games Wiki: "3-hit heavy raidwide", persistent DoT	07-dt/trial/valigarmanda-ex
+07-dt/trial/valigarmanda-ex	95C3	Skyruin	big	bleed	1		cactbot	Console Games Wiki: "heavy-hitting raidwide" plus a 15 s DoT	07-dt/trial/valigarmanda-ex
+07-dt/trial/valigarmanda-ex	95C4	Skyruin	big	bleed	1		cactbot	Console Games Wiki: "heavy-hitting raidwide" plus a 15 s DoT	07-dt/trial/valigarmanda-ex
+07-dt/trial/valigarmanda-ex	9692	Ruin Foretold			1		cactbot		07-dt/trial/valigarmanda-ex
+07-dt/trial/valigarmanda-ex	9945	Wrath Unfurled			1		cactbot	Console Games Wiki: moderate raidwide	07-dt/trial/valigarmanda-ex
+07-dt/trial/zelenia-ex	A8C6	Valorous Ascension			3		cactbot	Console Games Wiki: raid-wide hits; Cactbot timeline: x3	07-dt/trial/zelenia-ex
+07-dt/trial/zoraal-ja-ex	9397	Dawn Of An Age			1		cactbot		07-dt/trial/zoraal-ja-ex
+07-dt/trial/zoraal-ja-ex	9398	Actualize			1		cactbot		07-dt/trial/zoraal-ja-ex
+Dawntrail/Dungeon/D01Ihuykatumu/D011PrimePunutiy.cs	8E8C	Punutiy Press			1		both		07-dt/dungeon/ihuykatumu
+Dawntrail/Dungeon/D01Ihuykatumu/D013Apollyon.cs	8DF5	High Wind			1		both		07-dt/dungeon/ihuykatumu
+Dawntrail/Dungeon/D02WorqorZormor/D021RyoqorTerteh.cs	8DB8	Frosting Fracas			1		both		07-dt/dungeon/worqor-zormor
+Dawntrail/Dungeon/D02WorqorZormor/D022Kahderyor.cs	8DBA	Wind Unbound			1		both		07-dt/dungeon/worqor-zormor
+Dawntrail/Dungeon/D02WorqorZormor/D023Gurfurlur.cs	8DD3	Great Flood			1		both		07-dt/dungeon/worqor-zormor
+Dawntrail/Dungeon/D02WorqorZormor/D023Gurfurlur.cs	8DD6	Windswrath			1		both		07-dt/dungeon/worqor-zormor
+Dawntrail/Dungeon/D02WorqorZormor/D023Gurfurlur.cs	8DE0	Enduring Glory	big		1		both		07-dt/dungeon/worqor-zormor
+Dawntrail/Dungeon/D02WorqorZormor/D023Gurfurlur.cs	8E17	Heaving Haymaker			1		bossmod		
+Dawntrail/Dungeon/D02WorqorZormor/D023Gurfurlur.cs	98A2	Windswrath			1		both		07-dt/dungeon/worqor-zormor
+Dawntrail/Dungeon/D03SkydeepCenote/D031FeatherRay.cs	8F77	Troublesome Tail			1		both		07-dt/dungeon/skydeep-cenote
+Dawntrail/Dungeon/D03SkydeepCenote/D031FeatherRay.cs	8F83	Immersion			1		both		07-dt/dungeon/skydeep-cenote
+Dawntrail/Dungeon/D03SkydeepCenote/D032Firearms.cs	8E60	Dynamic Dominance			1		both		07-dt/dungeon/skydeep-cenote
+Dawntrail/Dungeon/D03SkydeepCenote/D033Maulskull.cs	8F67	SkydeepCenote Maulskull Ashlayer			1		both		07-dt/dungeon/skydeep-cenote
+Dawntrail/Dungeon/D03SkydeepCenote/D033Maulskull.cs	8F68	Ashlayer			1		both		07-dt/dungeon/skydeep-cenote
+Dawntrail/Dungeon/D04Vanguard/D041CommanderR8.cs	8EDB	Electrowave			1		both		07-dt/dungeon/vanguard
+Dawntrail/Dungeon/D04Vanguard/D042Protector.cs	9129	Electrowave			1		both		07-dt/dungeon/vanguard
+Dawntrail/Dungeon/D04Vanguard/D043Zander.cs	8EF2	Electrothermia			1		both		07-dt/dungeon/vanguard
+Dawntrail/Dungeon/D04Vanguard/D043Zander.cs	8EF4	Screech			1		both		07-dt/dungeon/vanguard
+Dawntrail/Dungeon/D05Origenics/D051Herpekaris.cs	8EA7	Strident Shriek			1		both		07-dt/dungeon/origenics
+Dawntrail/Dungeon/D05Origenics/D052Deceiver.cs	8E13	Electrowave			1		both		07-dt/dungeon/origenics
+Dawntrail/Dungeon/D05Origenics/D053Ambrose.cs	8E54	Psychic Wave			1		both		07-dt/dungeon/origenics
+Dawntrail/Dungeon/D06Alexandria/D061AntivirusX.cs	8E23	Cytolysis			1		both		07-dt/dungeon/alexandria
+Dawntrail/Dungeon/D06Alexandria/D062Amalgam.cs	8DE3	Disassembly			1		both		07-dt/dungeon/alexandria
+Dawntrail/Dungeon/D06Alexandria/D062Amalgam.cs	8DF2	Electrowave			1		both		07-dt/dungeon/alexandria
+Dawntrail/Dungeon/D06Alexandria/D063Eliminator.cs	8F9D	Disruption			1	147	both		07-dt/dungeon/alexandria
+Dawntrail/Dungeon/D07TenderValley/D071Barreltender.cs	9210	Barbed Bellow			1		bossmod		
+Dawntrail/Dungeon/D07TenderValley/D072Anthracite.cs	8ECD	Carbonaceous Combustion			1		bossmod		
+Dawntrail/Dungeon/D07TenderValley/D074GreatestSerpentOfTural.cs	8F89	Greatest Labyrinth			1		bossmod		
+Dawntrail/Dungeon/D07TenderValley/D074GreatestSerpentOfTural.cs	8F8C	Dubious Tulidisaster			1		bossmod		
+Dawntrail/Dungeon/D07TenderValley/D074GreatestSerpentOfTural.cs	8F94	Greatest Flood			1		bossmod		
+Dawntrail/Dungeon/D08StrayboroughDeadwalk/D081HisRoyalHeadnessLeonoggI.cs	8EB1	Malicious Mist			1		both		07-dt/dungeon/strayborough-deadwalk
+Dawntrail/Dungeon/D08StrayboroughDeadwalk/D082JackInThePot.cs	8F75	Sordid Steam			1		both		07-dt/dungeon/strayborough-deadwalk
+Dawntrail/Dungeon/D08StrayboroughDeadwalk/D083Träumerei.cs	9130	Malicious Mist		bleed	1		both		07-dt/dungeon/strayborough-deadwalk
+Dawntrail/Dungeon/D09YuweyawataFieldStation/D091LindblumZaghnal.cs	9EBB	Electrical Overload			1	100	both		07-dt/dungeon/yuweyawata
+Dawntrail/Dungeon/D09YuweyawataFieldStation/D091LindblumZaghnal.cs	A12A	Sparking Fissure	big		1		both	Console Games Wiki: long cast, several hits of party-wide damage; Cactbot: big	07-dt/dungeon/yuweyawata
+Dawntrail/Dungeon/D09YuweyawataFieldStation/D091LindblumZaghnal.cs	A133	Sparking Fissure			1	22	both		07-dt/dungeon/yuweyawata
+Dawntrail/Dungeon/D09YuweyawataFieldStation/D092OverseerKanilokka.cs	9EC0	Free Spirits			1	67	both		07-dt/dungeon/yuweyawata
+Dawntrail/Dungeon/D09YuweyawataFieldStation/D092OverseerKanilokka.cs	9EC7	Bloodburst			1		both		07-dt/dungeon/yuweyawata
+Dawntrail/Dungeon/D09YuweyawataFieldStation/D093Lunipyati.cs	9E9B	Leporine Loaf			1		both		07-dt/dungeon/yuweyawata
+Dawntrail/Dungeon/D09YuweyawataFieldStation/D093Lunipyati.cs	9EA2	Beastly Roar			1		both		07-dt/dungeon/yuweyawata
+Dawntrail/Dungeon/D09YuweyawataFieldStation/D093Lunipyati.cs	9EAA	Sonic Howl			1		both		07-dt/dungeon/yuweyawata
+Dawntrail/Dungeon/D10Underkeep/D101Gargant.cs	A630	Earthsong			1		both		07-dt/dungeon/the_underkeep
+Dawntrail/Dungeon/D10Underkeep/D101Gargant.cs	A633	Chilling Chirp			1		both		07-dt/dungeon/the_underkeep
+Dawntrail/Dungeon/D10Underkeep/D102SoldierS0.cs	A653	Field of Scorn			1		both		07-dt/dungeon/the_underkeep
+Dawntrail/Dungeon/D10Underkeep/D103ValiaPira.cs	A61D	Entropic Sphere			1		both		07-dt/dungeon/the_underkeep
+Dawntrail/Dungeon/D11MesoTerminal/D111ChirurgeonGeneral.cs	AB16	Medicine Field			1		both		07-dt/dungeon/meso-terminal
+Dawntrail/Dungeon/D11MesoTerminal/D111ChirurgeonGeneral.cs	AB1F	Pungent Aerosol			1		both		07-dt/dungeon/meso-terminal
+Dawntrail/Dungeon/D11MesoTerminal/D112FourHeadsmen.cs	AA3B	Head-splitting Roar			1		both		07-dt/dungeon/meso-terminal
+Dawntrail/Dungeon/D11MesoTerminal/D113ImmortalRemains.cs	AB2B	Impression KB			1		bossmod		
+Dawntrail/Dungeon/D11MesoTerminal/D113ImmortalRemains.cs	AB31	Recollection			1		both		07-dt/dungeon/meso-terminal
+Dawntrail/Dungeon/D12Mistwake/D121TrenoCatoblepas.cs	A93F	Earthquake			1		both		07-dt/dungeon/mistwake
+Dawntrail/Dungeon/D12Mistwake/D122Amdusias.cs	B121	Bio II			1		bossmod		
+Dawntrail/Dungeon/D12Mistwake/D122Amdusias.cs	B127	Thunder IV			1		bossmod		
+Dawntrail/Dungeon/D12Mistwake/D123ThundergustGriffin.cs	B0EB	Thunderspark			1		both		07-dt/dungeon/mistwake
+Dawntrail/Dungeon/D13TheClyteum/D131EyeoftheScorpion.cs	BF00	Eyes On Me			1		bossmod		
+Dawntrail/Dungeon/D13TheClyteum/D132Chort.cs	C4E8	Ripples Of Gloom1			1		bossmod		
+Dawntrail/Dungeon/D13TheClyteum/D133Malphas.cs	BF18	Rubbish Disposal			1		bossmod		
+Dawntrail/Extreme/Ex4Zelenia/Ex4Zelenia.cs	A89E	Thorned Catharsis			1	67	both		07-dt/trial/zelenia-ex
+Dawntrail/Extreme/Ex4Zelenia/Ex4Zelenia.cs	A8CD	Perfumed Quietus	big		1		both		07-dt/trial/zelenia-ex
+Dawntrail/Extreme/Ex5Necron/FearOfDeath.cs	AE06	Fear of Death			1	47	both		07-dt/trial/necron-ex
+Dawntrail/Extreme/Ex5Necron/GrandCross.cs	AE18	Grand Cross	big		1	111	both		07-dt/trial/necron-ex
+Dawntrail/Extreme/Ex5Necron/GrandCross.cs	AE1A	Grand Cross			1	77	both		07-dt/trial/necron-ex
+Dawntrail/Extreme/Ex5Necron/GrandCross.cs	AE1F	Neutron Ring			1	67	both		07-dt/trial/necron-ex
+Dawntrail/Extreme/Ex5Necron/GrandCross.cs	AE20	Neutron Ring			1		bossmod		
+Dawntrail/Extreme/Ex5Necron/Intermission.cs	AE24	Darkness of Eternity	big		1		both		07-dt/trial/necron-ex
+Dawntrail/Extreme/Ex5Necron/Intermission.cs	AE25	Darkness of Eternity			1		both		07-dt/trial/necron-ex
+Dawntrail/Extreme/Ex6GuardianArkveld/Ex6GuardianArkveld.cs	AB9F	Forged Fury		bleed	3		both	BossMod: raidwide x3; DoT as in normal mode (Extreme wiki page empty)	07-dt/trial/arkveld-ex
+Dawntrail/Extreme/Ex6GuardianArkveld/Ex6GuardianArkveld.cs	ABAE	Roar			1	15	both		07-dt/trial/arkveld-ex
+Dawntrail/Extreme/Ex6GuardianArkveld/Ex6GuardianArkveld.cs	ABAF	Roar			1		both		07-dt/trial/arkveld-ex
+Dawntrail/Extreme/Ex6GuardianArkveld/Ex6GuardianArkveld.cs	AEF8	Forged Fury2			1		bossmod		
+Dawntrail/Extreme/Ex6GuardianArkveld/Ex6GuardianArkveld.cs	AEF9	Forged Fury3			1		bossmod		
+Dawntrail/Extreme/Ex6GuardianArkveld/Ex6GuardianArkveld.cs	B092	Roar			1		both		07-dt/trial/arkveld-ex
+Dawntrail/Extreme/Ex7Doomtrain/Ex7Doomtrain.cs	B270	Unlimited Express			1	28	both		07-dt/trial/doomtrain-ex
+Dawntrail/Extreme/Ex7Doomtrain/Intermission.cs	B24D	Runaway Train	big		1		both	Console Games Wiki: "High party-wide physical damage" at the end of the phase	07-dt/trial/doomtrain-ex
+Dawntrail/Extreme/Ex7Doomtrain/LaterCars.cs	B283	Shockwave			1		both		07-dt/trial/doomtrain-ex
+Dawntrail/Extreme/Ex8Enuo/AddsPhase.cs	C66F	Self Destruct			1		bossmod		
+Dawntrail/Extreme/Ex8Enuo/Ex8Enuo.cs	C334	Almagest			1		both		07-dt/trial/enuo-ex
+Dawntrail/Extreme/Ex8Enuo/Ex8Enuo.cs	C36D	Lightless World	big		6		both	Cactbot timeline: x5 + big hit (Extreme wiki page empty; normal: six massive hits)	07-dt/trial/enuo-ex
+Dawntrail/Extreme/Ex8Enuo/Ex8Enuo.cs	C381	Meteorain			1		both		07-dt/trial/enuo-ex
+Dawntrail/Trial/T01Valigarmanda/T01Valigarmanda.cs	8D42	Skyruin		bleed	1	117	both	Console Games Wiki: party-wide damage plus a 12 s element DoT	07-dt/trial/valigarmanda
+Dawntrail/Trial/T01Valigarmanda/T01Valigarmanda.cs	8D43	Skyruin		bleed	1	24	both	Console Games Wiki: party-wide damage plus a 12 s element DoT	07-dt/trial/valigarmanda
+Dawntrail/Trial/T01Valigarmanda/T01Valigarmanda.cs	8D45	Disaster Zone1			1		bossmod		
+Dawntrail/Trial/T01Valigarmanda/T01Valigarmanda.cs	8D47	Disaster Zone2			1		bossmod		
+Dawntrail/Trial/T01Valigarmanda/T01Valigarmanda.cs	8D65	Tulidisaster	big	bleed	3		both	Console Games Wiki: 3 hits, leaves a DoT; BossMod: 3x raidwide	07-dt/trial/valigarmanda
+Dawntrail/Trial/T01Valigarmanda/T01Valigarmanda.cs	8E09	Hail of Feathers			4		bossmod	Console Games Wiki: 4 hits (4 feathers)	
+Dawntrail/Trial/T01Valigarmanda/T01Valigarmanda.cs	9691	Ruin Foretold			1		both		07-dt/trial/valigarmanda
+Dawntrail/Trial/T02ZoraalJa/T02ZoraalJa.cs	934B	Soul Overflow			1		both		07-dt/trial/zoraal-ja
+Dawntrail/Trial/T02ZoraalJa/T02ZoraalJa.cs	934C	Calamity's Edge			1	125	both		07-dt/trial/zoraal-ja
+Dawntrail/Trial/T02ZoraalJa/T02ZoraalJa.cs	9370	Soul Overflow	big		1		both		07-dt/trial/zoraal-ja
+Dawntrail/Trial/T02ZoraalJa/T02ZoraalJaP2.cs	9354	Dawn Of An Age			1		both		07-dt/trial/zoraal-ja
+Dawntrail/Trial/T02ZoraalJa/T02ZoraalJaP2.cs	9356	Actualize			1		both		07-dt/trial/zoraal-ja
+Dawntrail/Trial/T03QueenEternal/DownburstPowerfulGust.cs	8F02	Downburst			1	50	both		07-dt/trial/queen-eternal
+Dawntrail/Trial/T03QueenEternal/DownburstPowerfulGust.cs	8F04	Powerful Gust			1	29	both		07-dt/trial/queen-eternal
+Dawntrail/Trial/T03QueenEternal/T03QueenEternal.cs	8EFB	Royal Domain			1	34	both		07-dt/trial/queen-eternal
+Dawntrail/Trial/T03QueenEternal/T03QueenEternal.cs	8EFE	Virtual Shift			1	16	both		07-dt/trial/queen-eternal
+Dawntrail/Trial/T03QueenEternal/T03QueenEternal.cs	8EFF	Virtual Shift			1	16	both		07-dt/trial/queen-eternal
+Dawntrail/Trial/T03QueenEternal/T03QueenEternal.cs	8F00	Virtual Shift			1	16	both		07-dt/trial/queen-eternal
+Dawntrail/Trial/T04Zelenia/T04Zelenia.cs	A877	Thorned Catharsis			1		bossmod		
+Dawntrail/Trial/T04Zelenia/T04Zelenia.cs	A9D7	Roseblood Bloom			1		bossmod		
+Dawntrail/Trial/T04Zelenia/ValorousAscension.cs	A83F	Valorous Ascension			3		bossmod	Console Games Wiki: raid-wide, 3 hits	
+Dawntrail/Trial/T05Necron/GrandCross.cs	ADFA	Neutron Ring Visual			1		bossmod		
+Dawntrail/Trial/T05Necron/GrandCross.cs	ADFB	Neutron Ring			1		bossmod		
+Dawntrail/Trial/T05Necron/T05Necron.cs	ADE9	Fear Of Death			1		bossmod		
+Dawntrail/Trial/T05Necron/T05Necron.cs	ADF5	Grand Cross			1		bossmod		
+Dawntrail/Trial/T05Necron/T05Necron.cs	ADF7	Grand Cross Proximity			1		bossmod		
+Dawntrail/Trial/T05Necron/T05Necron.cs	ADFD	Darkness Of Eternity Visual			1		bossmod		
+Dawntrail/Trial/T05Necron/T05Necron.cs	ADFE	Darkness Of Eternity			1		bossmod		
+Dawntrail/Trial/T06Arkveld/T06Arkveld.cs	AB5E	Forged Fury		bleed	3		bossmod	Console Games Wiki: raid-wide, 3 hits, Guardian Will damage over time	
+Dawntrail/Trial/T06Arkveld/T06Arkveld.cs	AB6E	Roar			1		both		07-dt/trial/arkveld
+Dawntrail/Trial/T06Arkveld/T06Arkveld.cs	AEF6	Forged Fury Hit2			1		bossmod		
+Dawntrail/Trial/T06Arkveld/T06Arkveld.cs	AEF7	Forged Fury Hit3			1		bossmod		
+Dawntrail/Trial/T06Arkveld/T06Arkveld.cs	B091	Roar			1		both		07-dt/trial/arkveld
+Dawntrail/Trial/T07Doomtrain/T07Doomtrain.cs	B238	Unlimited Express			1	15	both		07-dt/trial/doomtrain
+Dawntrail/Trial/T07Doomtrain/T07Doomtrain.cs	B246	Runaway Train	big		1		both	Console Games Wiki: "High party-wide physical damage" at the end of the phase	07-dt/trial/doomtrain-ex
+Dawntrail/Trial/T07Doomtrain/T07Doomtrain.cs	B24F	Shockwave			1		both		07-dt/trial/doomtrain
+Dawntrail/Trial/T08Enuo/T08Enuo.cs	C308	Almagest			1		both		07-dt/trial/enuo
+Dawntrail/Trial/T08Enuo/T08Enuo.cs	C333	Meteorain			1		both		07-dt/trial/enuo
+DT D06 Alexandria, Eliminator	8FBC	Elimination			1		manual	Console Games Wiki: party-wide magical damage	
+DT D09 Yuweyawata, Lindblum Zaghnal	9EB8	Sparking Fissure	big		1		manual	Console Games Wiki: long cast, several hits of party-wide damage; Cactbot: big	
+DT Ex1 Valigarmanda	900A	Tulidisaster	big	bleed	3		manual	Console Games Wiki: "3-hit heavy raidwide", persistent DoT	
+DT Ex3 Queen Eternal	A00D	Aethertithe			3		manual	Console Games Wiki: "Constant raidwide damage"	
+DT Ex4 Zelenia	A8C7	Valorous Ascension			3		manual	Console Games Wiki: raid-wide hits; Cactbot timeline: x3	
+DT Ex8 Enuo	C36F	Lightless World	big		6		manual	Cactbot timeline: x5 + big hit (Extreme wiki page empty; normal: six massive hits)	
+DT T03 Queen Eternal	8EFD	Aethertithe			3		manual	Console Games Wiki: continuous damage; BossMod: many repeated raidwides	
+DT T04 Zelenia	A83E	Valorous Ascension			3		manual	Console Games Wiki: raid-wide, 3 hits	
+DT T04 Zelenia	A856	Perfumed Quietus	big		1		manual	BossMod: phase transition raidwide (25 s cast); Extreme version is big in Cactbot	
+DT T04 Zelenia	A857	Perfumed Quietus	big		1		manual	BossMod: phase transition raidwide (25 s cast); Extreme version is big in Cactbot	
+DT T08 Enuo	C328	Lightless World	big		6		manual	Console Games Wiki: "six-hit raid-wide AoE dealing massive damage"	
+DT T08 Enuo	C329	Lightless World	big		6		manual	Console Games Wiki: "six-hit raid-wide AoE dealing massive damage"	
+Endwalker/Dungeon/D01TowerOfZot/D013MagusSisters.cs	62B9	Samsara			1		both		06-ew/dungeon/the_tower_of_zot
+Endwalker/Dungeon/D02TowerOfBabil/D022Lugae.cs	62FA	Thermal Suppression			1		both		06-ew/dungeon/the_tower_of_babil
+Endwalker/Dungeon/D02TowerOfBabil/D023Anima.cs	6300	Mega Graviton			1		both		06-ew/dungeon/the_tower_of_babil
+Endwalker/Dungeon/D02TowerOfBabil/D023Anima.cs	630F	Oblivion			1		both		06-ew/dungeon/the_tower_of_babil
+Endwalker/Dungeon/D03Vanaspati/D031Snatcher.cs	6238	Note of Despair			1		both		06-ew/dungeon/vanaspati
+Endwalker/Dungeon/D03Vanaspati/D032Wrecker.cs	623B	Aether Spray			1		both		06-ew/dungeon/vanaspati
+Endwalker/Dungeon/D03Vanaspati/D032Wrecker.cs	623C	Aether Spray			1		both		06-ew/dungeon/vanaspati
+Endwalker/Dungeon/D03Vanaspati/D032Wrecker.cs	6241	Meaningless Destruction			1		both		06-ew/dungeon/vanaspati
+Endwalker/Dungeon/D03Vanaspati/D033Svarbhanu.cs	6251	Cosmic Kiss			1		both		06-ew/dungeon/vanaspati
+Endwalker/Dungeon/D03Vanaspati/D033Svarbhanu.cs	6252	Flames of Decay			1		both		06-ew/dungeon/vanaspati
+Endwalker/Dungeon/D04KtisisHyperboreia/D041Lyssa.cs	625D	Frigid Stomp			1		both		06-ew/dungeon/ktisis_hyperboreia
+Endwalker/Dungeon/D04KtisisHyperboreia/D042LadonLord.cs	648D	Intimidation			1		both		06-ew/dungeon/ktisis_hyperboreia
+Endwalker/Dungeon/D04KtisisHyperboreia/D043Hermes.cs	651E	Trismegistos			1		both		06-ew/dungeon/ktisis_hyperboreia
+Endwalker/Dungeon/D05Aitiascope/D051Livia.cs	6448	Frustration			1		both		06-ew/dungeon/the_aitiascope
+Endwalker/Dungeon/D05Aitiascope/D052Rhitahtyn.cs	6455	Tartarean Impact			1		both		06-ew/dungeon/the_aitiascope
+Endwalker/Dungeon/D05Aitiascope/D053Amon.cs	6465	Entr'acte			1		both		06-ew/dungeon/the_aitiascope
+Endwalker/Dungeon/D06DeadEnds/D061CausticGrebuloff.cs	653C	Miasmata			1		both		06-ew/dungeon/the_dead_ends
+Endwalker/Dungeon/D06DeadEnds/D062Peacekeeper.cs	654B	Eclipsing Exhaust			1		both		06-ew/dungeon/the_dead_ends
+Endwalker/Dungeon/D06DeadEnds/D062Peacekeeper.cs	6550	Decimation			1		both		06-ew/dungeon/the_dead_ends
+Endwalker/Dungeon/D06DeadEnds/D063Rala.cs	655E	Warm Glow			1		both		06-ew/dungeon/the_dead_ends
+Endwalker/Dungeon/D07Smileton/D071Face.cs	6743	Temper's Flare			1		both		06-ew/dungeon/smileton
+Endwalker/Dungeon/D07Smileton/D072Frameworker.cs	6745	Circular Saw			1		both		06-ew/dungeon/smileton
+Endwalker/Dungeon/D08Stigma/D082ArchLambda.cs	63B4	Atomic Flame			1		both		06-ew/dungeon/stigma_dreamscape
+Endwalker/Dungeon/D08Stigma/D083Stigma4.cs	642C	Self Destruct Omega			1		bossmod		
+Endwalker/Dungeon/D08Stigma/D083Stigma4.cs	642F	Self Destruct Dragon			1		bossmod		
+Endwalker/Dungeon/D08Stigma/D083Stigma4.cs	6430	Mindhack			1		both		06-ew/dungeon/stigma_dreamscape
+Endwalker/Dungeon/D08Stigma/D083Stigma4.cs	6436	Atomic Ray		bleed	1		both		06-ew/dungeon/stigma_dreamscape
+Endwalker/Dungeon/D09AlzadaalsLegacy/D091Ambujam.cs	6F60	Big Wave		bleed	1		both		06-ew/dungeon/alzadaals_legacy
+Endwalker/Dungeon/D09AlzadaalsLegacy/D092ArmoredChariot.cs	6F1E	Diffusion Ray			1		both		06-ew/dungeon/alzadaals_legacy
+Endwalker/Dungeon/D09AlzadaalsLegacy/D093Kapikulu.cs	6F70	Billowing Bolts			1		both		06-ew/dungeon/alzadaals_legacy
+Endwalker/Dungeon/D10FellCourtOfTroia/D102Beatrice.cs	747A	Eye of Troia			1		both		06-ew/dungeon/the_fell_court_of_troia
+Endwalker/Dungeon/D10FellCourtOfTroia/D103Scarmiglione.cs	7625	Corruptor's Pitch			8		both	Console Games Wiki: "seven weak hits in a row, followed by a much stronger eighth hit"	06-ew/dungeon/the_fell_court_of_troia
+Endwalker/Dungeon/D10FellCourtOfTroia/D103Scarmiglione.cs	7629	Corruptor's Pitch			8		bossmod	Console Games Wiki: "seven weak hits in a row, followed by a much stronger eighth hit"	
+Endwalker/Dungeon/D10FellCourtOfTroia/D103Scarmiglione.cs	7631	Cursed Echo		bleed	1		both		06-ew/dungeon/the_fell_court_of_troia
+Endwalker/Dungeon/D11LapisManalis/D110AlbusGriffin.cs	8011	Lapis Manalis Albus Griffin Winds of Winter			1		both		06-ew/dungeon/lapis_manalis
+Endwalker/Dungeon/D11LapisManalis/D113Cagnazzo.cs	7986	Voidcleaver Visual			1		both		06-ew/dungeon/lapis_manalis
+Endwalker/Dungeon/D11LapisManalis/D113Cagnazzo.cs	79A3	Stygian Deluge			1		both		06-ew/dungeon/lapis_manalis
+Endwalker/Dungeon/D12Aetherfont/D121Lyngbakr.cs	8237	Body Slam			1		both		06-ew/dungeon/aetherfont
+Endwalker/Dungeon/D12Aetherfont/D121Lyngbakr.cs	823A	Upsweep			1		both		06-ew/dungeon/aetherfont
+Endwalker/Dungeon/D12Aetherfont/D122Arkas.cs	8254	Battle Cry			1		both		06-ew/dungeon/aetherfont
+Endwalker/Dungeon/D12Aetherfont/D122Arkas.cs	834F	Electric Eruption			1		both		06-ew/dungeon/aetherfont
+Endwalker/Dungeon/D12Aetherfont/D122Arkas.cs	872D	Battle Cry			1		both		06-ew/dungeon/aetherfont
+Endwalker/Dungeon/D12Aetherfont/D123Octomammoth.cs	824C	Tidal Roar			1		both		06-ew/dungeon/aetherfont
+Endwalker/Dungeon/D13LunarSubterrane/D131DarkElf.cs	87DE	Abyssal Outburst			1		both		06-ew/dungeon/the_lunar_subterrane
+Endwalker/Dungeon/D13LunarSubterrane/D132DamcyanAntlion.cs	87FD	Sandblast			1		both		06-ew/dungeon/the_lunar_subterrane
+Endwalker/Dungeon/D13LunarSubterrane/D133Durante.cs	88C2	Arcane Edge			1		both		06-ew/dungeon/the_lunar_subterrane
+Endwalker/Dungeon/D13LunarSubterrane/D133Durante.cs	88C3	Old Magic			1		both		06-ew/dungeon/the_lunar_subterrane
+Endwalker/Dungeon/D13LunarSubterrane/D133Durante.cs	8C41	Contrapasso			1		both		06-ew/dungeon/the_lunar_subterrane
+Endwalker/Extreme/Ex5Rubicante/Flamesent.cs	7D09	Ghastly Torch		bleed	1		both	Console Games Wiki: raidwide with a stacking Burns DoT	06-ew/trial/rubicante-ex
+Endwalker/Trial/T01Zodiark/T01Zodiark.cs	6C27	Kokytos	hp1		1		both	Console Games Wiki: "reduces everyone's HP to 1"	06-ew/trial/zodiark
+Endwalker/Trial/T01Zodiark/T01Zodiark.cs	6C5F	Kokytos	hp1		1		both	Console Games Wiki: "reduces everyone's HP to 1"	06-ew/trial/zodiark
+Endwalker/Trial/T02Hydaelyn/Exodus.cs	65D2	Exodus	big		1		both	Console Games Wiki: "Huge raid-wide AoE"	06-ew/trial/hydaelyn
+Endwalker/Trial/T02Hydaelyn/T02Hydaelyn.cs	65D0	Radiant Halo			1		both		06-ew/trial/hydaelyn
+Endwalker/Trial/T02Hydaelyn/T02Hydaelyn.cs	65D7	Heros's Radiance			1		both		06-ew/trial/hydaelyn
+Endwalker/Trial/T02Hydaelyn/T02Hydaelyn.cs	65D8	Magos's Radiance			1		both		06-ew/trial/hydaelyn
+Endwalker/Trial/T03Endsinger/T03Endsinger.cs	662C	Elegeia			1		both		06-ew/trial/endsinger
+Endwalker/Trial/T03Endsinger/T03Endsinger.cs	665B	Katastrophe			1	133	both		06-ew/trial/endsinger
+Endwalker/Trial/T03Endsinger/T03Endsinger.cs	665E	Telos			1		both		06-ew/trial/endsinger
+Endwalker/Trial/T03Endsinger/T03Endsinger.cs	665F	Telomania			1		both		06-ew/trial/endsinger
+Endwalker/Trial/T03Endsinger/T03Endsinger.cs	6682	Elegeia			1		both		06-ew/trial/endsinger
+Endwalker/Trial/T03Endsinger/T03Endsinger.cs	6B59	Ultimate Fate	big		1		both	Console Games Wiki: "Heavy raid-wide damage based on how far the Despair gauge filled"	06-ew/trial/endsinger
+Endwalker/Trial/T04Barbariccia/T04Barbariccia.cs	75B6	Void Aero IV			1	51	both		06-ew/trial/barbariccia
+Endwalker/Trial/T04Barbariccia/T04Barbariccia.cs	75BC	Catabasis			1		bossmod		
+Endwalker/Trial/T05Rubicante/T05Rubicante.cs	7CD2	Blazing Rapture	big	bleed	1		both	Console Games Wiki: unavoidable raidwide, Burns DoT on the party; Cactbot: big	06-ew/trial/rubicante
+Endwalker/Trial/T05Rubicante/T05Rubicante.cs	7CD4	Ghastly Torch		bleed	1		both	Console Games Wiki: raidwide plus a stack of Burns (DoT)	06-ew/trial/rubicante
+Endwalker/Trial/T05Rubicante/T05Rubicante.cs	7CEA	Inferno			1		both		06-ew/trial/rubicante
+Endwalker/Trial/T06Golbez/T06Golbez.cs	8473	Black Fang AOE			1		bossmod		
+Endwalker/Trial/T06Golbez/T06Golbez.cs	84B2	Binding Cold		bleed	1	36	both		06-ew/trial/golbez
+Endwalker/Trial/T07Zeromus/T07Zeromus.cs	8AF7	Abyssal Nox	hp1		1		both	Console Games Wiki: "Reduces everyone to 1 HP" and Doom	06-ew/trial/zeromus
+Endwalker/Trial/T07Zeromus/T07Zeromus.cs	8B03	Big Bang		bleed	1		both	Console Games Wiki: raidwide, Big Bounce DoT	06-ew/trial/zeromus
+Endwalker/Trial/T07Zeromus/T07Zeromus.cs	8B04	Big Crunch		bleed	1		both	Console Games Wiki: raidwide, Big Bounce DoT on everyone	06-ew/trial/zeromus
+Endwalker/Trial/T07Zeromus/T07Zeromus.cs	8B19	Rend the Rift			1	17	both		06-ew/trial/zeromus
+Endwalker/Trial/T07Zeromus/T07Zeromus.cs	8B1A	Nostalgia	big		7	59	both	Console Games Wiki: 4 + 2 + 1 raidwide hits, the last "deals more damage"	06-ew/trial/zeromus
+Endwalker/Trial/T08Asura/T08Asura.cs	8C96	Ephemerality			1		both		06-ew/trial/asura
+Endwalker/Trial/T08Asura/T08Asura.cs	8CA1	Lower Realm			1		both		06-ew/trial/asura
+EW D10 Fell Court of Troia, Scarmiglione	7627	Corruptor's Pitch			8		manual	Console Games Wiki: "seven weak hits in a row, followed by a much stronger eighth hit"	
+EW D10 Fell Court of Troia, Scarmiglione	7628	Corruptor's Pitch			8		manual	Console Games Wiki: "seven weak hits in a row, followed by a much stronger eighth hit"	
+EW Ex3 Endsinger	72C4	Telomania		bleed	5		manual	Console Games Wiki: 4 back-to-back raidwide hits and a final one with a bleed	
+EW Ex4 Barbariccia	7599	Knuckle Drum	big		10		manual	Console Games Wiki: "repeated heavy raidwide damage"	
+EW Ex7 Zeromus	8B6D	Nostalgia	big		7		manual	Console Games Wiki: "Seven hits of raidwide damage"	
+EW T04 Barbariccia	75D4	Knuckle Drum	big		10		manual	Console Games Wiki: hits several times, increasingly higher damage; BossMod: 10 hits	
+EW T04 Barbariccia	75D5	Knuckle Drum	big		10		manual	Console Games Wiki: hits several times, increasingly higher damage; BossMod: 10 hits	
+EW T04 Barbariccia	75E2	Curling Iron	big		1		manual	Console Games Wiki (Extreme): "massive raidwide damage" when the boss lands	
+EW T07 Zeromus	8B1C	Nostalgia	big		7		manual	Console Games Wiki: 4 + 2 + 1 raidwide hits, the last "deals more damage"	
+Heavensward/Dungeon/D01DuskVigil/D011ToweringOliphant.cs	E5C	Prehistoric Trumpet			1		bossmod		
+Heavensward/Dungeon/D01DuskVigil/D012SerYuhelmeric.cs	E6B	Brain Drain			1		bossmod		
+Heavensward/Dungeon/D02SohmAl/D021Raskovnik.cs	ED6	Leafstorm			1		both		03-hw/dungeon/sohm_al
+Heavensward/Dungeon/D02SohmAl/D022Myath.cs	EE2	Primordial Roar			1		both		03-hw/dungeon/sohm_al
+Heavensward/Dungeon/D02SohmAl/D022Myath.cs	1383	The Last Song			1		bossmod		
+Heavensward/Dungeon/D02SohmAl/D023Tioman.cs	EE4	Dark Star			1		both		03-hw/dungeon/sohm_al
+Heavensward/Dungeon/D03Aery/D032Gyascutus.cs	7A01	Deafening Bellow			1		bossmod		
+Heavensward/Dungeon/D03Aery/D033Nidhogg.cs	75F7	Touchdown			1		bossmod		
+Heavensward/Dungeon/D03Aery/D033Nidhogg.cs	75FE	Deafening Bellow			1		bossmod		
+Heavensward/Dungeon/D03Aery/D033Nidhogg.cs	75FF	Massacre			1		bossmod		
+Heavensward/Dungeon/D04TheVault/D041SerAdelphel.cs	101E	Holiest Of Holy			1		both		03-hw/dungeon/the_vault
+Heavensward/Dungeon/D04TheVault/D043SerCharibert.cs	1035	Altar Pyre			1		both		03-hw/dungeon/the_vault
+Heavensward/Dungeon/D05GreatGubalLibrary/D051DemonTome.cs	F79	Words Of Winter			1		bossmod		
+Heavensward/Dungeon/D06AetherochemicalResearchFacility/D061Regula.cs	10E3	Self-detonate?			1		both		03-hw/dungeon/aetherochemical_research_facility
+Heavensward/Dungeon/D06AetherochemicalResearchFacility/D063LahabreaIgeyorhm.cs	7C8D	Shadow Flare			1		bossmod		
+Heavensward/Dungeon/D06AetherochemicalResearchFacility/D064AscianPrime.cs	7C9C	Universal Manipulation			1		bossmod		
+Heavensward/Dungeon/D06AetherochemicalResearchFacility/D064AscianPrime.cs	7CA6	Shadow Flare1			1		bossmod		
+Heavensward/Dungeon/D06AetherochemicalResearchFacility/D064AscianPrime.cs	7CB5	Shadow Flare2			1		bossmod		
+Heavensward/Dungeon/D06AetherochemicalResearchFacility/D064AscianPrime.cs	8100	Annihilation AOE			1		bossmod		
+Heavensward/Dungeon/D07Neverreap/D073Waukkeon.cs	1014	Turbine			1		bossmod		
+Heavensward/Dungeon/D09SaintMociannesArboretum/D093Belladonna.cs	1465	Soul Vacuum			1		bossmod		
+Heavensward/Dungeon/D10PharosSiriusHard/D102BeGu.cs	14C6	Corrupture			1		bossmod		
+Heavensward/Dungeon/D10PharosSiriusHard/D103Progenitrix.cs	14CE	Big Burst Grey			1		bossmod		
+Heavensward/Dungeon/D10PharosSiriusHard/D103Progenitrix.cs	14D1	Blue Flame			1		bossmod		
+Heavensward/Dungeon/D10PharosSiriusHard/D103Progenitrix.cs	14D3	Big Burst			1		bossmod		
+Heavensward/Dungeon/D11Antitower/D112Ziggy.cs	7C5B	Gyrating Glare			1		bossmod		
+Heavensward/Dungeon/D12LostCityOfAmdaporHard/D121Achamoth.cs	15C5	Neuro Squama			1		both		03-hw/dungeon/the_lost_city_of_amdapor_hard
+Heavensward/Dungeon/D12LostCityOfAmdaporHard/D122WingedLion.cs	15D6	Ancient Libra			1		bossmod		
+Heavensward/Dungeon/D12LostCityOfAmdaporHard/D122WingedLion.cs	167D	Ancient Libra			1		both		03-hw/dungeon/the_lost_city_of_amdapor_hard
+Heavensward/Dungeon/D13SohrKhai/D0130Kargas.cs	17DB	Breath Wing			1		bossmod		
+Heavensward/Dungeon/D13SohrKhai/D131ChieftainMoglin.cs	1784	Pom Holy			1		bossmod		
+Heavensward/Dungeon/D13SohrKhai/D133Hraesvelgr.cs	7D7F	Holy Storm			1		bossmod		
+Heavensward/Dungeon/D13SohrKhai/D133Hraesvelgr.cs	7D80	Diamond Storm			1		bossmod		
+Heavensward/Dungeon/D14HullbreakerIsleHard/D142Ymir.cs	17E7	Flash Freeze			1		bossmod		
+Heavensward/Dungeon/D14HullbreakerIsleHard/D142Ymir.cs	17EC	Blanket Thunder			1		bossmod		
+Heavensward/Dungeon/D14HullbreakerIsleHard/D143Slafyrsyn.cs	17F9	Bullet Hell			1		bossmod		
+Heavensward/Dungeon/D15Xelphatol/D150XelphatolSkycaller.cs	19E5	Ixali Aero III			1		bossmod		
+Heavensward/Dungeon/D15Xelphatol/D153TozolHuatotl.cs	19D5	Ixali Aero III			1		both		03-hw/dungeon/xelphatol
+Heavensward/Dungeon/D15Xelphatol/D153TozolHuatotl.cs	19DE	Aerial Blast			1		both		03-hw/dungeon/xelphatol
+Heavensward/Dungeon/D16GreatGubalLibraryHard/D162LiquidFlame.cs	1945	Bibliocide			1		both		03-hw/dungeon/gubal_library_hard
+Heavensward/Dungeon/D16GreatGubalLibraryHard/D163Strix.cs	1955	Properties Of Darkness II			1		both		03-hw/dungeon/gubal_library_hard
+Heavensward/Dungeon/D17BaelsarsWall/D172ArmoredWeapon.cs	1CBC	Launcher			1		both		03-hw/dungeon/baelsars_wall
+Heavensward/Dungeon/D17BaelsarsWall/D173TheGriffin.cs	1CC3	Beak Of The Griffin			1		both		03-hw/dungeon/baelsars_wall
+Heavensward/Dungeon/D17BaelsarsWall/D173TheGriffin.cs	1CCA	Lionshead			1		both		03-hw/dungeon/baelsars_wall
+Heavensward/Dungeon/D18SohmAlHard/D181Leightonward.cs	1C30	Inflammable Fumes			1		both		03-hw/dungeon/sohm_al_hard
+Heavensward/Dungeon/D18SohmAlHard/D181Leightonward.cs	1C31	Inflammable Fumes			1		both		03-hw/dungeon/sohm_al_hard
+Heavensward/Extreme/Ex2Bismarck/Ex2Bismarck.cs	FAA	Cetacean Rage First			1		bossmod		
+Heavensward/Extreme/Ex2Bismarck/Ex2Bismarck.cs	1336	Cetacean Rage			1		bossmod		
+Heavensward/Extreme/Ex2Ravana/Ex2Ravana.cs	EB3	Bloody Fuller			1		bossmod		
+Heavensward/Extreme/Ex3Thordan/Intermission2.cs	1495	Holiest Of Holy			1		both		03-hw/trial/thordan-ex
+Heavensward/Trial/T01Ravana/T01Ravana.cs	E93	Bloody Fuller			1		bossmod		
+Heavensward/Trial/T01Ravana/T01Ravana.cs	E9A	Pillars Of Heaven			1		bossmod		
+Heavensward/Trial/T03Thordan/T03Thordan.cs	1066	Ancient Quaga			1		bossmod		
+Heavensward/Trial/T03Thordan/T03Thordan.cs	106D	Sacred Cross			1		bossmod		
+Heavensward/Trial/T04Sephirot/T04Sephirot.cs	1579	Chesed Gevurah			1		both		03-hw/trial/sephirot-ex
+Heavensward/Trial/T06Sophia/T06Sophia.cs	1980	Cloudy Heavens			1		bossmod		
+RealmReborn/Dungeon/D08Qarn/D082TempleGuardian.cs	A4FE	Obliterate			1		bossmod		
+RealmReborn/Dungeon/D08Qarn/D083Adjudicator.cs	A502	Self Destruct			1		bossmod		
+RealmReborn/Dungeon/D08Qarn/D083Adjudicator.cs	A507	Creeping Darkness			1		bossmod		
+RealmReborn/Dungeon/D10StoneVigil/D103Isgebind.cs	401	Rime Wreath			1		bossmod		
+RealmReborn/Dungeon/D11DzemaelDarkhold/D111AllSeeingEye.cs	B201	Eyes On Me			1		bossmod		
+RealmReborn/Dungeon/D12AurumVale/D121Locksmith.cs	B2AD	Gold Dust			1		bossmod		
+RealmReborn/Dungeon/D12AurumVale/D123MisersMistress.cs	B3AE	Burr Burrow			1		bossmod		
+RealmReborn/Dungeon/D13CastrumMeridianum/D131BlackEft.cs	7254	Incendiary Support Visual			1		bossmod		
+RealmReborn/Dungeon/D13CastrumMeridianum/D131BlackEft.cs	7255	Incendiary Support			1		bossmod		
+RealmReborn/Dungeon/D13CastrumMeridianum/D133Livia.cs	6D81	Artificial Plasma			1		bossmod		
+RealmReborn/Dungeon/D14Praetorium/D141Colossus.cs	6F3A	Ceruleum Vent			1		bossmod		
+RealmReborn/Dungeon/D14Praetorium/D143Gaius.cs	6F4F	Horrida Bella			1		bossmod		
+RealmReborn/Dungeon/D16Amdapor/D161Psycheflayer.cs	436	Mind Melt			1		bossmod		
+RealmReborn/Dungeon/D16Amdapor/D161Psycheflayer.cs	440	Obliterate			1		bossmod		
+RealmReborn/Dungeon/D17PharosSirius/D172Zu.cs	5D3	Breath Wing			1		bossmod		
+RealmReborn/Dungeon/D17PharosSirius/D172Zu.cs	607	Breath Wing1			1		bossmod		
+RealmReborn/Dungeon/D17PharosSirius/D173Tyrant.cs	688	Aero Blast			1		bossmod		
+RealmReborn/Dungeon/D17PharosSirius/D174Siren.cs	5CD	Lunatic Voice			1		bossmod		
+RealmReborn/Dungeon/D26Snowcloak/D261Wandil.cs	C07	Snow Drift			1		bossmod		
+RealmReborn/Dungeon/D26Snowcloak/D261Wandil.cs	C08	Snow Drift Visual			1		bossmod		
+RealmReborn/Dungeon/D26Snowcloak/D262Yeti.cs	738E	Northerlies			1		bossmod		
+RealmReborn/Dungeon/D26Snowcloak/D263Fenrir.cs	739B	Thousand Year Storm			1		bossmod		
+RealmReborn/Dungeon/D29KeeperOfTheLake/D291Einhander.cs	7259	Aero Blast			1		bossmod		
+RealmReborn/Dungeon/D29KeeperOfTheLake/D293Midgardsormr.cs	7261	Animadversion			1		bossmod		
+RealmReborn/Dungeon/D29KeeperOfTheLake/D293Midgardsormr.cs	74C3	Disgust Visual			1		bossmod		
+RealmReborn/Dungeon/D29KeeperOfTheLake/D293Midgardsormr.cs	74C4	Disgust			1		bossmod		
+RealmReborn/Extreme/Ex1Ultima/TankPurge.cs	5EA	Tank Purge	big		1	48	both		02-arr/trial/ultima-ex
+RealmReborn/Extreme/Ex2Garuda/Ex2Garuda.cs	568	Mistral Shriek			1		bossmod		
+RealmReborn/Extreme/Ex2Garuda/Ex2Garuda.cs	612	Aerial Blast			1		bossmod		
+RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana1.cs	7144	Aerial Blast AOE			1		bossmod		
+RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana1.cs	7146	Earthen Fury AOE			1		bossmod		
+RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana1.cs	714A	Hellfire AOE			1		bossmod		
+RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana2.cs	715E	Tank Purge			1		bossmod		
+RealmReborn/Trial/T06GarudaH/T06GarudaH.cs	569	Aerial Blast			1		bossmod		
+RealmReborn/Trial/T08ThornmarchH/T08ThornmarchH.cs	721A	Pom Holy Boss			1		bossmod		
+RealmReborn/Trial/T08ThornmarchH/T08ThornmarchH.cs	721B	Pom Holy			1		bossmod		
+RealmReborn/Trial/T08ThornmarchH/T08ThornmarchH.cs	7221	Memento Moogle			1		bossmod		
+Shadowbringers/Dungeon/D01Holminster/D011ForgivenDissonance.cs	3DC5	The Path Of Light			1		both		05-shb/dungeon/holminster_switch
+Shadowbringers/Dungeon/D01Holminster/D012TesleentheForgiven.cs	3DD0	Scold's Bridle			1		both		05-shb/dungeon/holminster_switch
+Shadowbringers/Dungeon/D01Holminster/D013Philia.cs	3DD8	Scavenger's Daughter			1		both		05-shb/dungeon/holminster_switch
+Shadowbringers/Dungeon/D02DohnMheg/D021AencThon.cs	1E8E	Landsblood			1		both		05-shb/dungeon/dohn_mheg
+Shadowbringers/Dungeon/D02DohnMheg/D022Griaule.cs	22D3	Tiiimbeeer			1		both		05-shb/dungeon/dohn_mheg
+Shadowbringers/Dungeon/D02DohnMheg/D023AencThon.cs	358C	Virtuosic Capriccio			1		both		05-shb/dungeon/dohn_mheg
+Shadowbringers/Dungeon/D03QitanaRavel/D031Lozatl.cs	3C8B	Lozatl's Scorn			1		both		05-shb/dungeon/qitana_ravel
+Shadowbringers/Dungeon/D03QitanaRavel/D032Batsquatch.cs	3C92	Soundwave			1		both		05-shb/dungeon/qitana_ravel
+Shadowbringers/Dungeon/D03QitanaRavel/D032Batsquatch.cs	3C93	Subsonics			1		both		05-shb/dungeon/qitana_ravel
+Shadowbringers/Dungeon/D03QitanaRavel/D033Eros.cs	3C9B	Glossolalia			1		both		05-shb/dungeon/qitana_ravel
+Shadowbringers/Dungeon/D04MalikahsWell/D042AmphibiousTalos.cs	3CEC	High Pressure			1		both		05-shb/dungeon/malikahs_well
+Shadowbringers/Dungeon/D04MalikahsWell/D043Storge.cs	3CF1	Intestinal Crank			1		both		05-shb/dungeon/malikahs_well
+Shadowbringers/Dungeon/D05MtGulg/D051ForgivenCruelty.cs	3CFD	Cyclone Wing			1		bossmod		
+Shadowbringers/Dungeon/D05MtGulg/D053ForgivenWhimsy.cs	3D0B	Sacrament Of Penance			1		both		05-shb/dungeon/mt_gulg
+Shadowbringers/Dungeon/D05MtGulg/D053ForgivenWhimsy.cs	3D0C	Sacrament Of Penance			1		bossmod		
+Shadowbringers/Dungeon/D05MtGulg/D055ForgivenObscenity.cs	3D14	Orison Fortissimo			1		both		05-shb/dungeon/mt_gulg
+Shadowbringers/Dungeon/D05MtGulg/D055ForgivenObscenity.cs	3D15	Orison Fortissimo2			1		bossmod		
+Shadowbringers/Dungeon/D06Amaurot/D062Bellwether.cs	3CCF	Shrill Shriek			1		both		05-shb/dungeon/amaurot
+Shadowbringers/Dungeon/D06Amaurot/D063Therion.cs	3CE3	Shadow Wreck			1		both		05-shb/dungeon/amaurot
+Shadowbringers/Dungeon/D07Twinning/D071AlphaZaghnal.cs	3D64	Beastly Roar			1		both		05-shb/dungeon/twinning
+Shadowbringers/Dungeon/D07Twinning/D073TheTycoon.cs	3DFC	High-Tension Discharger			1		both		05-shb/dungeon/twinning
+Shadowbringers/Dungeon/D08AkadaemiaAnyder/D081Cladoselache.cs	3E06	Marine Mayhem			1		both		05-shb/dungeon/akadaemia_anyder
+Shadowbringers/Dungeon/D08AkadaemiaAnyder/D082MorbolMarquis.cs	3E17	Arbor Storm			1		both		05-shb/dungeon/akadaemia_anyder
+Shadowbringers/Dungeon/D08AkadaemiaAnyder/D083Quetzalcoatl.cs	3E24	Thunderbolt			1		both		05-shb/dungeon/akadaemia_anyder
+Shadowbringers/Dungeon/D09GrandCosmos/D091SeekerOfSolitude.cs	49A3	Immortal Anathema			1		both		05-shb/dungeon/the_grand_cosmos
+Shadowbringers/Dungeon/D09GrandCosmos/D092LeannanSith.cs	471C	Ode To Lost Love			1		both		05-shb/dungeon/the_grand_cosmos
+Shadowbringers/Dungeon/D09GrandCosmos/D093Lugus.cs	4765	Culling Blade			1		both		05-shb/dungeon/the_grand_cosmos
+Shadowbringers/Dungeon/D10AnamnesisAnyder/D101Unknown.cs	4B6A	Inscrutability			1		both		05-shb/dungeon/anamnesis_anyder
+Shadowbringers/Dungeon/D10AnamnesisAnyder/D101Unknown.cs	4B73	Inscrutability			1		both		05-shb/dungeon/anamnesis_anyder
+Shadowbringers/Dungeon/D10AnamnesisAnyder/D102Kyklops.cs	4B58	The Final Verse			1		both		05-shb/dungeon/anamnesis_anyder
+Shadowbringers/Dungeon/D10AnamnesisAnyder/D103RukshsDheem.cs	4B7C	Seabed Ceremony			1		bossmod		
+Shadowbringers/Dungeon/D10AnamnesisAnyder/D103RukshsDheem.cs	4B88	Seafoam			1		bossmod		
+Shadowbringers/Dungeon/D11HeroesGauntlet/D111SpectralThief.cs	4FCC	Spectral Whirlwind			1		both		05-shb/dungeon/heroes_gauntlet
+Shadowbringers/Dungeon/D11HeroesGauntlet/D112SpectralNecromancer.cs	4F60	Chaos Storm			1		both		05-shb/dungeon/heroes_gauntlet
+Shadowbringers/Dungeon/D11HeroesGauntlet/D113SpectralBerserker.cs	5204	Wild Rage Knockback			1		bossmod		
+Shadowbringers/Dungeon/D11HeroesGauntlet/D113SpectralBerserker.cs	520C	Beastly Fury			1		both		05-shb/dungeon/heroes_gauntlet
+Shadowbringers/Dungeon/D12MatoyasRelict/D121Mudman.cs	5492	Stone Age			1		bossmod		
+Shadowbringers/Dungeon/D12MatoyasRelict/D123MotherPorxie.cs	5913	Tender Loin			1		both		05-shb/dungeon/matoyas_relict
+Shadowbringers/Dungeon/D12MatoyasRelict/D123MotherPorxie.cs	5914	Tender Loin			1		bossmod		
+Shadowbringers/Dungeon/D13Paglthan/D131Amhuluk.cs	5C4D	Electric Burst			1		both		05-shb/dungeon/paglthan
+Shadowbringers/Dungeon/D13Paglthan/D132MagitekFortress.cs	5C9E	Paglthan Defensive Reaction			1		both		05-shb/dungeon/paglthan
+Shadowbringers/Dungeon/D13Paglthan/D133LunarBahamut.cs	5B47	Twisted Scream			1		both		05-shb/dungeon/paglthan
+Shadowbringers/Dungeon/D13Paglthan/D133LunarBahamut.cs	5B57	Gigaflare			1		both		05-shb/dungeon/paglthan
+Shadowbringers/Extreme/Ex1Titania/Ex1Titania.cs	3D33	Being Mortal			1		both		05-shb/trial/titania-ex
+Shadowbringers/Extreme/Ex1Titania/Ex1Titania.cs	3D3A	Puck's Caprice			1		both		05-shb/trial/titania-ex
+Shadowbringers/Extreme/Ex1Titania/Ex1Titania.cs	3D46	Spring Shower			1		bossmod		
+Shadowbringers/Extreme/Ex1Titania/Ex1Titania.cs	3D4B	Bright Sabbath			1		both		05-shb/trial/titania-ex
+Shadowbringers/Extreme/Ex1Titania/Ex1Titania.cs	40E2	Whispering Wind			1		both		05-shb/trial/titania-ex
+Shadowbringers/Extreme/Ex2Innocence/Ex2Innocence.cs	3EC8	Scold's Bridle			1		both		05-shb/trial/innocence-ex
+Shadowbringers/Extreme/Ex2Innocence/Ex2Innocence.cs	3EEA	Shadowreaver			1		both		05-shb/trial/innocence-ex
+Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47BD	Blizzard Sphere			1		bossmod		
+Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47BE	Fire Sphere			1		bossmod		
+Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47BF	Annihilation			1		both		05-shb/trial/hades-ex
+Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47C8	Universal Manipulation			1		both		05-shb/trial/hades-ex
+Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47CC	Blight		bleed	1		both		05-shb/trial/hades-ex
+Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47D0	Shadow Flare			1		both		05-shb/trial/hades-ex
+Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47DB	Chorus Of The Lost			1		bossmod		
+Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47EF	Titanomachy Enrage			1		both		05-shb/trial/hades-ex
+Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47F3	Gigantomachy			1		both		05-shb/trial/hades-ex
+Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47FC	Shadow Flare Raidwide			1		bossmod		
+Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	4948	Life In Captivity			1		both		05-shb/trial/hades-ex
+Shadowbringers/Extreme/Ex4RubyWeapon/Ex4RubyWeapon.cs	4ABE	Optimized Ultima			1		both		05-shb/trial/ruby_weapon-ex
+Shadowbringers/Extreme/Ex4RubyWeapon/Ex4RubyWeapon.cs	4AFC	Change Of Heart			1		both		05-shb/trial/ruby_weapon-ex
+Shadowbringers/Extreme/Ex4RubyWeapon/Ex4RubyWeapon.cs	4B01	Ruby Flare			1		bossmod		
+Shadowbringers/Extreme/Ex4RubyWeapon/Ex4RubyWeapon.cs	4B04	Outrage			1		both		05-shb/trial/ruby_weapon-ex
+Shadowbringers/Extreme/Ex5Varis/Ex5Varis.cs	4CCA	Altius			1		both		05-shb/trial/varis-ex
+Shadowbringers/Extreme/Ex5Varis/Ex5Varis.cs	4CEC	Self Detonate			1		bossmod		
+Shadowbringers/Extreme/Ex6WarriorOfLight/Ex6WarriorOfLight.cs	4F09	Terror Unleashed			1		both		05-shb/trial/wol-ex
+Shadowbringers/Extreme/Ex6WarriorOfLight/Ex6WarriorOfLight.cs	4F0B	Elddragon Dive			1		both		05-shb/trial/wol-ex
+Shadowbringers/Extreme/Ex6WarriorOfLight/Ex6WarriorOfLight.cs	515A	Ultimate Crossover			1		bossmod		
+Shadowbringers/Extreme/Ex7EmeraldWeapon/Ex7EmeraldWeapon.cs	55B1	Optimized Ultima			1		both		05-shb/trial/emerald_weapon-ex
+Shadowbringers/Extreme/Ex7EmeraldWeapon/Ex7EmeraldWeapon.cs	55B2	Optimized Ultima			1		both		05-shb/trial/emerald_weapon-ex
+Shadowbringers/Extreme/Ex7EmeraldWeapon/Ex7EmeraldWeapon.cs	55BE	Magitek Cannon			1		both		05-shb/trial/emerald_weapon-ex
+Shadowbringers/Extreme/Ex7EmeraldWeapon/Ex7EmeraldWeapon.cs	5B02	Disruption Field			1		both		05-shb/trial/emerald_weapon-ex
+Shadowbringers/Extreme/Ex8DiamondWeapon/Ex8DiamondWeapon.cs	5FA7	Diamond Rain			1		both		05-shb/trial/diamond_weapon-ex
+Shadowbringers/Extreme/Ex8DiamondWeapon/Ex8DiamondWeapon.cs	5FBC	Outrage			1		both		05-shb/trial/diamond_weapon-ex
+Shadowbringers/Trial/T01Titania/T01Titania.cs	3D51	Being Mortal			1		both		05-shb/trial/titania
+Shadowbringers/Trial/T01Titania/T01Titania.cs	3D56	Puck's Caprice			1		both		05-shb/trial/titania
+Shadowbringers/Trial/T01Titania/T01Titania.cs	3D5C	Bright Sabbath			1		both		05-shb/trial/titania
+Shadowbringers/Trial/T02Innocence/T02Innocence.cs	3E9A	Realmrazer			1		both		05-shb/trial/innocence
+Shadowbringers/Trial/T02Innocence/T02Innocence.cs	3E9B	Realmrazer1			1		bossmod		
+Shadowbringers/Trial/T02Innocence/T02Innocence.cs	3E9E	Scolds Bridle			1		bossmod		
+Shadowbringers/Trial/T03Hades/T03Hades.cs	415A	Black Cauldron			1		both		05-shb/trial/hades
+Shadowbringers/Trial/T03Hades/T03Hades.cs	416C	Chorus Of The Lost			1		both		05-shb/trial/hades
+Shadowbringers/Trial/T03Hades/T03Hades.cs	4175	Life In Captivity			1		both		05-shb/trial/hades
+Shadowbringers/Trial/T03Hades/T03Hades.cs	4177	The Dark Devours			1		both		05-shb/trial/hades
+Shadowbringers/Trial/T03Hades/T03Hades.cs	4180	Titanomachy			1		both		05-shb/trial/hades
+Shadowbringers/Trial/T03Hades/T03Hades.cs	4597	Ancient Dark IV			1		both		05-shb/trial/hades
+Shadowbringers/Trial/T04WarriorOfLight/T04WarriorOfLightP1.cs	4F27	Terror Unleashed			1		both		05-shb/trial/wol
+Shadowbringers/Trial/T04WarriorOfLight/T04WarriorOfLightP1.cs	4F29	Elddragon Dive			1		both		05-shb/trial/wol
+Shadowbringers/Trial/T04WarriorOfLight/T04WarriorOfLightP1.cs	4F48	Radiant Sacrament			1		bossmod		
+Shadowbringers/Trial/T04WarriorOfLight/T04WarriorOfLightP1.cs	5331	Ascendance			1		both		05-shb/trial/wol
+Shadowbringers/Trial/T04WarriorOfLight/T04WarriorOfLightP1.cs	547C	Ultimate Crossover			1		both		05-shb/trial/wol
+Shadowbringers/Trial/T05RubyWeapon/T05RubyWeapon.cs	4AA8	Optimized Ultima			1		both		05-shb/trial/ruby_weapon
+Shadowbringers/Trial/T05RubyWeapon/T05RubyWeapon.cs	4AC1	Ruby Flare			1		bossmod		
+Shadowbringers/Trial/T05RubyWeapon/T05RubyWeapon.cs	4AC8	Outrage			1		both		05-shb/trial/ruby_weapon
+Shadowbringers/Trial/T06EmeraldWeapon/T06EmeraldWeapon.cs	5555	Optimized Ultima			1		both		05-shb/trial/emerald_weapon
+Shadowbringers/Trial/T06EmeraldWeapon/T06EmeraldWeapon.cs	5B0F	Optimized Ultima			1		both		05-shb/trial/emerald_weapon
+Shadowbringers/Trial/T07DiamondWeapon/T07DiamondWeapon.cs	5FD7	Outrage			1		both		05-shb/trial/diamond_weapon
+Stormblood/Dungeon/D01SirensongSea/D011Lugat.cs	1F58	Sea Swallows All			1		both		04-sb/dungeon/sirensong_sea
+Stormblood/Dungeon/D01SirensongSea/D011Lugat.cs	1F59	Overtow			1		both		04-sb/dungeon/sirensong_sea
+Stormblood/Dungeon/D01SirensongSea/D013Lorelei.cs	1F67	Somber Melody			1		both		04-sb/dungeon/sirensong_sea
+Stormblood/Dungeon/D02ShisuiOfTheVioletTides/D023ShisuiYohi.cs	1F80	Thick Fog			1		both		04-sb/dungeon/shisui_of_the_violet_tides
+Stormblood/Dungeon/D03BardamsMettle/D033Yol.cs	1F0A	Wind Unbound			1		both		04-sb/dungeon/bardams_mettle
+Stormblood/Dungeon/D05CastrumAbania/D051MagnaRoader.cs	1F16	Magitek Fire III			1		both		04-sb/dungeon/castrum_abania
+Stormblood/Dungeon/D05CastrumAbania/D052SubjectNumberXXIV.cs	82A8	Elemental Overload5			1		bossmod		
+Stormblood/Dungeon/D05CastrumAbania/D052SubjectNumberXXIV.cs	82A9	Elemental Overload6			1		bossmod		
+Stormblood/Dungeon/D05CastrumAbania/D052SubjectNumberXXIV.cs	82AA	Elemental Overload1			1		bossmod		
+Stormblood/Dungeon/D05CastrumAbania/D052SubjectNumberXXIV.cs	82AB	Elemental Overload3			1		bossmod		
+Stormblood/Dungeon/D05CastrumAbania/D052SubjectNumberXXIV.cs	82AC	Elemental Overload			1		both		04-sb/dungeon/castrum_abania
+Stormblood/Dungeon/D05CastrumAbania/D052SubjectNumberXXIV.cs	82AD	Elemental Overload4			1		bossmod		
+Stormblood/Dungeon/D06AlaMhigo/D061MagitekScorpion.cs	204D	Electromagnetic Field			1		both		04-sb/dungeon/ala_mhigo
+Stormblood/Dungeon/D06AlaMhigo/D062AulusMalAsina.cs	204F	Mana Burst			1		both		04-sb/dungeon/ala_mhigo
+Stormblood/Dungeon/D06AlaMhigo/D063ZenosYaeGalvus.cs	206D	Concentrativity			1		both		04-sb/dungeon/ala_mhigo
+Stormblood/Dungeon/D06AlaMhigo/D063ZenosYaeGalvus.cs	2070	Storm, Swell, Sword			1		both		04-sb/dungeon/ala_mhigo
+Stormblood/Dungeon/D07KuganeCastle/D071ZuikoMaru.cs	1E93	Kenki Release			1		both		04-sb/dungeon/kugane_castle
+Stormblood/Dungeon/D07KuganeCastle/D072DojunMaru.cs	1E9F	Harakiri?			1		both		04-sb/dungeon/kugane_castle
+Stormblood/Dungeon/D07KuganeCastle/D073Yojimbo.cs	1EA3	Metta-Giri			1		both		04-sb/dungeon/kugane_castle
+Stormblood/Dungeon/D07KuganeCastle/D073Yojimbo.cs	1EA4	Zanmato			1		bossmod		
+Stormblood/Dungeon/D08TempleOfTheFist/D081CoeurlSruti.cs	1FD6	Electric Burst			1		both		04-sb/dungeon/temple_of_the_fist
+Stormblood/Dungeon/D08TempleOfTheFist/D083IvonCoeurlfist.cs	1FE7	Spirit Wave			1		both		04-sb/dungeon/temple_of_the_fist
+Stormblood/Dungeon/D08TempleOfTheFist/D083IvonCoeurlfist.cs	1FEF	Furious Fists			1		both		04-sb/dungeon/temple_of_the_fist
+Stormblood/Dungeon/D08TempleOfTheFist/D083IvonCoeurlfist.cs	1FF0	Rhalgrs Fist			1		bossmod		
+Stormblood/Dungeon/D09DrownedCityOfSkalla/D091Kelpie.cs	2650	Rising Seas			1		both		04-sb/dungeon/drowned_city_of_skalla
+Stormblood/Dungeon/D09DrownedCityOfSkalla/D092TheOldOne.cs	265A	Shifting Light			1		both		04-sb/dungeon/drowned_city_of_skalla
+Stormblood/Dungeon/D09DrownedCityOfSkalla/D092TheOldOne.cs	265B	Order To Detonate?			1		both		04-sb/dungeon/drowned_city_of_skalla
+Stormblood/Dungeon/D10HellsLid/D102Kamaitachi.cs	27CB	Reaper's Gale			1		both		04-sb/dungeon/hells_lid
+Stormblood/Dungeon/D10HellsLid/D103Genbu.cs	27D3	Hell Of Waves			1		both		04-sb/dungeon/hells_lid
+Stormblood/Dungeon/D10HellsLid/D103Genbu.cs	2A7E	Hell Of Waves Visual			1		bossmod		
+Stormblood/Dungeon/D11FractalContinuumHard/D112TheUltimaWarrior.cs	2794	Ceruleum Vent			1		both		04-sb/dungeon/fractal_continuum_hard
+Stormblood/Dungeon/D11FractalContinuumHard/D113TheUltimaBeast.cs	27B2	Demi Ultima			1		both		04-sb/dungeon/fractal_continuum_hard
+Stormblood/Dungeon/D12SwallowsCompass/D121Otengu.cs	2B95	Clout Of The Tengu			1		both		04-sb/dungeon/swallows_compass
+Stormblood/Dungeon/D12SwallowsCompass/D122Daidarabotchi.cs	2BA4	Mythmaker			1		both		04-sb/dungeon/swallows_compass
+Stormblood/Dungeon/D12SwallowsCompass/D123QitianDasheng.cs	2BAA	Mount Huaguo			1		both		04-sb/dungeon/swallows_compass
+Stormblood/Dungeon/D12SwallowsCompass/D123QitianDasheng.cs	2BB1	Second Heaven			1		both		04-sb/dungeon/swallows_compass
+Stormblood/Dungeon/D12SwallowsCompass/D123QitianDasheng.cs	2D08	Mount Huaguo			1		both		04-sb/dungeon/swallows_compass
+Stormblood/Dungeon/D13Burn/D132DefectiveDrone.cs	2D73	Aetherochemical Flame			1		both		04-sb/dungeon/the_burn
+Stormblood/Dungeon/D13Burn/D133MistDragon.cs	314B	Rime Wreath			1		both		04-sb/dungeon/the_burn
+Stormblood/Dungeon/D14SaintMociannesArboretumHard/D142Lakhamu.cs	312C	Tectonics			1		both		04-sb/dungeon/st_mocianne_hard
+Stormblood/Dungeon/D14SaintMociannesArboretumHard/D143Tokkapchi.cs	338D	Corrupture1			1		bossmod		
+Stormblood/Dungeon/D14SaintMociannesArboretumHard/D143Tokkapchi.cs	33A0	Corrupture2			1		bossmod		
+Stormblood/Dungeon/D15GhimlytDark/D151MarkIIIBMagitekColossus.cs	3773	Ceruleum Vent			1		both		04-sb/dungeon/ghimlyt_dark
+Stormblood/Dungeon/D15GhimlytDark/D152Prometheus.cs	3455	Nitrospin			1		both		04-sb/dungeon/ghimlyt_dark
+Stormblood/Dungeon/D15GhimlytDark/D153SoranusDuo.cs	3727	Artificial Plasma			1		both		04-sb/dungeon/ghimlyt_dark
+Stormblood/Dungeon/D15GhimlytDark/D153SoranusDuo.cs	3728	Artificial Plasma			1		both		04-sb/dungeon/ghimlyt_dark
+Stormblood/Extreme/Ex1Susano/Ex1Susano.cs	2036	Ukehi			2	62	both		04-sb/trial/susano-ex
+Stormblood/Extreme/Ex2Lakshmi/Ex2LakshmiStates.cs	2149	Divine Denial			1		both		04-sb/trial/lakshmi-ex
+Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25DB	Hellfire			1		bossmod		
+Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25DC	Judgment Bolt / Hellfire			1		both		04-sb/trial/shinryu-ex
+Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25DD	Diamond Dust			1		bossmod		
+Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25DE	Earthen Fury			1		both		04-sb/trial/shinryu-ex
+Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25E4	Protostar			1		both		04-sb/trial/shinryu-ex
+Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25E7	Dark Matter			1		both		04-sb/trial/shinryu-ex
+Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25F1	Ice Storm			1		both		04-sb/trial/shinryu-ex
+Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	2616	Tail Spit			1		bossmod		
+Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	264E	Tidal Wave			1		both		04-sb/trial/shinryu-ex
+Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	2718	Judgment Bolt Enrage			1		bossmod		
+Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	2719	Hellfire Enrage			1		bossmod		
+Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	2722	Ice Storm			1		both		04-sb/trial/shinryu-ex
+Stormblood/Extreme/Ex4Tsukuyomi/Ex4Tsukuyomi.cs	2BBA	Reprimand			1		both		04-sb/trial/tsukuyomi-ex
+Stormblood/Extreme/Ex4Tsukuyomi/Ex4Tsukuyomi.cs	2BC7	Nightbloom			1		both		04-sb/trial/tsukuyomi-ex
+Stormblood/Extreme/Ex4Tsukuyomi/Ex4Tsukuyomi.cs	2BD8	Antitwilight/Perilune			1		both		04-sb/trial/tsukuyomi-ex
+Stormblood/Extreme/Ex4Tsukuyomi/Ex4Tsukuyomi.cs	2CAF	Nightbloom			1		both		04-sb/trial/tsukuyomi-ex
+Stormblood/Extreme/Ex4Tsukuyomi/Ex4Tsukuyomi.cs	2CD0	Dance Of The Dead			1		both		04-sb/trial/tsukuyomi-ex
+Stormblood/Extreme/Ex8Seiryu/Cursekeeper.cs	37D3	Karmic Curse			1		bossmod		
+Stormblood/Extreme/Ex8Seiryu/Ex8Seiryu.cs	37C3	Fifth Element			1		both		04-sb/trial/seiryu-ex
+Stormblood/Extreme/Ex8Seiryu/Intermission.cs	37C9	Strength of Spirit			1		both		04-sb/trial/seiryu-ex
+Stormblood/Trial/T01Susano/T01Susano.cs	2021	Sheer Force			1		bossmod		
+Stormblood/Trial/T01Susano/T01Susano.cs	2022	Ame-No-Murakumo			1		both		04-sb/trial/susano
+Stormblood/Trial/T01Susano/T01Susano.cs	2026	Ukehi			1		both		04-sb/trial/susano
+Stormblood/Trial/T02Lakshmi/T02Lakshmi.cs	2342	Jagadishwari			1		both		04-sb/trial/lakshmi-ex
+Stormblood/Trial/T02Lakshmi/T02Lakshmi.cs	2483	Stotram			1		both		04-sb/trial/lakshmi
+Stormblood/Trial/T02Lakshmi/T02Lakshmi.cs	249E	Stotram			1		both		04-sb/trial/lakshmi
+Stormblood/Trial/T03Shinryu/T03Shinryu.cs	1F8C	Hellfire			1		bossmod		
+Stormblood/Trial/T03Shinryu/T03Shinryu.cs	1F8D	Judgment Bolt			1		bossmod		
+Stormblood/Trial/T03Shinryu/T03Shinryu.cs	1F8E	Diamond Dust			1		bossmod		
+Stormblood/Trial/T03Shinryu/T03Shinryu.cs	1F8F	Earthen Fury			1		bossmod		
+Stormblood/Trial/T03Shinryu/T03Shinryu.cs	1F95	Protostar			1		both		04-sb/trial/shinryu
+Stormblood/Trial/T03Shinryu/T03Shinryu.cs	1F96	Meteor Impact			1		both		04-sb/trial/shinryu
+Stormblood/Trial/T03Shinryu/T03Shinryu.cs	1F98	Dark Matter			1		both		04-sb/trial/shinryu
+Stormblood/Trial/T03Shinryu/T03Shinryu.cs	1FA2	Ice Storm			1		both		04-sb/trial/shinryu
+Stormblood/Trial/T04Tsukuyomi/T04Tsukuyomi.cs	2BE2	Reprimand			1		both		04-sb/trial/tsukuyomi
+Stormblood/Trial/T04Tsukuyomi/T04Tsukuyomi.cs	2BEB	To Ashes			1		bossmod		
+Stormblood/Trial/T04Tsukuyomi/T04Tsukuyomi.cs	2BEE	Nightbloom			1		both		04-sb/trial/tsukuyomi
+Stormblood/Trial/T04Tsukuyomi/T04Tsukuyomi.cs	2BF8	Antitwilight			1		both		04-sb/trial/tsukuyomi
+Stormblood/Trial/T04Tsukuyomi/T04Tsukuyomi.cs	2CB0	Nightbloom			1		both		04-sb/trial/tsukuyomi
+Stormblood/Trial/T04Tsukuyomi/T04Tsukuyomi.cs	2E79	Dance Of The Dead			1		both		04-sb/trial/tsukuyomi
+Stormblood/Trial/T05Yojimbo/T05Yojimbo.cs	3828	Metta-giri			1		both		04-sb/trial/yojimbo
+Stormblood/Trial/T05Yojimbo/T05Yojimbo.cs	383D	Ame-no-Murakumo			1		both		04-sb/trial/yojimbo
+Stormblood/Trial/T05Yojimbo/T05Yojimbo.cs	3844	Zanma Zanmai			1		both		04-sb/trial/yojimbo
+Stormblood/Trial/T07Byakko/T07Byakko.cs	2A2F	Storm Pulse			1	18	both		04-sb/trial/byakko
+Stormblood/Trial/T07Byakko/T07Byakko.cs	2A4B	The Roar Of Thunder			1		both		04-sb/trial/byakko
+Stormblood/Trial/T08Suzaku/T08Suzaku.cs	321F	Ashes To Ashes?			1		both		04-sb/trial/suzaku
+Stormblood/Trial/T08Suzaku/T08Suzaku.cs	3221	Screams Of The Damned			1		both		04-sb/trial/suzaku
+Stormblood/Trial/T08Suzaku/T08Suzaku.cs	322C	Scarlet Fever			1		both		04-sb/trial/suzaku
+Stormblood/Trial/T08Suzaku/T08Suzaku.cs	3234	Southron Star			1		both		04-sb/trial/suzaku
+Stormblood/Trial/T09Seiryu/T09Seiryu.cs	37FE	Fifth Element			1		both		04-sb/trial/seiryu
+Stormblood/Trial/T09Seiryu/T09Seiryu.cs	3800	Dragon's Wake			1		both		04-sb/trial/seiryu

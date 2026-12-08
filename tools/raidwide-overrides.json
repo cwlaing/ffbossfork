@@ -1,11 +1,56 @@
 {
+  "7597": {
+    "fight": "EW T04 Barbariccia",
+    "name": "Knuckle Drum",
+    "big": true,
+    "hits": 10,
+    "note": "Console Games Wiki: hits several times, increasingly higher damage; BossMod: 10 hits"
+  },
+  "7598": {
+    "fight": "EW Ex4 Barbariccia",
+    "name": "Knuckle Drum",
+    "big": true,
+    "hits": 10,
+    "note": "Console Games Wiki: \"repeated heavy raidwide damage\""
+  },
+  "7599": {
+    "fight": "EW Ex4 Barbariccia",
+    "name": "Knuckle Drum",
+    "big": true,
+    "hits": 10,
+    "note": "Console Games Wiki: \"repeated heavy raidwide damage\""
+  },
+  "7625": {
+    "fight": "EW D10 Fell Court of Troia, Scarmiglione",
+    "name": "Corruptor's Pitch",
+    "hits": 8,
+    "note": "Console Games Wiki: \"seven weak hits in a row, followed by a much stronger eighth hit\""
+  },
+  "7627": {
+    "fight": "EW D10 Fell Court of Troia, Scarmiglione",
+    "name": "Corruptor's Pitch",
+    "hits": 8,
+    "note": "Console Games Wiki: \"seven weak hits in a row, followed by a much stronger eighth hit\""
+  },
+  "7628": {
+    "fight": "EW D10 Fell Court of Troia, Scarmiglione",
+    "name": "Corruptor's Pitch",
+    "hits": 8,
+    "note": "Console Games Wiki: \"seven weak hits in a row, followed by a much stronger eighth hit\""
+  },
+  "7629": {
+    "fight": "EW D10 Fell Court of Troia, Scarmiglione",
+    "name": "Corruptor's Pitch",
+    "hits": 8,
+    "note": "Console Games Wiki: \"seven weak hits in a row, followed by a much stronger eighth hit\""
+  },
   "9007": {
-    "fight": "Ex1 Valigarmanda",
+    "fight": "DT Ex1 Valigarmanda",
     "name": "Wrath Unfurled",
     "note": "Console Games Wiki: moderate raidwide"
   },
   "9008": {
-    "fight": "Ex1 Valigarmanda",
+    "fight": "DT Ex1 Valigarmanda",
     "name": "Tulidisaster",
     "big": true,
     "bleed": true,
@@ -13,7 +58,7 @@
     "note": "Console Games Wiki: \"3-hit heavy raidwide\", persistent DoT"
   },
   "9009": {
-    "fight": "Ex1 Valigarmanda",
+    "fight": "DT Ex1 Valigarmanda",
     "name": "Tulidisaster",
     "big": true,
     "bleed": true,
@@ -21,88 +66,88 @@
     "note": "Console Games Wiki: \"3-hit heavy raidwide\", persistent DoT"
   },
   "9945": {
-    "fight": "Ex1 Valigarmanda",
+    "fight": "DT Ex1 Valigarmanda",
     "name": "Wrath Unfurled",
     "note": "Console Games Wiki: moderate raidwide"
   },
-  "_about": "Hand-checked raidwide corrections, keyed by hex action ID. Read by tools/gen-raidwide-profiles.js. Fields: big, bleed, hits, nextBigIn, exclude, name, fight, note.",
+  "_about": "Hand-checked raidwide corrections, keyed by hex action ID. Read by tools/gen-raidwide-profiles.js. Fields: big, bleed, hits, hpTo1, nextBigIn, exclude, name, fight, note. fight starts with the expansion (DT, EW, ...).",
   "8FB5": {
-    "fight": "D06 Alexandria, Eliminator",
+    "fight": "DT D06 Alexandria, Eliminator",
     "name": "Holo Ark",
     "big": true,
     "note": "Console Games Wiki: \"high party-wide magical damage\""
   },
   "8FB6": {
-    "fight": "D06 Alexandria, Eliminator",
+    "fight": "DT D06 Alexandria, Eliminator",
     "name": "Holo Ark",
     "big": true,
     "note": "Console Games Wiki: \"high party-wide magical damage\""
   },
   "8FBB": {
-    "fight": "D06 Alexandria, Eliminator",
+    "fight": "DT D06 Alexandria, Eliminator",
     "name": "Elimination",
     "note": "Console Games Wiki: party-wide magical damage"
   },
   "8FBC": {
-    "fight": "D06 Alexandria, Eliminator",
+    "fight": "DT D06 Alexandria, Eliminator",
     "name": "Elimination",
     "note": "Console Games Wiki: party-wide magical damage"
   },
   "9EB8": {
-    "fight": "D09 Yuweyawata, Lindblum Zaghnal",
+    "fight": "DT D09 Yuweyawata, Lindblum Zaghnal",
     "name": "Sparking Fissure",
     "big": true,
     "note": "Console Games Wiki: long cast, several hits of party-wide damage; Cactbot: big"
   },
   "A12A": {
-    "fight": "D09 Yuweyawata, Lindblum Zaghnal",
+    "fight": "DT D09 Yuweyawata, Lindblum Zaghnal",
     "name": "Sparking Fissure",
     "big": true,
     "note": "Console Games Wiki: long cast, several hits of party-wide damage; Cactbot: big"
   },
   "AB15": {
-    "fight": "D11 Meso Terminal, Chirurgeon General",
+    "fight": "DT D11 Meso Terminal, Chirurgeon General",
     "name": "Sensory Deprivation",
     "note": "Console Games Wiki: party-wide magical damage"
   },
   "8D41": {
-    "fight": "T01 Valigarmanda",
+    "fight": "DT T01 Valigarmanda",
     "name": "Skyruin",
     "bleed": true,
     "note": "Console Games Wiki: party-wide damage plus a 12 s element DoT"
   },
   "95C2": {
-    "fight": "T01 Valigarmanda",
+    "fight": "DT T01 Valigarmanda",
     "name": "Skyruin",
     "bleed": true,
     "note": "Console Games Wiki: party-wide damage plus a 12 s element DoT"
   },
   "8D42": {
-    "fight": "T01 Valigarmanda",
+    "fight": "DT T01 Valigarmanda",
     "name": "Skyruin",
     "bleed": true,
     "note": "Console Games Wiki: party-wide damage plus a 12 s element DoT"
   },
   "8D43": {
-    "fight": "T01 Valigarmanda",
+    "fight": "DT T01 Valigarmanda",
     "name": "Skyruin",
     "bleed": true,
     "note": "Console Games Wiki: party-wide damage plus a 12 s element DoT"
   },
   "8D4A": {
-    "fight": "T01 Valigarmanda",
+    "fight": "DT T01 Valigarmanda",
     "name": "Hail of Feathers",
     "hits": 4,
     "note": "Console Games Wiki: 4 hits (4 feathers)"
   },
   "8E09": {
-    "fight": "T01 Valigarmanda",
+    "fight": "DT T01 Valigarmanda",
     "name": "Hail of Feathers",
     "hits": 4,
     "note": "Console Games Wiki: 4 hits (4 feathers)"
   },
   "8D65": {
-    "fight": "T01 Valigarmanda",
+    "fight": "DT T01 Valigarmanda",
     "name": "Tulidisaster",
     "big": true,
     "bleed": true,
@@ -110,7 +155,7 @@
     "note": "Console Games Wiki: 3 hits, leaves a DoT; BossMod: 3x raidwide"
   },
   "8D67": {
-    "fight": "T01 Valigarmanda",
+    "fight": "DT T01 Valigarmanda",
     "name": "Tulidisaster",
     "big": true,
     "bleed": true,
@@ -118,7 +163,7 @@
     "note": "Console Games Wiki: 3 hits, leaves a DoT; BossMod: 3x raidwide"
   },
   "8D68": {
-    "fight": "T01 Valigarmanda",
+    "fight": "DT T01 Valigarmanda",
     "name": "Tulidisaster",
     "big": true,
     "bleed": true,
@@ -126,7 +171,7 @@
     "note": "Console Games Wiki: 3 hits, leaves a DoT; BossMod: 3x raidwide"
   },
   "8D66": {
-    "fight": "T01 Valigarmanda",
+    "fight": "DT T01 Valigarmanda",
     "name": "Tulidisaster",
     "big": true,
     "bleed": true,
@@ -134,143 +179,143 @@
     "note": "Console Games Wiki: 3 hits, leaves a DoT; BossMod: 3x raidwide"
   },
   "8EFC": {
-    "fight": "T03 Queen Eternal",
+    "fight": "DT T03 Queen Eternal",
     "name": "Aethertithe",
     "hits": 3,
     "note": "Console Games Wiki: continuous damage; BossMod: many repeated raidwides"
   },
   "8EFD": {
-    "fight": "T03 Queen Eternal",
+    "fight": "DT T03 Queen Eternal",
     "name": "Aethertithe",
     "hits": 3,
     "note": "Console Games Wiki: continuous damage; BossMod: many repeated raidwides"
   },
   "9A6B": {
-    "fight": "T03 Queen Eternal",
+    "fight": "DT T03 Queen Eternal",
     "name": "Absolute Authority",
     "hits": 5,
     "note": "Console Games Wiki: boss continually pulses damage; BossMod: 5 raidwide IDs"
   },
   "A83E": {
-    "fight": "T04 Zelenia",
+    "fight": "DT T04 Zelenia",
     "name": "Valorous Ascension",
     "hits": 3,
     "note": "Console Games Wiki: raid-wide, 3 hits"
   },
   "A83F": {
-    "fight": "T04 Zelenia",
+    "fight": "DT T04 Zelenia",
     "name": "Valorous Ascension",
     "hits": 3,
     "note": "Console Games Wiki: raid-wide, 3 hits"
   },
   "A856": {
-    "fight": "T04 Zelenia",
+    "fight": "DT T04 Zelenia",
     "name": "Perfumed Quietus",
     "big": true,
     "note": "BossMod: phase transition raidwide (25 s cast); Extreme version is big in Cactbot"
   },
   "A857": {
-    "fight": "T04 Zelenia",
+    "fight": "DT T04 Zelenia",
     "name": "Perfumed Quietus",
     "big": true,
     "note": "BossMod: phase transition raidwide (25 s cast); Extreme version is big in Cactbot"
   },
   "AB5D": {
-    "fight": "T06 Guardian Arkveld",
+    "fight": "DT T06 Guardian Arkveld",
     "name": "Forged Fury",
     "hits": 3,
     "bleed": true,
     "note": "Console Games Wiki: raid-wide, 3 hits, Guardian Will damage over time"
   },
   "AB5E": {
-    "fight": "T06 Guardian Arkveld",
+    "fight": "DT T06 Guardian Arkveld",
     "name": "Forged Fury",
     "hits": 3,
     "bleed": true,
     "note": "Console Games Wiki: raid-wide, 3 hits, Guardian Will damage over time"
   },
   "B232": {
-    "fight": "T07 Doomtrain",
+    "fight": "DT T07 Doomtrain",
     "name": "Lightning Express",
     "note": "Console Games Wiki: party-wide physical damage with knockback"
   },
   "B246": {
-    "fight": "T07 Doomtrain",
+    "fight": "DT T07 Doomtrain",
     "name": "Runaway Train",
     "big": true,
     "note": "Console Games Wiki: \"High party-wide physical damage\" at the end of the phase"
   },
   "B24D": {
-    "fight": "T07 Doomtrain",
+    "fight": "DT T07 Doomtrain",
     "name": "Runaway Train",
     "big": true,
     "note": "Console Games Wiki: \"High party-wide physical damage\" at the end of the phase"
   },
   "C327": {
-    "fight": "T08 Enuo",
+    "fight": "DT T08 Enuo",
     "name": "Lightless World",
     "big": true,
     "hits": 6,
     "note": "Console Games Wiki: \"six-hit raid-wide AoE dealing massive damage\""
   },
   "C328": {
-    "fight": "T08 Enuo",
+    "fight": "DT T08 Enuo",
     "name": "Lightless World",
     "big": true,
     "hits": 6,
     "note": "Console Games Wiki: \"six-hit raid-wide AoE dealing massive damage\""
   },
   "C329": {
-    "fight": "T08 Enuo",
+    "fight": "DT T08 Enuo",
     "name": "Lightless World",
     "big": true,
     "hits": 6,
     "note": "Console Games Wiki: \"six-hit raid-wide AoE dealing massive damage\""
   },
   "95C4": {
-    "fight": "Ex1 Valigarmanda",
+    "fight": "DT Ex1 Valigarmanda",
     "name": "Skyruin",
     "big": true,
     "bleed": true,
     "note": "Console Games Wiki: \"heavy-hitting raidwide\" plus a 15 s DoT"
   },
   "8FD1": {
-    "fight": "Ex1 Valigarmanda",
+    "fight": "DT Ex1 Valigarmanda",
     "name": "Skyruin",
     "big": true,
     "bleed": true,
     "note": "Console Games Wiki: \"heavy-hitting raidwide\" plus a 15 s DoT"
   },
   "95C3": {
-    "fight": "Ex1 Valigarmanda",
+    "fight": "DT Ex1 Valigarmanda",
     "name": "Skyruin",
     "big": true,
     "bleed": true,
     "note": "Console Games Wiki: \"heavy-hitting raidwide\" plus a 15 s DoT"
   },
   "8FD4": {
-    "fight": "Ex1 Valigarmanda",
+    "fight": "DT Ex1 Valigarmanda",
     "name": "Skyruin",
     "big": true,
     "bleed": true,
     "note": "Console Games Wiki: \"heavy-hitting raidwide\" plus a 15 s DoT"
   },
   "8FD2": {
-    "fight": "Ex1 Valigarmanda",
+    "fight": "DT Ex1 Valigarmanda",
     "name": "Skyruin",
     "big": true,
     "bleed": true,
     "note": "Console Games Wiki: \"heavy-hitting raidwide\" plus a 15 s DoT"
   },
   "8FD3": {
-    "fight": "Ex1 Valigarmanda",
+    "fight": "DT Ex1 Valigarmanda",
     "name": "Skyruin",
     "big": true,
     "bleed": true,
     "note": "Console Games Wiki: \"heavy-hitting raidwide\" plus a 15 s DoT"
   },
   "900A": {
-    "fight": "Ex1 Valigarmanda",
+    "fight": "DT Ex1 Valigarmanda",
     "name": "Tulidisaster",
     "big": true,
     "bleed": true,
@@ -278,7 +323,7 @@
     "note": "Console Games Wiki: \"3-hit heavy raidwide\", persistent DoT"
   },
   "900B": {
-    "fight": "Ex1 Valigarmanda",
+    "fight": "DT Ex1 Valigarmanda",
     "name": "Tulidisaster",
     "big": true,
     "bleed": true,
@@ -286,7 +331,7 @@
     "note": "Console Games Wiki: \"3-hit heavy raidwide\", persistent DoT"
   },
   "924C": {
-    "fight": "Ex1 Valigarmanda",
+    "fight": "DT Ex1 Valigarmanda",
     "name": "Tulidisaster",
     "big": true,
     "bleed": true,
@@ -294,80 +339,286 @@
     "note": "Console Games Wiki: \"3-hit heavy raidwide\", persistent DoT"
   },
   "A00C": {
-    "fight": "Ex3 Queen Eternal",
+    "fight": "DT Ex3 Queen Eternal",
     "name": "Aethertithe",
     "hits": 3,
     "note": "Console Games Wiki: \"Constant raidwide damage\""
   },
   "A00D": {
-    "fight": "Ex3 Queen Eternal",
+    "fight": "DT Ex3 Queen Eternal",
     "name": "Aethertithe",
     "hits": 3,
     "note": "Console Games Wiki: \"Constant raidwide damage\""
   },
   "A041": {
-    "fight": "Ex3 Queen Eternal",
+    "fight": "DT Ex3 Queen Eternal",
     "name": "Absolute Authority",
     "hits": 3,
     "note": "Console Games Wiki: periodic raid damage"
   },
   "A04A": {
-    "fight": "Ex3 Queen Eternal",
+    "fight": "DT Ex3 Queen Eternal",
     "name": "Authority Eternal",
     "big": true,
     "note": "Console Games Wiki: \"High raidwide damage\""
   },
   "A04B": {
-    "fight": "Ex3 Queen Eternal",
+    "fight": "DT Ex3 Queen Eternal",
     "name": "Authority Eternal",
     "big": true,
     "note": "Console Games Wiki: \"High raidwide damage\""
   },
   "A8C6": {
-    "fight": "Ex4 Zelenia",
+    "fight": "DT Ex4 Zelenia",
     "name": "Valorous Ascension",
     "hits": 3,
     "note": "Console Games Wiki: raid-wide hits; Cactbot timeline: x3"
   },
   "A8C7": {
-    "fight": "Ex4 Zelenia",
+    "fight": "DT Ex4 Zelenia",
     "name": "Valorous Ascension",
     "hits": 3,
     "note": "Console Games Wiki: raid-wide hits; Cactbot timeline: x3"
   },
   "AB9E": {
-    "fight": "Ex6 Guardian Arkveld",
+    "fight": "DT Ex6 Guardian Arkveld",
     "name": "Forged Fury",
     "hits": 3,
     "bleed": true,
     "note": "BossMod: raidwide x3; DoT as in normal mode (Extreme wiki page empty)"
   },
   "AB9F": {
-    "fight": "Ex6 Guardian Arkveld",
+    "fight": "DT Ex6 Guardian Arkveld",
     "name": "Forged Fury",
     "hits": 3,
     "bleed": true,
     "note": "BossMod: raidwide x3; DoT as in normal mode (Extreme wiki page empty)"
   },
   "C36D": {
-    "fight": "Ex8 Enuo",
+    "fight": "DT Ex8 Enuo",
     "name": "Lightless World",
     "big": true,
     "hits": 6,
     "note": "Cactbot timeline: x5 + big hit (Extreme wiki page empty; normal: six massive hits)"
   },
   "C36E": {
-    "fight": "Ex8 Enuo",
+    "fight": "DT Ex8 Enuo",
     "name": "Lightless World",
     "big": true,
     "hits": 6,
     "note": "Cactbot timeline: x5 + big hit (Extreme wiki page empty; normal: six massive hits)"
   },
   "C36F": {
-    "fight": "Ex8 Enuo",
+    "fight": "DT Ex8 Enuo",
     "name": "Lightless World",
     "big": true,
     "hits": 6,
     "note": "Cactbot timeline: x5 + big hit (Extreme wiki page empty; normal: six massive hits)"
+  },
+  "6C27": {
+    "fight": "EW T01 Zodiark",
+    "name": "Kokytos",
+    "hpTo1": true,
+    "note": "Console Games Wiki: \"reduces everyone's HP to 1\""
+  },
+  "6C5F": {
+    "fight": "EW T01 Zodiark",
+    "name": "Kokytos",
+    "hpTo1": true,
+    "note": "Console Games Wiki: \"reduces everyone's HP to 1\""
+  },
+  "65BB": {
+    "fight": "EW T02 Hydaelyn",
+    "name": "Exodus",
+    "big": true,
+    "note": "Console Games Wiki: \"Huge raid-wide AoE\""
+  },
+  "65D2": {
+    "fight": "EW T02 Hydaelyn",
+    "name": "Exodus",
+    "big": true,
+    "note": "Console Games Wiki: \"Huge raid-wide AoE\""
+  },
+  "6B59": {
+    "fight": "EW T03 Endsinger",
+    "name": "Ultimate Fate",
+    "big": true,
+    "note": "Console Games Wiki: \"Heavy raid-wide damage based on how far the Despair gauge filled\""
+  },
+  "75D4": {
+    "fight": "EW T04 Barbariccia",
+    "name": "Knuckle Drum",
+    "big": true,
+    "hits": 10,
+    "note": "Console Games Wiki: hits several times, increasingly higher damage; BossMod: 10 hits"
+  },
+  "75D5": {
+    "fight": "EW T04 Barbariccia",
+    "name": "Knuckle Drum",
+    "big": true,
+    "hits": 10,
+    "note": "Console Games Wiki: hits several times, increasingly higher damage; BossMod: 10 hits"
+  },
+  "75B2": {
+    "fight": "EW T04 Barbariccia",
+    "name": "Curling Iron",
+    "big": true,
+    "note": "Console Games Wiki (Extreme): \"massive raidwide damage\" when the boss lands"
+  },
+  "75E2": {
+    "fight": "EW T04 Barbariccia",
+    "name": "Curling Iron",
+    "big": true,
+    "note": "Console Games Wiki (Extreme): \"massive raidwide damage\" when the boss lands"
+  },
+  "7CD4": {
+    "fight": "EW T05 Rubicante",
+    "name": "Ghastly Torch",
+    "bleed": true,
+    "note": "Console Games Wiki: raidwide plus a stack of Burns (DoT)"
+  },
+  "7CD2": {
+    "fight": "EW T05 Rubicante",
+    "name": "Blazing Rapture",
+    "big": true,
+    "bleed": true,
+    "note": "Console Games Wiki: unavoidable raidwide, Burns DoT on the party; Cactbot: big"
+  },
+  "8AF7": {
+    "fight": "EW T07 Zeromus",
+    "name": "Abyssal Nox",
+    "hpTo1": true,
+    "note": "Console Games Wiki: \"Reduces everyone to 1 HP\" and Doom"
+  },
+  "8B03": {
+    "fight": "EW T07 Zeromus",
+    "name": "Big Bang",
+    "bleed": true,
+    "note": "Console Games Wiki: raidwide, Big Bounce DoT"
+  },
+  "8B04": {
+    "fight": "EW T07 Zeromus",
+    "name": "Big Crunch",
+    "bleed": true,
+    "note": "Console Games Wiki: raidwide, Big Bounce DoT on everyone"
+  },
+  "8B1A": {
+    "fight": "EW T07 Zeromus",
+    "name": "Nostalgia",
+    "big": true,
+    "hits": 7,
+    "note": "Console Games Wiki: 4 + 2 + 1 raidwide hits, the last \"deals more damage\""
+  },
+  "8B1C": {
+    "fight": "EW T07 Zeromus",
+    "name": "Nostalgia",
+    "big": true,
+    "hits": 7,
+    "note": "Console Games Wiki: 4 + 2 + 1 raidwide hits, the last \"deals more damage\""
+  },
+  "6C60": {
+    "fight": "EW Ex1 Zodiark",
+    "name": "Kokytos",
+    "hpTo1": true,
+    "note": "Console Games Wiki: \"all players will have their HP reduced to one\""
+  },
+  "67F0": {
+    "fight": "EW Ex1 Zodiark",
+    "name": "Phobos",
+    "big": true,
+    "bleed": true,
+    "note": "Console Games Wiki: \"heavy raidwide damage\", strong Bleed"
+  },
+  "6D7B": {
+    "fight": "EW Ex1 Zodiark",
+    "name": "Apomnemoneumata",
+    "big": true,
+    "note": "Console Games Wiki: \"heavy damage\" (the version that isn't the instant kill)"
+  },
+  "662B": {
+    "fight": "EW Ex2 Hydaelyn",
+    "name": "Exodus",
+    "big": true,
+    "note": "Console Games Wiki: Conviction \"deals heavy raid-wide damage\""
+  },
+  "72C3": {
+    "fight": "EW Ex3 Endsinger",
+    "name": "Telomania",
+    "hits": 5,
+    "bleed": true,
+    "note": "Console Games Wiki: 4 back-to-back raidwide hits and a final one with a bleed"
+  },
+  "72C4": {
+    "fight": "EW Ex3 Endsinger",
+    "name": "Telomania",
+    "hits": 5,
+    "bleed": true,
+    "note": "Console Games Wiki: 4 back-to-back raidwide hits and a final one with a bleed"
+  },
+  "72C5": {
+    "fight": "EW Ex3 Endsinger",
+    "name": "Telomania",
+    "hits": 5,
+    "bleed": true,
+    "note": "Console Games Wiki: 4 back-to-back raidwide hits and a final one with a bleed"
+  },
+  "75B3": {
+    "fight": "EW Ex4 Barbariccia",
+    "name": "Curling Iron",
+    "big": true,
+    "note": "Console Games Wiki: \"massive raidwide damage\""
+  },
+  "7D09": {
+    "fight": "EW Ex5 Rubicante",
+    "name": "Ghastly Torch",
+    "bleed": true,
+    "note": "Console Games Wiki: raidwide with a stacking Burns DoT"
+  },
+  "7D06": {
+    "fight": "EW Ex5 Rubicante",
+    "name": "Blazing Rapture",
+    "big": true,
+    "bleed": true,
+    "note": "Console Games Wiki: unavoidable raidwide, party gets Burns"
+  },
+  "7D07": {
+    "fight": "EW Ex5 Rubicante",
+    "name": "Blazing Rapture",
+    "big": true,
+    "bleed": true,
+    "note": "Console Games Wiki: unavoidable raidwide, party gets Burns"
+  },
+  "8B3F": {
+    "fight": "EW Ex7 Zeromus",
+    "name": "Abyssal Nox",
+    "hpTo1": true,
+    "note": "Console Games Wiki: \"Reduces everyone to 1 HP and inflicts Doom\""
+  },
+  "8B4C": {
+    "fight": "EW Ex7 Zeromus",
+    "name": "Big Bang",
+    "big": true,
+    "bleed": true,
+    "note": "Console Games Wiki: \"deals high raidwide damage\", Big Bounce DoT"
+  },
+  "8B4D": {
+    "fight": "EW Ex7 Zeromus",
+    "name": "Big Crunch",
+    "bleed": true,
+    "note": "Console Games Wiki: like Big Bang, Big Bounce DoT"
+  },
+  "8B6B": {
+    "fight": "EW Ex7 Zeromus",
+    "name": "Nostalgia",
+    "big": true,
+    "hits": 7,
+    "note": "Console Games Wiki: \"Seven hits of raidwide damage\""
+  },
+  "8B6D": {
+    "fight": "EW Ex7 Zeromus",
+    "name": "Nostalgia",
+    "big": true,
+    "hits": 7,
+    "note": "Console Games Wiki: \"Seven hits of raidwide damage\""
   }
 }

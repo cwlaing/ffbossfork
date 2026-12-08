@@ -7,7 +7,7 @@ public enum IncomingKind { Raidwide, Tankbuster }
 
 // TargetName: who a tankbuster is on (null = unknown or everyone). Hits: how many hits in a row (1 = single).
 // Big / Bleed / NextBigIn come from the fight data (RaidwideProfile): NextBigIn = seconds until the next big or multi-hit raidwide, 0 = none known.
-public readonly record struct IncomingHit(IncomingKind Kind, double SecondsLeft, string? TargetName = null, bool TargetIsMe = false, int Hits = 1, bool Big = false, bool Bleed = false, float NextBigIn = 0);
+public readonly record struct IncomingHit(IncomingKind Kind, double SecondsLeft, string? TargetName = null, bool TargetIsMe = false, int Hits = 1, bool Big = false, bool Bleed = false, float NextBigIn = 0, bool HpTo1 = false);
 
 public readonly record struct PartyHp(string Name, float HpFraction, bool IsMe);
 
@@ -43,6 +43,8 @@ public static class SkillAdvice
         private static readonly Skill[] Bleed = [Asylum, Temperance, PlenaryIndulgence];
         // Big hit that also leaves a bleed: soften the hit first, then heal through the DoT.
         private static readonly Skill[] BigBleed = [Temperance, Asylum, PlenaryIndulgence];
+        // Everyone drops to 1 HP whatever their mitigation: get the big heals ready instead (Plenary, then Temperance's healing bonus).
+        private static readonly Skill[] HealAfter = [PlenaryIndulgence, Temperance, Asylum];
         // Tankbuster on another player: shields and mitigation on them.
         private static readonly Skill[] Buster = [Aquaveil, DivineBenison];
 
@@ -101,8 +103,9 @@ public static class SkillAdvice
                 }
                 var heavy = big || raidwideHits > 1;
                 // a plain raidwide with a big or multi-hit one coming before a strong cooldown would be back: save it
-                bool Saved(Skill s) => s.Strong && !heavy && rw.NextBigIn > 0 && rw.NextBigIn < s.Cooldown;
-                foreach (var s in raidwideHits > 1 ? MultiHit : bleed ? (big ? BigBleed : Bleed) : SingleHit)
+                bool Saved(Skill s) => s.Strong && !heavy && !rw.HpTo1 && rw.NextBigIn > 0 && rw.NextBigIn < s.Cooldown;
+                var order = rw.HpTo1 ? HealAfter : raidwideHits > 1 ? MultiHit : bleed ? (big ? BigBleed : Bleed) : SingleHit;
+                foreach (var s in order)
                 {
                     if (Usable(s) && !Saved(s))
                     {
