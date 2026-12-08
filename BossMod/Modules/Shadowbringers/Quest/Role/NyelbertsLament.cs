@@ -1,4 +1,4 @@
-﻿using BossMod.QuestBattle.Shadowbringers.RoleQuests;
+﻿// FORK: quest-partner AI rotation removed (was a QuestBattle using)
 
 namespace BossMod.Shadowbringers.Quest.Role.NyelbertsLament;
 
@@ -100,14 +100,13 @@ class PassageOfArms(BossModule module) : BossComponent(module)
     }
 }
 
-class NyelbertAI(BossModule module) : QuestBattle.RotationModule<AutoNyelbert>(module);
 
 class BovianStates : StateMachineBuilder
 {
     public BovianStates(BossModule module) : base(module)
     {
         TrivialPhase()
-            .ActivateOnEnter<NyelbertAI>()
+            
             .ActivateOnEnter<FallingRock>()
             .ActivateOnEnter<ZoomIn>()
             .ActivateOnEnter<TwoThousandMinaSlash>()

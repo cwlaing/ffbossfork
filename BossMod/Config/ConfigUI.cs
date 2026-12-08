@@ -28,7 +28,7 @@ public sealed class ConfigUI : IDisposable
     private readonly ModuleViewer _mv;
     private readonly ConfigRoot _root;
     private readonly WorldState _ws;
-    private readonly UIPresetDatabaseEditor? _presets;
+    // FORK: autorotation preset editor removed
 
     private readonly List<List<string>> _filterNodes = [];
     private static readonly Dictionary<Type, PropertyRenderer> _propertyRenderers = [];
@@ -39,11 +39,11 @@ public sealed class ConfigUI : IDisposable
         _ws = ws;
         _about = new(replayDir);
         _mv = new(rotationDB?.Plans, ws);
-        _presets = rotationDB != null ? new(rotationDB) : null;
+        // FORK: autorotation preset editor removed
 
         _tabs.Add("Settings", DrawSettings);
         _tabs.Add("Supported fights", () => _mv.Draw(_tree, _ws));
-        _tabs.Add("Autorotation presets", () => _presets?.Draw());
+        // FORK: "Autorotation presets" tab removed
         _tabs.Add("Slash commands", DrawAvailableCommands);
         _tabs.Add("About", _about.Draw);
 

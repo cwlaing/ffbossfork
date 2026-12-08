@@ -1,0 +1,31 @@
+## dungeon/the_lost_city_of_amdapor_hard -> Dungeon/D12LostCityOfAmdaporHard
+   GAZE: LostCityHard Mana Pot Mysterious Light=lookAway
+## raid/a10n -> Raid/A10NLamebrix
+   STACK: A10N Bomb Toss=stackMarkerOn
+## raid/a11s -> Raid/A11NCruiseChaser
+   KB: A11S Limit Cut Mechanic=Knockback Cleave; Face Outside
+   TB: A11S Laser X Sword=Shared Tankbuster on YOU
+   TOWER: A11S Propeller Wind=Hide Behind Tower
+## raid/a5s -> Raid/A5NRatfinxTwinkledinks
+   STACK: A5S Gobcut Stack=stackMarkerOn
+   GAZE: A5S Oogle=lookAway
+## raid/a6n -> Raid/A6NBlaster
+   RW: A6N Bio-arithmeticks=aoe
+   KB: A6N Super Cyclone=knockback
+## raid/a8n -> Raid/A8NBruteJustice
+   KB: A8N Super Cyclone=knockback
+## raid/a8s -> Raid/A8NOnslaughter
+   GAZE: A8S Mirage Blinder=Look Away from Mirage
+   STACK: A8S Final Beam=Stack for Final Beam
+## raid/a9s -> Raid/A9NRefurbisher0
+   STACK: A9S Scrap Bomb Stack=stackMarkerOn
+   SPREAD: A9S Spread=spread
+## trial/sephirot-ex -> Extreme/Ex4Sephirot
+   SPREAD: SephirotEx Ratzon Spread=spread; SephirotEx Yesod Move=moveAway
+   TOWER: SephirotEx Fiendish Wail=Get a tower
+   STACK: SephirotEx Ascension=stackMarker
+## trial/zurvan-ex -> Extreme/Ex7Zurvan
+   TOWER: ZurvanEX Broken Seal=${element} towers with ${buddy}
+
+fights checked: 26, with a mechanic type our module has no component for: 10
+no BossMod module found for: dungeon/fractal_continuum, dungeon/sohm_al, raid/a12s, raid/a1s, raid/a2s, raid/a4s, raid/a6s, trial/bismarck-ex, trial/ravana-ex

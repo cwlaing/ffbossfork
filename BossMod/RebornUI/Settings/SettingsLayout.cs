@@ -1,6 +1,3 @@
-using BossMod.AI;
-using BossMod.Autorotation;
-using BossMod.ClassShared;
 using BossMod.Pathfinding;
 using Dalamud.Bindings.ImGui;
 using Dalamud.Interface;
@@ -46,13 +43,7 @@ internal static class SettingsLayout
     ];
 
     private const string ThemeSection = "Theme";
-    private const string AIMovementSection = "Automovement";
-    private const string AIFollowingSection = "Following";
-    private const string AIPresetSection = "AI autorotation";
-
-    private static bool FullMovement(ConfigNode node) => ((AIConfig)node).MovementMode == AIMovementMode.Full;
-
-    private static bool PositionalsUsed(ConfigNode node) => node is AIConfig { MovementMode: AIMovementMode.PositionalOnly } or AIConfig { FollowTarget: true };
+    // FORK: AI layout helpers removed
 
     private static void DrawResetSizes(InterfaceConfig config)
     {
@@ -110,7 +101,7 @@ internal static class SettingsLayout
             Tags = ["boss modules and radar", "radar", "hints", "arena", "3d"],
             Sections =
             [
-                new("Boss modules", FontAwesomeIcon.PuzzlePiece, [nameof(BossModuleConfig.MinMaturity), nameof(BossModuleConfig.AllowAutomaticActions), nameof(BossModuleConfig.ShowDutyFinderIndicator), nameof(BossModuleConfig.MaxLoadDistance)]),
+                new("Boss modules", FontAwesomeIcon.PuzzlePiece, [nameof(BossModuleConfig.MinMaturity), /* FORK: AllowAutomaticActions removed */ nameof(BossModuleConfig.ShowDutyFinderIndicator), nameof(BossModuleConfig.MaxLoadDistance)]),
                 new("Radar window", FontAwesomeIcon.WindowMaximize,
                 [
                     nameof(BossModuleConfig.EnableRadar), nameof(BossModuleConfig.ShowDemo), nameof(BossModuleConfig.Lock), nameof(BossModuleConfig.TrishaMode),
@@ -233,143 +224,17 @@ internal static class SettingsLayout
             ],
         },
 
-        [typeof(ActionTweaksConfig)] = new()
-        {
-            Icon = FontAwesomeIcon.Wrench,
-            Description = "Changes to how actions are queued, targeted and executed, for manual play and autorotation alike",
-            Sections =
-            [
-                new("Actions", FontAwesomeIcon.Bolt,
-                [
-                    nameof(ActionTweaksConfig.RemoveAnimationLockDelay), nameof(ActionTweaksConfig.AnimationLockDelayMax), nameof(ActionTweaksConfig.RemoveCooldownDelay),
-                    nameof(ActionTweaksConfig.UseManualQueue), nameof(ActionTweaksConfig.AutoAutos), nameof(ActionTweaksConfig.AutoDismount), nameof(ActionTweaksConfig.CancelCastOnDeadTarget),
-                ]),
-                new("Movement", FontAwesomeIcon.Running,
-                [
-                    nameof(ActionTweaksConfig.PreventMovingWhileCasting), nameof(ActionTweaksConfig.MoveEscapeHatch), nameof(ActionTweaksConfig.PyreticThreshold),
-                    nameof(ActionTweaksConfig.MisdirectionThreshold), nameof(ActionTweaksConfig.RestoreRotation), nameof(ActionTweaksConfig.DashSafety), nameof(ActionTweaksConfig.DashSafetyExtra),
-                ]),
-                new("Targeting", FontAwesomeIcon.Crosshairs, [nameof(ActionTweaksConfig.PreferMouseover), nameof(ActionTweaksConfig.PreventForbiddenTargets), nameof(ActionTweaksConfig.GTMode)]),
-            ],
-            Fields = new()
-            {
-                [nameof(ActionTweaksConfig.AnimationLockDelayMax)] = new(Depends: nameof(ActionTweaksConfig.RemoveAnimationLockDelay)),
-                [nameof(ActionTweaksConfig.MoveEscapeHatch)] = new(Tooltip: "While this is held, you can move even though movement while casting is prevented.", Depends: nameof(ActionTweaksConfig.PreventMovingWhileCasting)),
-                [nameof(ActionTweaksConfig.PyreticThreshold)] = new("Pyretic safety threshold", "Prevents movement and action execution when pyretic-like mechanics are imminent. Set to 0 to disable, otherwise increase the threshold depending on your ping.", Format: "%.2f s"),
-                [nameof(ActionTweaksConfig.MisdirectionThreshold)] = new("Auto misdirection threshold", "Prevents movement under misdirection if the angle between normal and misdirected movement is greater than this threshold. Set to 180 to disable.", Format: "%.0f°"),
-                [nameof(ActionTweaksConfig.DashSafetyExtra)] = new(Depends: nameof(ActionTweaksConfig.DashSafety)),
-            },
-
-            Custom = NoCustom,
-            SectionExtras = static (node, section, _, _) =>
-            {
-                if (section == "Targeting")
-                {
-                    SmartTargetingRow((ActionTweaksConfig)node);
-                }
-            },
-        },
-
-        [typeof(SmartRotationConfig)] = new() { Icon = FontAwesomeIcon.Compass },
-        [typeof(OutOfCombatActionsConfig)] = new()
-        {
-            Icon = FontAwesomeIcon.Walking,
-            Fields = new() { [nameof(OutOfCombatActionsConfig.AutoPeloton)] = new(Depends: nameof(OutOfCombatActionsConfig.Enabled)) },
-        },
-        [typeof(SharedActionsConfig)] = new() { Icon = FontAwesomeIcon.ExchangeAlt },
-
-        [typeof(AIConfig)] = new()
-        {
-            Icon = FontAwesomeIcon.Robot,
-            Description = "The AI that follows a party member, moves to the safe spots the boss modules find, or only handles positionals",
-            Tags = ["ai", "follow", "positional", "movement"],
-            Sections =
-            [
-                new("Interface", FontAwesomeIcon.Desktop, [nameof(AIConfig.DrawUI), nameof(AIConfig.ShowDTR), nameof(AIConfig.EchoToChat)]),
-                new(AIMovementSection, FontAwesomeIcon.Robot,
-                [
-                    nameof(AIConfig.FollowSlot), nameof(AIConfig.MovementMode), nameof(AIConfig.ForbidMovement), nameof(AIConfig.ForbidAIMovementMounted),
-                ]),
-                new(AIFollowingSection, FontAwesomeIcon.Users,
-                [
-                    nameof(AIConfig.FollowDuringCombat), nameof(AIConfig.FollowDuringActiveBossModule), nameof(AIConfig.FollowOutOfCombat), nameof(AIConfig.MaxDistanceToSlot),
-                    nameof(AIConfig.FocusTargetMaster), nameof(AIConfig.FollowTarget), nameof(AIConfig.MaxDistanceToTarget), nameof(AIConfig.MinDistance),
-                ]),
-                new("Positionals", FontAwesomeIcon.Crosshairs, [nameof(AIConfig.DesiredPositional), nameof(AIConfig.FollowRSRDesiredPositional)]),
-                new("Advanced", FontAwesomeIcon.Cogs, [nameof(AIConfig.MoveDelay), nameof(AIConfig.PreferredDistance), nameof(AIConfig.DisableObstacleMaps), nameof(AIConfig.BroadcastToSlaves)]),
-                new(AIPresetSection, FontAwesomeIcon.Bolt, [nameof(AIConfig.ForbidActions), nameof(AIConfig.ManualTarget), nameof(AIConfig.AutoAFK), nameof(AIConfig.AFKModeTimer)]),
-            ],
-            Fields = new()
-            {
-                [nameof(AIConfig.FollowDuringCombat)] = new(EnabledWhen: FullMovement),
-                [nameof(AIConfig.FollowDuringActiveBossModule)] = new(Depends: nameof(AIConfig.FollowDuringCombat)),
-                [nameof(AIConfig.FollowOutOfCombat)] = new(EnabledWhen: FullMovement),
-                [nameof(AIConfig.MaxDistanceToSlot)] = new(Format: "%.1f y", Step: 0.1f, EnabledWhen: FullMovement),
-                [nameof(AIConfig.FollowTarget)] = new(EnabledWhen: FullMovement),
-                [nameof(AIConfig.MaxDistanceToTarget)] = new(Depends: nameof(AIConfig.FollowTarget), Format: "%.1f y", Step: 0.1f),
-                [nameof(AIConfig.MinDistance)] = new(Depends: nameof(AIConfig.FollowTarget), Format: "%.1f y", Step: 0.1f),
-                [nameof(AIConfig.DesiredPositional)] = new(EnabledWhen: PositionalsUsed),
-                [nameof(AIConfig.FollowRSRDesiredPositional)] = new(EnabledWhen: PositionalsUsed),
-                [nameof(AIConfig.AFKModeTimer)] = new(Depends: nameof(AIConfig.AutoAFK), Format: "%.0f s", Step: 1f),
-                [nameof(AIConfig.MoveDelay)] = new(Format: "%.2f s", Step: 0.05f),
-                [nameof(AIConfig.PreferredDistance)] = new(Format: "%.1f y", Step: 0.1f),
-            },
-            SectionLead = static (_, section, _, _) =>
-            {
-                if (AIManager.Instance is not { } ai)
-                {
-                    return;
-                }
-
-                if (section == AIMovementSection)
-                {
-                    AIControls.EnabledRow(ai, true);
-                }
-                else if (section == AIFollowingSection && !FullMovement(Service.Config.Get<AIConfig>()))
-                {
-                    M3Widgets.Banner("##ai_following_off", "Following is off while Movement is set to Positional only.", M3Severity.Info, FontAwesomeIcon.InfoCircle);
-                    ImGui.Dummy(new(0f, M3.Space1));
-                }
-                else if (section == AIPresetSection)
-                {
-                    AIControls.PresetRow(ai, "A BossMod autorotation preset for the AI to run. Not supported by Combat Reborn; leave it on None when you use Rotation Solver Reborn.");
-                }
-            },
-        },
-
-        [typeof(AutorotationConfig)] = new()
-        {
-            Name = "Autorotation",
-            Icon = FontAwesomeIcon.Bolt,
-            Description = "When BossMod's own autorotation runs and stops. Unsupported by Combat Reborn",
-            Tags = ["unsupported", "rotation"],
-            Notice = (M3Severity.Warning, FontAwesomeIcon.ExclamationTriangle, "BossMod's own autorotation is not supported by Combat Reborn. Please don't ask for help with it on the Combat Reborn Discord."),
-            Sections =
-            [
-                new("Interface", FontAwesomeIcon.Desktop,
-                [
-                    nameof(AutorotationConfig.ShowUI), nameof(AutorotationConfig.ShowDTR), nameof(AutorotationConfig.HideDefaultPresets), nameof(AutorotationConfig.ShowPositionals),
-                    nameof(AutorotationConfig.FollowRSRDesiredPositional),
-                ]),
-                new("Stopping automatically", FontAwesomeIcon.StopCircle,
-                [
-                    nameof(AutorotationConfig.ClearPresetOnDeath), nameof(AutorotationConfig.ClearPresetOnCombatEnd), nameof(AutorotationConfig.ClearPresetOnLuring),
-                    nameof(AutorotationConfig.ClearForceDisableOnCombatEnd),
-                ]),
-                new("Pull safety", FontAwesomeIcon.ShieldAlt, [nameof(AutorotationConfig.EarlyPullThreshold), nameof(AutorotationConfig.PlannedPullSafety)]),
-            ],
-            Fields = new() { [nameof(AutorotationConfig.EarlyPullThreshold)] = new(Format: "%.1f s") },
-        },
+        // FORK: layouts for ActionTweaksConfig, SmartRotationConfig, OutOfCombatActionsConfig, SharedActionsConfig, AIConfig and AutorotationConfig removed (automation)
 
         [typeof(ZoneModuleConfig)] = new()
         {
-            Name = "Duty automation",
+            Name = "Zone modules", // FORK: was "Duty automation"
             Icon = FontAwesomeIcon.Route,
-            Description = "Zone modules that can play through quest battles and solo duties",
+            Description = "Radar and hints outside boss fights", // FORK: quest automation removed
             Tags = ["full duty automation", "zone", "quest"],
             Sections =
             [
-                new("General", FontAwesomeIcon.None, [nameof(ZoneModuleConfig.MinMaturity), nameof(ZoneModuleConfig.EnableQuestBattles), nameof(ZoneModuleConfig.UseDash)]),
+                new("General", FontAwesomeIcon.None, [nameof(ZoneModuleConfig.MinMaturity)] /* FORK: EnableQuestBattles, UseDash removed */),
                 new("Display", FontAwesomeIcon.WindowMaximize, [nameof(ZoneModuleConfig.ShowWaypoints), nameof(ZoneModuleConfig.Lock), nameof(ZoneModuleConfig.TransparentMode)]),
             ],
             Fields = new() { [nameof(ZoneModuleConfig.MinMaturity)] = new(Options: _maturityOptions) },
@@ -411,17 +276,4 @@ internal static class SettingsLayout
         },
     };
 
-    private static void SmartTargetingRow(ActionTweaksConfig config)
-    {
-        var rsrEnabled = ActionTweaksConfig.IsRSREnabled();
-        const string supporting = "If the usual (mouseover/primary) target is not valid for an action, select the next best target automatically (e.g. co-tank for Shirk).";
-        var row = M3SettingRow.Begin("Smart ability targeting", rsrEnabled ? $"{supporting}\nDo not use with Rotation Solver Reborn, which is currently loaded." : $"{supporting}\nDo not use with Rotation Solver Reborn.",
-            M3Widgets.SwitchSize(), rsrEnabled ? M3.Scheme.Error : null);
-        ImGui.SetCursorScreenPos(row.ControlPosition);
-        if (M3Widgets.Switch("##SmartTargeting", ref config.SmartTargeting))
-        {
-            config.Modified.Fire();
-        }
-        M3SettingRow.End(row);
-    }
 }

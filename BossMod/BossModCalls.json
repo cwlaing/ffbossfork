@@ -1,0 +1,23 @@
+{
+  "Author": "cwlaing (fork of BossMod Reborn by The Combat Reborn Team; original BossMod by awgil)",
+  "Name": "BossMod Calls",
+  "InternalName": "BossModCalls",
+  "RepoUrl": "https://github.com/cwlaing/ffbossfork",
+  "Description": "A fork of BossMod Reborn focused on reading fights at a glance: radar and hints, AoEs coloured by time left, green safe ground with an arrow, big Cactbot-style callouts with sounds, and practice drills. All automation (AI, rotations, auto-actions) is removed.",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "combat",
+    "boss",
+    "radar",
+    "callouts"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "IsTestingExclusive": false,
+  "Punchline": "BossMod radar and callouts, no automation",
+  "AcceptsFeedback": false,
+  "ImageUrls": []
+}

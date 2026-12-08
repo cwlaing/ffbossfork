@@ -11,6 +11,7 @@ sealed class M09NVampFataleStates : StateMachineBuilder
             .ActivateOnEnter<VampStomp>()
             .ActivateOnEnter<Hardcore>()
             .ActivateOnEnter<Hardcore2>()
+            .ActivateOnEnter<HardcoreTankbuster>() // FORK
             .ActivateOnEnter<FlayingFry>()
             .ActivateOnEnter<CoffinFiller>()
             .ActivateOnEnter<PenetratingPitch>()

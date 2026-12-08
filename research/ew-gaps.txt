@@ -1,0 +1,70 @@
+## alliance/euphrosyne -> Alliance/A24Menphina
+   KB: Euphrosyne Nymeia Hydrostasis=Knockback ${dir1} => ${dir2} => ${dir3}
+   TOWER: Euphrosyne Halone Doom Spear=Get Towers
+## dungeon/aloalo_island -> Variant/V3AloaloIsland/V031Quaqua
+   SPREAD: Aloalo Quaqua Arcane Armaments Poison Spear=Avoid spreading spear puddles
+## dungeon/another_mount_rokkon-savage -> Criterion/C02AMR/C020Trash
+   TOWER: AMRS Shishio Haunting Thrall Reisho Count=Tower; AMRS Shishio Haunting Thrall Headmarker=Get Tower (w/${player}); AMRS Gorai Malformed First Tower=Inside Blue Tower 1; AMRS Gorai Malformed Other Towers=Inside Blue Tower 1
+## dungeon/another_mount_rokkon -> Criterion/C02AMR/C020Trash
+   TOWER: AMR Shishio Haunting Thrall Reisho Count=Tower; AMR Shishio Haunting Thrall Headmarker=Get Tower (w/${player}); AMR Gorai Malformed First Tower=Inside Blue Tower 1; AMR Gorai Malformed Other Towers=Inside Blue Tower 1
+## dungeon/another_sildihn_subterrane-savage -> Criterion/C01ASS/C010Trash
+   KB: ASSS Dust Bluster=knockback
+   SPREAD: ASSS Slippery Soap After=Spread Cardinals; ASSS Nothing beside Remains=spread; ASSS Scream of the Fallen Spread Second=spread
+   TOWER: ASSS Scream of the Fallen Towers Second=Soak Second Towers
+## dungeon/another_sildihn_subterrane -> Criterion/C01ASS/C010Trash
+   KB: ASS Dust Bluster=knockback
+   SPREAD: ASS Slippery Soap After=Spread Cardinals; ASS Nothing beside Remains=spread; ASS Scream of the Fallen Spread Second=spread
+   TOWER: ASS Scream of the Fallen Towers Second=Soak Second Towers
+## dungeon/mount_rokkon -> Variant/V2MountRokkon/V23Gorai
+   KB: Rokkon Yozakura Drifting Petals=Unavoidable Knockback; Rokkon Enenra Clearing Smoke=knockback
+## dungeon/vanaspati -> Dungeon/D03Vanaspati
+   GAZE: Vanaspati Terminus Twitcher Double Hex Eye=lookAway
+## raid/p12n -> Raid/P12NAthena
+   TB: P12N Glaukopis=tankCleave
+## raid/p2s -> Savage/P2SHippokampos
+   STACK: P2S Mark of the Depths=stackOnYou; P2S Coherence Stack=Line Stack (behind tank)
+## raid/p3n -> Raid/P3NPhoinix
+   TB: P3N Heat of Condemnation=tankCleave
+## raid/p3s -> Savage/P3SPhoinix
+   SPREAD: P3S Flare of Condemnation=Sides + Spread; P3S Experimental Gloryplume Spread=Spread After; P3S Experimental Ashplume Spread=Spread
+   STACK: P3S Experimental Gloryplume Stack=Stacks After; P3S Experimental Ashplume Stacks=Stacks
+## raid/p4n -> Raid/P4NHesperos
+   TB: P4N Elegant Evisceration=tankCleave
+## raid/p4s -> Savage/P4S1Hesperos
+   SPREAD: P4S Acid Pinax=spread; P4S Wreath of Thorns 5=Spread at tethered thorn
+## raid/p5s -> Savage/P5SProtoCarbuncle
+   TB: P5S Venomous Mass=tankBusterOnYou; P5S Toxic Crunch=tankBusterOnYou
+   KB: P5S Double Rush=knockback
+## raid/p6n -> Raid/P6NHegemone
+   TB: P6N Synergy Call=tankCleave
+## raid/p7n -> Raid/P7NAgdistis
+   TB: P7N Hemitheos Aero II Call=tankCleave
+## raid/p7s -> Savage/P7SAgdistis
+   TB: P7S Condensed Aero II=sharedTankBuster; P7S Dispersed Aero II=Split Tankbusters
+## raid/p8n -> Raid/P8NHephaistos
+   TB: P8N Flameviper=tankCleave
+## raid/p8s -> Savage/P8S1Hephaistos
+   TOWER: P8S Arcane Channel Color=${color} Tower (with ${player}); P8S Orogenic Deformation Hit=Second Towers (w/ ${player1}, ${player2}, ${player3}); P8S Orogenic Deformation Not Hit=First Towers (w/ ${player1}, ${player2}, ${player3})
+## raid/p9s -> Savage/P9SKokytos
+   TOWER: P9S Limit Cut 1 Player Number=2: First dash, third tower
+## trial/endsinger-ex -> Extreme/Ex3Endsinger
+   STACK: EndsingerEx Grip of Despair Cast=stackMiddle
+## trial/endsinger -> Trial/T03Endsinger
+   TB: Endsinger Hubris=tankCleave
+## trial/golbez-ex -> Extreme/Ex6Golbez
+   TOWER: GolbezEx No Headmarker=Get Tower
+## trial/sephirot-un -> Unreal/Un2Sephirot
+   SPREAD: SephirotUn Ratzon Spread=Purple spread; SephirotUn Yesod Move=moveAway
+   TOWER: SephirotUn Fiendish Wail=Get a tower
+   STACK: SephirotUn Ascension=stackMarker
+## trial/ultima-un -> Unreal/Un1Ultima
+   RW: Ultima Unreal Tank Purge=bigAoe
+## trial/zodiark-ex -> Extreme/Ex1Zodiark
+   KB: ZodiarkEx Algedon Knockback=knockback
+## trial/zodiark -> Trial/T01Zodiark
+   TB: Zodiark Ania=tankBuster
+   KB: Zodiark Algedon NE=Go NE (knockback); Zodiark Algedon NW=Go NW (knockback)
+## trial/zurvan-un -> Unreal/Un4Zurvan
+   TOWER: ZurvanUN Broken Seal=${element} towers with ${buddy}
+
+fights checked: 71, with a mechanic type our module has no component for: 29

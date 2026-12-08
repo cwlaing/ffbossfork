@@ -119,6 +119,10 @@ public sealed class StateMachine(List<StateMachine.Phase> phases)
     public void Draw()
     {
         var active = ActiveState;
+        if (active != null && !Fork.ForkTimerLine.Show(active.Duration, active.Duration - TimeSinceTransition)) // FORK: hide 'Enrage in 9999s' and far-off timers
+        {
+            return;
+        }
         var countdownKey = active != null ? DrawCountdownKey(active, TimeSinceTransition) : long.MinValue;
         if (!_drawCacheValid || !ReferenceEquals(_drawCachedState, active))
         {

@@ -78,7 +78,7 @@ internal sealed partial class SettingsWindow : RebornFoldWindow
     private readonly ModuleViewer _mv;
     private readonly ConfigRoot _root;
     private readonly WorldState _ws;
-    private readonly UIPresetDatabaseEditor? _presets;
+    // FORK: autorotation preset editor removed
     private readonly List<Page> _pages = [];
     private readonly List<M3NavItem> _navItems = [];
     private readonly Dictionary<UINode, bool> _expanded = [];
@@ -106,7 +106,7 @@ internal sealed partial class SettingsWindow : RebornFoldWindow
         _ws = ws;
         _home = new(replayDir, ShowPage);
         _mv = new(rotationDB?.Plans, ws);
-        _presets = rotationDB != null ? new(rotationDB) : null;
+        // FORK: autorotation preset editor removed
 
         Dictionary<Type, UINode> nodes = [];
 
@@ -223,7 +223,7 @@ internal sealed partial class SettingsWindow : RebornFoldWindow
     {
         AddPage(new(HomePageId, "Home", FontAwesomeIcon.Home, SectionGeneral, "What BossMod Reborn does, and where to get help", _home.Draw));
         AddNodePage(typeof(InterfaceConfig), SectionGeneral);
-        AddNodePage(typeof(ActionTweaksConfig), SectionGeneral);
+        Fork.ForkSettingsPages.Add(AddNodePage, SectionGeneral); // FORK: our settings pages; ActionTweaksConfig page removed
         AddPage(new(CommandsPage, "Slash commands", FontAwesomeIcon.Terminal, SectionGeneral, "Chat commands for controlling BossMod Reborn", DrawCommands));
 
         AddNodePage(typeof(BossModuleConfig), SectionBossModules);
@@ -232,20 +232,15 @@ internal sealed partial class SettingsWindow : RebornFoldWindow
         AddNodePage(typeof(PartyRolesConfig), SectionBossModules);
         AddNodePage(typeof(ColorConfig), SectionBossModules);
 
-        AddNodePage(typeof(AI.AIConfig), SectionAutomation);
-        AddNodePage(typeof(AutorotationConfig), SectionAutomation);
-        if (_presets != null)
-        {
-            AddPage(new(PresetsPage, "Autorotation presets", FontAwesomeIcon.LayerGroup, SectionAutomation, "Presets choose rotation modules and configure their strategies", _presets.Draw));
-        }
-        AddNodePage(typeof(ZoneModuleConfig), SectionAutomation);
+        // FORK: AIConfig, AutorotationConfig and preset pages removed
+        AddNodePage(typeof(ZoneModuleConfig), SectionBossModules);
 
         AddNodePage(typeof(ReplayManagementConfig), SectionTools);
         AddNodePage(typeof(Pathfinding.DeveloperConfig), SectionTools);
 
         foreach (var n in _roots)
         {
-            if (!_pages.Exists(p => p.Node == n))
+            if (!_pages.Exists(p => p.Node == n) && Fork.ForkSettingsFilter.ShowNode(n.Node)) // FORK: hide automation leftovers
             {
                 AddNodePage(n, SectionOther);
             }

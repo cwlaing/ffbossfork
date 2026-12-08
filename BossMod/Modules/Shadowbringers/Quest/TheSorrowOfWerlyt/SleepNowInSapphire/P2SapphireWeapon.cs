@@ -85,7 +85,7 @@ class TheSapphireWeaponStates : StateMachineBuilder
             .ActivateOnEnter<SapphireRay>()
             .ActivateOnEnter<MagitekRay>()
             .ActivateOnEnter<ServantRoar>()
-            .ActivateOnEnter<GWarrior>()
+            // FORK: removed .ActivateOnEnter<GWarrior>() (quest-partner AI rotation)
             .ActivateOnEnter<FloodRay>()
             .ActivateOnEnter<SelfDestruct>()
             .ActivateOnEnter<OptimizedUltima>()

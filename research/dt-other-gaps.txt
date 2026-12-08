@@ -1,0 +1,33 @@
+## alliance/cloud_of_darkness_chaotic -> Chaotic/Ch01CloudOfDarkness
+   RW: Cloud Chaotic Flood of Darkness Raidwide=aoe; Cloud Chaotic Dark Dominion=aoe; Cloud Chaotic Curse Of Darkness AoE=aoe
+## alliance/jeuno-first-walk -> Alliance/A14ShadowLord
+   GAZE: Jeuno First Walk Sprinkler Mysterious Light=lookAwayFromSource; Jeuno First Walk Angels Gekko=lookAwayFromSource
+## alliance/windurst-third-walk -> Alliance/A34Promathia
+   TB: Windurst Third Walk Shantotto Vidohunir=tankCleave; Windurst Third Walk Lamia No.2 Pinning Shot=tankCleave; Windurst Third Walk Alexander Divine Bolt=tankCleave; Windurst Third Walk Promathia Comet Call=tankCleaveOnYou
+   STACK: Windurst Third Walk Shantotto Stardust Specimen=stackMarkerOn; Windurst Third Walk Shantotto Hollow King Final Exam Super Nova=stackMarkerOn
+   GAZE: Windurst Third Walk Medusa Swarmsinger Petrifaction=lookAwayFromSource; Windurst Third Walk Shinryu Cataclysmic Vortex Look Away=lookAway
+## raid/r1s -> Savage/M01SBlackCat
+   RW: R1S Bloody Scratch=bigAoe
+## raid/r2s -> Savage/M02SHoneyBLovely
+   RW: R2S Call Me Honey=aoe; R2S Honey B. Live: 1st Beat=aoe; R2S Honey B. Live: 2nd Beat=aoe; R2S Honey B. Live: 3rd Beat=aoe; R2S Honey B. Finale=aoe; R2S Rotten Heart=bigAoe
+## raid/r5s -> Savage/M05SDancingGreen
+   RW: R5S Celebrate Good Times=bigAoe; R5S Disco Inferno=bigAoe
+## raid/r9n -> Raid/M09NVampFatale
+   TB: R9N Headmarker Huge Tankbuster=tankBuster
+## trial/byakko-un -> Unreal/Un1Byakko
+   RW: ByakkoUn Storm Pulse=aoe
+   STACK: ByakkoUn Highest Stakes=Stack #${num}
+## trial/doomtrain -> Trial/T07Doomtrain
+   TOWER: Doomtrain Derailment Siege=Tower x3 => Next Platform; Doomtrain Battering Arms=Tower x3
+## trial/queen-eternal-ex -> Extreme/Ex3QueenEternal
+   RW: QueenEternal Ex World Shatter=aoe; QueenEternal Ex Royal Domain=aoe; QueenEternal Ex Virtual Shift=bigAoe; QueenEternal Ex Radical Shift=bigAoe; QueenEternal Ex Dying Memory=aoe; QueenEternal Ex Royal Banishment=aoe
+## trial/valigarmanda-ex -> Extreme/Ex1Valigarmanda
+   RW: Valigarmanda Ex Triscourge=aoe; Valigarmanda Ex Disaster Zone=bigAoe; Valigarmanda Ex Ruin Foretold=aoe; Valigarmanda Ex Tulidisaster 1=aoe; Valigarmanda Ex Tulidisaster 2=aoe; Valigarmanda Ex Tulidisaster 3=aoe; Valigarmanda Ex Wrath Unfurled=aoe
+## trial/zoraal-ja-ex -> Extreme/Ex2ZoraalJa
+   RW: Zoraal Ja Ex Actualize=aoe; Zoraal Ja Ex Dawn Of An Age=aoe
+   SPREAD: Zoraal Ja Ex Swords Spread Markers=spread; Zoraal Ja Ex Knockaround Swords + Spread=Safe Quadrant + Spread Out
+## ultimate/futures_rewritten -> Ultimate/FRU
+   RW: FRU P2 Diamond Dust=bigAoe; FRU P2 Absolute Zero=bigAoe; FRU Intermission Junction=bigAoe; FRU P3 Ultimate Relativity AoE=bigAoe; FRU P3 Shockwave Pulsar=bigAoe; FRU P4 Darklit Dragonsong=bigAoe; FRU P4 Crystallize Time=bigAoe
+
+fights checked: 43, with a mechanic type our module has no component for: 13
+no BossMod module found for: raid/r7n, trial/arkveld-ex, trial/arkveld, trial/seiryu-un, trial/suzaku-un, trial/zelenia

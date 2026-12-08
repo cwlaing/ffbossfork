@@ -1,4 +1,4 @@
-﻿using BossMod.QuestBattle.Endwalker.MSQ;
+﻿// FORK: quest-partner AI rotation removed (was a QuestBattle using)
 
 namespace BossMod.Endwalker.Quest.MSQ.AsTheHeavensBurn.P2TerminusLacerator;
 
@@ -92,7 +92,6 @@ class Meteor(BossModule module) : Components.GenericLineOfSightAOE(module, defau
     }
 }
 
-class AutoAlisaie(BossModule module) : QuestBattle.RotationModule<AlisaieAI>(module);
 
 class TerminusLaceratorStates : StateMachineBuilder
 {
@@ -107,7 +106,7 @@ class TerminusLaceratorStates : StateMachineBuilder
             .ActivateOnEnter<DeadlyImpact2>()
             .ActivateOnEnter<Explosion>()
             .ActivateOnEnter<Meteor>()
-            .ActivateOnEnter<AutoAlisaie>();
+            ;
     }
 }
 

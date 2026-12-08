@@ -179,7 +179,7 @@ sealed class ReplayDetailsWindow : UIWindow
 
         if (ImGui.CollapsingHeader("Plan execution"))
         {
-            resetPF |= UIRotationWindow.DrawRotationSelector(_rmm);
+            // FORK: rotation selector removed (UIRotationWindow deleted)
 
             if (_mgr.ActiveModule != null && ImGui.Button("Timeline"))
             {

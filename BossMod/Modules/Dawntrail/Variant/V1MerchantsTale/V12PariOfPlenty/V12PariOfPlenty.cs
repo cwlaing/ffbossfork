@@ -1,4 +1,4 @@
-﻿using BossMod.Autorotation.xan;
+﻿// FORK: removed "using BossMod.Autorotation.xan" (rotation code deleted)
 
 namespace BossMod.Dawntrail.VariantCriterion.V1MerchantsTale.V12PariOfPlenty;
 

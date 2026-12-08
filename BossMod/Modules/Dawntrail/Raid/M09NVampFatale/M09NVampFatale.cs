@@ -10,6 +10,9 @@ sealed class Hardcore(BossModule module) : Components.SpreadFromCastTargets(modu
 
 sealed class Hardcore2(BossModule module) : Components.SpreadFromCastTargets(module, (uint)AID.Hardcore2, 15f);
 
+// FORK: the Hardcore circles are tankbusters (Cactbot calls them that); mark them so healers get a TANKBUSTER callout
+sealed class HardcoreTankbuster(BossModule module) : Components.SingleTargetCasts(module, [(uint)AID.Hardcore1, (uint)AID.Hardcore2]);
+
 sealed class FlayingFry(BossModule module) : Components.SpreadFromCastTargets(module, (uint)AID.FlayingFry1, 5f);
 
 sealed class CoffinFiller(BossModule module) : Components.SimpleAOEGroups(module, [(uint)AID.Coffinfiller, (uint)AID.Coffinfiller2, (uint)AID.Coffinfiller3], new AOEShapeRect(32f, 2.5f), 2);

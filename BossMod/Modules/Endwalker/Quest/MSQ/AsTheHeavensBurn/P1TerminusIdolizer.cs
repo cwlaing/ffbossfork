@@ -1,4 +1,4 @@
-﻿using BossMod.QuestBattle.Endwalker.MSQ;
+﻿// FORK: quest-partner AI rotation removed (was a QuestBattle using)
 
 namespace BossMod.Endwalker.Quest.MSQ.AsTheHeavensBurn.P1TerminusIdolizer;
 
@@ -82,7 +82,6 @@ class SelfDestruct(BossModule module) : Components.GenericStackSpread(module)
 class Petrifaction(BossModule module) : Components.CastGaze(module, (uint)AID.Petrifaction);
 class Whack(BossModule module) : Components.SingleTargetCast(module, (uint)AID.Whack);
 
-class AutoAlphinaud(BossModule module) : QuestBattle.RotationModule<AlphinaudAI>(module);
 
 class TerminusIdolizerStates : StateMachineBuilder
 {
@@ -96,7 +95,7 @@ class TerminusIdolizerStates : StateMachineBuilder
             .ActivateOnEnter<SelfDestruct>()
             .ActivateOnEnter<Petrifaction>()
             .ActivateOnEnter<Whack>()
-            .ActivateOnEnter<AutoAlphinaud>();
+            ;
     }
 }
 

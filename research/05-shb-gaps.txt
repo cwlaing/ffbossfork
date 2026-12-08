@@ -1,0 +1,28 @@
+## alliance/the_copied_factory -> Alliance/A13Engels
+   TB: Copied Serial Clanging Blow=tankBuster; Copied Engels Precision Guided Missile=tankBuster; Copied 9S Neutralization=tankBuster
+   KB: Copied Serial Shockwave=knockback
+   STACK: Copied Hobbes Laser Sight=stackMarker; Copied 9S Shrapnel Impact=stackMarker
+## alliance/the_tower_at_paradigms_breach -> Alliance/A31KnaveofHearts
+   STACK: Paradigm Hansel/Gretel Riot Of Magic=stackOnYou
+## raid/e3n -> Raid/E03Leviathan
+   TB: E3N Rip Current=tankBuster
+## raid/e4n -> Raid/E04Titan
+   TB: E4N Stonecrusher=tankBuster
+## raid/e4s -> Raid/E04Titan
+   TB: E4S Stonecrusher=tankBuster; E4S Megalith=avoidTankCleave
+   STACK: E4S Force of the Land=Orange Stack
+## raid/e7n -> Raid/E07TheIdolOfDarkness
+   TB: E7N Unshadowed Stake=tankBuster
+## raid/e9n -> Raid/E09CloudOfDarkness
+   TB: E9N Zero-Form Particle Beam=tankBuster
+## trial/diamond_weapon -> Trial/T07DiamondWeapon
+   TOWER: Diamond Adamant Sphere=Get Towers
+## trial/hades -> Trial/T03Hades
+   KB: Hades Wail of the Lost Right=Right Knockback; Hades Wail of the Lost Left=Left Knockback
+## trial/wol-ex -> Extreme/Ex6WarriorOfLight
+   GAZE: WOLEx Absolute Flash=lookAwayFromTarget
+## trial/wol -> Trial/T04WarriorOfLight
+   TB: WOL Bitter End=tankBusterSwap
+
+fights checked: 46, with a mechanic type our module has no component for: 11
+no BossMod module found for: etc/the_diadem, raid/e10s, raid/e11s, raid/e12s, raid/e1s, raid/e2s, raid/e3s, raid/e5s, raid/e7s, raid/e8s, raid/e9s, trial/levi-un, trial/shiva-un, trial/titan-un

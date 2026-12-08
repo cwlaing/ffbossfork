@@ -1,0 +1,225 @@
+ihuykatumu | Prime Punutiy Punutiy Press | StartsUsing | 8E8C | aoe | D011PrimePunutiy.PunutiyPress used
+ihuykatumu | Prime Punutiy Decay | StartsUsing | 8E99 | Get under Flytrap | D011PrimePunutiy.Decay used
+ihuykatumu | Prime Punutiy Inhale | StartsUsing | 8E8E | Stay out of inhale | D011PrimePunutiy.Resurface used
+ihuykatumu | Prime Punutiy Shore Shaker | StartsUsing | 8EA2 | getOutThenIn | D011PrimePunutiy.ShoreShakerVisual ENUM-ONLY
+ihuykatumu | Drowsie Uppercut | StartsUsing | 98DC | tankBuster | D012Drowsie.Uppercut used
+ihuykatumu | Drowsie Wallop Small | StartsUsing | 8E7F | Dodge Ivy cleaves (small) | D012Drowsie.Wallop1 used
+ihuykatumu | Drowsie Wallop Large | StartsUsing | 8E82 | Dodge Ivy cleaves (big) | D012Drowsie.Wallop2 used
+ihuykatumu | Drowsie Sneeze | StartsUsing | 8E7B | awayFromFront | D012Drowsie.Sneeze used
+ihuykatumu | Drowsie Flagrant Spread | HeadMarker | 008B | moveAway | 008B NOT-IN-BMR
+ihuykatumu | Apollyon Blade | StartsUsing | 8DFB/8E04 | tankBuster | D013Apollyon.Blade used; D013Apollyon.BladeVisual ENUM-ONLY
+ihuykatumu | Apollyon High Wind | StartsUsing | 8DF5 | aoe | D013Apollyon.HighWind used
+ihuykatumu | Apollyon Swarming Locust First Cleaves | Ability | 8DF7 | Away on 3rd jump | D013Apollyon.SwarmingLocust ENUM-ONLY
+ihuykatumu | Apollyon Swarming Locust Second Cleaves | Ability | 8DF7 | Away on 3rd jump | D013Apollyon.SwarmingLocust ENUM-ONLY
+ihuykatumu | Apollyon Thunder III | HeadMarker | 006C | spread | 006C NOT-IN-BMR
+ihuykatumu | Apollyon Wind Sickle | Ability | 8E05 | In, then follow jump | D013Apollyon.BladeTB used
+ihuykatumu | Apollyon Windwhistle 1 | Ability | 8E07 | Avoid Whirlwind star lines | D013Apollyon.Windwhistle ENUM-ONLY
+ihuykatumu | Apollyon Windwhistle 2 | Ability | 8E07 | Avoid Whirlwind star lines | D013Apollyon.Windwhistle ENUM-ONLY
+ihuykatumu | Apollyon Windwhistle 3 | Ability | 8E07 | Avoid Whirlwind star lines | D013Apollyon.Windwhistle ENUM-ONLY
+worqor-zormor | Ryoqor Frosting Fracas | StartsUsing | 8DB8 | aoe | D021RyoqorTerteh.FrostingFracas used
+worqor-zormor | Ryoqor Fluffle Up Counter | StartsUsing | 8DA9 | ? | D021RyoqorTerteh.FluffleUp ENUM-ONLY
+worqor-zormor | Ryoqor Cold Feat Initial | StartsUsing | 8DAA | ? | D021RyoqorTerteh.ColdFeat ENUM-ONLY
+worqor-zormor | Ryoqor Cold Feat Followup | StartsUsing | 8DAA | ? | D021RyoqorTerteh.ColdFeat ENUM-ONLY
+worqor-zormor | Ryoqor Sparkling Sprinkling | StartsUsing | 8F69 | Avoid lines => Spread after | D021RyoqorTerteh.SparklingSprinklingVisual ENUM-ONLY
+worqor-zormor | Kahderyor Wind Unbound | StartsUsing | 8DBA | aoe | D022Kahderyor.WindUnbound used
+worqor-zormor | Kahderyor Crystalline Storm | StartsUsing | 8DBE | ? | D022Kahderyor.CrystallineStormVisual ENUM-ONLY
+worqor-zormor | Kahderyor Wind Shot | StartsUsing | 8DBC | Stack donuts in hole | D022Kahderyor.WindShotVisual1 ENUM-ONLY
+worqor-zormor | Kahderyor Earthen Shot | StartsUsing | 8DBB | Spread + Away from puddle | D022Kahderyor.EarthenShotVisual1 ENUM-ONLY
+worqor-zormor | Kahderyor Eye of the Fierce | StartsUsing | 8DC5/8DC6 | ${inOut} + ${lookAway} | D022Kahderyor.StalagmiteCircle used; D022Kahderyor.CyclonicRing used
+worqor-zormor | Kahderyor Seed Crystals | StartsUsing | 8DC3 | Spread => Break crystals | D022Kahderyor.SeedCrystalsVisual ENUM-ONLY
+worqor-zormor | Gurfurlur Heaving Haymaker | StartsUsing | 8DAD | aoe | D023Gurfurlur.HeavingHaymakerVisual ENUM-ONLY
+worqor-zormor | Gurfurlur Enduring Glory | StartsUsing | 8DE0 | bigAoe | D023Gurfurlur.EnduringGlory used
+worqor-zormor | Gurfurlur Sledgehammer | StartsUsing | 8DD9 | Stack (3 hits) | D023Gurfurlur.Sledgehammer1 ENUM-ONLY
+worqor-zormor | Arcane Stomp | Ability | 8DDF | Absorb all orbs | D023Gurfurlur.ArcaneStomp ENUM-ONLY
+worqor-zormor | Gurfurlur First Water Tile | MapEffect |  | Knockback (from West) | 
+worqor-zormor | Gurfurlur First Fire Tile | MapEffect |  | Dodge toward fire crystal => Spread | 
+worqor-zormor | Gurfurlur Fire/Water Combo | MapEffect |  | Knockback (from East) to Fire crystal => Spread | 
+worqor-zormor | Gurfurlur Wind Tile Initial | MapEffect |  | Knockback + AoE | 
+worqor-zormor | Gurfurlur Wind Tile Followup | MapEffect |  | Knockback + AoE (avoid tornadoes) | 
+skydeep-cenote | Feather Ray Immersion | StartsUsing | 8F83 | aoe | D031FeatherRay.Immersion used
+skydeep-cenote | Feather Ray Nuisance Wave | HeadMarker | 0202 | Look away from party | 0202 NOT-IN-BMR
+skydeep-cenote | Feather Ray Blowing Bubbles | Ability | 8F7C | Avoid bubbles | D031FeatherRay.BlowingBubbles used
+skydeep-cenote | Feather Ray Trouble Bubbles | Ability | 9783 | Avoid bubbles | D031FeatherRay.TroubleBubbles used
+skydeep-cenote | Feather Ray Bubble Bomb Tracker | Ability | 8F7F | ? | D031FeatherRay.BubbleBomb ENUM-ONLY
+skydeep-cenote | Feather Ray Bubble Bomb Collect | ActorSetPos |  | ? | 
+skydeep-cenote | Feather Ray Rolling Current | StartsUsing | 8F80/8F81 | Safe: ${dir} (on hitbox) | D031FeatherRay.RollingCurrentWest used; D031FeatherRay.RollingCurrentEast used
+skydeep-cenote | Firearms Dynamic Dominance | StartsUsing | 8E60 | aoe | D032Firearms.DynamicDominance used
+skydeep-cenote | Firearms Pummel | StartsUsing | 8E5F | tankBuster | D032Firearms.Pummel used
+skydeep-cenote | Firearms Initial Mirror Maneuver | StartsUsing | 8E5B | North + Away from orb | D032Firearms.ThunderlightBurstVisual ENUM-ONLY
+skydeep-cenote | Firearms Artillery | Ability | 8E5A | Avoid exploding rows/columns | D032Firearms.AncientArtillery ENUM-ONLY
+skydeep-cenote | Maulskull Ashlayer | StartsUsing | 8F67 | aoe | D033Maulskull.AshlayerVisual used
+skydeep-cenote | Maulskull Deep Thunder | StartsUsing | 8F4F | Stack (3 hits) | D033Maulskull.DeepThunderVisual1 ENUM-ONLY
+skydeep-cenote | Maulskull Initial Stonecarver | StartsUsingExtra | 8F3E | leftThenRight | D033Maulskull.Stonecarver1 used
+skydeep-cenote | Maulskull Initial Skullcrush | StartsUsing | 8F43 | Knockback (AoE) => Spread | D033Maulskull.SkullcrushVisual2 ENUM-ONLY
+skydeep-cenote | Maulskull Maulwork + Shatter Middle | Ability | 8F47/8F48 | Avoid AoEs (sides after) | D033Maulskull.MaulworkFirstCenter used; D033Maulskull.MaulworkSecondCenter used
+skydeep-cenote | Maulskull Maulwork + Shatter Middle Followup | Ability | 8F47/8F48 | goSides | D033Maulskull.MaulworkFirstCenter used; D033Maulskull.MaulworkSecondCenter used
+skydeep-cenote | Maulskull Maulwork + Shatter Sides | Ability | 8F49/8F4A | Avoid AoEs (middle after) | D033Maulskull.MaulworkFirstSides used; D033Maulskull.MaulworkSecondSides used
+skydeep-cenote | Maulskull Maulwork + Shatter Sides Followup | Ability | 8F49/8F4A | goMiddle | D033Maulskull.MaulworkFirstSides used; D033Maulskull.MaulworkSecondSides used
+skydeep-cenote | Maulskull Stonecarver + Skullcrush | StartsUsingExtra | 8F58 | <== Knockback Back Left (Right After) | D033Maulskull.Stonecarver3 used
+skydeep-cenote | Maulskull Colossal Impact | StartsUsing | 8F60/8F61 | Knockback (to ${dir}) | D033Maulskull.ColossalImpactVisual1 ENUM-ONLY; D033Maulskull.ColossalImpactVisual2 ENUM-ONLY
+skydeep-cenote | Maulskull Destructive Heat | StartsUsing | 8F65 | (spread after) | D033Maulskull.DestructiveHeat used
+skydeep-cenote | Maulskull Building Heat | StartsUsing | 8F66 | (stack after) | D033Maulskull.BuildingHeat used
+vanguard | VC-R8 Electrowave | StartsUsing | 8EDB | aoe | D041CommanderR8.Electrowave used
+vanguard | VC-R8 Enhanced Mobility Inside | StartsUsing | 8ECF/98E5 | Go outside (corners) | D041CommanderR8.EnhancedMobility3 used; D041CommanderR8.EnhancedMobility2 used
+vanguard | VC-R8 Enhanced Mobility Outside | StartsUsing | 8ED0/98E4 | Go inside | D041CommanderR8.EnhancedMobility4 used; D041CommanderR8.EnhancedMobility1 used
+vanguard | VC-R8 Rush | StartsUsing | 8ED9 | Dodge North/South line cleaves | D041CommanderR8.Rush used
+vanguard | Protector Electrowave | StartsUsing | 9129 | aoe | D042Protector.Electrowave used
+vanguard | Protector Rapid Thunder | StartsUsing | 912A | tankBuster | D042Protector.RapidThunder used
+vanguard | Protector Acceleration Bomb | GainsEffect |  | stopMoving | 
+vanguard | Protector Tracking Bolt | StartsUsing | 91E4 | spread | D042Protector.TrackingBoltVisual ENUM-ONLY
+vanguard | Protector Heavy Blast Cannon | StartsUsing | 91E1 | stackMarkerOn | D042Protector.HeavyBlastCannon used
+vanguard | Zander Electrothermia | StartsUsing | 8EF2 | aoe | D043Zander.Electrothermia used
+vanguard | Zander Saber Rush | StartsUsing | 8EF3 | tankBuster | D043Zander.SaberRush used
+vanguard | Zander Soulbane Shock | StartsUsing | 9422 | spread | D043Zander.SoulbaneShock used
+vanguard | Zander Shade Shot | StartsUsing | 8EF5 | tankBuster | D043Zander.ShadeShot used
+vanguard | Zander Screech | StartsUsing | 8EF4 | aoe | D043Zander.Screech used
+vanguard | Zander Slitherbane Foreguard | StartsUsing | 8EED | getBehind | D043Zander.SlitherbaneForeguardRect used
+vanguard | Zander Slitherbane Rearguard | StartsUsing | 8EEE | goFront | D043Zander.SlitherbaneRearguardRect used
+origenics | Herpekaris Strident Shriek | StartsUsing | 8EA7 | aoe | D051Herpekaris.StridentShriek used
+origenics | Herpekaris Collective Agony | StartsUsing | 8E79 | stackMarkerOn | D051Herpekaris.CollectiveAgony used
+origenics | Herpekaris Convulsive Crush | StartsUsing | 8EA6 | tankBuster | D051Herpekaris.ConvulsiveCrush used
+origenics | Herpekaris Poison Heart Spread | StartsUsing | 9421 | spread | D051Herpekaris.PoisonHeartSpread used
+origenics | Herpekaris Venomspill Right | StartsUsing | 924B/8E66 | goLeft | D051Herpekaris.Venomspill1 ENUM-ONLY; D051Herpekaris.Venomspill4 ENUM-ONLY
+origenics | Herpekaris Venomspill Left | StartsUsing | 8E64/8E65 | goRight | D051Herpekaris.Venomspill2 ENUM-ONLY; D051Herpekaris.Venomspill3 ENUM-ONLY
+origenics | Herpekaris Sweeps Early | Ability |  | ${dir} (Avoid Front) | 
+origenics | Herpekaris Sweeps Followup | Ability |  | ${dir} (Avoid Rear) | 
+origenics | Herpekaris Sweeps Sequence | StartsUsing |  | Avoid Rear | 
+origenics | Herpekaris Sweeps Cleanup | StartsUsing | 8EA7 | ? | D051Herpekaris.StridentShriek used
+origenics | Deceiver Electrowave | StartsUsing | 8E13 | aoe | D052Deceiver.Electrowave used
+origenics | Deceiver Bionic Thrash | StartsUsing | 8E10/8E11 | ${dir} + Avoid Droid Cleaves | D052Deceiver.BionicThrashVisual2 ENUM-ONLY; D052Deceiver.BionicThrashVisual1 ENUM-ONLY
+origenics | Deceiver Synchroshot Initial | StartsUsing | 8E15 | Stand in line with flickering droid | D052Deceiver.SynchroshotFake ENUM-ONLY
+origenics | Deceiver Fake Turret Collect | StartsUsingExtra | 8E4A | ? | D052Deceiver.InitializeTurretsFake ENUM-ONLY
+origenics | Deceiver Laser Lash | Ability | 8E4A | Middle lanes (${side} turrets) | D052Deceiver.InitializeTurretsFake ENUM-ONLY
+origenics | Deceiver Turret Cleanup | Ability | 8E0F | ? | D052Deceiver.Surge used
+origenics | Deceiver Surge | StartsUsing | 8E0F | Knockback into real turret => Spread | D052Deceiver.Surge used
+origenics | Deceiver Surge Far North | StartsUsing | 8E0F | (Far North lane: Knockback Right) ==> | D052Deceiver.Surge used
+origenics | Ambrose Psychic Wave | StartsUsing | 8E54 | aoe | D053Ambrose.PsychicWave used
+origenics | Ambrose Overwhelming Charge | StartsUsing | 9941 | getBehind | D053Ambrose.OverwhelmingCharge1 used
+origenics | Ambrose Voltaic Slash | StartsUsing | 8E55 | tankBuster | D053Ambrose.VoltaicSlash used
+origenics | Ambrose Psychokinesis Cages | StartsUsing | 8E4C | ${dir} => Spread | D053Ambrose.Psychokinesis used
+origenics | Ambrose Extrasensory Field | StartsUsing | 8E50 | Knockback N/S | D053Ambrose.ExtrasensoryField ENUM-ONLY
+origenics | Ambrose Psychokinetic Charge | StartsUsing | 988F | Knockback to behind boss => Spread | D053Ambrose.PsychokineticCharge ENUM-ONLY
+origenics | Ambrose Electrolance | Ability | 8E4D | Avoid lance zig-zag | D053Ambrose.Electrolance used
+origenics | Ambrose Electrolance Asssimilation | Ability | 982A | goSides | D053Ambrose.Rush used
+alexandria | AntivirusX Immune Response Front | StartsUsing | 8E1A | goSides | D061AntivirusX.ImmuneResponseVisualSmall used
+alexandria | AntivirusX Immune Response Back | StartsUsing | 8E1C | goFront | D061AntivirusX.ImmuneResponseVisualBig ENUM-ONLY
+alexandria | AntivirusX Interferon Call | AddedCombatant |  | ${calls} | 
+alexandria | AntivirusX Disinfection | HeadMarker | 0158 | Cleave -- Don\ | D061AntivirusX.Disinfection used
+alexandria | AntivirusX Quarantine | HeadMarker | 003E | stackMarkerOn | D061AntivirusX.Quarantine used
+alexandria | AntivirusX Cytolysis | StartsUsing | 8E23 | aoe | D061AntivirusX.Cytolysis used
+alexandria | Amalgam Electrowave | StartsUsing | 8DF1 | aoe | D062Amalgam.ElectrowaveVisual ENUM-ONLY
+alexandria | Amalgam Disassembly | StartsUsing | 8DE3 | aoe | D062Amalgam.Disassembly used
+alexandria | Amalgam Supercell Matrix Triangle | StartsUsing | 98E0 | Out of lightning triangle | D062Amalgam.SupercellMatrix1 used
+alexandria | Amalgam Supercell Matrix Lasers | StartsUsing | 98E2 | Avoid Wall Lasers | D062Amalgam.SupercellMatrix2 used
+alexandria | Amalgam Centralized Current | StartsUsing | 8DE7 | goSides | D062Amalgam.CentralizedCurrent used
+alexandria | Amalgam Split Current | StartsUsing | 8DEB | goMiddle | D062Amalgam.SplitCurrent1 used
+alexandria | Amalgam Static Spark | HeadMarker | 008B | spread | 008B NOT-IN-BMR
+alexandria | Amalgam Amalgamight | HeadMarker | 00DA | tankBuster | 00DA NOT-IN-BMR
+alexandria | Amalgam Superbolt | HeadMarker | 00A1 | stackMarkerOn | 00A1 NOT-IN-BMR
+alexandria | Amalgam Ternary Charge | StartsUsing | 9955 | getOutThenIn | D062Amalgam.TernaryChargeVisual ENUM-ONLY
+alexandria | Eliminator Disruption | StartsUsing | 8F9D | aoe | D063Eliminator.Disruption used
+alexandria | Eliminator Partition Left | StartsUsing | 9951 | goRight | D063Eliminator.Partition3 used
+alexandria | Eliminator Terminate | StartsUsing | 9ABF | Avoid hand laser | D063Eliminator.Terminate used
+alexandria | Eliminator Halo of Destruction | StartsUsing | 9AC0 | Get under Elimbit | D063Eliminator.HaloOfDestruction used
+alexandria | Eliminator Electray | HeadMarker | 00DA | spread | 00DA NOT-IN-BMR
+alexandria | Eliminator Holo Ark | Ability | 8FB5 | aoe | D063Eliminator.HoloArk1 ENUM-ONLY
+alexandria | Eliminator Impact | StartsUsing | 8FBA | knockback | D063Eliminator.Impact used
+alexandria | Eliminator Light Of Salvation | HeadMarker | 0216 | spread | 0216 NOT-IN-BMR
+alexandria | Eliminator Elimination | StartsUsing | 8FBB | Dodge Multiple Lasers | D063Eliminator.Elimination1 ENUM-ONLY
+strayborough-deadwalk | Deadwalk Leonogg Malicious Mist | StartsUsing | 8EB1 | aoe | D081HisRoyalHeadnessLeonoggI.MaliciousMist used
+strayborough-deadwalk | Deadwalk Falling Nightmare | Ability | 8EAE | Avoid nightmare puddles | D081HisRoyalHeadnessLeonoggI.FallingNightmareVisual ENUM-ONLY
+strayborough-deadwalk | Deadwalk Spirited Charge | StartsUsing | 8EF6 | Avoid charging dolls | D081HisRoyalHeadnessLeonoggI.SpiritedChargeVisual ENUM-ONLY
+strayborough-deadwalk | Deadwalk Evil Scheme | StartsUsing | 9B02 | Avoid exaflares | D081HisRoyalHeadnessLeonoggI.EvilSchemeVisual ENUM-ONLY
+strayborough-deadwalk | Deadwalk Looming Nightmare | HeadMarker | 00C5 | Chasing puddles on YOU | D081HisRoyalHeadnessLeonoggI.LoomingNightmare used
+strayborough-deadwalk | Deadwalk Last Drop | HeadMarker | 00DA | tankBuster | 00DA NOT-IN-BMR
+strayborough-deadwalk | Deadwalk Sordid Steam | StartsUsing | 8F75 | aoe | D082JackInThePot.SordidSteam used
+strayborough-deadwalk | Deadwalk Ghostly Guise Gain | GainsEffect |  | ? | 
+strayborough-deadwalk | Deadwalk Ghostly Guise Lose | LosesEffect |  | ? | 
+strayborough-deadwalk | Deadwalk Bitter Regret Middle | StartsUsing | 9113 | goSides | D083Träumerei.BitterRegret1 used
+strayborough-deadwalk | Deadwalk Bitter Regret Sides | StartsUsing | 9114 | goMiddle | D083Träumerei.BitterRegretVisual ENUM-ONLY
+strayborough-deadwalk | Deadwalk Ill Intent | StartsUsing | 9AB7 | Stretch tether | D083Träumerei.IllIntent ENUM-ONLY
+strayborough-deadwalk | Deadwalk Fleshbuster | StartsUsing | 911C | Become a ghost | D083Träumerei.Fleshbuster used
+strayborough-deadwalk | Deadwalk Träumerei Malicious Mist | StartsUsing | 9130 | bleedAoe | D083Träumerei.MaliciousMistRaidwide used
+strayborough-deadwalk | Deadwalk Solid Lines Next | Ability | 910D | ? | D083Träumerei.Impact used
+strayborough-deadwalk | Deadwalk Bitter Regret Alternate Lines | StartsUsing | 91DC | Start mid => Dodge lines | D083Träumerei.BitterRegret3 used
+yuweyawata | Lindblum Zaghnal Electrical Overload | StartsUsing | 9EBB | aoe | D091LindblumZaghnal.ElectricalOverload used
+yuweyawata | Lindblum Zaghnal Caber Toss | StartsUsing | 9EB0 | Away from falling pillar | D091LindblumZaghnal.CaberToss ENUM-ONLY
+yuweyawata | Lindblum Zaghnal Lightning Storm | StartsUsing | 9EBD | spread | D091LindblumZaghnal.LightningStorm used
+yuweyawata | Lindblum Zaghnal Sparking Fissure (small) | StartsUsing | 9EB7/A133 | aoe | D091LindblumZaghnal.SparkingFissureRepeat ENUM-ONLY; D091LindblumZaghnal.SparkingFissureFirst used
+yuweyawata | Lindblum Zaghnal Raw Electrope Spawn | AddedCombatant |  | killAdds | 
+yuweyawata | Lindblum Zaghnal Sparking Fissure (big) | StartsUsing | A12A | bigAoe | D091LindblumZaghnal.SparkingFissure used
+yuweyawata | Overseer Kanilokka Dark Souls | StartsUsing | 9ED2 | tankBuster | D092OverseerKanilokka.DarkSouls used
+yuweyawata | Overseer Kanilokka Free Spirits | StartsUsing | 9EC0 | aoe | D092OverseerKanilokka.FreeSpirits used
+yuweyawata | Overseer Kanilokka Phantom Flood | StartsUsing | 9EC4 | getIn | D092OverseerKanilokka.PhantomFlood used
+yuweyawata | Overseer Kanilokka Telltale Tears | StartsUsing | 9EC9 | spread | D092OverseerKanilokka.TelltaleTears used
+yuweyawata | Overseer Kanilokka Lost Hope | Ability | 9EC5 | getOut | D092OverseerKanilokka.LostHope used
+yuweyawata | Overseer Kanilokka Necrohazard | StartsUsing | 9EC6 | bigAoe | D092OverseerKanilokka.Necrohazard used
+yuweyawata | Overseer Kanilokka Bloodburst | StartsUsing | 9EC7 | aoe | D092OverseerKanilokka.Bloodburst used
+yuweyawata | Overseer Kanilokka Soul Douse | StartsUsing | 9ECB | stackMarkerOn | D092OverseerKanilokka.SoulDouse used
+yuweyawata | Lunipyati Raging Claw | StartsUsing | 9EA4 | getBehind | D093Lunipyati.RagingClawVisual ENUM-ONLY
+yuweyawata | Lunipyati Leporine Loaf | StartsUsing | 9E9B | aoe | D093Lunipyati.LeporineLoaf used
+yuweyawata | Lunipyati Jagged Edge | StartsUsing | 9EA7 | spread | D093Lunipyati.JaggedEdge used
+yuweyawata | Lunipyati Crater Carve | StartsUsing | 9E9D | getOut | D093Lunipyati.CraterCarve used
+yuweyawata | Lunipyati Beastly Roar | StartsUsing | 9EA2 | Away from boss | D093Lunipyati.BeastlyRoar used
+yuweyawata | Lunipyati Turali Stone IV | StartsUsing | 9EA8 | stackMarkerOn | D093Lunipyati.TuraliStoneIV used
+yuweyawata | Lunipyati Sonic Howl | StartsUsing | 9EAA | aoe | D093Lunipyati.SonicHowl used
+yuweyawata | Lunipyati Slabber | StartsUsing | 9EAB | tankBuster | D093Lunipyati.Slabber used
+the_underkeep | Gargant Chilling Chirp | StartsUsing | A633 | aoe | D101Gargant.ChillingChirp used
+the_underkeep | Gargant Almighty Racket | StartsUsing | A632 | getBehind | D101Gargant.AlmightyRacket used
+the_underkeep | Gargant Untargetable | ActorControlExtra |  | Watch boss for dash | 
+the_underkeep | Gargant Sedimentary Debris | StartsUsing | A898 | spread | D101Gargant.SedimentaryDebris used
+the_underkeep | Gargant Trap Jaws | StartsUsing | A634 | tankBuster | D101Gargant.TrapJaws used
+the_underkeep | Soldier S0 Field of Scorn | StartsUsing | A653 | aoe | D102SoldierS0.FieldOfScorn used
+the_underkeep | Soldier S0 Thunderous Slash | StartsUsing | A880 | tankBuster | D102SoldierS0.ThunderousSlash used
+the_underkeep | Soldier S0 Ordered Fire Adds | MapEffect |  | ? | 
+the_underkeep | Soldier S0 Ordered Fire | StartsUsing | A64C | Spread in ${quad} quadrant | D102SoldierS0.OrderedFireVisual ENUM-ONLY
+the_underkeep | Soldier S0 Sector Bisector Tether Collect | Tether | 0147 | ? | 0147 NOT-IN-BMR
+the_underkeep | Soldier S0 Sector Bisector Call | Ability | A89B/A89C | ${dir} half safe | D102SoldierS0.SectorBisectorVisualClone2 used; D102SoldierS0.SectorBisectorVisualClone5 used
+the_underkeep | Valia Pira Entropic Sphere | StartsUsing | A61D | aoe | D103ValiaPira.EntropicSphere used
+the_underkeep | Valia Pira Electray | StartsUsing | A87A | Dodge wall turrets | D103ValiaPira.Electray used
+the_underkeep | Valia Pira Electric Field | StartsUsing | A617 | Spread (all cones expand!) | D103ValiaPira.ElectricFieldVisual ENUM-ONLY
+the_underkeep | Valia Pira Neutralize Front Lines | StartsUsing | A6F2 | Get behind + Spread | D103ValiaPira.NeutralizeFrontLines used
+the_underkeep | Valia Pira Deterrent Pulse | StartsUsing | A62C | Line stack on ${player} | D103ValiaPira.DeterrentPulse used
+the_underkeep | Valia Pira Coordinate March Collect | MapEffect |  | ? | 
+the_underkeep | Valia Pira Coordinate March | StartsUsing | A611 | Inner ${first} => Inner ${second} ${move} | D103ValiaPira.CoordinateMarch ENUM-ONLY
+the_underkeep | Valia Pira Electray Move | Ability | A87A | moveAway | D103ValiaPira.Electray used
+the_underkeep | Valia Pira Enforcement Ray Move | Ability | A6F1 | moveAway | D103ValiaPira.EnforcementRay used
+meso-terminal | Terminal Chirurgeon Medicine Field | StartsUsing | AB16 | aoe | D111ChirurgeonGeneral.MedicineField used
+meso-terminal | Terminal Chirurgeon Biochemical Front | StartsUsing | AB1A | getBehind | D111ChirurgeonGeneral.BiochemicalFront used
+meso-terminal | Terminal Chirurgeon Sterile Sphere Call | StartsUsing | AB1D | north | D111ChirurgeonGeneral.SterileSphereBig ENUM-ONLY
+meso-terminal | Terminal Chirurgeon Concentrated Dose | StartsUsing | AB17 | tankBuster | D111ChirurgeonGeneral.ConcentratedDose used
+meso-terminal | Terminal Chirurgeon Poison | GainsEffect |  | Cleanse ${target} | 
+meso-terminal | Terminal Executioners Shackles Of Fate Tracking | StartsUsing | AA3D | ? | D112FourHeadsmen.ShacklesOfFateVisual ENUM-ONLY
+meso-terminal | Terminal Executioners Head-Splitting Roar | StartsUsing | AA3B | aoe | D112FourHeadsmen.HeadSplittingRoar used
+meso-terminal | Terminal Executioners Chopping Block | StartsUsing | AA4B | getOut | D112FourHeadsmen.ChoppingBlock used
+meso-terminal | Terminal Executioners Execution Wheel | StartsUsing | AA4C | getIn | D112FourHeadsmen.ExecutionWheel used
+meso-terminal | Terminal Executioners Flaying Flail | Ability | AA47 | Away from flails | D112FourHeadsmen.FlayingFlailVisual ENUM-ONLY
+meso-terminal | Terminal Executioners Hellmaker Adds | AddedCombatant |  | killAdds | 
+meso-terminal | Terminal Executioners Will Breaker | StartsUsing | AF38 | interruptIfPossible | D112FourHeadsmen.WillBreaker used
+meso-terminal | Terminal Executioners Relentless Torment | StartsUsing | AA45 | tankBuster | D112FourHeadsmen.RelentlessTormentVisual used
+meso-terminal | Terminal Executioners Death Penalty | GainsEffect |  | Cleanse ${target} | 
+meso-terminal | Terminal Immortal Remains Recollection | StartsUsing | AB31 | aoe | D113ImmortalRemains.Recollection used
+meso-terminal | Terminal Immortal Remains Memory Of The Storm | StartsUsing | AB2D | stackMarker | D113ImmortalRemains.MemoryOfTheStormVisual ENUM-ONLY
+meso-terminal | Terminal Immortal Remains Memory Of The Pyre | StartsUsing | AB30 | tankBuster | D113ImmortalRemains.MemoryOfThePyre used
+meso-terminal | Terminal Immortal Remains Turmoil Left | Ability | AB26 | goEast | D113ImmortalRemains.TurmoilVisualR used
+meso-terminal | Terminal Immortal Remains Turmoil Right | Ability | AB27 | goWest | D113ImmortalRemains.TurmoilVisualL used
+meso-terminal | Terminal Immortal Remains First Bombardment Collect | GainsEffect |  | ? | 
+meso-terminal | Terminal Immortal Remains Bombardment No Knockback | GainsEffect |  | Go ${safe}; Avoid small AoE | 
+meso-terminal | Terminal Immortal Remains Bombardment Knockback | Ability | AB29 | Knockback to ${safe}; Avoid AoE | D113ImmortalRemains.ImpressionVisual ENUM-ONLY
+meso-terminal | Terminal Immortal Remains Keraunography Call | StartsUsing | AB25 | Front + Lean Left; or Southwest | D113ImmortalRemains.KeraunographyVisual used
+mistwake | Treno Catoblepas Earthquake | StartsUsing | A93F | aoe | D121TrenoCatoblepas.Earthquake used
+mistwake | Treno Catoblepas Thunder II | StartsUsing | A943 | Spread (away from rocks) | D121TrenoCatoblepas.ThunderIIVisual ENUM-ONLY
+mistwake | Treno Catoblepas Bedeviling Light | StartsUsing | A942 | Hide behind rock | D121TrenoCatoblepas.BedevilingLight used
+mistwake | Treno Catoblepas Thunder III | StartsUsing | A941 | tankBuster | D121TrenoCatoblepas.ThunderIII used
+mistwake | Treno Catoblepas Ray of Lightning On You | StartsUsing | AF19 | Point laser away from rocks | D121TrenoCatoblepas.RayOfLightningVisual ENUM-ONLY
+mistwake | Treno Catoblepas Ray of Lightning | StartsUsing | AF19 | stackMarkerOn | D121TrenoCatoblepas.RayOfLightningVisual ENUM-ONLY
+mistwake | Treno Catoblepas Petribreath | StartsUsing | A947 | awayFromFront | D121TrenoCatoblepas.Petribreath used
+mistwake | Treno Amdusias Thunderclap Concerto Behind | StartsUsing | B118 | getBehind | D122Amdusias.ThunderclapConcertoVisual1 ENUM-ONLY
+mistwake | Treno Amdusias Thunderclap Concerto Front | StartsUsing | B11D | goFront | D122Amdusias.ThunderclapConcertoVisual2 ENUM-ONLY
+mistwake | Treno Amdusias Thunder IV | StartsUsing | B126 | aoe | D122Amdusias.ThunderIVVisual ENUM-ONLY
+mistwake | Treno Amdusias Bio II | StartsUsing | B120 | aoe | D122Amdusias.BioIIVisual ENUM-ONLY
+mistwake | Treno Amdusias Shockbolt | StartsUsing | B12C | tankBuster | D122Amdusias.Shockbolt used
+mistwake | Treno Amdusias Thunder III | StartsUsing | B129 | stackMarkerOn | D122Amdusias.ThunderIIIFirst used
+mistwake | Thundergust Griffin Thunderspark | StartsUsing | B0EB | aoe | D123ThundergustGriffin.Thunderspark used
+mistwake | Thundergust Griffin High Volts | StartsUsing | B0EC | spread | D123ThundergustGriffin.HighVolts ENUM-ONLY
+mistwake | Thundergust Griffin Golden Talons | StartsUsing | B0F9 | tankBuster | D123ThundergustGriffin.GoldenTalons used

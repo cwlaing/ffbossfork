@@ -1,0 +1,379 @@
+using Dalamud.Bindings.ImGui;
+
+namespace BossMod.Fork;
+
+// FORK: big Cactbot-style text in the middle of the screen ("GET OUT", "STACK", "LOOK AWAY"...).
+// Reads the live boss module (the same one the radar draws) and the AI hints computed for the player; never IINACT/ACT.
+// Practice mode and "/bmc callout test" feed extra signals through Inject().
+public sealed class CalloutOverlay : IDisposable
+{
+    private readonly CalloutConfig _config = Service.Config.Get<CalloutConfig>();
+    private readonly CalloutStyleConfig _styles = Service.Config.Get<CalloutStyleConfig>();
+    private string _nextUp = "";
+    private readonly CalloutTracker _tracker = new();
+    private readonly VoicePlayer _voice;
+    private readonly Dictionary<ChimeTone, byte[]> _chimes = [];
+    private readonly List<(CalloutSignal Signal, DateTime Start, DateTime Expire)> _injected = [];
+    private readonly List<CalloutSignal> _signals = [];
+    private readonly BossComponent.TextHints _hintScratch = [];
+    private DateTime _now;
+
+    // how far ahead we start calling things out; anything later is ignored
+    private const double LookAheadSeconds = 6;
+
+    public CalloutOverlay(string pluginDir)
+    {
+        _voice = new(pluginDir);
+        _tracker.Started += OnStarted;
+        CalloutStyleConfig.TestCallout = id => Inject(new(id, null, id switch
+        {
+            CalloutId.Esuna => "ESUNA: TEST",
+            CalloutId.Custom => "OTHER TEXT",
+            _ => null,
+        }), _now, 2.5);
+    }
+
+    public void Dispose() => _voice.Dispose();
+
+    public Callout? Current => _tracker.Current;
+
+    // shows a signal for `seconds` (used by practice mode and the test command)
+    public void Inject(CalloutSignal signal, DateTime now, double seconds, double delay = 0) => _injected.Add((signal, now.AddSeconds(delay), now.AddSeconds(delay + seconds)));
+
+    public void ClearInjected() => _injected.Clear();
+
+    public void Update(WorldState ws, BossModule? module, AIHints hints)
+    {
+        _now = ws.CurrentTime;
+        _signals.Clear();
+        _injected.RemoveAll(i => i.Expire <= _now);
+        foreach (var (s, start, expire) in _injected)
+        {
+            if (start > _now)
+            {
+                continue;
+            }
+            // injected signals count down to their own expiry unless they carry their own timing
+            _signals.Add(s with { SecondsLeft = s.SecondsLeft ?? (expire - _now).TotalSeconds });
+        }
+
+        var pc = ws.Party.Player();
+        if (_config.Enabled && module != null && pc != null && !pc.IsDead)
+        {
+            try
+            {
+                Gather(module, hints, pc);
+            }
+            catch (Exception ex)
+            {
+                Service.Logger.Warning($"[Fork] callouts: {ex.Message}"); // a buggy module shouldn't break the overlay
+            }
+        }
+
+        if (_config.Enabled && pc != null && !pc.IsDead && _config.EsunaCallout)
+        {
+            GatherEsuna(ws, pc);
+        }
+        _nextUp = _config.ShowNextUp && module?.StateMachine.ActivePhase != null ? BuildNextUp(module.StateMachine) : "";
+
+        _signals.RemoveAll(s => !_styles.For(s.Id).Show);
+        var wanted = _config.Enabled ? CalloutLogic.Pick(_signals) : null;
+        _tracker.Update(wanted, (_now - DateTime.UnixEpoch).TotalSeconds, _config.MinDisplayTime);
+    }
+
+    private double? SecondsUntil(DateTime activation) => activation == default || activation == DateTime.MinValue || activation == DateTime.MaxValue ? null : (activation - _now).TotalSeconds;
+
+    private bool Relevant(double? t) => t is not { } s || s is > -0.5 and < LookAheadSeconds;
+
+    // like Add, but a missing time (DateTime.MaxValue = none coming) means "not now" instead of "unknown"
+    private void AddTimed(CalloutId id, DateTime activation)
+    {
+        if (SecondsUntil(activation) is { } t && Relevant(t))
+        {
+            _signals.Add(new(id, t));
+        }
+    }
+
+    private void Add(CalloutId id, DateTime activation)
+    {
+        var t = SecondsUntil(activation);
+        if (Relevant(t))
+        {
+            _signals.Add(new(id, t));
+        }
+    }
+
+    private void Gather(BossModule module, AIHints hints, Actor pc)
+    {
+        var slot = module.WorldState.Party.FindSlot(pc.InstanceID);
+
+        // standing in a forbidden zone that goes off soon
+        foreach (var (shape, activation, _) in hints.ForbiddenZones)
+        {
+            var t = SecondsUntil(activation);
+            if (t is { } s && s is > -0.5 and < LookAheadSeconds && shape.Contains(pc.Position))
+            {
+                _signals.Add(new(_config.DirectionWords ? WhichWay(module, pc) : CalloutId.GetOut, s));
+                break; // one GET OUT is enough
+            }
+        }
+
+        // tankbusters and raidwides the module predicts
+        foreach (var p in hints.PredictedDamage)
+        {
+            if (p.Type == AIHints.PredictedDamageType.Tankbuster && (slot >= 0 && p.Players[slot] || _config.TankbustersOnOthers && p.Players.Any()))
+            {
+                Add(CalloutId.Tankbuster, p.Activation);
+            }
+            else if (p.Type == AIHints.PredictedDamageType.Raidwide && p.Players.NumSetBits() > 1)
+            {
+                Add(CalloutId.Raidwide, p.Activation);
+            }
+        }
+
+        // fights with a timeline (Savage, Extreme, Ultimate...) mark raidwides and tankbusters on the timeline instead of with a component
+        if (module.StateMachine.ActivePhase != null)
+        {
+            AddTimed(CalloutId.Raidwide, module.StateMachine.NextTransitionWithFlag(StateMachine.StateHint.Raidwide));
+            if (_config.TankbustersOnOthers || pc.Role == Role.Tank)
+            {
+                AddTimed(CalloutId.Tankbuster, module.StateMachine.NextTransitionWithFlag(StateMachine.StateHint.Tankbuster));
+            }
+        }
+
+        var slotOrZero = slot < 0 ? 0 : slot;
+        foreach (var c in module.Components)
+        {
+            // module hint text ("Go behind!", "GTFO from puddle!"), except components we read as typed data below
+            if (c is not Components.GenericStackSpread and not Components.GenericGaze and not Components.GenericKnockback and not Components.GenericTowers)
+            {
+                _hintScratch.Clear();
+                c.AddHints(slotOrZero, pc, _hintScratch);
+                foreach (var (text, isRisk) in _hintScratch)
+                {
+                    // the generic "you are standing in an AoE" text: handled by the timed GET OUT check instead
+                    if (c is Components.GenericAOEs aoes && text == aoes.WarningText)
+                    {
+                        continue;
+                    }
+                    if (CalloutLogic.FromHint(text, isRisk) is { } s)
+                    {
+                        _signals.Add(s);
+                    }
+                }
+            }
+
+            switch (c)
+            {
+                case Components.GenericStackSpread ss:
+                    foreach (var sp in ss.ActiveSpreads)
+                    {
+                        if (sp.Target == pc)
+                        {
+                            Add(CalloutId.Spread, sp.Activation);
+                        }
+                    }
+                    var stacks = ss.ActiveStacks;
+                    foreach (var st in stacks)
+                    {
+                        if (!ss.IsSpreadTarget(pc) && !st.ForbiddenPlayers[slot < 0 ? 0 : slot])
+                        {
+                            Add(st.Target == pc ? CalloutId.StackOnYou : CalloutId.Stack, st.Activation);
+                            break;
+                        }
+                    }
+                    break;
+                case Components.GenericGaze gz when slot >= 0:
+                    foreach (var eye in gz.ActiveEyes(slot, pc))
+                    {
+                        Add(eye.Inverted ? CalloutId.LookAt : CalloutId.LookAway, eye.Activation);
+                        break;
+                    }
+                    break;
+                case Components.GenericKnockback kb when slot >= 0:
+                    foreach (var k in kb.ActiveKnockbacks(slot, pc))
+                    {
+                        if (!kb.IsImmune(slot, k.Activation))
+                        {
+                            Add(CalloutId.Knockback, k.Activation);
+                            break;
+                        }
+                    }
+                    break;
+                case Components.GenericBaitAway ba:
+                    if (slot >= 0 && !ba.ForbiddenPlayers[slot])
+                    {
+                        foreach (var b in ba.ActiveBaitsOn(pc))
+                        {
+                            Add(CalloutId.BaitAway, b.Activation);
+                            break;
+                        }
+                    }
+                    // baits that only ever land on tanks are tank cleaves/busters, even when the module doesn't flag them as such
+                    if (_config.TankbustersOnOthers || pc.Role == Role.Tank)
+                    {
+                        var baits = ba.ActiveBaits;
+                        if (baits.Count > 0 && baits.TrueForAll(b => b.Target.Role == Role.Tank))
+                        {
+                            Add(CalloutId.Tankbuster, baits[0].Activation);
+                        }
+                    }
+                    break;
+                case Components.GenericTowers tw:
+                    foreach (var tower in tw.Towers)
+                    {
+                        if (!tower.ForbiddenSoakers[slot < 0 ? 0 : slot])
+                        {
+                            Add(CalloutId.Tower, tower.Activation);
+                            break;
+                        }
+                    }
+                    break;
+            }
+        }
+    }
+
+    private void OnStarted(Callout c)
+    {
+        var style = _styles.For(c.Id);
+        if (c.Id == CalloutId.None || _config.Sound == CalloutConfig.SoundMode.Off || !style.Sound)
+        {
+            return;
+        }
+        var volume = _config.VoiceVolume * Math.Clamp(style.Volume, 0, 100) / 100;
+        if (_config.Sound == CalloutConfig.SoundMode.Voice && c.Id != CalloutId.Custom && _voice.HasClip(c.Id))
+        {
+            _voice.Play(c.Id, volume);
+            return;
+        }
+        var tone = ChimeSynth.ToneFor(c.Id);
+        if (!_chimes.TryGetValue(tone, out var wav))
+        {
+            _chimes[tone] = wav = ChimeSynth.Wav(tone);
+        }
+        _voice.PlayWav(wav, volume);
+    }
+
+    // GO BEHIND / GO TO SIDES / GET IN / GET OUT, from where the nearest safe ground is compared to the boss
+    private static CalloutId WhichWay(BossModule module, Actor pc)
+    {
+        var boss = module.PrimaryActor;
+        if (boss.IsDestroyed || SafeGroundOverlay.Current(module, pc)?.BestTarget is not { } target)
+        {
+            return CalloutId.GetOut;
+        }
+        var bossPos = new Vector2(boss.Position.X, boss.Position.Z);
+        var facing = boss.Rotation.ToDirection();
+        return DirectionLogic.Classify(new(pc.Position.X, pc.Position.Z), new(target.X, target.Y), bossPos, new(facing.X, facing.Z), boss.HitboxRadius);
+    }
+
+    private static bool CanCleanse(Actor pc) => pc.Role == Role.Healer || pc.Class == Class.BRD;
+
+    private void GatherEsuna(WorldState ws, Actor pc)
+    {
+        if (!CanCleanse(pc))
+        {
+            return;
+        }
+        foreach (var member in ws.Party.WithoutSlot(excludeAlliance: true))
+        {
+            if (member == pc && !_config.EsunaOnSelf || member.IsDead)
+            {
+                continue;
+            }
+            foreach (var st in member.Statuses)
+            {
+                if (st.ID != 0 && Utils.StatusIsRemovable(st.ID))
+                {
+                    var name = member == pc ? "ME" : member.Name.Split(' ')[0].ToUpperInvariant();
+                    _signals.Add(new(CalloutId.Esuna, null, $"ESUNA: {name}"));
+                    return; // one at a time
+                }
+            }
+        }
+    }
+
+    private static readonly List<(string, double)> _upcoming = [];
+
+    private string BuildNextUp(StateMachine sm)
+    {
+        _upcoming.Clear();
+        var state = sm.ActiveState;
+        var t = state != null ? state.Duration - sm.TimeSinceTransition : 0;
+        for (var i = 0; state != null && i < 30 && _upcoming.Count < 5; ++i)
+        {
+            if (state.Duration >= TimerFilter.PlaceholderDuration)
+            {
+                break;
+            }
+            if (state.Name.Length > 0)
+            {
+                _upcoming.Add((state.Name, t));
+            }
+            state = state.NextStates?.Length == 1 ? state.NextStates[0] : null;
+            t += state?.Duration ?? 0;
+        }
+        return NextUpLogic.Format(_upcoming, _config.NextUpCount, _config.NextUpWindow);
+    }
+
+    private Color ColorOf(Callout c)
+    {
+        var st = _styles.For(c.Id);
+        return st.OwnColor ? new(st.Color) : _config.ColorFor(c.Kind);
+    }
+
+    public void Draw()
+    {
+        if (_nextUp.Length > 0 && _config.Enabled)
+        {
+            var d = ImGui.GetIO().DisplaySize;
+            DrawCentered(ImGui.GetForegroundDrawList(), ImGui.GetFont(), _config.NextUpFontSize, new(d.X * _config.PositionX, d.Y * _config.NextUpPositionY), _nextUp, _config.NextUpColor.ABGR);
+        }
+        if (_tracker.Current is not { } c || string.IsNullOrEmpty(c.Text))
+        {
+            return;
+        }
+        var dl = ImGui.GetForegroundDrawList();
+        var display = ImGui.GetIO().DisplaySize;
+        var font = ImGui.GetFont();
+        var center = new Vector2(display.X * _config.PositionX, display.Y * _config.PositionY);
+        var size = _config.FontSize * _styles.For(c.Id).Size;
+        var y = DrawCentered(dl, font, size, center, c.Text, ColorOf(c).ABGR);
+
+        if (_config.ShowCountdown && c.SecondsLeft is { } t && t > 0)
+        {
+            DrawCentered(dl, font, size * 0.5f, new(center.X, y + size * 0.3f), t.ToString("0.0"), 0xFFFFFFFF);
+        }
+    }
+
+    // draws text centred horizontally on `top.X` with its top at `top.Y` and a black outline; returns the bottom y
+    private static float DrawCentered(ImDrawListPtr dl, ImFontPtr font, float size, Vector2 top, string text, uint color)
+    {
+        var sz = ImGui.CalcTextSizeA(font, size, float.MaxValue, float.MaxValue, text, out _);
+        var pos = new Vector2(top.X - sz.X * 0.5f, top.Y);
+        var outline = Math.Max(2f, size / 24f);
+        const uint black = 0xC0000000;
+        for (var dx = -1; dx <= 1; ++dx)
+        {
+            for (var dy = -1; dy <= 1; ++dy)
+            {
+                if (dx != 0 || dy != 0)
+                {
+                    dl.AddText(font, size, pos + new Vector2(dx, dy) * outline, black, text);
+                }
+            }
+        }
+        dl.AddText(font, size, pos, color, text);
+        return pos.Y + sz.Y;
+    }
+
+    // "/bmc callout test": one of each colour, two seconds apart
+    public void RunTest(DateTime now)
+    {
+        CalloutId[] ids = [CalloutId.GetOut, CalloutId.Stack, CalloutId.Spread, CalloutId.LookAway];
+        for (var i = 0; i < ids.Length; ++i)
+        {
+            Inject(new(ids[i], null), now, 2, 2.5 * i);
+        }
+    }
+}

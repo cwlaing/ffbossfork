@@ -1,29 +1,32 @@
-# [![](https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/BMR_Icon.png)](https://github.com/FFXIV-CombatReborn/BossmodReborn)
+# BossMod Calls
 
-**BossmodReborn**
+A personal fork of [BossMod Reborn](https://github.com/FFXIV-CombatReborn/BossmodReborn) (itself based on [BossMod by awgil](https://github.com/awgil/ffxiv_bossmod)) for reading fights at a glance. **Not affiliated with or supported by the BossMod Reborn team**; please don't send them reports about this fork.
 
-![Github Latest Releases](https://img.shields.io/github/downloads/FFXIV-CombatReborn/BossmodReborn/latest/total.svg?style=for-the-badge)
-![Github License](https://img.shields.io/github/license/FFXIV-CombatReborn/BossmodReborn.svg?label=License&style=for-the-badge)
-[![](https://dcbadge.limes.pink/api/server/p54TZMPnC9)](https://discord.gg/p54TZMPnC9)
+All automation is removed: no AI movement, no rotations, no auto-actions, no auto-targeting. It only watches the fight and shows you things.
 
-BossmodReborn is a community-driven fork of the original Bossmod plugin for Final Fantasy XIV. It aims to enhance your gameplay by providing real-time tactical guidance and tools that simplify complex raid mechanics. This tool is invaluable for optimizing in-game strategies, ensuring precise positioning, and enhancing overall raid performance.
+## What it adds
 
-## Features
+- **AoEs coloured by time left:** faint grey outline when far off, then yellow, orange and red (with an optional flash) as they're about to go off.
+- **Where to go:** green ground that's safe from the next wave, brighter green that stays safe for the next few waves, and an arrow to the nearest bright spot. Can be drawn on the floor.
+- **Big callouts** in the middle of the screen, Cactbot style: GET OUT, GO BEHIND, GO TO SIDES, GET IN, STACK, SPREAD, AWAY FROM PARTY, LOOK AWAY, KNOCKBACK, TAKE TOWER, TANKBUSTER, RAIDWIDE, ESUNA: NAME. Each type has its own colour, size, sound and volume, and can be turned off.
+- **Sounds:** a different alert sound per callout group, or spoken words. Works under Wine/Proton without a speech engine.
+- **Next up:** an optional small line with the next mechanics from the fight timeline ("Raidwide 8s · Stack 14s").
+- **Fights BossMod doesn't cover:** basic callouts from a built-in list of boss abilities (taken from Cactbot's trigger IDs).
+- **Practice drills:** `/bmc practice 1`–`6` spawns fake AoEs around you; drill 5 runs through every callout type while you stand still, with a label saying what's being tested.
+- **Presets:** save your settings under a name and copy them to another machine.
 
-- **Advanced Radar System**: A sophisticated on-screen map displaying player and boss positions, imminent AOEs, and other crucial mechanics. This system helps players visualize the battlefield, simplifying decision-making processes.
-- **Mechanic Descriptors**: Near the radar, you’ll find clear, concise descriptions of upcoming mechanics, global hints for resolving current challenges, and personalized player advice to optimize your response to each situation.
-- **Cooldown Planner**: A tool for meticulous planning of ability usage, ensuring optimal timing for cooldowns and abilities in coordination with raid strategies.
-- **User-Friendly Interface**: Designed with accessibility in mind with a wonderful module viewer by Croizat, the interface is intuitive, allowing players of all skill levels to benefit from the plugin.
-- **Regular Updates**: Committed to staying current with the latest game patches, class updates, and community feedback. PRs will be reviewed, tested, and approved.
+Commands: `/bmc` (settings), `/bmc help`.
 
-## Want to contribute?
+## Install
 
-- Create a fork
-- Make your changes
-- Test the changes
-- Create a PR and point it to main
+In game, open `/xlsettings` → **Experimental** → **Custom Plugin Repositories**, add
 
-## Fork for CN client
-- A fork for players on the CN client can be found on https://github.com/44451516-ff14/BossmodRebornCN.
-- It is not directly supported by the Combat Reborn Team, so any bugs exclusive to that fork need to be fixed by the fork maintainer.
-- Bugs that likely affect both BossmodReborn and the CN fork can still be reported to the Combat Reborn Team.
+```
+https://raw.githubusercontent.com/cwlaing/ffbossfork/main/repo.json
+```
+
+tick it, save, then install **BossMod Calls** from `/xlplugins`. Disable BossMod Reborn while using it, or both will draw.
+
+## Licences
+
+BSD 3-Clause (see `LICENSE`, same as BossMod Reborn). Third-party notices, including Cactbot (Apache-2.0), are in `THIRD_PARTY_NOTICES.md`. Fork changes are listed in `FORK.md`.

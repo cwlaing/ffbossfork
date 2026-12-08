@@ -167,7 +167,7 @@ internal static class SettingsRenderer
 
         var metadata = GeneratedConfigMetadata.Get(type);
         var layout = SettingsLayout.For(type);
-        var display = metadata.DisplayFields;
+        var display = Fork.ForkSettingsFilter.Visible(type, metadata.DisplayFields); // FORK: hide automation settings
         var len = display.Length;
 
         Dictionary<string, string> strip = [];

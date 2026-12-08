@@ -323,6 +323,7 @@ public abstract class BossModule : IDisposable
     {
         // draw background
         DrawArenaBackground(pcSlot, pc);
+        Fork.SafeGroundOverlay.DrawBackground(this, pc); // FORK: green safe ground under the AoEs
 
         var count = Components.Count;
         for (var i = 0; i < count; ++i)
@@ -376,6 +377,7 @@ public abstract class BossModule : IDisposable
                 Arena.ZoneDonut(actor.Position, radius + 2.8f, radius + 3f, Colors.MeleeRangeIndicator);
             }
         }
+        Fork.SafeGroundOverlay.DrawForeground(this, pc); // FORK: arrow to the best spot
         // draw enemies & player
         DrawEnemies(pcSlot, pc);
         Arena.Actor(pc, Colors.PC, true, drawWorld: WindowConfig.ShowActorTrianglesIn3DWorld);
@@ -557,7 +559,7 @@ public abstract class BossModule : IDisposable
         }
 
         CalculateModuleAIHints(slot, actor, assignment, hints);
-        if (!WindowConfig.AllowAutomaticActions && AI.AIManager.Instance?.Beh == null && Autorotation.MiscAI.NormalMovement.Instance == null)
+        if (true) // FORK: nothing executes actions in this fork, so always drop requested actions (upstream: only when automation is off)
         {
             hints.ActionsToExecute.Clear();
         }

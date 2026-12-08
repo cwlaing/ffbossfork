@@ -1,0 +1,1195 @@
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Doom | GainsEffect |  | Cleanse Doom | NOT-IN-BMR
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Lightning Resistance Down Swap | GainsEffect |  | tankSwap | NOT-IN-BMR
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Blade of Darkness | StartsUsing | 9DFD/9DFB/9DFF | ${mech} => ${followup} | Ch01CloudOfDarknessEnums.BladeOfDarknessR; Ch01CloudOfDarknessEnums.BladeOfDarknessL; Ch01CloudOfDarknessEnums.BladeOfDarknessC
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Deluge of Darkness | StartsUsing | 9E3D/9E01 | bleedAoe | Ch01CloudOfDarknessEnums.DelugeOfDarkness1; Ch01CloudOfDarknessEnums.DelugeOfDarkness2
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Grim Embrace Collector | StartsUsing | 9E39/9E3A | ? | Ch01CloudOfDarknessEnums.GrimEmbraceForward; Ch01CloudOfDarknessEnums.GrimEmbraceBackward
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Deadly Embrace | GainsEffect |  | Bait hand, dodge backwards | NOT-IN-BMR
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Rapid-sequence Particle Beam | StartsUsing | 9E40 | Wild Charge (alliances) | Ch01CloudOfDarknessEnums.RapidSequenceParticleBeam
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Unholy Darkness | StartsUsing | A12D | healerGroups | Ch01CloudOfDarknessEnums.UnholyDarkness
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Flare Marker | HeadMarker |  | Flare on you | NOT-IN-BMR
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Break IV | StartsUsing | 9E4F | lookAway | Ch01CloudOfDarknessEnums.BreakBoss
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Endeath IV Collector | StartsUsing | 9E53 | ? | Ch01CloudOfDarknessEnums.Endeath
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Enaero IV Collector | StartsUsing | 9E54 | ? | Ch01CloudOfDarknessEnums.Enaero
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Death IV | StartsUsing | 9E43 | Far away => in | Ch01CloudOfDarknessEnums.Death
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Aero IV | StartsUsing | 9E4C | knockback | Ch01CloudOfDarknessEnums.Aero
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Flood of Darkness Raidwide | StartsUsing | 9E3E/9E07 | aoe | Ch01CloudOfDarknessEnums.FloodOfDarkness1; Ch01CloudOfDarknessEnums.FloodOfDarkness2
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Inner/Outer Darkness Gain | GainsEffect |  | ? | NOT-IN-BMR
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Inner/Outer Darkness Lose | LosesEffect |  | ? | NOT-IN-BMR
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Dark Dominion | StartsUsing | 9E08 | aoe | Ch01CloudOfDarknessEnums.DarkDominion
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Side Collector | Ability | 9E08/9E2E | ? | Ch01CloudOfDarknessEnums.DarkDominion; Ch01CloudOfDarknessEnums.TeleportAdd
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Atomos Spawn | AddedCombatant |  | killAdds | NOT-IN-BMR
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Particle Concentration | Ability | 9E18 | Get Towers | Ch01CloudOfDarknessEnums.ParticleConcentration
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Ghastly Gloom | StartsUsing | 9E09/9E0B | Corners | Ch01CloudOfDarknessEnums.GhastlyGloomCross; Ch01CloudOfDarknessEnums.GhastlyGloomDonut
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Flood of Darkness Interrupt | StartsUsing | 9E37 | interruptIfPossible | Ch01CloudOfDarknessEnums.FloodOfDarknessAdd
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Chaos-condensed Particle Beam | StartsUsing | 9E0D | stackMarker | Ch01CloudOfDarknessEnums.ChaosCondensedParticleBeam
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Diffusive-force Particle Beam | StartsUsing | 9E10 | spread | Ch01CloudOfDarknessEnums.DiffusiveForceParticleBeam
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Active-pivot Particle Beam | StartsUsing | 9E13/9E15 | Rotate ${rotateStr} | Ch01CloudOfDarknessEnums.ActivePivotParticleBeamCW; Ch01CloudOfDarknessEnums.ActivePivotParticleBeamCCW
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Curse Of Darkness AoE | StartsUsing | 9E33 | aoe | Ch01CloudOfDarknessEnums.CurseOfDarknessAOE
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Curse Of Darkness Face Laser | GainsEffect |  | Face Laser Out | NOT-IN-BMR
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Excruciate | StartsUsing | 9E36 | tankCleave | Ch01CloudOfDarknessEnums.Excruciate
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Core-lateral Phaser 9E2F | StartsUsing | 9E2F | Sides => middle | Ch01CloudOfDarknessEnums.CoreLateralPhaser
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Lateral-core Phaser 9E30 | StartsUsing | 9E30 | Middle => sides | Ch01CloudOfDarknessEnums.LateralCorePhaser
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Evil Seed | HeadMarker |  | Place Bramble | NOT-IN-BMR
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Thorny Vine | GainsEffect |  | breakChains | NOT-IN-BMR
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic The Third Art of Darkness Collector | HeadMarker |  | ? | NOT-IN-BMR
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic The Third Art of Darkness Initial | StartsUsing | 9E20/9E23 | Start ${first} | Ch01CloudOfDarknessEnums.ThirdArtOfDarknessR; Ch01CloudOfDarknessEnums.ThirdArtOfDarknessL
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic The Third Art of Darkness | StartsUsing | 9E20/9E23 | ${first} => ${second} => ${third} | Ch01CloudOfDarknessEnums.ThirdArtOfDarknessR; Ch01CloudOfDarknessEnums.ThirdArtOfDarknessL
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic The Third Art of Darkness Cleanup | Ability | 9E20/9E23 | ? | Ch01CloudOfDarknessEnums.ThirdArtOfDarknessR; Ch01CloudOfDarknessEnums.ThirdArtOfDarknessL
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Looming Chaos | StartsUsing | A2CB | AoE + player swaps | Ch01CloudOfDarknessEnums.LoomingChaosAOE
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Looming Chaos Enmity Reset | Ability | A2CB | Provoke Boss | Ch01CloudOfDarknessEnums.LoomingChaosAOE
+alliance/cloud_of_darkness_chaotic | Cloud Chaotic Feint Particle Beam | HeadMarker |  | Chasing AoE on YOU | NOT-IN-BMR
+alliance/jeuno-first-walk | Jeuno First Walk Prishe Banishga | StartsUsing | 9FE7 | aoe | A11PrisheEnums.Banishga
+alliance/jeuno-first-walk | Jeuno First Walk Prishe Knuckle Sandwich | StartsUsing | 9FE8/9FE9/9FEA | Outside small circle => in | A11PrisheEnums.KnuckleSandwichVisual1; A11PrisheEnums.KnuckleSandwichVisual2; A11PrisheEnums.KnuckleSandwichVisual3
+alliance/jeuno-first-walk | Jeuno First Walk Prishe Nullifying Dropkick | HeadMarker | 023A | sharedTankBuster | A30ShantotoEnums.Icon_m0926trg_t0a1
+alliance/jeuno-first-walk | Jeuno First Walk Prishe Banish Storm | Ability | 9FF2 | Avoid radiating circles | A11PrisheEnums.BanishStorm
+alliance/jeuno-first-walk | Jeuno First Walk Prishe Holy | HeadMarker | 00D7 | spread | A32AlexanderEnums.Icon_target_ae_shine_s5x
+alliance/jeuno-first-walk | Jeuno First Walk Prishe Auroral Uppercut | StartsUsing | 9FF6/9FF7/9FF8 | Knockback (short) | A11PrisheEnums.AuroralUppercut1; A11PrisheEnums.AuroralUppercut2; A11PrisheEnums.AuroralUppercut3
+alliance/jeuno-first-walk | Jeuno First Walk Prishe Banishga IV | StartsUsing | 9FFA | aoe | A11PrisheEnums.BanishgaIV
+alliance/jeuno-first-walk | Jeuno First Walk Prishe Banishga IV Orbs | Ability | 9FFA | Avoid exploding orbs | A11PrisheEnums.BanishgaIV
+alliance/jeuno-first-walk | Jeuno First Walk Aquarius Hundred Fists | StartsUsing | 9EC8 | interruptIfPossible | A10Aquarius.HundredFists
+alliance/jeuno-first-walk | Jeuno First Walk Fafnir Dark Matter Blast | StartsUsing | 9F96 | aoe | A12FafnirEnums.DarkMatterBlast
+alliance/jeuno-first-walk | Jeuno First Walk Fafnir Spike Flail | StartsUsing | A09A | goFront | A12FafnirEnums.SpikeFlail
+alliance/jeuno-first-walk | Jeuno First Walk Fafnir Touchdown | StartsUsing | A09C | Get out toward ${safeDir} | A12FafnirEnums.Touchdown
+alliance/jeuno-first-walk | Jeuno First Walk Fafnir Baleful Breath | StartsUsing | 9BF2 | stackMarker | A12FafnirEnums.BalefulBreath
+alliance/jeuno-first-walk | Jeuno First Walk Fafnir Sharp Spike Collect | HeadMarker | 0156 | ? | Ad011PariofPlentyEnums._Gen_Icon_tank_lockonae_4m_5s_01t; A12FafnirEnums.SharpSpike; Ch01CloudOfDarknessEnums.Excruciate; C013PariOfPlentyEnums.Tankbuster
+alliance/jeuno-first-walk | Jeuno First Walk Fafnir Sharp Spike Call | StartsUsing | 9F97 | tankCleaveOnYou | A12FafnirEnums.SharpSpike
+alliance/jeuno-first-walk | Jeuno First Walk Fafnir Horrid Roar Spread | HeadMarker | 01F3 | spread | Ad013LoneSwordmasterEnums.SilentEight; A12FafnirEnums.HorridRoar; C012LoneSwordmasterEnums.Spread; Ex7DoomtrainEnums.Plummet; T07DoomtrainEnums.Plummet
+alliance/jeuno-first-walk | Jeuno First Walk Fafnir Absolute Terror | StartsUsing | 9F8D | goSides | A12FafnirEnums.AbsoluteTerror
+alliance/jeuno-first-walk | Jeuno First Walk Fafnir Winged Terror | StartsUsing | 9F8F | goMiddle | A12FafnirEnums.WingedTerror
+alliance/jeuno-first-walk | Jeuno First Walk Fafnir Hurricane Wing Raidwide | StartsUsing | 9F71 | AoE x10 | A12FafnirEnums.HurricaneWingRaidwide
+alliance/jeuno-first-walk | Jeuno First Walk Fafnir Hurricane Wing Outer Ring | StartsUsing | 9F78 | Rings out to in | A12FafnirEnums.HurricaneWingLongShrinking1
+alliance/jeuno-first-walk | Jeuno First Walk Fafnir Hurricane Wing Inner Ring | StartsUsing | 9F7D | Rings in to out | A12FafnirEnums.HurricaneWingLongExpanding1
+alliance/jeuno-first-walk | Jeuno First Walk Sprinkler Mysterious Light | StartsUsing | A2C3 | lookAwayFromSource | A10Groundskeeper.MysteriousLight
+alliance/jeuno-first-walk | Jeuno First Walk Despot Scrapline Storm | StartsUsing | 9ECA | getOutThenIn | A10Despot.ScraplineStorm
+alliance/jeuno-first-walk | Jeuno First Walk Despot Panzerfaust | StartsUsing | A2E2 | interruptIfPossible | A10Despot.Panzerfaust
+alliance/jeuno-first-walk | Jeuno First Walk Angels CloudSplitter Collect | HeadMarker | 01D0 | ? | A13ArkAngelsEnums.Cloudsplitter
+alliance/jeuno-first-walk | Jeuno First Walk Angels CloudSplitter Call | StartsUsing | A076 | tankCleaveOnYou | A13ArkAngelsEnums.Cloudsplitter
+alliance/jeuno-first-walk | Jeuno First Walk Angels Gekko | StartsUsing | A07A | lookAwayFromSource | A13ArkAngelsEnums.TachiGekko
+alliance/jeuno-first-walk | Jeuno First Walk Angels Meteor | StartsUsing | A08A | interruptIfPossible | A13ArkAngelsEnums.Meteor
+alliance/jeuno-first-walk | Jeuno First Walk Spiral Finish | StartsUsing | A06C | knockback | A13ArkAngelsEnums.SpiralFinish
+alliance/jeuno-first-walk | Jeuno First Walk Angels Havoc Spiral Clockwise | HeadMarker | 00A7 | clockwise | A13ArkAngelsEnums.RotateCW; Ex4ZeleniaEnums.RotateCW
+alliance/jeuno-first-walk | Jeuno First Walk Angels Havoc Spiral Counterclockwise | HeadMarker | 00A8 | counterclockwise | A13ArkAngelsEnums.RotateCCW; Ex4ZeleniaEnums.RotateCCW
+alliance/jeuno-first-walk | Jeuno First Walk Angels Dragonfall | StartsUsing | A07E | stacks | A13ArkAngelsEnums.Dragonfall
+alliance/jeuno-first-walk | Jeuno First Walk Angels Arrogance Incarnate | HeadMarker | 0131 | stackMarkerOn | A13ArkAngelsEnums.ArroganceIncarnate; A30ShantotoEnums.Icon_com_share4a1; A35ShinryuParadoxEnums.Stack; M06NSugarRiotEnums.PuddingParty; M09NVampFataleEnums.BrutalRain; M06SSugarRiotEnums.PuddingParty; M09SVampFataleEnums.ShareMulti; M11STheTyrantEnums.MassiveMeteorIcon; Un4TsukuyomiEnums.Lunacy
+alliance/jeuno-first-walk | Jeuno First Walk Angels Guillotine | StartsUsing | A067 | getBehind | A13ArkAngelsEnums.Guillotine
+alliance/jeuno-first-walk | Jeuno First Walk Angels Dominion Slash | StartsUsing | A085 | aoe | A13ArkAngelsEnums.DominionSlash
+alliance/jeuno-first-walk | Jeuno First Walk Angels Holy | StartsUsing | A089 | aoe | A13ArkAngelsEnums.Holy
+alliance/jeuno-first-walk | Jeuno First Walk Angels Proud Palisade | AddedCombatant |  | Kill Ark Shield | NOT-IN-BMR
+alliance/jeuno-first-walk | Jeuno First Walk Angels Mijin Gakure | LosesEffect |  | Interrupt HM | NOT-IN-BMR
+alliance/jeuno-first-walk | Jeuno First Walk Angels Chasing Tether | Tether | 0125 | Chasing tether -- run away! | NOT-IN-BMR
+alliance/jeuno-first-walk | Jeuno First Walk Angels Critical Reaver | StartsUsing | A13B | interruptIfPossible | A13ArkAngelsEnums.CriticalReaverEnrage
+alliance/jeuno-first-walk | Jeuno First Walk Shadow Lord Umbra Smash | StartsUsing | 9F5B | Avoid Radiating Lines | A14ShadowLordEnums.UmbraSmashBoss
+alliance/jeuno-first-walk | Jeuno First Walk Shadow Lord Flames Of Hatred | StartsUsing | 9F69 | aoe | A14ShadowLordEnums.FlamesOfHatred
+alliance/jeuno-first-walk | Jeuno First Walk Shadow Lord Cthonic Fury | StartsUsing | 9F4A/9F4B | aoe | A14ShadowLordEnums.CthonicFuryStart; A14ShadowLordEnums.CthonicFuryEnd
+alliance/jeuno-first-walk | Jeuno First Walk Shadow Lord Burning Battlements | StartsUsing | 9F4F | ? | A14ShadowLordEnums.BurningBattlements
+alliance/jeuno-first-walk | Jeuno First Walk Shadow Lord Burning Keep | StartsUsing | 9F4E | ? | A14ShadowLordEnums.BurningKeep
+alliance/jeuno-first-walk | Jeuno First Walk Shadow Lord Burning Moat | StartsUsing | 9F4D | Get in circles | A14ShadowLordEnums.BurningMoat
+alliance/jeuno-first-walk | Jeuno First Walk Shadow Lord Burning Court | StartsUsing | 9F4C | Out of circles | A14ShadowLordEnums.BurningCourt
+alliance/jeuno-first-walk | Jeuno First Walk Shadow Lord Implosion | StartsUsing | 9F44/9F45 | Go left + get out | A14ShadowLordEnums.ImplosionL; A14ShadowLordEnums.ImplosionR
+alliance/jeuno-first-walk | Jeuno First Walk Lordly Shadow Implosion | StartsUsing | 9F44/9F45 | Left of shadow + get out | A14ShadowLordEnums.ImplosionL; A14ShadowLordEnums.ImplosionR
+alliance/jeuno-first-walk | Jeuno Firest Walk Shadow Lord Dark Nebula | StartsUsing | 9F50 | 4x knockback from lines | A14ShadowLordEnums.DarkNebula
+alliance/jeuno-first-walk | Jeuno First Walk Shadow Lord Echoes Of Agony | HeadMarker | 0221 | stackMarkerOn | A14ShadowLordEnums.EchoesOfAgony
+alliance/jeuno-first-walk | Jeuno First Walk Shadow Lord Tera Slash | SystemLogMessage | 29AB | bigAoe | NOT-IN-BMR
+alliance/jeuno-first-walk | Jeuno First Walk Shadow Lord Unbridled Rage Collect | HeadMarker | 01D7 | ? | Ad012DaryaTheSeamaidEnums.TankLaserLockon; A14ShadowLordEnums.UnbridledRage; A32AlexanderEnums.DivineBolt; Ex8EnuoEnums.Icon_tank_laser_5sec_lockon_c0a1; M04NWickedThunderEnums.WickedJolt; M05NDancingGreenEnums.DeepCut; M02SHoneyBLovelyEnums.StingingSlash; M04SWickedThunderEnums.WickedJolt; M05SDancingGreenEnums.DeepCut; V13DaryaTheSeamaidEnums.TankLaserLockon
+alliance/jeuno-first-walk | Jeuno First Walk Shadow Lord Unbridled Rage Call | StartsUsing | 9F67 | tankCleaveOnYou | A14ShadowLordEnums.UnbridledRage
+alliance/jeuno-first-walk | Jeuno First Walk Shadow Lord Dark Nova | HeadMarker | 0137 | spread | A14ShadowLordEnums.DarkNova; M11NTheTyrantEnums.RawSteelSpread
+alliance/jeuno-first-walk | Jeuno First Walk Shadow Lord Binding Sigil | StartsUsing | 9F55 | Dodge puddles 3 to 1 | A14ShadowLordEnums.BindingSigil
+alliance/jeuno-first-walk | Jeuno First Walk Shadow Lord Damning Strikes | StartsUsing | 9F57 | getTowers | A14ShadowLordEnums.DamningStrikes1
+alliance/jeuno-first-walk | Jeuno First Walk Shadow Lord Nightfall Slash | StartsUsing | A424/A425/A426/A427 | Start right => left => back | A14ShadowLordEnums.GigaSlashNightfallLRF; A14ShadowLordEnums.GigaSlashNightfallLRB; A14ShadowLordEnums.GigaSlashNightfallRLF; A14ShadowLordEnums.GigaSlashNightfallRLB
+alliance/jeuno-first-walk | Jeuno First Walk Lordly Shadow Umbra Smash | StartsUsing | 9F53 | Dodge Exalines, out => in | A14ShadowLordEnums.UmbraSmashClone
+alliance/jeuno-first-walk | Jeuno First Walk Shadow Lord Doom Arc | StartsUsing | 9F66 | bleedAoe | A14ShadowLordEnums.DoomArc
+alliance/windurst-third-walk | Windurst Third Walk Shantotto Flare Play | StartsUsing | C427 | aoe | A30ShantotoEnums.FlarePlay
+alliance/windurst-third-walk | Windurst Third Walk Shantotto Vidohunir | HeadMarker |  | tankCleave | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Shantotto Empirical Research | StartsUsing | C41E | awayFromFront | A30ShantotoEnums.EmpiricalResearch
+alliance/windurst-third-walk | Windurst Third Walk Shantotto Superior Stone AOE | StartsUsing | C411 | aoe | A30ShantotoEnums.SuperiorStoneII
+alliance/windurst-third-walk | Windurst Third Walk Shantotto Superior Stone Crusher | MapEffect |  | ${dir} + ${prox} | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Shantotto Ley Line Entity Collect | ActorSetPos |  | ? | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Shantotto Circumscribed Fire Counter | StartsUsing | C419/C41A | ? | A30ShantotoEnums.CircumscribedFire; A30ShantotoEnums.CircumscribedFire1
+alliance/windurst-third-walk | Windurst Third Walk Shantotto Circumscribed Fire Initial Call | StartsUsing | C419 | getUnder | A30ShantotoEnums.CircumscribedFire
+alliance/windurst-third-walk | Windurst Third Walk Shantotto Circumscribed Fire Subsequent Call | Ability | C419/C41A | Move ${dir} + ${under} | A30ShantotoEnums.CircumscribedFire; A30ShantotoEnums.CircumscribedFire1
+alliance/windurst-third-walk | Windurst Third Walk Shantotto Thunder And Error | HeadMarker |  | spread | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Shantotto Large Specimen | StartsUsing | C40A | Avoid Proximity AoEs | A30ShantotoEnums.LargeSpecimen
+alliance/windurst-third-walk | Windurst Third Walk Shantotto Stardust Specimen | HeadMarker |  | stackMarkerOn | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Shantotto Shockwave | StartsUsing | C40B | aoe | A30ShantotoEnums.Shockwave
+alliance/windurst-third-walk | Windurst Third Walk Shantotto Hollow King Final Exam Super Nova | HeadMarker |  | stackMarkerOn | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Shantotto Easterly Winds | GainsEffect |  | Knockback west into wall | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Shantotto Westerly Winds | GainsEffect |  | Knockback east into wall | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Lamia No.2 Pinning Shot | HeadMarker |  | tankCleave | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Nemean Lion Fulmination Khalkeos | StartsUsing | C3AC | aoe | A31AlZahbi.FulminationKhalkeos
+alliance/windurst-third-walk | Windurst Third Walk Medusa Swarmsinger Left Shadow Slash | StartsUsing | C3B3 | goRight | A31AlZahbi.LeftShadowSlash
+alliance/windurst-third-walk | Windurst Third Walk Medusa Swarmsinger Right Shadow Slash | StartsUsing | C3B2 | goLeft | A31AlZahbi.RightShadowSlash
+alliance/windurst-third-walk | Windurst Third Walk Medusa Swarmsinger Bellowing Grunt | StartsUsing | C3B7 | aoe | A31AlZahbi.BellowingGrunt
+alliance/windurst-third-walk | Windurst Third Walk Medusa Swarmsinger Disregard | StartsUsing | C3B4 | aoe | A31AlZahbi.DisregardRaidwide
+alliance/windurst-third-walk | Windurst Third Walk Medusa Swarmsinger Petrifaction | StartsUsing | C3B6 | lookAwayFromSource | A31AlZahbi.Petrifaction
+alliance/windurst-third-walk | Windurst Third Walk Alexander Banishga Raidwide | StartsUsing | C427 | aoe | A30ShantotoEnums.FlarePlay
+alliance/windurst-third-walk | Windurst Third Walk Alexander Banishga Spread | HeadMarker |  | spread | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Alexander Divine Arrow Clockwise | HeadMarker |  | ${behind} => ${dir} | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Alexander Divine Arrow Counterclockwise | HeadMarker |  | ${behind} => ${dir} | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Alexander Divine Spear Collect | StartsUsingExtra | C3DF | ? | A32AlexanderEnums.DivineSpear1
+alliance/windurst-third-walk | Windurst Third Walk Alexander Divine Spear Call | StartsUsing | C3DF | Pinwheel: Lean ${rot} close | A32AlexanderEnums.DivineSpear1
+alliance/windurst-third-walk | Windurst Third Walk Alexander Impartial Ruling Left | StartsUsing | C3E0 | goRightThenLeft | A32AlexanderEnums.ImpartialRuling1
+alliance/windurst-third-walk | Windurst Third Walk Alexander Impartial Ruling Right | StartsUsing | C3E1 | goLeftThenRight | A32AlexanderEnums.ImpartialRuling2
+alliance/windurst-third-walk | Windurst Third Walk Alexander Karmic Shielding | StartsUsing | C5FE | Attack only unshielded Gordius | A32AlexanderEnums.KarmicShielding
+alliance/windurst-third-walk | Windurst Third Walk Alexander Divine Judgment | StartsUsing | C3E9 | aoe | A32AlexanderEnums.DivineJudgment
+alliance/windurst-third-walk | Windurst Third Walk Alexander Divine Bolt | HeadMarker |  | tankCleave | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Promathia Empty Salvation | StartsUsing | C48D | aoe | A34PromathiaEnums.EmptySalvation
+alliance/windurst-third-walk | Windurst Third Walk Promathia Pestilent Penance Activate | StartsUsing | C49C | ? | A34PromathiaEnums.PestilentPenanceLink
+alliance/windurst-third-walk | Windurst Third Walk Promathia Pestilent Penance Deactivate | Ability | C49C | ? | A34PromathiaEnums.PestilentPenanceLink
+alliance/windurst-third-walk | Windurst Third Walk Promathia Wheel Of Impregnability | Ability | C491 | ${out} + ${behind} => avoid lasers | A34PromathiaEnums.WheelOfImpregnabilityCast
+alliance/windurst-third-walk | Windurst Third Walk Promathia Bastion Of Twilight | Ability | C492 | ${behind} + ${under} | A34PromathiaEnums.BastionOfTwilightCast
+alliance/windurst-third-walk | Windurst Third Walk Promathia Shinryu Hollow King Comet Dark Nova Collect | HeadMarker |  | ? | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Promathia Comet Call | HeadMarker |  | tankCleaveOnYou | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Promathia Meteor | HeadMarker |  | spread | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Promathia Infernal Deliverance Towers | StartsUsing | C49E | getTowers | A34PromathiaEnums.InfernalDeliverance
+alliance/windurst-third-walk | Windurst Third Walk Promathia Infernal Deliverance Puddles | Ability | C49F | moveAway | A34PromathiaEnums.InfernalDeliveranceTower
+alliance/windurst-third-walk | Windurst Third Walk Empty Thinker Winds Of Promyvion | StartsUsing | C4B0/C4B1 | clockwise | A34PromathiaEnums.WindsOfPromyvion; A34PromathiaEnums.WindsOfPromyvionCast
+alliance/windurst-third-walk | Windurst Third Walk Empty Weeper Auroral Drape | StartsUsing | C4B3 | Go To Safe Corner | A34PromathiaEnums.AuroralDrape
+alliance/windurst-third-walk | Windurst Third Walk Empty Wanderer Empty Beleaguer | StartsUsing | C4AF | Dodge 2-1 | A34PromathiaEnums.EmptyBeleaguer
+alliance/windurst-third-walk | Windurst Third Walk Promathia Deadly Rebirth | StartsUsing | C4AB | AoE + stun | A34PromathiaEnums.DeadlyRebirth
+alliance/windurst-third-walk | Windurst Third Walk Promathia Malevolent Blessing Left | StartsUsing | C497 | right | A34PromathiaEnums.MalevolentBlessing2
+alliance/windurst-third-walk | Windurst Third Walk Promathia Malevolent Blessing Right | StartsUsing | C496 | left | A34PromathiaEnums.MalevolentBlessing1
+alliance/windurst-third-walk | Windurst Third Walk Promathia Malevolent Blessing Deactivate | Ability | C496/C497 | ? | A34PromathiaEnums.MalevolentBlessing1; A34PromathiaEnums.MalevolentBlessing2
+alliance/windurst-third-walk | Windurst Third Walk Promathia Fleeting Eternity Tracker | StartsUsing | C48E | ? | A34PromathiaEnums.FleetingEternity
+alliance/windurst-third-walk | Windurst Third Walk Promathia Earthbound Heaven Tracker | StartsUsing | C49D | ? | A34PromathiaEnums.EarthboundHeaven
+alliance/windurst-third-walk | Windurst Third Walk Shinryu Cosmic Breath | StartsUsing | BFD1 | Go lower platform | A35ShinryuParadoxEnums.CosmicBreathVisual1
+alliance/windurst-third-walk | Windurst Third Walk Shinryu Cosmic Tail | StartsUsing | BFD4 | Go upper platform | A35ShinryuParadoxEnums.CosmicTailVisual1
+alliance/windurst-third-walk | Windurst Third Walk Shinryu Waning Light Gain | GainsEffect |  | Light safe later | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Shinryu Waxing Dark Gain | GainsEffect |  | Dark safe later | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Shinryu Twilight Nebula | StartsUsing | BFD9 | Up on light platform | A35ShinryuParadoxEnums.TwilightNebula1
+alliance/windurst-third-walk | Windurst Third Walk Shinryu Cataclysmic Vortex Look Away | HeadMarker |  | lookAway | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Shinryu Cataclysmic Vortex Look Towards | HeadMarker |  | lookTowards | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Shinryu Cataclysmic Vortex Stillness | HeadMarker |  | stopEverything | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Shinryu Cataclysmic Vortex Motion | HeadMarker |  | moveAround | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Shinryu Atomic Tail | StartsUsing | BFEA | Go upper platform | A35ShinryuParadoxEnums.AtomicTail
+alliance/windurst-third-walk | Windurst Third Walk Hollow King Clashing | GainsEffect |  | ? | NOT-IN-BMR
+alliance/windurst-third-walk | Windurst Third Walk Hollow King Celestial Trail | StartsUsing | BFF4 | getTowers | A35ShinryuParadoxEnums.CelestialTrailTower
+alliance/windurst-third-walk | Windurst Third Walk Hollow King Empty Proclamation | StartsUsing | C01B | aoe | A35ShinryuParadoxEnums.EmptyProclamation
+alliance/windurst-third-walk | Windurst Third Walk Hollow King Twin Blaze Left | StartsUsing | C005 | ${in} + ${left} | A35ShinryuParadoxEnums.TwinBlazeVisual1
+alliance/windurst-third-walk | Windurst Third Walk Hollow King Twin Blaze Right | StartsUsing | C006 | ${in} + ${right} | A35ShinryuParadoxEnums.TwinBlazeVisual2
+alliance/windurst-third-walk | Windurst Third Walk Hollow King Cataclysmic Blade | StartsUsing | C009 | Avoid sword cones | A35ShinryuParadoxEnums.CataclysmicBladeVisual
+raid/r10n | R10N ActorSetPos Tracker | ActorSetPos |  | ? | NOT-IN-BMR
+raid/r10n | R10N AddedCombatant Tracker | AddedCombatant |  | ? | NOT-IN-BMR
+raid/r10n | R10N Hot Impact Buster | HeadMarker |  | sharedTankBuster | NOT-IN-BMR
+raid/r10n | R10N Deep Impact Buster | HeadMarker |  | tankBuster | NOT-IN-BMR
+raid/r10n | R10N Pyrotation Stack | HeadMarker |  | stackMarkerOn | NOT-IN-BMR
+raid/r10n | R10N Alley-oop Inferno Spread | HeadMarker |  | spread | NOT-IN-BMR
+raid/r10n | R10N Cutback Blaze Spread | HeadMarker |  | Spread Fire Cone | NOT-IN-BMR
+raid/r10n | R10N Sick Swell Wave Collector | Tether | 0174 | ? | NOT-IN-BMR
+raid/r10n | R10N Sick Swell | StartsUsingExtra | B593 | KB from ${dir1} + away from ${dir2} | M10NDaringDevilsEnums.SickestTakeOff1
+raid/r10n | R10N Deep Varial | StartsUsingExtra | B598 | Go North Edge | M10NDaringDevilsEnums.DeepVarial1
+raid/r10n | R10N Xtreme Spectacular | StartsUsing | B5A1 | Go N/S + Big AoE | M10NDaringDevilsEnums.XtremeSpectacular1
+raid/r10n | R10N Hot Aerial | StartsUsing | B58A | Soak Towers | M10NDaringDevilsEnums.HotAerial
+raid/r10n | R10N Steam Burst | ActorControlExtra |  | Away from exploding orbs | NOT-IN-BMR
+raid/r10n | R10N Alley-oop Maelstrom | StartsUsing | B59E | Dodge Cones x2 | M10NDaringDevilsEnums.AlleyOopMaelstrom1
+raid/r10n | R10N Firesnaking/Watersnaking AoE | StartsUsing | B57E | aoe | M10NDaringDevilsEnums.Firesnaking
+raid/r10n | R10N Snaking Counter | HeadMarker |  | ? | NOT-IN-BMR
+raid/r10n | R10N Snaking Pattern Collector | MapEffect |  | ? | NOT-IN-BMR
+raid/r10n | R10N Snaking Bait | HeadMarker |  | Bait ${elem} cone from ${dir} | NOT-IN-BMR
+raid/r10s | R10S Phase Tracker | StartsUsing |  | ? | NOT-IN-BMR
+raid/r10s | R10S ActorSetPos Tracker | ActorSetPos |  | ? | NOT-IN-BMR
+raid/r10s | R10S AddedCombatant Tracker | AddedCombatant |  | ? | NOT-IN-BMR
+raid/r10s | R10S Hot Impact Buster | HeadMarker |  | sharedTankBuster | NOT-IN-BMR
+raid/r10s | R10S Flame Floater Order | GainsEffect |  | ${order} bait | NOT-IN-BMR
+raid/r10s | R10S Alley-oop Inferno Spread | HeadMarker |  | Out + Spread => Stack Near Blue | NOT-IN-BMR
+raid/r10s | R10S Pyrotation Stack | HeadMarker |  | ${stack} Near Blue | NOT-IN-BMR
+raid/r10s | R10S Sickest Take-off Debuff | GainsEffect |  | Water Stack | NOT-IN-BMR
+raid/r10s | R10S Sick Swell Wave Collector | Tether |  | ? | NOT-IN-BMR
+raid/r10s | R10S Sick Swell | StartsUsingExtra | B5CE | KB from ${dir1} + away from ${dir2} | M10STheXtremesEnums.SickestTakeOff
+raid/r10s | R10S Sick Swell Wave Collector (Snaking) | Tether |  | Wave ${waveDir}/Cone ${coneDir} | NOT-IN-BMR
+raid/r10s | R10S Xtreme Spectacular | StartsUsing | B5D9 | Go N/S + Big AoE | M10STheXtremesEnums.XtremeSpectacularCastRed
+raid/r10s | R10S Snaking Flags Collector | MapEffect |  | ${water}: ${waterMech}/${fire}: ${fireMech} | NOT-IN-BMR
+raid/r10s | R10S Deep Impact Buster | StartsUsing | B5B7 | Be Near Blue | M10STheXtremesEnums.DeepImpactCast
+raid/r10s | R10S Firesnaking/WaterSnaking | StartsUsing | B381 | bigAoe | M10STheXtremesEnums.Firesnaking
+raid/r10s | R10S Snaking Debuff Cleanup | LosesEffect |  | ? | NOT-IN-BMR
+raid/r10s | R10S Snaking Debuff Target | GainsEffect |  | Red\ | NOT-IN-BMR
+raid/r10s | R10S Deep Varial | MapEffect |  | Water Stack | NOT-IN-BMR
+raid/r10s | R10S Hot Aerial | StartsUsing | B5C4 | Bait Hot Aerial | M10STheXtremesEnums.HotAeriaCast
+raid/r10s | R10S Deep Aerial Tower | StartsUsing | B5E3 | Get Tower | M10STheXtremesEnums.DeepAerialCast
+raid/r10s | R10S Xtreme Wave Tethers | HeadMarker |  | Red Tether on YOU | NOT-IN-BMR
+raid/r10s | R10S Flame Floater Split | StartsUsing | B5D4 | E/W Groups, Out of Middle | M10STheXtremesEnums.FlameFloaterSplitCast
+raid/r10s | R10S Xtreme Firesnaking/WaterSnaking | StartsUsing | B5AE | bigAoe | M10STheXtremesEnums.XtremeFiresnaking
+raid/r10s | R10S Xtreme Firesnaking/WaterSnaking Debuffs | GainsEffect |  | Red Debuff (Fire) | NOT-IN-BMR
+raid/r11n | R11N Ultimate Trophy Weapons Phase | StartsUsing | B7EB | ? | M11NTheTyrantEnums._Weaponskill_UltimateTrophyWeapons
+raid/r11n | R11N Crown Of Arcadia | StartsUsing | B3B6 | aoe | M11NTheTyrantEnums._Weaponskill_CrownOfArcadia
+raid/r11n | R11N Smashdown Axe | StartsUsing | B3BA | outOfMelee | M11NTheTyrantEnums._Weaponskill_SmashdownAxeVisual
+raid/r11n | R11N Smashdown Scythe | StartsUsing | B3BC | getIn | M11NTheTyrantEnums._Weaponskill_SmashdownScytheVisual
+raid/r11n | R11N Smashdown Sword | StartsUsing | B3BE | getIntercards | M11NTheTyrantEnums._Weaponskill_SmashdownSwordVisual
+raid/r11n | R11N Void Stardust | HeadMarker |  | Spread => Bait 3x Puddles | NOT-IN-BMR
+raid/r11n | R11N Assault Evolved Call | StartsUsing | B3CD | out | M11NTheTyrantEnums._Weaponskill_AssaultEvolvedCast
+raid/r11n | R11N Dance Of Domination | StartsUsing | B3D1 | aoe | M11NTheTyrantEnums._Weaponskill_DanceOfDomination
+raid/r11n | R11N Dance Of Domination Explosion Call | StartsUsing | B7B9 | Go N/S Mid | M11NTheTyrantEnums._Weaponskill_Explosion1
+raid/r11n | R11N Raw Steel Buster | HeadMarker |  | sharedTankBuster | NOT-IN-BMR
+raid/r11n | R11N Raw Steel Spread | HeadMarker |  | spread | NOT-IN-BMR
+raid/r11n | R11N Charybdistopia | StartsUsing | B3D7 | hpTo1Aoe | M11NTheTyrantEnums._Spell_Charybdistopia
+raid/r11n | R11N Ultimate Trophy Weapons Call | ActorControlExtra |  | Out next | NOT-IN-BMR
+raid/r11n | R11N One And Only | StartsUsing | B3DC | aoe | M11NTheTyrantEnums._Weaponskill_OneAndOnly1
+raid/r11n | R11N Foregone Fatality | Tether |  | tetherBusters | NOT-IN-BMR
+raid/r11n | R11N Massive Meteor | HeadMarker |  | stackOnYou | NOT-IN-BMR
+raid/r11n | R11N Double Tyrannhilation | StartsUsing | B3E5 | LoS behind 2x meteor | M11NTheTyrantEnums._Weaponskill_DoubleTyrannhilation1
+raid/r11n | R11N Flatliner | StartsUsing | B3E8 | Short knockback to sides | M11NTheTyrantEnums._Weaponskill_Flatliner
+raid/r11n | R11N Majestic Meteor | StartsUsing | B3E9 | Bait 3x puddles | M11NTheTyrantEnums._Spell_MajesticMeteor
+raid/r11n | R11N Mammoth Meteor | StartsUsingExtra | B3EC | Proximity AoE; Go ${dir1}/${dir2} | M11NTheTyrantEnums._Spell_MammothMeteor
+raid/r11n | R11N Arcadion Avalanche West Safe | StartsUsing | B3F3/B3F5 | Tower Knockback to West | M11NTheTyrantEnums.ArcadionAvalanche
+raid/r11n | R11N Arcadion Avalanche East Safe | StartsUsing | B3EF/B3F1 | Tower Knockback to East | M11NTheTyrantEnums._Weaponskill_ArcadionAvalanche
+raid/r11n | R11N Arcadion Avalanche Follow Up North Safe | StartsUsing | B3F0/B3F6 | north | M11NTheTyrantEnums.ArcadionAvalancheToss
+raid/r11n | R11N Arcadion Avalanche Follow Up South Safe | StartsUsing | B3F2/B3F4 | south | M11NTheTyrantEnums._Weaponskill_ArcadionAvalanche1
+raid/r11n | R11N Heartbreak Kick | StartsUsing | B3FF | stackInTower | M11NTheTyrantEnums._Weaponskill_HeartbreakKick
+raid/r11n | R11N Great Wall Of Fire | HeadMarker |  | sharedTankBuster | NOT-IN-BMR
+raid/r11s | R11S Phase Tracker | StartsUsing |  | ? | NOT-IN-BMR
+raid/r11s | R11S ActorSetPos Tracker | ActorSetPos |  | ? | NOT-IN-BMR
+raid/r11s | R11S Crown of Arcadia | StartsUsing | B406 | bigAoe | M11STheTyrantEnums.CrownOfArcadia
+raid/r11s | R11S Raw Steel Trophy Axe | StartsUsing | B422 | Party Spread | M11STheTyrantEnums.RawSteelTrophyAxe
+raid/r11s | R11S Raw Steel Trophy Scythe | StartsUsing | B423 | Party Stack | M11STheTyrantEnums.RawSteelTrophyScythe
+raid/r11s | R11S Ultimate Trophy Weapons | ActorControlExtra |  | Bait Gust | NOT-IN-BMR
+raid/r11s | R11S Trophy Weapons 2 Early Calls | ActorControlExtra |  | ${dir}: ${weapon} (1st later) | NOT-IN-BMR
+raid/r11s | R11S Trophy Weapons | ActorControlExtra |  | ${weapon1} => ${weapon2} => ${weapon3} | NOT-IN-BMR
+raid/r11s | R11S Void Stardust | StartsUsing | B412 | Bait 3x puddles | M11STheTyrantEnums.VoidStardust
+raid/r11s | R11S Comet Spread Collect | HeadMarker |  | ? | NOT-IN-BMR
+raid/r11s | R11S Comet Spread | HeadMarker |  | spread | NOT-IN-BMR
+raid/r11s | R11S Crushing Comet Collect | StartsUsing | B415 | ? | M11STheTyrantEnums.CrushingComet
+raid/r11s | R11S Crushing Comet | StartsUsing | B415 | stackMarkerOn | M11STheTyrantEnums.CrushingComet
+raid/r11s | R11S Charybdistopia | StartsUsing | B425 | hpTo1Aoe | M11STheTyrantEnums.Charybdistopia
+raid/r11s | R11S Maelstrom Count | AddedCombatant |  | ? | NOT-IN-BMR
+raid/r11s | R11S Powerful Gust Reminder | AddedCombatant |  | Bait Gust | NOT-IN-BMR
+raid/r11s | R11S One and Only | StartsUsing | B429 | bigAoe | M11STheTyrantEnums.OneAndOnly
+raid/r11s | R11S Fire and Fury | StartsUsing | B42F | goSides | M11STheTyrantEnums.FireAndFury
+raid/r11s | R11S Meteor | HeadMarker |  | meteorOnYou | NOT-IN-BMR
+raid/r11s | R11S Fearsome Fireball | HeadMarker |  | Wild Charge (behind tank) | NOT-IN-BMR
+raid/r11s | R11S Triple Tyrannhilation | StartsUsing | B43C | LoS behind 3x meteor | M11STheTyrantEnums.TripleTyrannhilation2
+raid/r11s | R11S Flatliner | StartsUsing | B43F | Short knockback to sides | M11STheTyrantEnums.Flatliner
+raid/r11s | R11S Arena Split Fire Breath Bait Later | Tether |  | Bait Fire Breath (later) | NOT-IN-BMR
+raid/r11s | R11S Arena Split Majestic Meteowrath Tether Stretch Later | Tether |  | Tether on YOU: Stretch ${dir} (later) | NOT-IN-BMR
+raid/r11s | R11S Fire Breath and Bait Puddles | HeadMarker |  | Bait Puddles x3 | NOT-IN-BMR
+raid/r11s | R11S Arena Split Majestic Meteowrath Tether Bait Puddles | HeadMarker |  | Bait Puddles x3 | NOT-IN-BMR
+raid/r11s | R11S Massive Meteor | HeadMarker |  | Stack 5x | NOT-IN-BMR
+raid/r11s | R11S Arcadion Avalanche West Safe | StartsUsing | B44E/B450 | Tower Knockback to West | M11STheTyrantEnums.ArcadionAvalanche_Pick3; M11STheTyrantEnums.ArcadionAvalanche_Pick4
+raid/r11s | R11S Arcadion Avalanche East Safe | StartsUsing | B44A/B44C | Tower Knockback to East | M11STheTyrantEnums.ArcadionAvalanche_Pick1; M11STheTyrantEnums.ArcadionAvalanche_Pick2
+raid/r11s | R11S Arcadion Avalanche Follow Up North Safe | StartsUsing | B44B/B451 | north | M11STheTyrantEnums.ArcadionAvalanche_Smash1; M11STheTyrantEnums.ArcadionAvalanche_Smash4
+raid/r11s | R11S Arcadion Avalanche Follow Up South Safe | StartsUsing | B44D/B44F | south | M11STheTyrantEnums.ArcadionAvalanche_Smash2; M11STheTyrantEnums.ArcadionAvalanche_Smash3
+raid/r11s | R11S Atomic Impact Collect | HeadMarker |  | ? | NOT-IN-BMR
+raid/r11s | R11S Ecliptic Stampede Majestic Meteowrath Tether Collect | Tether |  | ? | NOT-IN-BMR
+raid/r11s | R11S Ecliptic Stampede Majestic Meteowrath Tethers | Tether |  | Stretch Tether ${dir} | NOT-IN-BMR
+raid/r11s | R11S Two-way Fireball | StartsUsing | B7BD | East/West | M11STheTyrantEnums.TwoWayFireballStart
+raid/r11s | R11S Four-way Fireball | StartsUsing | B45A | Intercardinal Line Stack, Be in Front | M11STheTyrantEnums.FourWayFireballStart
+raid/r11s | R11S Heartbreaker (Enrage Sequence) | StartsUsing | B45D | Get Tower | M11STheTyrantEnums.HeartbreakKickTower
+raid/r12n | R12N CombatantMemory Add Tracker | CombatantMemory |  | ? | NOT-IN-BMR
+raid/r12n | R12N ActorMove Tracker | ActorMove |  | ? | NOT-IN-BMR
+raid/r12n | R12N ActorSetPos Tracker | ActorSetPos |  | ? | NOT-IN-BMR
+raid/r12n | R12N Feral Fission Party Stack | HeadMarker |  | stackMarkerOn | NOT-IN-BMR
+raid/r12n | R12N Tankbuster | HeadMarker |  | tankBuster | NOT-IN-BMR
+raid/r12n | R12N Feral Fission Spread | HeadMarker |  | spread | NOT-IN-BMR
+raid/r12n | R12N Dramatic Lysis Spread | HeadMarker |  | spread | NOT-IN-BMR
+raid/r12n | R12N The Fixer | StartsUsing | B494 | aoe | M12NLindwurmEnums.TheFixer
+raid/r12n | R12N Bloodshed Cleaving West | StartsUsing | B465 | goEast | M12NLindwurmEnums.BloodshedLeft
+raid/r12n | R12N Bloodshed Cleaving East | StartsUsing | B466 | goWest | M12NLindwurmEnums.BloodshedRight
+raid/r12n | R12N Ravenous Reach | StartsUsingExtra | B46D | getLeftAndWest | M12NLindwurmEnums.RavenousReach
+raid/r12n | R12N Burst Blob Collector | ActorControlExtra |  | ? | NOT-IN-BMR
+raid/r12n | R12N Burst Blob Output | ActorControlExtra |  | Away from expanding blobs | NOT-IN-BMR
+raid/r12n | R12N Flesh Launch Collector | GainsEffect |  | Launching forward | NOT-IN-BMR
+raid/r12n | R12N Cruel Coil Collector | Ability | B11B/B11C | Escape (${dir} CW) | M12NLindwurmEnums.CruelCoil1; M12NLindwurmEnums.CruelCoil2
+raid/r12n | R12N Hemorrhagic Projection | GainsEffect |  | Cleaving ${dir}, point out | NOT-IN-BMR
+raid/r12n | R12N Splattershed | StartsUsing | B9BD/B9C0/BBE0 | aoe | M12NLindwurmEnums.Splattershed2Visual; M12NLindwurmEnums.Splattershed1Visual1; M12NLindwurmEnums.Splattershed1Visual2
+raid/r12n | R12N Feral Fission | Ability | B478 | Away from snakes, platform breaking | M12NLindwurmEnums.FeralFissionVisual
+raid/r12n | R12N Tiles Phase Wyrm Head Cleaves | ActorControlExtra |  | Out West | NOT-IN-BMR
+raid/r12n | R12N Mindless Flesh | StartsUsing | BBD8/BBD9/BBDA/BBDB/BBDC/BBDD/BBDE | Dodge lines | M12NLindwurmEnums.MindlessFleshVisual1; M12NLindwurmEnums.MindlessFleshVisual2; M12NLindwurmEnums.MindlessFlesh1; M12NLindwurmEnums.MindlessFlesh2; M12NLindwurmEnums.MindlessFlesh3; M12NLindwurmEnums.MindlessFlesh4; M12NLindwurmEnums.MindlessFlesh5
+raid/r12n | R12N Mindless Flesh Huge | StartsUsingExtra | BBDF | getLeftAndWest | M12NLindwurmEnums.MindlessFleshBig
+raid/r12s | R12S Phase Tracker | StartsUsing |  | ? | NOT-IN-BMR
+raid/r12s | R12S Phase Two Replication Tracker | StartsUsing | B4D8 | ? | M12SLindwurmEnums.Replication; M12S2LindwurmEnums.Replication
+raid/r12s | R12S Phase Two Reenactment Tracker | StartsUsing | B4EC | ? | M12SLindwurmEnums.Reenactment; M12S2LindwurmEnums.Reenactment
+raid/r12s | R12S The Fixer | StartsUsing | B4D7 | bigAoe | M12SLindwurmEnums.TheFixer
+raid/r12s | R12S Mortal Slayer Tank Side | AddedCombatant |  | Tanks Left | NOT-IN-BMR
+raid/r12s | R12S Shared Grotesquerie | GainsEffect |  | Front Cleave | NOT-IN-BMR
+raid/r12s | R12S Bursting Grotesquerie | GainsEffect |  | Front Cleave | NOT-IN-BMR
+raid/r12s | R12S Fourth-wall Fusion Stack | HeadMarker |  | ${stack} ${safe} | NOT-IN-BMR
+raid/r12s | R12S Tankbuster | HeadMarker |  | ${buster} + ${safe} | NOT-IN-BMR
+raid/r12s | R12S In Line Debuff Collector | GainsEffect |  | ? | NOT-IN-BMR
+raid/r12s | R12S In Line Debuff | GainsEffect |  | 1α: Wait for Tether 1 | NOT-IN-BMR
+raid/r12s | R12S Cell Chain Counter | Tether |  | ? | NOT-IN-BMR
+raid/r12s | R12S Unbreakable Flesh α/β Chains and Last Two Towers | GainsEffect |  | ${chains} 1 (${exit}) + Blob Tower 3 (Outer) | NOT-IN-BMR
+raid/r12s | R12S Skinsplitter Out of Coil Reminder | Ability | B4BC | Out of Coil | M12SLindwurmEnums.Skinsplitter0
+raid/r12s | R12S Splattershed | StartsUsing | B9C3/B9C4 | aoe | M12SLindwurmEnums.Splattershed0; M12SLindwurmEnums.Splattershed1
+raid/r12s | R12S Rotting Flesh | GainsEffect |  | Rotting Flesh on YOU | NOT-IN-BMR
+raid/r12s | R12S Rotting Flesh Collect | GainsEffect |  | ? | NOT-IN-BMR
+raid/r12s | R12S Grotesquerie: Curtain Call Spreads | StartsUsing | BEC0 | Bait 5x Puddles | M12SLindwurmEnums.GrotesquerieCurtainCall
+raid/r12s | R12S Curtain Call Safe Spot | LosesEffect |  | Avoid Blobs | NOT-IN-BMR
+raid/r12s | R12S Slaughtershed | StartsUsing | B4C6/B4C3 | bigAoe | M12SLindwurmEnums.Slaughtershed2; M12SLindwurmEnums.Slaughtershed1
+raid/r12s | R12S Slaughtershed Stack | HeadMarker |  | Knockback from Northeast | NOT-IN-BMR
+raid/r12s | R12S Slaughtershed Spread | HeadMarker |  | Knockback from Northeast | NOT-IN-BMR
+raid/r12s | R12S Splattershed Safe Spot Cleanup | HeadMarker |  | ? | NOT-IN-BMR
+raid/r12s | R12S Serpentine Scourge Left Followup | Ability | B4D1 | goLeft | M12SLindwurmEnums.SerpentineScourge0
+raid/r12s | R12S Serpentine Scourge Right Followup | Ability | B4D2 | goRight | M12SLindwurmEnums.SerpentineScourge1
+raid/r12s | R12S Raptor Knuckles Northeast Followup | Ability | B4D0 | Knockback from Northwest | M12SLindwurmEnums.RaptorKnuckles1
+raid/r12s | R12S Raptor Knuckles Northwest Followup | Ability | B4CF | Knockback from Northeast | M12SLindwurmEnums.RaptorKnuckles0
+raid/r12s | R12S Slaughtershed Cleanup | Ability | B4D1/B4D2/B4D0/B4CF | ? | M12SLindwurmEnums.SerpentineScourge0; M12SLindwurmEnums.SerpentineScourge1; M12SLindwurmEnums.RaptorKnuckles1; M12SLindwurmEnums.RaptorKnuckles0
+raid/r12s | R12S Arcadia Aflame | StartsUsing | B528 | bigAoe | M12SLindwurmEnums.ArcadiaAflame; M12S2LindwurmEnums.ArcadiaAflame
+raid/r12s | R12S Top-Tier Slam/Mighty Magic Locations | Ability | B4D9 | Bait Fire In ${dir1}/Out ${dir2} (Partners) | M12SLindwurmEnums.unk_46297; M12S2LindwurmEnums.Dash
+raid/r12s | R12S Replication 2 Locked Tether Collect | Tether |  | ? | NOT-IN-BMR
+raid/r12s | R12S Replication 2 Locked Tether | Tether |  | Defamation on YOU, Go ${strat} | NOT-IN-BMR
+raid/r12s | R12S Mutation α/β | GainsEffect |  | Mutation α on YOU | NOT-IN-BMR
+raid/r12s | R12S Netherworld Near/Far | StartsUsing | B52B/B52C | Max Melee | M12S2LindwurmEnums.NetherworldNear; M12S2LindwurmEnums.NetherworldFar
+raid/r12s | R12S Idyllic Dream | StartsUsing | B509 | bigAoe | M12S2LindwurmEnums.IdyllicDream
+raid/r12s | R12S Idyllic Dream Staging 2 Clone Order Collect | ActorControlExtra |  | ? | NOT-IN-BMR
+raid/r12s | R12S Idyllic Dream Staging 2 First Clone Cardinal/Intercardinal | ActorControlExtra |  | First Clone: ${cards} | NOT-IN-BMR
+raid/r12s | R12S Idyllic Dream Staging 2 Tethered Clone | Tether |  | Tethered to Clone | NOT-IN-BMR
+raid/r12s | R12S Replication 4 Ability Tethers Initial Call | Tether |  | Get Tether | NOT-IN-BMR
+raid/r12s | R12S Replication 4 Locked Tether Collect | Tether |  | ? | NOT-IN-BMR
+raid/r12s | R12S Light Resistance Down II | GainsEffect |  | Soak Fire/Earth Meteor (later) | NOT-IN-BMR
+raid/r12s | R12S No Light Resistance Down II | GainsEffect |  | Soak a White/Star Meteor (later) | NOT-IN-BMR
+raid/r12s | R12S Twisted Vision 4 Stack/Defamation 1 | StartsUsing | BBE2 | Avoid Defamations | M12S2LindwurmEnums.TwistedVision
+raid/r12s | R12S Twisted Vision 4 Stack/Defamation 2-4 | Ability | B519/B517 | Avoid Defamations | M12S2LindwurmEnums.IdyllicDreamHeavySlam; M12S2LindwurmEnums.IdyllicDreamManaBurstVisual
+raid/r12s | R12S Doom Cleanse | GainsEffect |  | Cleanse Doom(s) | NOT-IN-BMR
+raid/r12s | R12S Twisted Vision 7 Safe Platform | StartsUsing | BBE2 | Move to Safe Platform Side => Dodge Cleaves | M12S2LindwurmEnums.TwistedVision
+raid/r1n | R1N ActorSetPos Collector | ActorSetPos |  | ? | NOT-IN-BMR
+raid/r1n | R1N Mouser Collect | StartsUsing | 996B | ? | M01NBIackCatEnums.MouserTelegraphSecond
+raid/r1n | R1N Mouser | StartsUsing | 996B | ${dir1} ${sep} ${dir2} (Stay) | M01NBIackCatEnums.MouserTelegraphSecond
+raid/r1n | R1N One-two Paw Right Left | StartsUsing | 9309 | goLeftThenRight | M01NBIackCatEnums.OneTwoPawVisual1
+raid/r1n | R1N One-two Paw Left Right | StartsUsing | 930C | goRightThenLeft | M01NBIackCatEnums.OneTwoPawVisual2
+raid/r1n | R1N Black Cat Crossing | StartsUsingExtra | 9311 | Cards => Intercards | M01NBIackCatEnums.BlackCatCrossingFirst
+raid/r1n | R1N Elevate and Eviscerate | StartsUsing | 9317 | Aim for uncracked tile | M01NBIackCatEnums.ElevateAndEviscerate
+raid/r1n | R1N Bloody Scratch | StartsUsing | 9340 | aoe | M01NBIackCatEnums.BloodyScratch
+raid/r1n | R1N Biscuit Maker | StartsUsing | 934A | tankBuster | M01NBIackCatEnums.BiscuitMaker
+raid/r1n | R1N Clawful | StartsUsing | 933C | stackMarkerOn | M01NBIackCatEnums.ClawfulVisual
+raid/r1n | R1N Overshadow | StartsUsing | 9319 | stackMarkerOn | M01NBIackCatEnums.OvershadowVisual
+raid/r1n | R1N Leaping One-two Paw West West East | StartsUsing | 931F | West => East at marker | M01NBIackCatEnums.LeapingOneTwoPawVisual1
+raid/r1n | R1N Leaping One-two Paw West East West | StartsUsing | 9320 | East => West at marker | M01NBIackCatEnums.LeapingOneTwoPawVisual2
+raid/r1n | R1N Leaping One-two Paw East West East | StartsUsing | 9321 | West => East at marker | M01NBIackCatEnums.LeapingOneTwoPawVisual3
+raid/r1n | R1N Leaping One-two Paw East East West | StartsUsing | 9322 | East => West at marker | M01NBIackCatEnums.LeapingOneTwoPawVisual4
+raid/r1n | R1N Shockwave 931D | StartsUsing | 931D | knockback | M01NBIackCatEnums.ShockwaveVisual
+raid/r1s | R1S Shockwave Knockback Safe Directions | MapEffect |  | Knockback (${pos1}/${pos2} Safe) | NOT-IN-BMR
+raid/r1s | R1S One-two Paw Right Left | StartsUsing | 9436 | goLeftThenRight | M01SBlackCatEnums.OneTwoPawBossRL
+raid/r1s | R1S One-two Paw Left Right | StartsUsing | 9439 | goRightThenLeft | M01SBlackCatEnums.OneTwoPawBossLR
+raid/r1s | R1S Biscuit Maker | StartsUsing | 9495 | tankBuster | M01SBlackCatEnums.BiscuitMaker
+raid/r1s | R1S Bloody Scratch | StartsUsing | 9494 | bigAoe | M01SBlackCatEnums.BloodyScratch
+raid/r1s | R1S ActorSetPos Collector | ActorSetPos |  | ? | NOT-IN-BMR
+raid/r1s | R1S Mouser Collect | StartsUsing | 996C | ? | M01SBlackCatEnums.MouserTelegraphSecond
+raid/r1s | R1S Mouser | StartsUsing | 996C | ${dir1} ${sep} ${dir2} (Stay) | M01SBlackCatEnums.MouserTelegraphSecond
+raid/r1s | R1S Headmarker Nailchipper Spread | HeadMarker |  | Out + Spread | NOT-IN-BMR
+raid/r1s | R1S Headmarker Grimalkin Gale Spread | HeadMarker |  | spread | NOT-IN-BMR
+raid/r1s | R1S Headmarker Pawprint Collector | HeadMarker |  | ? | NOT-IN-BMR
+raid/r1s | R1S Elevate and Eviscerate Launch Self | StartsUsing | 9446 | Launch Forward (Aim for uncracked tile) | M01SBlackCatEnums.ElevateAndEviscerateKnockback
+raid/r1s | R1S Elevate and Eviscerate Launch Other | StartsUsing | 9446 | ${target} Launch | M01SBlackCatEnums.ElevateAndEviscerateKnockback
+raid/r1s | R1S Elevate and Eviscerate Stun Self | StartsUsing | 9448 | Stand on uncracked tile | M01SBlackCatEnums.ElevateAndEviscerateHit
+raid/r1s | R1S Elevate and Eviscerate Stun Other | StartsUsing | 9448 | ${target} Stun | M01SBlackCatEnums.ElevateAndEviscerateHit
+raid/r1s | R1S Quadruple Swipe | StartsUsing | 945D | Partner Stacks | M01SBlackCatEnums.QuadrupleSwipeBoss
+raid/r1s | R1S Delayed Quadruple Swipe | StartsUsing | 945D | Partner Stacks | M01SBlackCatEnums.QuadrupleSwipeBoss
+raid/r1s | R1S Double Swipe | StartsUsing | 945F | healerGroups | M01SBlackCatEnums.DoubleSwipeBoss
+raid/r1s | R1S Delayed Double Swipe | StartsUsing | 945F | healerGroups | M01SBlackCatEnums.DoubleSwipeBoss
+raid/r1s | R1S Overshadow | StartsUsing | 9497 | stackMarkerOn | M01SBlackCatEnums.Overshadow
+raid/r1s | R1S Splintering Nails | StartsUsing | 9499 | Role positions | M01SBlackCatEnums.SplinteringNails
+raid/r1s | R1S Leaping One-two Paw | StartsUsing | 944D/944E/944F/9450 | Inside => Outside | M01SBlackCatEnums.LeapingOneTwoPawBossLRL; M01SBlackCatEnums.LeapingOneTwoPawBossLLR; M01SBlackCatEnums.LeapingOneTwoPawBossRRL; M01SBlackCatEnums.LeapingOneTwoPawBossRLR
+raid/r1s | R1S Leaping Quadruple Crossing | StartsUsing | 9457/982F | Proximity baits at target | M01SBlackCatEnums.LeapingQuadrupleCrossingBossL; M01SBlackCatEnums.LeapingQuadrupleCrossingBossR
+raid/r1s | R1S Leaping clone collector | Tether | 0066 | In + Healer Stacks => Out | NOT-IN-BMR
+raid/r2n | R2N Call Me Honey | StartsUsing | 9164 | aoe | M02NHoneyBLovelyEnums.CallMeHoney
+raid/r2n | R2N Honey Beeline | StartsUsing | 9B39/9B3B | goSides | M02NHoneyBLovelyEnums.HoneyBeeline1; M02NHoneyBLovelyEnums.HoneyBeeline2
+raid/r2n | R2N Tempting Twist | StartsUsing | 9B3A/9B3C | getUnder | M02NHoneyBLovelyEnums.TemptingTwist1; M02NHoneyBLovelyEnums.TemptingTwist2
+raid/r2n | R2N Honeyed Breeze | StartsUsing | 9167 | tankBuster | M02NHoneyBLovelyEnums.HoneyedBreezeVisual
+raid/r2n | R2N Drop of Venom | StartsUsing | 9170 | stackMarkerOn | M02NHoneyBLovelyEnums.DropOfVenom
+raid/r2n | R2N Blow Kiss | StartsUsing | 9173 | awayFromFront | M02NHoneyBLovelyEnums.BlowKiss
+raid/r2n | R2N Heartsore | StartsUsing | 917A | spread | M02NHoneyBLovelyEnums.Heartsore
+raid/r2n | R2N Loveseeker | StartsUsing | 9AC1 | getOut | M02NHoneyBLovelyEnums.Loveseeker
+raid/r2n | R2N Honey B. Finale | StartsUsing | 917B | aoe | M02NHoneyBLovelyEnums.HoneyBFinale
+raid/r2n | R2N Heartsick | StartsUsing | 9B8D | Stacks | M02NHoneyBLovelyEnums.Heartsick
+raid/r2s | R2S Beat Tracker | StartsUsing | 9C24/9C25/9C26 | ? | M02SHoneyBLovelyEnums.HoneyBLiveBeat1; M02SHoneyBLovelyEnums.HoneyBLiveBeat2; M02SHoneyBLovelyEnums.HoneyBLiveBeat3
+raid/r2s | R2S Heart Debuff | GainsEffect |  | Soak towers - need 2-3 hearts | NOT-IN-BMR
+raid/r2s | R2S Headmarker Shared Tankbuster | HeadMarker |  | sharedTankBuster | NOT-IN-BMR
+raid/r2s | R2S Headmarker Cone Tankbuster Collect | HeadMarker |  | ? | NOT-IN-BMR
+raid/r2s | R2S Headmarker Cone Tankbuster | HeadMarker |  | tankCleaveOnYou | NOT-IN-BMR
+raid/r2s | R2S Headmarker Spread Collect | HeadMarker |  | ? | NOT-IN-BMR
+raid/r2s | R2S Headmarker Spread | HeadMarker |  | Spread -- Avoid Towers | NOT-IN-BMR
+raid/r2s | R2S Headmarker Alarm Pheromones Puddle | HeadMarker |  | Drop Puddle Outside | NOT-IN-BMR
+raid/r2s | R2S Headmarker Party Stacks | HeadMarker |  | stacks | NOT-IN-BMR
+raid/r2s | R2S Call Me Honey | StartsUsing | 9183 | aoe | M02SHoneyBLovelyEnums.CallMeHoney
+raid/r2s | R2S Partners/Spread Counter | StartsUsing | 9184/9185/9B08/9B09 | ? | M02SHoneyBLovelyEnums.SplashOfVenom; M02SHoneyBLovelyEnums.DropOfVenom; M02SHoneyBLovelyEnums.SpreadLove; M02SHoneyBLovelyEnums.DropOfLove
+raid/r2s | R2S Drop of Venom | StartsUsing | 9185 | Stored: Partners | M02SHoneyBLovelyEnums.DropOfVenom
+raid/r2s | R2S Splash of Venom | StartsUsing | 9184 | Stored: Spread | M02SHoneyBLovelyEnums.SplashOfVenom
+raid/r2s | R2S Drop of Love | StartsUsing | 9B09 | Stored: Partners | M02SHoneyBLovelyEnums.DropOfLove
+raid/r2s | R2S Spread Love | StartsUsing | 9B08 | Stored: Spread | M02SHoneyBLovelyEnums.SpreadLove
+raid/r2s | R2S Honey Beeline Initial | StartsUsing | 9186/9B0C | goSides | M02SHoneyBLovelyEnums.HoneyBeeline; M02SHoneyBLovelyEnums.HoneyBeelineBeat
+raid/r2s | R2S Honey Beeline After Reminder | StartsUsing | 9186/9B0C | (middle after) | M02SHoneyBLovelyEnums.HoneyBeeline; M02SHoneyBLovelyEnums.HoneyBeelineBeat
+raid/r2s | R2S Honey Beeline Followup | Ability | 9186/9B0C | Spread | M02SHoneyBLovelyEnums.HoneyBeeline; M02SHoneyBLovelyEnums.HoneyBeelineBeat
+raid/r2s | R2S Tempting Twist Initial | StartsUsing | 9187/9B0D | getUnder | M02SHoneyBLovelyEnums.TemptingTwist; M02SHoneyBLovelyEnums.TemptingTwistBeat
+raid/r2s | R2S Tempting Twist After Reminder | StartsUsing | 9187/9B0D | (out after) | M02SHoneyBLovelyEnums.TemptingTwist; M02SHoneyBLovelyEnums.TemptingTwistBeat
+raid/r2s | R2S Tempting Twist Followup | Ability | 9187/9B0D | Spread | M02SHoneyBLovelyEnums.TemptingTwist; M02SHoneyBLovelyEnums.TemptingTwistBeat
+raid/r2s | R2S Honey B. Live: 1st Beat | StartsUsing | 9C24 | aoe | M02SHoneyBLovelyEnums.HoneyBLiveBeat1
+raid/r2s | R2S Honey B. Live: 2nd Beat | StartsUsing | 9C25 | aoe | M02SHoneyBLovelyEnums.HoneyBLiveBeat2
+raid/r2s | R2S Honey B. Live: 3rd Beat | StartsUsing | 9C26 | aoe | M02SHoneyBLovelyEnums.HoneyBLiveBeat3
+raid/r2s | R2S Loveseeker | StartsUsing | 9B7D | getOut | M02SHoneyBLovelyEnums.Loveseeker
+raid/r2s | R2S Centerstage Combo | StartsUsing | 91AC | Under Intercards => Out => Cards | M02SHoneyBLovelyEnums.CenterstageCombo
+raid/r2s | R2S Outerstage Combo | StartsUsing | 91AD | Out Cards => Intercards => Under | M02SHoneyBLovelyEnums.OuterstageCombo
+raid/r2s | R2S Poison Debuff Tracker | GainsEffect |  | ? | NOT-IN-BMR
+raid/r2s | R2S Poison First Defamations | GainsEffect |  | ? | NOT-IN-BMR
+raid/r2s | R2S Poison Second Defamations | GainsEffect |  | ? | NOT-IN-BMR
+raid/r2s | R2S Poison Towers | GainsEffect |  | getTowers | NOT-IN-BMR
+raid/r2s | R2S Honey B. Finale | StartsUsing | 918F | aoe | M02SHoneyBLovelyEnums.HoneyBFinale
+raid/r2s | R2S Rotten Heart | StartsUsing | 91AA | bigAoe | M02SHoneyBLovelyEnums.RottenHeart
+raid/r2s | R2S Beeloved Venom Tracker | GainsEffect |  | ? | NOT-IN-BMR
+raid/r2s | R2S Beeloved Venom Player Merge | GainsEffect |  | Merge Soon w/ ${player} | NOT-IN-BMR
+raid/r2s | R2S Beeloved Venom Other Merge | GainsEffect |  | Merge: ${alpha} + ${beta} | NOT-IN-BMR
+raid/r3n | R3N Brutal Burn | StartsUsing | 9429 | stackMarkerOn | M3NBruteBomberEnums.BrutalBurn
+raid/r3n | R3N Brutal Impact | StartsUsing | 93D6 | aoe | M3NBruteBomberEnums.BrutalImpactFirst
+raid/r3n | R3N Knuckle Sandwich | StartsUsing | 93D5 | tankBuster | M3NBruteBomberEnums.KnuckleSandwich
+raid/r3n | R3N Brutal Lariat 9AD4 | StartsUsing | 9AD4 | goEast | M3NBruteBomberEnums.BrutalLariatVisual2
+raid/r3n | R3N Brutal Lariat 9AD5 | StartsUsing | 9AD5 | goWest | M3NBruteBomberEnums.BrutalLariatVisual3
+raid/r3n | R3N Murderous Mist | StartsUsing | 93B5 | getBehind | M3NBruteBomberEnums.MurderousMist
+raid/r3n | R3N Barbarous Barrage | StartsUsing | 93B2 | Knockback Towers | M3NBruteBomberEnums.BarbarousBarrage
+raid/r3n | R3N Fire Spin Clockwise | StartsUsing | 93D0 | clockwise | M3NBruteBomberEnums.FireSpinCW
+raid/r3n | R3N Fire Spin Counterclockwise | StartsUsing | 93D1 | counterclockwise | M3NBruteBomberEnums.FireSpinCCW
+raid/r3n | R3N Fuses of Fury | StartsUsing | 93B6 | Long => Short | M3NBruteBomberEnums.FusesOfFury
+raid/r3n | R3N Lariat Combo East to West | StartsUsing | 9ADC | East, then West | M3NBruteBomberEnums.LariatComboVisual1
+raid/r3n | R3N Lariat Combo East to East | StartsUsing | 9ADD | East, stay East | M3NBruteBomberEnums.LariatComboVisual2
+raid/r3n | R3N Lariat Combo West to East | StartsUsing | 9ADE | West, then East | M3NBruteBomberEnums.LariatComboVisual3
+raid/r3n | R3N Lariat Combo West to West | StartsUsing | 9ADF | West, stay West | M3NBruteBomberEnums.LariatComboVisual4
+raid/r3n | R3N Infernal Spin Clockwise | StartsUsing | 9B42 | clockwise | M3NBruteBomberEnums.InfernalSpinCW
+raid/r3n | R3N Infernal Spin Counterclockwise | StartsUsing | 9B43 | counterclockwise | M3NBruteBomberEnums.InfernalSpinCCW
+raid/r3s | R3S Phase Tracker | GainsEffect |  | ? | NOT-IN-BMR
+raid/r3s | R3S Knuckle Sandwich | StartsUsing | 9423 | sharedTankBuster | M03SBruteBomberEnums.KnuckleSandwich
+raid/r3s | R3S Brutal Impact | StartsUsing | 9425 | aoe | M03SBruteBomberEnums.BrutalImpact
+raid/r3s | R3S Octuple Lariat Out | StartsUsing | 93D8 | Out + Spread | M03SBruteBomberEnums.OctupleLariatOut
+raid/r3s | R3S Octuple Lariat In | StartsUsing | 93D9 | In + Spread | M03SBruteBomberEnums.OctupleLariatIn
+raid/r3s | R3S Octoboom Dive Proximity | StartsUsing | 93DE | Away + Spread | M03SBruteBomberEnums.OctoboomDiveProximity
+raid/r3s | R3S Octoboom Dive Knockback | StartsUsing | 93DF | Knockback + Spread | M03SBruteBomberEnums.OctoboomDiveKnockback
+raid/r3s | R3S Barbarous Barrage Uptime Knockback | StartsUsing | 93FB | knockback | M03SBruteBomberEnums.BarbarousBarrage
+raid/r3s | R3S Murderous Mist | StartsUsing | 93FE | getBehind | M03SBruteBomberEnums.BarbarousBarrageMurderousMist
+raid/r3s | R3S Quadroboom Dive Proximity | StartsUsing | 93E0 | Away + Partners | M03SBruteBomberEnums.QuadroboomDiveProximity
+raid/r3s | R3S Quadroboom Dive Knockback | StartsUsing | 93E1 | Knockback + Partners | M03SBruteBomberEnums.QuadroboomDiveKnockback
+raid/r3s | R3S Quadruple Lariat Out | StartsUsing | 93DA | Out + Partners | M03SBruteBomberEnums.QuadrupleLariatOut
+raid/r3s | R3S Quadruple Lariat In | StartsUsing | 93DB | In + Partners | M03SBruteBomberEnums.QuadrupleLariatIn
+raid/r3s | R3S Short Fuse | GainsEffect |  | Short Fuse | NOT-IN-BMR
+raid/r3s | R3S Long Fuse | GainsEffect |  | Long Fuse | NOT-IN-BMR
+raid/r3s | R3S Fuse Field | GainsEffect |  | Short Fuse | NOT-IN-BMR
+raid/r3s | R3S Octoboom Bombarian Special | StartsUsing | 9752 | Out => In => Knockback => Spread | M03SBruteBomberEnums.OctoboomBombarianSpecial
+raid/r3s | R3S Octoboom Bombarian Special Reminder | StartsUsing | 9752 | spread | M03SBruteBomberEnums.OctoboomBombarianSpecial
+raid/r3s | R3S Quadroboom Bombarian Special | StartsUsing | 940A | Out => In => Knockback => Partners | M03SBruteBomberEnums.QuadroboomBombarianSpecial
+raid/r3s | R3S Quadroboom Bombarian Special Reminder | StartsUsing | 940A | stackPartner | M03SBruteBomberEnums.QuadroboomBombarianSpecial
+raid/r3s | R3S Tag Team Tether | Tether | 0112 | Tethered to ${dir} clone | NOT-IN-BMR
+raid/r3s | R3S Tag Team Clone | StartsUsing | 9B2C/9B2E/9BD8/9BDA | ? | M03SBruteBomberEnums.TagTeamLariatComboFirstR; M03SBruteBomberEnums.TagTeamLariatComboFirstL; M03SBruteBomberEnums.FusesOfFuryLariatComboFirstR; M03SBruteBomberEnums.FusesOfFuryLariatComboFirstL
+raid/r3s | R3S Tag Team Murderous Mist | StartsUsingExtra | 9BD7 | ? | M03SBruteBomberEnums.FusesOfFuryMurderousMist
+raid/r3s | R3S KB Towers 2 Lariat Combo | StartsUsing | 9AE8/9AE9/9AEA/9AEB | Knockback ${firstDir1}/${firstDir2} => Go ${secondDir} | M03SBruteBomberEnums.BarbarousBarrageLariatComboFirstRR; M03SBruteBomberEnums.BarbarousBarrageLariatComboFirstRL; M03SBruteBomberEnums.BarbarousBarrageLariatComboFirstLL; M03SBruteBomberEnums.BarbarousBarrageLariatComboFirstLR
+raid/r4n | R4N Actor Collector | StartsUsing | 92C7 | ? | M04NWickedThunderEnums.WrathOfZeus
+raid/r4n | R4N ActorSetPos Collector | ActorSetPos |  | ? | NOT-IN-BMR
+raid/r4n | R4N Clone Cleave Collector | ActorControlExtra |  | ? | NOT-IN-BMR
+raid/r4n | R4N Headmarker Soaring Soulpress Stack | HeadMarker |  | stackMarkerOn | NOT-IN-BMR
+raid/r4n | R4N Headmarker Wicked Bolt Multi Hit Stack | HeadMarker |  | stackMarkerOn | NOT-IN-BMR
+raid/r4n | R4N Headmarker Thunderstorm Spread | HeadMarker |  | spread | NOT-IN-BMR
+raid/r4n | R4N Headmarker Wicked Jolt Tankbuster | HeadMarker |  | tankBuster | NOT-IN-BMR
+raid/r4n | R4N Wrath of Zeus | StartsUsing | 92C7 | aoe | M04NWickedThunderEnums.WrathOfZeus
+raid/r4n | R4N Sidewise Spark Counter | StartsUsing | 92BC/92BD/92BE/92BF | ? | M04NWickedThunderEnums.SidewiseSpark1; M04NWickedThunderEnums.SidewiseSpark2; M04NWickedThunderEnums.SidewiseSpark3; M04NWickedThunderEnums.SidewiseSpark4
+raid/r4n | R4N Sidewise Spark | StartsUsing | 92BC/92BE/92BD/92BF | ? | M04NWickedThunderEnums.SidewiseSpark1; M04NWickedThunderEnums.SidewiseSpark3; M04NWickedThunderEnums.SidewiseSpark2; M04NWickedThunderEnums.SidewiseSpark4
+raid/r4n | R4N Left Roll | Ability | 92AC | goWest | M04NWickedThunderEnums.StampedingThunderVisualEast
+raid/r4n | R4N Right Roll | Ability | 92AB | goEast | M04NWickedThunderEnums.StampedingThunderVisualWest
+raid/r4n | R4N Threefold Blast Initializer | StartsUsing | 92AD/92B0 | ? | M04NWickedThunderEnums.ThreefoldBlast1; M04NWickedThunderEnums.ThreefoldBlast2
+raid/r4n | R4N Fourfold Blast Initializer | StartsUsing | 9B4F/9B55 | ? | M04NWickedThunderEnums.FourfoldBlast1; M04NWickedThunderEnums.FourfoldBlast2
+raid/r4n | R4N Fivefold Blast Initializer | StartsUsing | 9B56/9B57 | ? | M04NWickedThunderEnums.FivefoldBlast1; M04NWickedThunderEnums.FivefoldBlast2
+raid/r4n | R4N XFold Blast Collector | GainsEffect |  | ? | NOT-IN-BMR
+raid/r4n | R4N Wicked Cannon | Ability | 4E40/9BBE/9A2F/9BAC/92AE | ? | M04NWickedThunderEnums.WickedCannon1; M04NWickedThunderEnums.WickedCannon5; CE103WithExtremePrejudice.Rockslide2; M04NWickedThunderEnums.WickedCannon4; M04NWickedThunderEnums.WickedCannon2
+raid/r4n | R4N Bewitching Flight Right Safe | StartsUsing | 8DE4 | East offset safe | M04NWickedThunderEnums.BewitchingFlightVisual2
+raid/r4n | R4N Bewitching Flight South Safe | StartsUsing | 8DE4 | South offset safe | M04NWickedThunderEnums.BewitchingFlightVisual2
+raid/r4n | R4N Bewitching Flight Left Safe | StartsUsing | 8DE6 | West offset safe | M04NWickedThunderEnums.BewitchingFlightVisual3
+raid/r4n | R4N Bewitching Flight North Safe | StartsUsing | 8DE6 | North offset safe | M04NWickedThunderEnums.BewitchingFlightVisual3
+raid/r4n | R4N Witch Hunt | StartsUsingExtra | 92B5 | ${dir}, Out => In | M04NWickedThunderEnums.WitchHuntTelegraph
+raid/r4s | R4S Phase Tracker | StartsUsing |  | ? | NOT-IN-BMR
+raid/r4s | R4S Wrath of Zeus | StartsUsing | 95EF | bigAoe | M04SWickedThunderEnums.WrathOfZeus
+raid/r4s | R4S Wicked Bolt | HeadMarker | 013C | stackMarkerOn | M04NWickedThunderEnums.WickedBolt; M08NHowlingBladeEnums.TrackingTremors; M04SWickedThunderEnums.WickedBolt; M06SSugarRiotEnums.MousseDrip; M08SHowlingBladeEnums.TrackingTremors
+raid/r4s | R4S Wicked Jolt | StartsUsing | 95F0 | tankBusterSwap | M04SWickedThunderEnums.WickedJolt
+raid/r4s | R4S Bewitching Flight | StartsUsing | 9671/8DEF | Avoid Front + Side Cleaves | M04SWickedThunderEnums.BewitchingFlightL; M04SWickedThunderEnums.BewitchingFlightR
+raid/r4s | R4S Electrifying Witch Hunt | StartsUsing | 95E5 | In | M04SWickedThunderEnums.ElectrifyingWitchHunt
+raid/r4s | R4S Witch Hunt Close/Far Collect | GainsEffect |  | ? | NOT-IN-BMR
+raid/r4s | R4S Forked Lightning Collect | GainsEffect |  | ? | NOT-IN-BMR
+raid/r4s | R4S Witch Hunt | StartsUsing | 95DE | In | M04SWickedThunderEnums.WitchHunt
+raid/r4s | R4S Narrowing/Widening Witch Hunt Bait Collect | GainsEffect |  | ? | NOT-IN-BMR
+raid/r4s | R4S Narrowing/Widening Witch Hunt First | StartsUsing | 95E0/95E1 | ? | M04SWickedThunderEnums.WideningWitchHunt; M04SWickedThunderEnums.NarrowingWitchHunt
+raid/r4s | R4S Narrowing/Widening Witch Hunt Second | StartsUsing | 95E0/95E1 | ? | M04SWickedThunderEnums.WideningWitchHunt; M04SWickedThunderEnums.NarrowingWitchHunt
+raid/r4s | R4S Narrowing/Widening Witch Hunt Third | StartsUsing | 95E0/95E1 | ? | M04SWickedThunderEnums.WideningWitchHunt; M04SWickedThunderEnums.NarrowingWitchHunt
+raid/r4s | R4S Narrowing/Widening Witch Hunt Fourth | StartsUsing | 95E0/95E1 | ? | M04SWickedThunderEnums.WideningWitchHunt; M04SWickedThunderEnums.NarrowingWitchHunt
+raid/r4s | R4S Electrope Edge Positions | StartsUsing | 95C5 | cardinals | M04SWickedThunderEnums.ElectropeEdge
+raid/r4s | R4S Witchgleam Electromine Collect | AddedCombatant |  | ? | NOT-IN-BMR
+raid/r4s | R4S Witchgleam Electromine Counter | Ability | 95C7 | ? | M04SWickedThunderEnums.ElectropeEdgeWitchgleamAOE
+raid/r4s | R4S Witchgleam Electromine Hit Collect | Ability | 95C7 | ? | M04SWickedThunderEnums.ElectropeEdgeWitchgleamAOE
+raid/r4s | R4S Four/Eight Star Effect Collect | GainsEffect |  | ? | NOT-IN-BMR
+raid/r4s | R4S Electrope Edge 1 Sidewise Spark | StartsUsing | 95EC/95ED | ${dir} => ${mech} | M04SWickedThunderEnums.ElectropeEdgeSidewiseSparkR; M04SWickedThunderEnums.ElectropeEdgeSidewiseSparkL
+raid/r4s | R4S Electrical Condenser Debuff Collect | GainsEffect |  | ? | NOT-IN-BMR
+raid/r4s | R4S Electrical Condenser Debuff Initial | GainsEffect |  | Short Debuff (w/ ${same}) | NOT-IN-BMR
+raid/r4s | R4S Witchgleam Self Tracker | Ability | 9786 | ? | M04SWickedThunderEnums.LightningCageWitchgleamAOE
+raid/r4s | R4S Witchgleam Self Reminder | StartsUsing | 95CE | ${times} stacks (later) | M04SWickedThunderEnums.LightningCage
+raid/r4s | R4S Electrical Condenser Debuff Expiring | GainsEffect |  | Spread (${stacks} stacks) | NOT-IN-BMR
+raid/r4s | R4S Electrope Edge 2 Sidewise Spark | StartsUsing | 95EC/95ED | (${stacks} stacks after) | M04SWickedThunderEnums.ElectropeEdgeSidewiseSparkR; M04SWickedThunderEnums.ElectropeEdgeSidewiseSparkL
+raid/r4s | R4S Left Roll | Ability | 95D3 | goWest | M04SWickedThunderEnums.IonClusterVisualL
+raid/r4s | R4S Right Roll | Ability | 95D2 | goEast | M04SWickedThunderEnums.IonClusterVisualR
+raid/r4s | R4S Electron Stream Debuff | GainsEffect |  | ? | NOT-IN-BMR
+raid/r4s | R4S Electron Stream Initial | StartsUsing | 95D6/95D7 | ${dir} - Be in Front | M04SWickedThunderEnums.ElectronStream1; M04SWickedThunderEnums.ElectronStream2
+raid/r4s | R4S Electron Stream Subsequent | StartsUsing | 95D6/95D7 | Swap Sides | M04SWickedThunderEnums.ElectronStream1; M04SWickedThunderEnums.ElectronStream2
+raid/r4s | R4S Conductor/Current Debuffs | GainsEffect |  | ? | NOT-IN-BMR
+raid/r4s | R4S Fulminous Field | Ability | 98D3 | Dodge w/Partner x7 | M04SWickedThunderEnums.ElectropeTransplant
+raid/r4s | R4S Fulminous Field Spread | Ability | 90FE/98CD | spread | M04SWickedThunderEnums.FulminousField; M04SWickedThunderEnums.FulminousFieldRest
+raid/r4s | R4S Conduction Point Collect | Ability | 98CE | ? | M04SWickedThunderEnums.ConductionPoint
+raid/r4s | R4S Forked Fissures | Ability | 98CE | In Front of Partner | M04SWickedThunderEnums.ConductionPoint
+raid/r4s | R4S Replica ActorSetPos Data Collect | ActorSetPos |  | ? | NOT-IN-BMR
+raid/r4s | R4S Azure Thunder | StartsUsing | 962F | aoe | M04SWickedThunderEnums.AzureThunder
+raid/r4s | R4S Wicked Thunder | StartsUsing | 949B | bigAoe | M04SWickedThunderEnums.WickedThunder
+raid/r4s | R4S Mustard Bomb Initial | StartsUsing | 961E | tetherBusters | M04SWickedThunderEnums.MustardBomb
+raid/r4s | R4S Mustard Bomb Collect | Ability | 961F/9620 | ? | M04SWickedThunderEnums.MustardBombFirst; M04SWickedThunderEnums.KindlingCauldron
+raid/r4s | R4S Mustard Bomb Followup | Ability | 961F | Pass Debuff (${to}) | M04SWickedThunderEnums.MustardBombFirst
+raid/r4s | R4S Wicked Special Sides | StartsUsing | 9610 | goSides | M04SWickedThunderEnums.WickedSpecialCenter
+raid/r4s | R4S Wicked Special Middle | StartsUsing | 9612 | goMiddle | M04SWickedThunderEnums.WickedSpecialSides
+raid/r4s | R4S Aetherial Conversion | StartsUsing |  | Stored: ${effect} | NOT-IN-BMR
+raid/r4s | R4S Tail Thrust | StartsUsing | 9606/9607/9608/9609 | ? | M04SWickedThunderEnums.TailThrust1HitL; M04SWickedThunderEnums.TailThrust1KnockbackL; M04SWickedThunderEnums.TailThrust1HitR; M04SWickedThunderEnums.TailThrust1KnockbackR
+raid/r4s | R4S Cross Tail Switch | StartsUsing | 95F2 | bigAoe | M04SWickedThunderEnums.CrossTailSwitch
+raid/r4s | R4S Wicked Blaze | HeadMarker | 013C | healerGroups | M04NWickedThunderEnums.WickedBolt; M08NHowlingBladeEnums.TrackingTremors; M04SWickedThunderEnums.WickedBolt; M06SSugarRiotEnums.MousseDrip; M08SHowlingBladeEnums.TrackingTremors
+raid/r4s | R4S Twilight Sabbath Sidewise Spark | ActorControlExtra |  | ${bait} => ${dir1} => ${dir2} | NOT-IN-BMR
+raid/r4s | R4S Twilight Sabbath + Wicked Special | StartsUsing | 9610/9612 | ${dir} => ${middleSides} | M04SWickedThunderEnums.WickedSpecialCenter; M04SWickedThunderEnums.WickedSpecialSides
+raid/r4s | R4S Midnight Sabbath Second Adds | ActorControlExtra |  | ? | NOT-IN-BMR
+raid/r4s | R4S Concentrated/Scattered Burst 1 | StartsUsing | 962B/962C | ${dir} + ${type} + ${mech} | M04SWickedThunderEnums.ConcentratedBurst; M04SWickedThunderEnums.ScatteredBurst
+raid/r4s | R4S Concentrated/Scattered Burst 2 | Ability | 962B/962C | ${dir} + ${type} + ${mech} | M04SWickedThunderEnums.ConcentratedBurst; M04SWickedThunderEnums.ScatteredBurst
+raid/r4s | R4S Flame Slash | StartsUsing | 9614 | goSides | M04SWickedThunderEnums.FlameSlash
+raid/r4s | R4S Raining Swords Tower | Ability | 9614 | Tower Positions | M04SWickedThunderEnums.FlameSlash
+raid/r4s | R4S Raining Swords Collector | StartsUsing | 9616 | ? | M04SWickedThunderEnums.RainingSwords
+raid/r4s | R4S Raining Swords My Side Detector | Ability | 9617 | ? | M04SWickedThunderEnums.RainingSwordsAOE
+raid/r4s | R4S Raining Swords Collect + Initial | Tether | 0117/0118 | ${side}: Start at ${first} | NOT-IN-BMR
+raid/r4s | R4S Raining Swords Safe List | Tether | 0117/0118 |  =>  | NOT-IN-BMR
+raid/r4s | R4S Ion Cluster Debuff Initial | GainsEffect |  | Long Yellow Debuff (Towers First) | NOT-IN-BMR
+raid/r4s | R4S Sunrise Sabbath Jumping Clone Collect 1 | ActorControlExtra |  | ? | NOT-IN-BMR
+raid/r4s | R4S Replica Jumping Clone Collect 2 | ActorMove |  | ? | NOT-IN-BMR
+raid/r4s | R4S Sunrise Sabbath Cannon Color Collect | GainsEffect |  | ? | NOT-IN-BMR
+raid/r4s | R4S Sunrise Sabbath Cannnons + Towers | GainsEffect |  | N/S | NOT-IN-BMR
+raid/r4s | R4S Sword Quiver AoE | StartsUsing |  | bigAoe | NOT-IN-BMR
+raid/r4s | R4S Sword Quiver Safe | Ability |  | ? | NOT-IN-BMR
+raid/r5n | R5N Do the Hustle West Safe | StartsUsing | A6C9 | west | M05NDancingGreenEnums.DoTheHustle1
+raid/r5n | R5N Do the Hustle East Safe | StartsUsing | A6CA | east | M05NDancingGreenEnums.DoTheHustle2
+raid/r5n | R5N Full Beat | StartsUsing | A6FF | stackMarkerOn | M05NDancingGreenEnums.FullBeat
+raid/r5n | R5N Disco Infernal | StartsUsing | A6F9 | aoe | M05NDancingGreenEnums.DiscoInfernal
+raid/r5n | R5N Celebrate Good Times | StartsUsing | A6C8 | aoe | M05NDancingGreenEnums.CelebrateGoodTimes
+raid/r5n | R5N Eighth Beats | StartsUsing | A702/A703 | spread | M05NDancingGreenEnums.EighthBeatsVisual; M05NDancingGreenEnums.EighthBeats
+raid/r5s | R5S Flip to AB Side | StartsUsing | A780/A781 | (${mech} later) | M05SDancingGreenEnums.FlipToASide; M05SDancingGreenEnums.FlipToBSide
+raid/r5s | R5S X-Snap Twist | StartsUsing |  | Start ${dir} (${num} hits) => ${mech} | NOT-IN-BMR
+raid/r5s | R5S Celebrate Good Times | StartsUsing | A723 | bigAoe | M05SDancingGreenEnums.CelebrateGoodTimes
+raid/r5s | R5S Disco Inferno | StartsUsing | A756 | bigAoe | M05SDancingGreenEnums.DiscoInfernal
+raid/r5s | R5S Burn Baby Burn 1 Early | GainsEffect |  | (short cleanse) | NOT-IN-BMR
+raid/r5s | R5S Burn Baby Burn 1 Cleanse | GainsEffect |  | Cleanse in spotlight | NOT-IN-BMR
+raid/r5s | R5S Burn Baby Burn 2 First | GainsEffect |  | Cleanse in spotlight | NOT-IN-BMR
+raid/r5s | R5S Burn Baby Burn 2 Second | GainsEffect |  | Cleanse in spotlight | NOT-IN-BMR
+raid/r5s | R5S Inside Out | StartsUsing | A77C | Max Melee => Under | M05SDancingGreenEnums.InsideOutVisual1
+raid/r5s | R5S Outside In | StartsUsing | A77E | Under => Max Melee | M05SDancingGreenEnums.OutsideInVisual1
+raid/r5s | R5S Wavelength Merge Reminder | GainsEffect |  | Merge debuff | NOT-IN-BMR
+raid/r5s | R5S Quarter Beats | StartsUsing | A75B | stackPartner | M05SDancingGreenEnums.QuarterBeatsVisual
+raid/r5s | R5S Eighth Beats | StartsUsing | A75D | spread | M05SDancingGreenEnums.EighthBeatsVisual
+raid/r5s | R5S Do the Hustle | StartsUsing |  | ? | NOT-IN-BMR
+raid/r6n | R6N Mousse Mural | StartsUsing | A66F | aoe | M06NSugarRiotEnums.MousseMural
+raid/r6n | R6N Mousse Touch-up | StartsUsing | A675 | spread | M06NSugarRiotEnums.MousseTouchUp
+raid/r6n | R6N Taste of Fire | StartsUsing | A65B/A65C | Healer Groups (in water) | M06NSugarRiotEnums.TasteOfFireVisual; M06NSugarRiotEnums.TasteOfFire
+raid/r6n | R6N Taste of Thunder | StartsUsing | A65E | Spread (not in water) | M06NSugarRiotEnums.TasteOfThunder
+raid/r6s | R6S Mousse Mural | StartsUsing | A6BC | aoe | M06SSugarRiotEnums.MousseMural
+raid/r6s | R6S ActorSetPos Tracker | ActorSetPos |  | ? | NOT-IN-BMR
+raid/r6s | R6S Sticky Mousse | StartsUsing | A695 | spreadThenStack | M06SSugarRiotEnums.StickyMousseVisual
+raid/r6s | R6S Color Riot Debuff Tracker | GainsEffect |  | ? | NOT-IN-BMR
+raid/r6s | R6S Color Riot | StartsUsing | A691/A692 | Be on boss hitbox (avoid tank cleaves) | M06SSugarRiotEnums.ColorRiot1; M06SSugarRiotEnums.ColorRiot2
+raid/r6s | R6S Color Clash | StartsUsing | A68B/A68D | Stored ${mech} for later | M06SSugarRiotEnums.ColorClashVisual2; M06SSugarRiotEnums.ColorClashVisual1
+raid/r6s | R6S Color Clash Followup | StartsUsing | A68B/A68D | healerGroups | M06SSugarRiotEnums.ColorClashVisual2; M06SSugarRiotEnums.ColorClashVisual1
+raid/r6s | R6S Double Style Tracker | StartsUsing |  | ? | NOT-IN-BMR
+raid/r6s | R6S Heating Up Early Warning | GainsEffect |  | Defamation on YOU (for later) | NOT-IN-BMR
+raid/r6s | R6S Heating Up | GainsEffect |  | defamationOnYou | NOT-IN-BMR
+raid/r6s | R6S Jabberwock Bind Marker | HeadMarker |  | Jabberwock on YOU | NOT-IN-BMR
+raid/r6s | R6S Ready Ore Not | StartsUsing | A6AA | bigAoe | M06SSugarRiotEnums.ReadyOreNot
+raid/r6s | R6S Single Style | StartsUsing | 9A3D | Avoid arrow lines | M06SSugarRiotEnums.SingleStyle
+raid/r6s | R6S Double Style Taste of Fire/Thunder | StartsUsing | A687/A689 | Healer groups in water, avoid arrow lines | M06SSugarRiotEnums.DoubleStyle3; M06SSugarRiotEnums.DoubleStyle5
+raid/r6s | R6S Taste of Thunder (Twister/Stepped Leader) | StartsUsing | A69D | moveAway | M06SSugarRiotEnums.TasteOfThunderAOE
+raid/r6s | R6S Lightning Storm | HeadMarker |  | spread | NOT-IN-BMR
+raid/r6s | R6S Pudding Party | HeadMarker |  | Stack on YOU x5 | NOT-IN-BMR
+raid/r6s | R6S Cactus Spam Pattern Identifier | StartsUsingExtra | A6A1 | Cactus Pattern 1 | M06SSugarRiotEnums.SprayPain1
+raid/r6s | R6S Cactus Quicksand Pattern Identifier | StartsUsingExtra | 9A2C | Danger Cactus ${dir} | M06SSugarRiotEnums.SprayPain2
+raid/r6s | R6S Tempest Piece Spawn Collector | AddedCombatant |  | Cloud spawning ${dir} | NOT-IN-BMR
+raid/r6s | R6S Tempest Piece Rotation Detector | ActorMove |  | Cloud rotating ${rot} towards ${dir} | NOT-IN-BMR
+raid/r6s | R6S Tempest Piece Cleanup 1 | StartsUsing | A69B | ? | M06SSugarRiotEnums.Highlightning
+raid/r6s | R6S Tempest Piece Cleanup 2 | RemovedCombatant |  | ? | NOT-IN-BMR
+raid/r6s | R6S First Towers Detector | MapEffect |  | ? | NOT-IN-BMR
+raid/r6s | R6S Second Towers Collector | MapEffect |  | 8 Towers S | NOT-IN-BMR
+raid/r7s | R7S Brutal Impact | StartsUsing | A55B | AoE x${count} | M07SBruteAbombinatorEnums.BrutalImpactVisual
+raid/r7s | R7S Stoneringer | StartsUsing | A55D/A55E/A57F/A580 | In (for later) | M07SBruteAbombinatorEnums.Stoneringer3; M07SBruteAbombinatorEnums.Stoneringer1; M07SBruteAbombinatorEnums.Stoneringer4; M07SBruteAbombinatorEnums.Stoneringer2
+raid/r7s | R7S Pollen | MapEffect |  | ${outer}, ${inner} | NOT-IN-BMR
+raid/r7s | R7S Sinister Seeds | StartsUsing | A56E | Drop seed | M07SBruteAbombinatorEnums.SinisterSeedsSpread
+raid/r7s | R7S Quarry Swamp | StartsUsing | A575 | Line of Sight boss with adds | M07SBruteAbombinatorEnums.QuarrySwamp
+raid/r7s | R7S Explosion | StartsUsing | A576 | Rotate away from proximity markers | M07SBruteAbombinatorEnums.Explosion
+raid/r7s | R7S Pulp Smash | HeadMarker |  | Stack on ${target} => Out + Protean | NOT-IN-BMR
+raid/r7s | R7S Neo Bombarian Special | StartsUsing | A57C | Go North, big AoE + Launch | M07SBruteAbombinatorEnums.NeoBombarianSpecial
+raid/r7s | R7S Brutish Swing | StartsUsing | A592/A593/A5A3/A5A5 | In at tethered wall | M07SBruteAbombinatorEnums.BrutishSwingCone2; M07SBruteAbombinatorEnums.BrutishSwingDonutSegment1; M07SBruteAbombinatorEnums.BrutishSwingCone1; M07SBruteAbombinatorEnums.BrutishSwingDonutSegment2
+raid/r7s | R7S Glower Power | StartsUsing | A94C | Spread, Away from front | M07SBruteAbombinatorEnums.GlowerPower1
+raid/r7s | R7S Revenge of the Vines | StartsUsing | A587 | bigAoe | M07SBruteAbombinatorEnums.RevengeOfTheVines1
+raid/r7s | R7S Thorny Deathmatch | Tether | 0152 | Tank tether on ${target} | NOT-IN-BMR
+raid/r7s | R7S Abominable Blink | HeadMarker |  | Away from Flare | NOT-IN-BMR
+raid/r7s | R7S Strange Seeds | StartsUsing | A598 | Drop seed | M07SBruteAbombinatorEnums.StrangeSeeds
+raid/r7s | R7S Tendrils of Terror | StartsUsing | A599/A59A/A59C/A59D | Avoid line AoEs | M07SBruteAbombinatorEnums.TendrilsOfTerrorCircle2; M07SBruteAbombinatorEnums.TendrilsOfTerrorCross2; M07SBruteAbombinatorEnums.TendrilsOfTerrorCircle3; M07SBruteAbombinatorEnums.TendrilsOfTerrorCross3
+raid/r7s | R7S Killer Seeds | StartsUsing | A59B | stackPartner | M07SBruteAbombinatorEnums.KillerSeeds
+raid/r7s | R7S Powerslam | StartsUsing | A59E | bigAoe | M07SBruteAbombinatorEnums.Powerslam
+raid/r7s | R7S Lashing Lariat | StartsUsing | A5A8/A5AA | <== Get Left | M07SBruteAbombinatorEnums.LashingLariat1; M07SBruteAbombinatorEnums.LashingLariat2
+raid/r7s | R7S Debris Deathmatch | StartsUsing | A5B0 | Get tethers | M07SBruteAbombinatorEnums.DebrisDeathmatch
+raid/r8n | R8N Extraplanar Pursuit | StartsUsing | A38E | aoe | M08NHowlingBladeEnums.ExtraplanarPursuitVisual
+raid/r8n | R8N Great Divide | HeadMarker |  | sharedTankBuster | NOT-IN-BMR
+raid/r8n | R8N Heavensearth | HeadMarker |  | stackMarkerOn | NOT-IN-BMR
+raid/r8n | R8N Beckon Moonlight Quadrants | Ability | A97E/A3DE/A97F/A3DF | ? | M08NHowlingBladeEnums.MoonlitShadowTeleport1; M08NHowlingBladeEnums.MoonlitShadowTeleport3; M08NHowlingBladeEnums.MoonlitShadowTeleport2; M08NHowlingBladeEnums.MoonlitShadowTeleport4
+raid/r8n | R8N Beckon Moonlight Quadrant Two | StartsUsing | A97C/A376/A97D/A377 | ? | M08NHowlingBladeEnums.MoonbeamsBite1; M08NHowlingBladeEnums.MoonbeamsBite4; M08NHowlingBladeEnums.MoonbeamsBite2; M08NHowlingBladeEnums.MoonbeamsBite3
+raid/r8n | R8N Gust | HeadMarker |  | spread | NOT-IN-BMR
+raid/r8n | R8N Ravenous Saber | StartsUsing | A743 | bigAoe | M08NHowlingBladeEnums.RavenousSaber1
+raid/r8n | R8N Tracking Tremors | StartsUsing | A4E2 | Stack x5 | M08NHowlingBladeEnums.TrackingTremorsVisual
+raid/r8s | R8S Phase Tracker | StartsUsing |  | ? | NOT-IN-BMR
+raid/r8s | R8S Extraplanar Pursuit | StartsUsing | A3DA | bigAoe | M08SHowlingBladeEnums.ExtraplanarPursuitVisual
+raid/r8s | R8S Windfang/Stonefang | StartsUsing | A39E/A39D/A3A1/A3A2 | In + Cards + Partners | M08SHowlingBladeEnums.WindfangCross2; M08SHowlingBladeEnums.WindfangCross1; M08SHowlingBladeEnums.StonefangCross2; M08SHowlingBladeEnums.StonefangCross1
+raid/r8s | R8S Eminent/Revolutionary Reign | StartsUsing | A911/A912/A913/A914 | (In Later) | M08SHowlingBladeEnums.EminentReignVisual2; M08SHowlingBladeEnums.EminentReignVisual1; M08SHowlingBladeEnums.RevolutionaryReignVisual2; M08SHowlingBladeEnums.RevolutionaryReignVisual1
+raid/r8s | R8S Eminent/Revolutionary Reign Direction | StartsUsing | A911/A912/A913/A914 | In ${dir} | M08SHowlingBladeEnums.EminentReignVisual2; M08SHowlingBladeEnums.EminentReignVisual1; M08SHowlingBladeEnums.RevolutionaryReignVisual2; M08SHowlingBladeEnums.RevolutionaryReignVisual1
+raid/r8s | R8S Millenial Decay | StartsUsing | A3B2 | bigAoe | M08SHowlingBladeEnums.MillennialDecay
+raid/r8s | R8S Breath of Decay Rotation | StartsUsing | A3B4 | <== Clockwise | M08SHowlingBladeEnums.BreathOfDecay
+raid/r8s | R8S Titanic Pursuit | StartsUsing | A3C7 | aoe | M08SHowlingBladeEnums.TitanicPursuitVisual
+raid/r8s | R8S Tracking Tremors | StartsUsing | A3B9 | Stack x8 | M08SHowlingBladeEnums.TrackingTremorsVisual
+raid/r8s | R8S Great Divide | HeadMarker |  | sharedTankBuster | NOT-IN-BMR
+raid/r8s | R8S Tactical Pack Cleanup | LosesEffect |  | ? | NOT-IN-BMR
+raid/r8s | R8S Ravenous Saber | StartsUsing | A749 | bigAoe | M08SHowlingBladeEnums.RavenousSaber1
+raid/r8s | R8S Spread/Stack Collect | HeadMarker |  | ? | NOT-IN-BMR
+raid/r8s | R8S Beckon Moonlight Quadrants | Ability | A3E0/A3E1 | ? | M08SHowlingBladeEnums.BeckonMoonlightTeleport1; M08SHowlingBladeEnums.BeckonMoonlightTeleport2
+raid/r8s | R8S Beckon Moonlight Spread/Stack | HeadMarker |  | ${stack} => Spread | NOT-IN-BMR
+raid/r8s | R8S Beckon Moonlight Quadrant Two | StartsUsing | A3C2/A3C3 | ? | M08SHowlingBladeEnums.MoonbeamsBite1; M08SHowlingBladeEnums.MoonbeamsBite2
+raid/r8s | R8S Quake III | StartsUsing | A45A | healerGroups | M08SHowlingBladeEnums.QuakeIIIVisual
+raid/r8s | R8S Twinbite | StartsUsing | A4CD | tankBuster | M08SHowlingBladeEnums.TwinbiteVisual
+raid/r8s | R8S Mooncleaver | StartsUsing | A465 | Change Platform | M08SHowlingBladeEnums.MooncleaverVisual1
+raid/r8s | R8S Twofold Tempest Tether Tracker | Tether |  | ? | NOT-IN-BMR
+raid/r8s | R8S Twofold Tempest Initial Tether/Bait | Tether |  | Pass Tether to ${dir} | NOT-IN-BMR
+raid/r9n | R9N ActorSetPos Tracker | ActorSetPos |  | ? | NOT-IN-BMR
+raid/r9n | R9N ActorMove Tracker | ActorMove |  | ? | NOT-IN-BMR
+raid/r9n | R9N Headmarker Party Multi Stack | HeadMarker |  | stackMarkerOn | NOT-IN-BMR
+raid/r9n | R9N Headmarker Huge Tankbuster | HeadMarker |  | tankBuster | NOT-IN-BMR
+raid/r9n | R9N Finale Fatale Aetherletting Spread | StartsUsing | B348 | spread | M09NVampFataleEnums.Aetherletting1
+raid/r9n | R9N Finale Fatale Aetherletting Spread Followup | Ability | B348 | Dodge Lines | M09NVampFataleEnums.Aetherletting1
+raid/r9n | R9N Killer Voice | StartsUsing | B361 | aoe | M09NVampFataleEnums.KillerVoice
+raid/r9n | R9N Half Moon Small | StartsUsing | BEB7/BEB9 | rightThenLeft | M09NVampFataleEnums.HalfMoonVisual2; M09NVampFataleEnums.HalfMoonVisual1
+raid/r9n | R9N Half Moon Large | StartsUsing | BEB8/BEBA | ${dir1} max melee => ${dir2} max melee | M09NVampFataleEnums.HalfMoonVisual4; M09NVampFataleEnums.HalfMoonVisual3
+raid/r9n | R9N Vamp Stomp | StartsUsing | B34A | getOut | M09NVampFataleEnums.VampStomp; M09SVampFataleEnums._Ability_VampStomp
+raid/r9n | R9N Bat Tracker | ActorControlExtra |  | ? | NOT-IN-BMR
+raid/r9n | R9N Blast Beat Inner | ActorControlExtra |  | Away from bats ${dir1}/${dir2} | NOT-IN-BMR
+raid/r9n | R9N Blast Beat Middle | ActorControlExtra |  | Away from bats ${dir1}/${dir2}/${dir3} | NOT-IN-BMR
+raid/r9n | R9N Blast Beat Outer | ActorControlExtra |  | goMiddle | NOT-IN-BMR
+raid/r9n | R9N Flaying Fry | StartsUsing | B362/B363 | spread | M09NVampFataleEnums.FlayingFry; M09NVampFataleEnums.FlayingFry1
+raid/r9n | R9N Penetrating Pitch | StartsUsing | B364 | healerGroups | M09NVampFataleEnums.PenetratingPitch
+raid/r9n | R9N Crowd Kill | StartsUsing | B33E | aoe | M09NVampFataleEnums.CrowdKill; M09SVampFataleEnums.CrowdKillCast
+raid/r9n | R9N Finale Fatale | StartsUsing | B340/B341 | aoe | M09NVampFataleEnums.FinaleFatale; M09SVampFataleEnums.FinaleFataleCast; M09NVampFataleEnums.FinaleFatale2; M09SVampFataleEnums.FinaleFataleBigCast
+raid/r9n | R9N Insatiable Thirst | StartsUsing | B344 | aoe | M09NVampFataleEnums.InsatiableThirst; M09SVampFataleEnums.InsatiableThirstCast
+raid/r9n | R9N Sadistic Screech | StartsUsing | B333 | aoe | M09NVampFataleEnums.SadisticScreech; M09SVampFataleEnums.SadisticScreech
+raid/r9n | R9N Plummet | StartsUsingExtra | B33B | Flails ${flail1Dist} ${flail1Dir}/${flail2Dist} ${flail2Dir} | M09NVampFataleEnums.Plummet
+raid/r9s | R9S ActorSetPos Tracker | ActorSetPos |  | ? | NOT-IN-BMR
+raid/r9s | R9S ActorMove Tracker | ActorMove |  | ? | NOT-IN-BMR
+raid/r9s | R9S Killer Voice | StartsUsing | B384 | aoe | M09SVampFataleEnums.KillerVoice
+raid/r9s | R9S Satisfied Counter | GainsEffect |  | ? | NOT-IN-BMR
+raid/r9s | R9S Headmarker Tankbuster | HeadMarker |  | Tank Cleave on YOU (Big) | NOT-IN-BMR
+raid/r9s | R9S Vamp Stomp | StartsUsing | B34A | getOut | M09NVampFataleEnums.VampStomp; M09SVampFataleEnums._Ability_VampStomp
+raid/r9s | R9S Bat Tracker | ActorControlExtra |  | ? | NOT-IN-BMR
+raid/r9s | R9S Blast Beat Inner | ActorControlExtra |  | Away from bats ${dir1}/${dir2} | NOT-IN-BMR
+raid/r9s | R9S Blast Beat Middle | ActorControlExtra |  | Away from bats ${dir1}/${dir2}/${dir3} | NOT-IN-BMR
+raid/r9s | R9S Blast Beat Outer | ActorControlExtra |  | goMiddle | NOT-IN-BMR
+raid/r9s | R9S Sadistic Screech | StartsUsing | B333 | bigAoe | M09NVampFataleEnums.SadisticScreech; M09SVampFataleEnums.SadisticScreech
+raid/r9s | R9S Coffinfiller | StartsUsingExtra | B368/B369/B36A | ? | M09SVampFataleEnums.CoffinfillerLong; M09SVampFataleEnums.CoffinfillerMed; M09SVampFataleEnums.CoffinfillerShort
+raid/r9s | R9S Half Moon | StartsUsingExtra | B377/B379/B37B/B37D | ${first} => ${second} | M09SVampFataleEnums.HalfMoonLL; M09SVampFataleEnums.HalfMoonBigLL; M09SVampFataleEnums.HalfMoonRR; M09SVampFataleEnums.HalfMoonBigRR
+raid/r9s | R9S Crowd Kill | StartsUsing | B33E | bigAoe | M09NVampFataleEnums.CrowdKill; M09SVampFataleEnums.CrowdKillCast
+raid/r9s | R9S Insatiable Thirst | StartsUsing | B344 | bigAoe | M09NVampFataleEnums.InsatiableThirst; M09SVampFataleEnums.InsatiableThirstCast
+raid/r9s | R9S Finale Fatale (Small) | StartsUsing | B340 | aoe | M09NVampFataleEnums.FinaleFatale; M09SVampFataleEnums.FinaleFataleCast
+raid/r9s | R9S Finale Fatale (Big) | StartsUsing | B341 | bigAoe | M09NVampFataleEnums.FinaleFatale2; M09SVampFataleEnums.FinaleFataleBigCast
+raid/r9s | R9S Headmarker Aetherletting | HeadMarker |  | Aetherletting on YOU | NOT-IN-BMR
+raid/r9s | R9S Plummet | StartsUsingExtra | B38B | Flails ${flail1Dist} ${flail1Dir}/${flail2Dist} ${flail2Dir} | M09SVampFataleEnums.Plummet
+raid/r9s | R9S Hell Awaits Gain Debuff Collector | GainsEffect |  | ? | NOT-IN-BMR
+raid/r9s | R9S Hell Awaits Lose Debuff Collector | GainsEffect |  | ? | NOT-IN-BMR
+raid/r9s | R9S Ultrasonic Spread | StartsUsing | B39C | Avoid | M09SVampFataleEnums.UltrasonicSpreadCast
+raid/r9s | R9S Ultrasonic Amp | StartsUsing | B39D | Avoid | M09SVampFataleEnums.UltrasonicAmpCast
+raid/r9s | R9S Undead Deathmatch | StartsUsing | B3A0 | getTowers | M09SVampFataleEnums.UndeadDeathmatchCast
+trial/byakko-un | ByakkoUn Heavenly Strike | StartsUsing | 9BFB | tankCleave | Un1ByakkoEnums.HeavenlyStrike
+trial/byakko-un | ByakkoUn Storm Pulse | StartsUsing | 9BFD | aoe | Un1ByakkoEnums.StormPulse
+trial/byakko-un | ByakkoUn Distant Clap | StartsUsing | 9BFE | getUnder | Un1ByakkoEnums.DistantClap
+trial/byakko-un | ByakkoUn State Of Shock Tank 1 | StartsUsing | 9C01 | Provoke Boss | Un1ByakkoEnums.StateOfShock
+trial/byakko-un | ByakkoUn State Of Shock Tank 2 | StartsUsing | 9C01 | Provoke Boss | Un1ByakkoEnums.StateOfShock
+trial/byakko-un | ByakkoUn Roar Counter | StartsUsing | 9C19 | ? | Un1ByakkoEnums.RoarOfThunder
+trial/byakko-un | ByakkoUn Roar Of Thunder | StartsUsing | 9C19 | Tank LB NOW | Un1ByakkoEnums.RoarOfThunder
+trial/byakko-un | ByakkoUn Ominous Wind | GainsEffect |  | Pink bubble | NOT-IN-BMR
+trial/byakko-un | ByakkoUn Tiger Add | BattleTalk2 |  | Tiger Add | NOT-IN-BMR
+trial/byakko-un | ByakkoUn Stake Counter | StartsUsing | 9C03 | ? | Un1ByakkoEnums.HighestStakes
+trial/byakko-un | ByakkoUn Stake Counter Cleanup | StartsUsing | 9C03 | ? | Un1ByakkoEnums.HighestStakes
+trial/byakko-un | ByakkoUn Highest Stakes | StartsUsing | 9C03 | Stack #${num} | Un1ByakkoEnums.HighestStakes
+trial/doomtrain-ex | DoomtrainEx Phase Tracker 1 | StartsUsing | B237 | ? | Ex7DoomtrainEnums.UnlimitedExpressVisual; T07DoomtrainEnums.UnlimitedExpressVisual
+trial/doomtrain-ex | DoomtrainEx Phase Tracker Add Phase Start | StartsUsing | B246 | ? | Ex7DoomtrainEnums.RunawayTrainVisual1; T07DoomtrainEnums.RunawayTrain
+trial/doomtrain-ex | DoomtrainEx Phase Tracker Add Phase End | Ability | B24C | ? | Ex7DoomtrainEnums.RunawayTrainVisual2; T07DoomtrainEnums.RunawayTrainVisual
+trial/doomtrain-ex | DoomtrainEx Phase Tracker Car4+ | StartsUsing | B28F | ? | Ex7DoomtrainEnums.Derail1
+trial/doomtrain-ex | DoomtrainEx ActorMove Tracker | ActorMove |  | ? | NOT-IN-BMR
+trial/doomtrain-ex | DoomtrainEx ActorSetPos Tracker | ActorSetPos |  | ? | NOT-IN-BMR
+trial/doomtrain-ex | DoomtrainEx AddedCombatant Tracker | AddedCombatant |  | ? | NOT-IN-BMR
+trial/doomtrain-ex | DoomtrainEx Third Rail Bait Move | Ability | B261 | moveAway | Ex7DoomtrainEnums.ThirdRailVisual
+trial/doomtrain-ex | DoomtrainEx Turret Side | StartsUsing | B271/B272/B273/B276 | ? | Ex7DoomtrainEnums.Electray1; Ex7DoomtrainEnums.Electray4; Ex7DoomtrainEnums.Electray2; Ex7DoomtrainEnums.Electray3
+trial/doomtrain-ex | DoomtrainEx Car2 Tankbuster | StartsUsing | B271/B272/B273/B276 | LoS ${turretDir} => Tankbusters | Ex7DoomtrainEnums.Electray1; Ex7DoomtrainEnums.Electray4; Ex7DoomtrainEnums.Electray2; Ex7DoomtrainEnums.Electray3
+trial/doomtrain-ex | DoomtrainEx Add Actor Finder | ActorMove |  | ? | NOT-IN-BMR
+trial/doomtrain-ex | DoomtrainEx Add Train Speed Collector | ActorMove |  | ? | NOT-IN-BMR
+trial/doomtrain-ex | DoomtrainEx Add Train Direction Predictor | HeadMarker | 027F | Train cleaves from ${dir} | Ex7DoomtrainEnums.Horn
+trial/doomtrain-ex | DoomtrainEx Add Mechanics | HeadMarker | 027D/027E | Train ${dir}, ${mech} | Ex7DoomtrainEnums.Aetherosote; T07DoomtrainEnums.DoubleToot; Ex7DoomtrainEnums.Aetherochar; T07DoomtrainEnums.TripleToot
+trial/doomtrain-ex | DoomtrainEx Add Tank Cleave Headmarker Collector | HeadMarker | 019C | ? | Ex7DoomtrainEnums.AetherialRay; T07DoomtrainEnums.AetherialRayIcon
+trial/doomtrain-ex | DoomtrainEx Car3 Tankbuster | HeadMarker | 0157 | tankBuster | Ex2ZoraalJaEnums.BitterWhirlwind; Ex7DoomtrainEnums.LightningBurst; T07DoomtrainEnums.LightningBurstIcon
+trial/doomtrain-ex | DoomtrainEx Derailment Siege Car3 | StartsUsing | B250 | Tower x3 => Next Platform | Ex7DoomtrainEnums.DerailmentSiegeVisual1; T07DoomtrainEnums.DerailmentSiege
+trial/doomtrain-ex | DoomtrainEx Derailment Siege Car4 | StartsUsing | B284 | Tower x4 => Next Platform | Ex7DoomtrainEnums.DerailmentSiegeVisual2
+trial/doomtrain-ex | DoomtrainEx Headlight | StartsUsing | B27A | Down => Up | Ex7DoomtrainEnums.HeadlightFirstVisual
+trial/doomtrain-ex | DoomtrainEx Thunderous Breath | StartsUsing | B277 | Up => Down | Ex7DoomtrainEnums.ThunderousBreathFirstVisual
+trial/doomtrain-ex | DoomtrainEx Arcane Revelation | StartsUsing | B9A7 | ? | Ex7DoomtrainEnums.ArcaneRevelation; T07DoomtrainEnums.ArcaneRevelationVisual
+trial/doomtrain-ex | DoomtrainEx Hail of Thunder Move Count Collector | Ability | B258/B259/B25A | ? | Ex7DoomtrainEnums.HailOfThunderVisual2; T07DoomtrainEnums._Ability_HailOfThunder; Ex7DoomtrainEnums.HailOfThunderVisual3; T07DoomtrainEnums._Ability_HailOfThunder2; Ex7DoomtrainEnums.HailOfThunderVisual1
+trial/doomtrain-ex | DoomtrainEx Hail of Thunder Actor Finder | CombatantMemory |  | ? | NOT-IN-BMR
+trial/doomtrain-ex | DoomtrainEx Hail of Thunder Stacks | Ability | B292 | ? | Ex7DoomtrainEnums.HyperconductivePlasma
+trial/doomtrain-ex | DoomtrainEx Hail of Thunder Motion Detector | ActorMove |  | ${dir} Safe + Stacks | NOT-IN-BMR
+trial/doomtrain-ex | DoomtrainEx Car4 Tankbuster | HeadMarker | 0157 | tankBuster | Ex2ZoraalJaEnums.BitterWhirlwind; Ex7DoomtrainEnums.LightningBurst; T07DoomtrainEnums.LightningBurstIcon
+trial/doomtrain-ex | DoomtrainEx Derailment Siege Car5 | StartsUsing | B285 | Tower x5 => Next Platform | Ex7DoomtrainEnums.DerailmentSiegeVisual4
+trial/doomtrain-ex | DoomtrainEx Psychokinesis | StartsUsing | B264 | Spread AoEs => Bait Puddles | Ex7DoomtrainEnums.Psychokinesis
+trial/doomtrain-ex | DoomtrainEx Derailment Siege Car6 | StartsUsing | B286 | Tower x6 => Enrage | Ex7DoomtrainEnums.DerailmentSiegeVisual3
+trial/doomtrain-ex | DoomtrainEx Car6 Turret2 | StartsUsing | B271/B272/B273/B276 | Up (dodge turrets) | Ex7DoomtrainEnums.Electray1; Ex7DoomtrainEnums.Electray4; Ex7DoomtrainEnums.Electray2; Ex7DoomtrainEnums.Electray3
+trial/doomtrain | Doomtrain Phase Tracker 1 | StartsUsing | B237 | ? | Ex7DoomtrainEnums.UnlimitedExpressVisual; T07DoomtrainEnums.UnlimitedExpressVisual
+trial/doomtrain | Doomtrain Phase Tracker Add Phase Start | StartsUsing | B246 | ? | Ex7DoomtrainEnums.RunawayTrainVisual1; T07DoomtrainEnums.RunawayTrain
+trial/doomtrain | Doomtrain Phase Tracker Add Phase End | Ability | B24C | ? | Ex7DoomtrainEnums.RunawayTrainVisual2; T07DoomtrainEnums.RunawayTrainVisual
+trial/doomtrain | Doomtrain Phase Tracker Car5 | StartsUsing | B253 | ? | T07DoomtrainEnums._Ability_DerailmentSiege2
+trial/doomtrain | Doomtrain ActorMove Tracker | ActorMove |  | ? | NOT-IN-BMR
+trial/doomtrain | Doomtrain ActorSetPos Tracker | ActorSetPos |  | ? | NOT-IN-BMR
+trial/doomtrain | Doomtrain AddedCombatant Tracker | AddedCombatant |  | ? | NOT-IN-BMR
+trial/doomtrain | Doomtrain Lightning Express | StartsUsing | B232 | ${mech} + Avoid Lasers | T07DoomtrainEnums.LightningExpress
+trial/doomtrain | Doomtrain Windpipe | StartsUsing | B239 | ${mech} => ${away} | T07DoomtrainEnums.WindpipeVisual
+trial/doomtrain | Doomtrain Tankbuster | HeadMarker | 0157 | tankCleave | Ex2ZoraalJaEnums.BitterWhirlwind; Ex7DoomtrainEnums.LightningBurst; T07DoomtrainEnums.LightningBurstIcon
+trial/doomtrain | Doomtrain Turret Side | StartsUsing | B23D | Avoid ${dir} turrets | T07DoomtrainEnums.ElectrayLong
+trial/doomtrain | Doomtrain Add Actor Finder | ActorMove |  | ? | NOT-IN-BMR
+trial/doomtrain | Doomtrain Add Train Direction Predictor | HeadMarker | 0282 | Tank cleave on YOU from ${dir} | T07DoomtrainEnums.Horn
+trial/doomtrain | Doomtrain Derailment Siege | StartsUsing | B250 | Tower x3 => Next Platform | Ex7DoomtrainEnums.DerailmentSiegeVisual1; T07DoomtrainEnums.DerailmentSiege
+trial/doomtrain | Doomtrain Headlight | StartsUsing | B244 | Down | T07DoomtrainEnums.HeadOnEmissionVisual1
+trial/doomtrain | Doomtrain Thunderous Breath | StartsUsing | B242 | Up | T07DoomtrainEnums.HeadOnEmissionVisual
+trial/doomtrain | Doomtrain Arcane Revelation | StartsUsing | B9A7 | ? | Ex7DoomtrainEnums.ArcaneRevelation; T07DoomtrainEnums.ArcaneRevelationVisual
+trial/doomtrain | Doomtrain Hail of Thunder First | Ability | B258 | south | Ex7DoomtrainEnums.HailOfThunderVisual2; T07DoomtrainEnums._Ability_HailOfThunder
+trial/doomtrain | Doomtrain Hail of Thunder Move Count Collector | Ability | B258/B259/B25A | ? | Ex7DoomtrainEnums.HailOfThunderVisual2; T07DoomtrainEnums._Ability_HailOfThunder; Ex7DoomtrainEnums.HailOfThunderVisual3; T07DoomtrainEnums._Ability_HailOfThunder2; Ex7DoomtrainEnums.HailOfThunderVisual1
+trial/doomtrain | Doomtrain Hail of Thunder Actor Finder | CombatantMemory |  | ? | NOT-IN-BMR
+trial/doomtrain | Doomtrain Hail of Thunder Reset | StartsUsing | B25B | ? | T07DoomtrainEnums.HailOfThunder
+trial/doomtrain | Doomtrain Hail of Thunder Motion Detector | ActorMove |  | front | NOT-IN-BMR
+trial/doomtrain | Doomtrain Shockwave | Ability | B24E | aoe | Ex7DoomtrainEnums.ShockwaveVisual; T07DoomtrainEnums.ShockwaveVisual
+trial/doomtrain | Doomtrain Unlimited Express | StartsUsing | B237 | aoe | Ex7DoomtrainEnums.UnlimitedExpressVisual; T07DoomtrainEnums.UnlimitedExpressVisual
+trial/doomtrain | Doomtrain Battering Arms | StartsUsing | B9A9 | Tower x3 | T07DoomtrainEnums._Ability_BatteringArms
+trial/enuo-ex | EnuoEx AddedCombatant Tracker | AddedCombatant |  | ? | NOT-IN-BMR
+trial/enuo-ex | EnuoEx Meteorain | StartsUsing | C381 | aoe | Ex8EnuoEnums.Meteorain
+trial/enuo-ex | EnuoEx Almagest | StartsUsing | C334 | aoe | Ex8EnuoEnums.Almagest
+trial/enuo-ex | EnuoEx Lightless World | StartsUsing | C36D | bigAoe | Ex8EnuoEnums.LightlessWorldCastbar
+trial/enuo-ex | EnuoEx Naught Grows Collector | StartsUsingExtra | C339/C33A/C33B/C33C | Away from ${dir} + ${mech} | Ex8EnuoEnums.NaughtGrowsCircle; Ex8EnuoEnums.NaughtGrowsDonut; Ex8EnuoEnums.NaughtGrowsBossCircle; Ex8EnuoEnums.NaughtGrowsBossDonut
+trial/enuo-ex | EnuoEx Return to Nothing Headmarker | HeadMarker | 02BD | ? | Ex8EnuoEnums.NaughtGrowsWildChargeDouble
+trial/enuo-ex | EnuoEx Greater Return to Nothing Headmarker | HeadMarker | 02BE | ? | Ex8EnuoEnums.NaughtGrowsWildChargeSingle
+trial/enuo-ex | EnuoEx Meltdown | StartsUsing | C378 | Bait Puddles => Stop Moving => Spread | Ex8EnuoEnums.Meltdown
+trial/enuo-ex | EnuoEx Meltdown Chains of Condemnation | Ability | C378 | Stop Moving => Spread | Ex8EnuoEnums.Meltdown
+trial/enuo-ex | EnuoEx Airy Emptiness | StartsUsing | C370 | stackPartner | Ex8EnuoEnums.AiryEmptiness
+trial/enuo-ex | EnuoEx Dense Emptiness | StartsUsing | C371 | healerGroups | Ex8EnuoEnums.DenseEmptiness
+trial/enuo-ex | EnuoEx Gaze of the Void CW | StartsUsing | C353 | ? | Ex8EnuoEnums.GazeOfTheVoid3
+trial/enuo-ex | EnuoEx Gaze of the Void CCW | StartsUsing | C354 | ? | Ex8EnuoEnums.GazeOfTheVoid1
+trial/enuo-ex | EnuoEx Gaze of the Void | StartsUsingExtra | C355 | ${dir1} ${rotation} => ${dir2} | Ex8EnuoEnums.GazeOfTheVoid2
+trial/enuo-ex | EnuoEx Gaze Orb Tether Collector | Tether | 0196 | Tank orbs ${dir} | NOT-IN-BMR
+trial/enuo-ex | EnuoEx Silent Torrent | StartsUsingExtra | C34B | ${dir3} Close | Ex8EnuoEnums.SilentTorrentDash3
+trial/enuo-ex | EnuoEx Deep Freeze | StartsUsing | C37C | Tank Flare on YOU => Keep Moving | Ex8EnuoEnums.DeepFreeze
+trial/enuo-ex | EnuoEx Deep Freeze Move Reminder | StartsUsing | C37B | ? | Ex8EnuoEnums.DeepFreezeCastBar
+trial/enuo-ex | EnuoEx Looming Emptiness | StartsUsing | C33E | knockback | Ex8EnuoEnums.LoomingEmptinessKnockback
+trial/enuo-ex | EnuoEx Empty Shadow Collector | StartsUsingExtra | C35D | ? | Ex8EnuoEnums.EmptyShadow
+trial/enuo-ex | EnuoEx Voidal Turbulence Headmarker Collector | HeadMarker | 02D1 | ? | Ex8EnuoEnums.VoidTurbulanceCone
+trial/enuo-ex | EnuoEx Voidal Turbulence | StartsUsing | C374 | Cone on YOU | Ex8EnuoEnums.VoidalTurbulenceCastBar
+trial/enuo-ex | EnuoEx Curse of the Flesh | Ability | C369 | Cleanse Debuff | Ex8EnuoEnums.CurseOfTheFlesh1
+trial/enuo-ex | EnuoEx Drain Touch | StartsUsing | C362 | interrupt | Ex8EnuoEnums.DrainTouch
+trial/enuo-ex | EnuoEx Weight of Nothing | StartsUsing | C365 | tankCleave | Ex8EnuoEnums.WeightOfNothing
+trial/enuo-ex | EnuoEx Demon Eye | StartsUsing | C366 | Look Middle | Ex8EnuoEnums.DemonEyeCastbar
+trial/enuo-ex | EnuoEx Passage of Naught | StartsUsingExtra | C341/C342/C343 | Go ${dir1}/${dir2} Max Melee | Ex8EnuoEnums.PassageOfNaught2; Ex8EnuoEnums.PassageOfNaught1; Ex8EnuoEnums.PassageOfNaught
+trial/enuo-ex | EnuoEx Shrouded Holy | StartsUsing | C37D | healerGroups | Ex8EnuoEnums.ShroudedHolyCastbar
+trial/enuo-ex | EnuoEx Dimension Zero | StartsUsing | C37F | stackMarker | Ex8EnuoEnums.DimensionZeroCastbar
+trial/enuo | Enuo Meteorain | StartsUsing | C333 | aoe | T08Enuo.Meteorain
+trial/enuo | Enuo Almagest | StartsUsing | C308 | aoe | T08Enuo.Almagest
+trial/enuo | Enuo Lightless World | StartsUsing | C327 | bigAoe | T08Enuo.LightlessWorld
+trial/enuo | Enuo Naught Grows | StartsUsingExtra | C30D/C30E | Away from ${dir} | T08Enuo.NaughtGrowsAOE; T08Enuo.NaughtGrowsAOESmall
+trial/enuo | Enuo Gaze of the Void CW | StartsUsing | C31F | ? | T08Enuo.GazeOfTheVoid2
+trial/enuo | Enuo Gaze of the Void CCW | StartsUsing | C320 | ? | T08Enuo.GazeOfTheVoid1
+trial/enuo | Enuo Gaze of the Void | StartsUsingExtra | C321 | ${dir1} ${rotation} => ${dir2} | T08Enuo.GazeOfTheVoidCones
+trial/enuo | Enuo Deep Freeze | StartsUsing | C32E | Tank Flare on YOU | T08Enuo.DeepFreeze
+trial/enuo | Enuo Shrouded Holy | StartsUsing | C32F | stackMarkerOn | T08Enuo.ShroudedHolyVisual
+trial/enuo | Enuo Dimension Zero Headmarker | HeadMarker | 02CF | stackOnPlayer | Ex8EnuoEnums.DimensionZeroTarget; T08Enuo.DimensionZeroIcon
+trial/enuo | Enuo Naught Hunts Tether | Tether | 0194 | Chasing puddle on you | NOT-IN-BMR
+trial/enuo | Enuo Naught Hunts Another Tether | Tether | 0195 | Chasing puddle on you | NOT-IN-BMR
+trial/enuo | Enuo Meltdown | StartsUsing | C32A | Bait puddles => spread | T08Enuo.MeltdownVisual
+trial/enuo | Enuo Silent Torrent | StartsUsingExtra | C317 | Avoid Line Ends | T08Enuo.SilentTorrentVisual2
+trial/enuo | Enuo Looming Emptiness | StartsUsing | C33D | Away from proximity marker | T08Enuo.LoomingEmptinessAOE
+trial/enuo | Enuo Add Spawn | NameToggle |  | killAdds | NOT-IN-BMR
+trial/enuo | Enuo Beacon Spawn | MapEffect |  | Kill light beacon | NOT-IN-BMR
+trial/necron-ex | NecronEx ActorSetPos Tracker | ActorSetPos |  | ? | NOT-IN-BMR
+trial/necron-ex | NecronEx AddedCombatant Tracker | AddedCombatant |  | ? | NOT-IN-BMR
+trial/necron-ex | NecronEx Blue Shockwave | HeadMarker | 0267 | tankBuster | T05NecronEnums.BlueShockwave
+trial/necron-ex | NecronEx Fear of Death Damage | StartsUsing | AE06 | aoe | Ex5NecronEnums.FearOfDeath
+trial/necron-ex | NecronEx Fear of Death Bait | StartsUsing | AE06 | Bait Hand | Ex5NecronEnums.FearOfDeath
+trial/necron-ex | NecronEx Cold Grip | StartsUsing | AE09/AE0A | ${mid} => ${side} | Ex5NecronEnums.ColdGripVisual1; Ex5NecronEnums.ColdGripVisual2
+trial/necron-ex | NecronEx Memento Mori | StartsUsing | AE15/AE16 | Light West => Spread | Ex5NecronEnums.MementoMori2; Ex5NecronEnums.MementoMori1
+trial/necron-ex | NecronEx Soul Reaping Collector | StartsUsing | AE0C/AE14 | ? | Ex5NecronEnums.SoulReaping; Ex5NecronEnums.RelentlessReaping
+trial/necron-ex | NecronEx Reaping Headmarker Collector | HeadMarker | 025C/025D/025E/025F | ? | Ex5NecronEnums.AetherblightCircle; T05NecronEnums.AetherblightCircle1; Ex5NecronEnums.AetherblightDonut; T05NecronEnums.AetherblightDonut1; Ex5NecronEnums.AetherblightRectDouble; Ex5NecronEnums.AetherblightRectSingle
+trial/necron-ex | NecronEx Soul Reaping Immediate | HeadMarker | 025C/025D/025E/025F | Stored ${dir} | Ex5NecronEnums.AetherblightCircle; T05NecronEnums.AetherblightCircle1; Ex5NecronEnums.AetherblightDonut; T05NecronEnums.AetherblightDonut1; Ex5NecronEnums.AetherblightRectDouble; Ex5NecronEnums.AetherblightRectSingle
+trial/necron-ex | NecronEx Twofold/Fourfold Blight | StartsUsing | AE0D/AE0E | ${dir} + ${mech} | Ex5NecronEnums.TwofoldBlight; Ex5NecronEnums.FourfoldBlight
+trial/necron-ex | NecronEx Grand Cross | StartsUsing | AE18 | bigAoe | Ex5NecronEnums.GrandCross
+trial/necron-ex | NecronEx Grand Cross Puddle Bait Initial | Ability | AE18 | baitPuddles | Ex5NecronEnums.GrandCross
+trial/necron-ex | NecronEx Grand Cross Puddle Bait End | Ability | AE18 | Bait puddles => Intercardinals | Ex5NecronEnums.GrandCross
+trial/necron-ex | NecronEx Grand Cross Spread/Tower | HeadMarker | 0263 | spread | Ex5NecronEnums.GrandCross
+trial/necron-ex | NecronEx Neutron Ring | StartsUsing | AE1F | aoe | Ex5NecronEnums.NeutronRingVisual
+trial/necron-ex | NecronEx Darkness of Eternity | StartsUsing | AE24 | bigAoe | Ex5NecronEnums.DarknessOfEternityVisual
+trial/necron-ex | NecronEx Cleanse Slow | GainsEffect |  | Cleanse Slow | NOT-IN-BMR
+trial/necron-ex | NecronEx Looming Specter Collector | Tether | 0066 | ? | NOT-IN-BMR
+trial/necron-ex | NecronEx Specter of Death Counter | StartsUsing | AE3E | ? | Ex5NecronEnums.SpecterOfDeath
+trial/necron-ex | NecronEx Specter of Death First | StartsUsing | AE3E | Middle Row | Ex5NecronEnums.SpecterOfDeath
+trial/necron-ex | NecronEx Crop Circle Collector | GainsEffect |  | ? | NOT-IN-BMR
+trial/necron-ex | NecronEx The Second/Fourth Season | StartsUsing | B06F/B070 | ${dir1} => ${dir2} => ${dir3} => ${dir4} + ${mech} | Ex5NecronEnums.TheSecondSeason; Ex5NecronEnums.TheFourthSeason
+trial/necron-ex | NecronEx Circle of Lives | StartsUsing | AE38 | Wait for hand => ${dir} | Ex5NecronEnums.CircleOfLives
+trial/necron-ex | NecronEx Mass Macabre Initial | StartsUsing | AE33 | Preposition for LP towers | Ex5NecronEnums.MassMacabre
+trial/necron-ex | NecronEx Mass Macabre Counter | Ability | AF13 | ? | Ex5NecronEnums.MacabreMark
+trial/necron-ex | NecronEx Mass Macabre Next | Ability | AF13 | Soak Next Tower | Ex5NecronEnums.MacabreMark
+trial/queen-eternal-ex | QueenEternal Ex Phase Tracker Elemental | StartsUsing | A019/A01A/A01B | ? | Ex3QueenEternalEnums.VirtualShiftWind; Ex3QueenEternalEnums.VirtualShiftEarth; Ex3QueenEternalEnums.VirtualShiftIce
+trial/queen-eternal-ex | QueenEternal Ex Phase Tracker P1 | StartsUsing | A01C | ? | Ex3QueenEternalEnums.WorldShatterP1
+trial/queen-eternal-ex | QueenEternal Ex Phase Tracker P2 | Ability | A04B | ? | Ex3QueenEternalEnums.AuthorityEternalAOE
+trial/queen-eternal-ex | QueenEternal Ex General ActorSetPos Tracker | ActorSetPos |  | ? | NOT-IN-BMR
+trial/queen-eternal-ex | QueenEternal Ex General Legitimate Force East Safe First | StartsUsing | A01E | goRightThenLeft | Ex3QueenEternalEnums.LegitimateForceFirstR
+trial/queen-eternal-ex | QueenEternal Ex General Legitimate Force West Safe First | StartsUsing | A020 | goLeftThenRight | Ex3QueenEternalEnums.LegitimateForceFirstL
+trial/queen-eternal-ex | QueenEternal Ex World Shatter | StartsUsing | 7692/A01C | aoe | Ex3QueenEternalEnums.WorldShatterP2; Ex3QueenEternalEnums.WorldShatterP1
+trial/queen-eternal-ex | QueenEternal Ex Prosecution of War | StartsUsing | A00A | tankBusterSwap | Ex3QueenEternalEnums.ProsecutionOfWar
+trial/queen-eternal-ex | QueenEternal Ex Royal Domain | StartsUsing | A04E | aoe | Ex3QueenEternalEnums.RoyalDomain
+trial/queen-eternal-ex | QueenEternal Ex Virtual Shift | StartsUsing | A019/A01A/A01B | bigAoe | Ex3QueenEternalEnums.VirtualShiftWind; Ex3QueenEternalEnums.VirtualShiftEarth; Ex3QueenEternalEnums.VirtualShiftIce
+trial/queen-eternal-ex | QueenEternal Ex Aethertithe Safe Parties | MapEffect |  | ${dir1}/${dir2}, ${groups} | NOT-IN-BMR
+trial/queen-eternal-ex | QueenEternal Ex Wind Phase Aeroquell | StartsUsing | A025 | healerGroups | Ex3QueenEternalEnums.Aeroquell
+trial/queen-eternal-ex | QueenEternal Ex Wind Phase Debuff Collector | GainsEffect |  | ? | NOT-IN-BMR
+trial/queen-eternal-ex | QueenEternal Ex Wind Phase Legitimate Force | StartsUsing | A01E/A020 | Knockback Left | Ex3QueenEternalEnums.LegitimateForceFirstR; Ex3QueenEternalEnums.LegitimateForceFirstL
+trial/queen-eternal-ex | QueenEternal Ex Divide and Conquer | StartsUsing | A017 | spread | Ex3QueenEternalEnums.DivideAndConquer
+trial/queen-eternal-ex | QueenEternal Ex Earth Phase Initial Up | Ability | A01A | Up | Ex3QueenEternalEnums.VirtualShiftEarth
+trial/queen-eternal-ex | QueenEternal Ex Earth Phase First Towers | Ability | A028 | Down, soak tower | Ex3QueenEternalEnums.LawsOfEarth
+trial/queen-eternal-ex | QueenEternal Ex Earth Phase Gravitational Empire Pillar Collector | StartsUsing | A02C | spread | Ex3QueenEternalEnums.GravityPillar
+trial/queen-eternal-ex | QueenEternal Ex Earth Phase Gravitational Empire Ray Collector | Tether | 0011 | Cone on YOU | NOT-IN-BMR
+trial/queen-eternal-ex | QueenEternal Ex Earth Phase Gravitational Empire Towers | StartsUsing | A02B | Down, soak tower | Ex3QueenEternalEnums.GravitationalEmpire
+trial/queen-eternal-ex | QueenEternal Ex Earth Phase Boulder | HeadMarker | 022F | spread | Ex3QueenEternalEnums.MeteorImpact
+trial/queen-eternal-ex | QueenEternal Ex Earth Phase Weighty Blow | StartsUsing | A033 | Hide behind rocks | Ex3QueenEternalEnums.WeightyBlow
+trial/queen-eternal-ex | QueenEternal Ex Coronation Laser Collector | StartsUsing | A013 | ? | Ex3QueenEternalEnums.Coronation
+trial/queen-eternal-ex | QueenEternal Ex Coronation Laser Tether Collector | Tether | 010E/010F | ${laserDir} laser, ${sideDir} side, w/ ${partner} | NOT-IN-BMR
+trial/queen-eternal-ex | QueenEternal Ex Absolute Authority | StartsUsing | A041 | baitPuddles | Ex3QueenEternalEnums.AbsoluteAuthorityPuddles
+trial/queen-eternal-ex | QueenEternal Ex Absolute Authority Debuff Collector | GainsEffect |  | ? | NOT-IN-BMR
+trial/queen-eternal-ex | QueenEternal Ex Absolute Authority Debuff Mechanics | GainsEffect |  | Flare Marker Spread | NOT-IN-BMR
+trial/queen-eternal-ex | QueenEternal Ex Ice Phase Motion Headmarker | HeadMarker | 022A | moveAround | Ex3QueenEternalEnums.LawsOfIce
+trial/queen-eternal-ex | QueenEternal Ex Ice Phase Icecicles | Tether | 0039 | Spread ???, stretch tethers | NOT-IN-BMR
+trial/queen-eternal-ex | QueenEternal Ex Platform Tracker | MapEffect |  | ? | NOT-IN-BMR
+trial/queen-eternal-ex | QueenEternal Ex Rotation Direction + Spread | MapEffect |  | Wind/Green | NOT-IN-BMR
+trial/queen-eternal-ex | QueenEternal Ex Radical Shift | StartsUsing | A04F | bigAoe | Ex3QueenEternalEnums.RadicalShift
+trial/queen-eternal-ex | QueenEternal Ex Dying Memory | StartsUsing | A059 | aoe | Ex3QueenEternalEnums.DyingMemory
+trial/queen-eternal-ex | QueenEternal Ex Royal Banishment | StartsUsing | A05A | aoe | Ex3QueenEternalEnums.RoyalBanishment
+trial/queen-eternal | Queen Eternal Virtual Shift | StartsUsing | 8EFE/8EFF/8F00 | aoe | T03QueenEternalEnums.VirtualShift1; T03QueenEternalEnums.VirtualShift2; T03QueenEternalEnums.VirtualShift3
+trial/queen-eternal | Queen Eternal Aethertithe Light Repeated AOE | StartsUsing | 8EFC | Continuous light AoE | T03QueenEternalEnums.AethertitheVisual
+trial/queen-eternal | Queen Eternal Prosecution Of War | HeadMarker | 00DA | tankBuster | Ad013LoneSwordmasterEnums.Tankbuster; Ex3QueenEternalEnums.ProsecutionOfWar; FTME3NecrophobiaEnums.Tankbuster; FTMN3NecrophobiaEnums.Icon_tank_lockon02k1; M01SBlackCatEnums.BiscuitMaker; T02ZoraalJaP2Enums.Tankbuster; DMUEnums.TankBuster; FRUEnums.PowderMarkTrail; V11GenieEnums.Tankbuster; V14LoneSwordmasterEnums.Tankbuster
+trial/queen-eternal | Queen Eternal Ruthless Regalia Prey | HeadMarker | 0001 | Laser tether on YOU | Ex3QueenEternalEnums.Coronation; V12PariOfPlentyEnums._Gen_Icon_tar_ring0af
+trial/queen-eternal | Queen Eternal Downburst | StartsUsing | 8F01 | knockback | T03QueenEternalEnums.DownburstVisual
+trial/queen-eternal | Queen Eternal Powerful Gust | StartsUsing | 8F03 | knockback | T03QueenEternalEnums.PowerfulGustVisual
+trial/queen-eternal | Queen Eternal Gravitational Anomaly Gain | GainsEffect |  | Gravitation -- Levitating | NOT-IN-BMR
+trial/queen-eternal | Queen Eternal Castellation | Ability | 8F05 | In front of ground windows | T03QueenEternalEnums.Castellation
+trial/queen-eternal | Queen Eternal Brutal Crown | StartsUsing | 8F19 | Get in robot circle | T03QueenEternalEnums.BrutalCrown
+trial/queen-eternal | Queen Eternal Divide And Conquer | HeadMarker | 0209 | spread | Ex3QueenEternalEnums.DivideAndConquer; T03QueenEternalEnums.LineBaits
+trial/queen-eternal | Queen Eternal Authoritys Gaze Store | GainsEffect |  | Gaze on you soon | NOT-IN-BMR
+trial/queen-eternal | Queen Eternal Authoritys Gaze Resolve | GainsEffect |  | Gaze -- look away from ${otherTarget} | NOT-IN-BMR
+trial/queen-eternal | Queen Eternal Authoritys Hold Store | GainsEffect |  | Acceleration Bomb soon | NOT-IN-BMR
+trial/queen-eternal | Queen Eternal Authoritys Hold Resolve | GainsEffect |  | stopEverything | NOT-IN-BMR
+trial/queen-eternal | Queen Eternal Absolute Authority Raidwide | StartsUsing | 9A6B | aoe | T03QueenEternalEnums.AbsoluteAuthorityRaidwide1
+trial/queen-eternal | Queen Eternal Absolute Authority Flares | HeadMarker | 0147 | Flare on YOU | Ex8EnuoEnums.Icon_m0742trg_b1t1; M07NBruteAbominatorEnums.AbominableBlink; M07SBruteAbombinatorEnums.AbominableBlink; T03QueenEternalEnums.Flare; T08Enuo.DeepFreezeFlareIcon
+trial/queen-eternal | Queen Eternal Absolute Authority Doritos | HeadMarker | 0037 | doritoStack | Ex3QueenEternalEnums.AuthoritysHeel; T03QueenEternalEnums.DoritoStack
+trial/queen-eternal | Queen Eternal Dynastic Diadem | StartsUsing | 9C7A | getUnder | T03QueenEternalEnums.DynasticDiademVisual
+trial/queen-eternal | Queen Eternal Royal Banishment AOE | StartsUsing | 8F24 | 5x AoEs | T03QueenEternalEnums.RoyalBanishmentVisual
+trial/seiryu-un | SeiryuUn Aramitama Tracking | StartsUsing | ABDB | ? | NOT-IN-BMR
+trial/seiryu-un | SeiryuUn Fifth Element | StartsUsing | ABBA | aoe | NOT-IN-BMR
+trial/seiryu-un | SeiryuUn Cursekeeper | StartsUsing | ABC9 | Swap, then Buster | NOT-IN-BMR
+trial/seiryu-un | SeiryuUn Infirm Soul | StartsUsing | ABC9 | Away From Tanks | NOT-IN-BMR
+trial/seiryu-un | SeiryuUn Ascending Tracking | StartsUsing | AC02 | ? | NOT-IN-BMR
+trial/seiryu-un | SeiryuUn Ascending Stack | StartsUsing | AC02 | baitPuddles | NOT-IN-BMR
+trial/seiryu-un | SeiryuUn Ascending Marker Tracking | HeadMarker | 00A9 | ? | NOT-IN-BMR
+trial/seiryu-un | SeiryuUn Ascending Marker You | HeadMarker | 00A9 | Spread (dps get towers) | NOT-IN-BMR
+trial/seiryu-un | SeiryuUn Ascending Tower You | HeadMarker | 00A9 | Get Tower (tank/healer towers) | NOT-IN-BMR
+trial/seiryu-un | SeiryuUn Handprint East | Ability | ABDC | goEast | NOT-IN-BMR
+trial/seiryu-un | SeiryuUn Handprint West | Ability | ABDD | goWest | NOT-IN-BMR
+trial/seiryu-un | SeiryuUn Find Sneks | StartsUsingExtra | ABEE | Go ${dir} Toward Snakes | NOT-IN-BMR
+trial/seiryu-un | SeiryuUn Silence | StartsUsing | ABEB | interrupt | NOT-IN-BMR
+trial/seiryu-un | SeiryuUn Stack | AddedCombatant |  | Stack South | NOT-IN-BMR
+trial/seiryu-un | SeiryuUn Sigil In Out 1 | StartsUsing | ABFC | getInThenOut | NOT-IN-BMR
+trial/seiryu-un | SeiryuUn Sigil In Out 2 | StartsUsing | ABFC | getOut | NOT-IN-BMR
+trial/seiryu-un | SeiryuUn Sigil Out In 1 | StartsUsing | ABFA | getOutThenIn | NOT-IN-BMR
+trial/seiryu-un | SeiryuUn Sigil Out In 2 | StartsUsing | ABFA | getIn | NOT-IN-BMR
+trial/seiryu-un | SeiryuUn Swim Lessons | StartsUsing | ABC2 | Pop Sprint | NOT-IN-BMR
+trial/shinryu-un | ShinryuUn Akh Morn | StartsUsing | C44F | Akh Rhai: spread and move | Un5ShinryuEnums.AkhMorn
+trial/shinryu-un | ShinryuUn Diamond Dust | StartsUsing | C439 | Ice: Stack + don\ | Un5ShinryuEnums.DiamondDust
+trial/shinryu-un | ShinryuUn Dragonfist | StartsUsing | C46D | Out of middle | Un5ShinryuEnums.DragonfistAOE
+trial/shinryu-un | ShinryuUn Hellfire | StartsUsing | C437 | Get in water | Un5ShinryuEnums.Hellfire
+trial/shinryu-un | ShinryuUn Judgement Bolt | StartsUsing | C438 | Out of water | Un5ShinryuEnums.JudgmentBolt
+trial/shinryu-un | ShinryuUn Levinbolt | StartsUsing | C446/C482/C486 | Bait bolt + keep moving | Un5ShinryuEnums.LevinboltVisual; Un5ShinryuEnums.LevinboltVisualP3
+trial/shinryu-un | ShinryuUn Levinbolt Phase 3 | StartsUsing | C446/C482/C486 | moveAway | Un5ShinryuEnums.LevinboltVisual; Un5ShinryuEnums.LevinboltVisualP3
+trial/shinryu-un | ShinryuUn Icicle Left | Ability | C44B | Icicle, lean west | Un5ShinryuEnums.IcicleImpact
+trial/shinryu-un | ShinryuUn Icicle Right | Ability | C44B | Icicle, lean east | Un5ShinryuEnums.IcicleImpact
+trial/shinryu-un | ShinryuUn Tidal Wave | StartsUsing | C436 | knockback | Un5ShinryuEnums.TidalWave
+trial/shinryu-un | ShinryuUn Final Tidal Wave | StartsUsing | C47B | no more heals needed | Un5ShinryuEnums.TidalWaveEnrage
+trial/shinryu-un | ShinryuUn Tail Slap | StartsUsing | C43E | Tail: Switch targets | Un5ShinryuEnums.TailSlap1
+trial/shinryu-un | ShinryuUn Heart | AddedCombatant |  | Heart: Switch targets | NOT-IN-BMR
+trial/shinryu-un | ShinryuUn Death Sentence | StartsUsing | C466 | Death Sentence on ${player} | Un5ShinryuEnums.DeathSentence
+trial/shinryu-un | ShinryuUn Tera Slash | StartsUsing | C478 | tankBusterSwap | Un5ShinryuEnums.TeraSlash
+trial/shinryu-un | ShinryuUn Wormwail | StartsUsing | C475 | getUnder | Un5ShinryuEnums.Wormwail
+trial/shinryu-un | ShinryuUn Breath | StartsUsing | C477 | awayFromFront | Un5ShinryuEnums.BenightingBreath
+trial/shinryu-un | ShinryuUn Final Left Wing | StartsUsing | C47D | Kill left first | Un5ShinryuEnums.JudgmentBoltEnrage
+trial/shinryu-un | ShinryuUn Final Right Wing | StartsUsing | C47E | Kill right first | Un5ShinryuEnums.HellfireEnrage
+trial/shinryu-un | ShinryuUn Tethers | HeadMarker | 0061 | Break tethers => stack | Ad011PariofPlentyEnums._Gen_Icon_m0376trg_fire3_a0p; C013PariOfPlentyEnums.Chain; Q1FinalVerseEnums.SearingChains; Un5ShinryuEnums.BurningChains
+trial/shinryu-un | ShinryuUn Tail Marker | HeadMarker | 007E | Tail marker on YOU | Un5ShinryuEnums.TailMarker
+trial/shinryu-un | ShinryuUn Shakers | HeadMarker | 0028 | avoid earthshakers | Un5ShinryuEnums.Earthshaker
+trial/shinryu-un | ShinryuUn Cocoon Marker | HeadMarker | 0039 | spread | Un5ShinryuEnums.CocoonSpread
+trial/suzaku-un | SuzakuUn Screams Of The Damned | StartsUsing | A7FC | aoe | NOT-IN-BMR
+trial/suzaku-un | SuzakuUn Rekindle | HeadMarker | 008B | spread | D074GreatestSerpentOfTural.GreatTorrent; M12NLindwurmEnums.SpreadBurstingGrotesquerie; M08SHowlingBladeEnums.SuspendedStone; M11STheTyrantEnums.CometIcon; M12SLindwurmEnums.SpreadBurstingGrotesquerie; FRUEnums.DarkEruption
+trial/suzaku-un | SuzakuUn Cremate | StartsUsing | A7FB | tankBuster | NOT-IN-BMR
+trial/suzaku-un | SuzakuUn Southron Star | StartsUsing | A807 | aoe | NOT-IN-BMR
+trial/suzaku-un | SuzakuUn Phantom Flurry Behind | Ability | A804 | getBehind | NOT-IN-BMR
+trial/suzaku-un | SuzakuUn Scathing Net | HeadMarker | 00A1 | stackMarkerOn | C013PariOfPlentyEnums.Stack; D132Chort.ProfanePressureIcon; Ex3QueenEternalEnums.AuthoritysBoot; M04NWickedThunderEnums.SoaringSoulpress; M07NBruteAbominatorEnums.PulpSmash; M02SHoneyBLovelyEnums.BeeSting; M07SBruteAbombinatorEnums.PulpSmash; M11STheTyrantEnums.CrushingCometIcon; M12SLindwurmEnums.FourthWallFusion2_Icon; T08Enuo.ShroudedHolyStackIcon; DMUEnums.StackShare
+trial/suzaku-un | SuzakuUn Mesmerizing Melody | StartsUsing | A802 | getOut | NOT-IN-BMR
+trial/suzaku-un | SuzakuUn Ruthless Refrain | StartsUsing | A803 | getIn | NOT-IN-BMR
+trial/tsukuyomi-un | TsukuyomiUn Reprimand | StartsUsing | B12E | aoe | Un4TsukuyomiEnums.Reprimand
+trial/tsukuyomi-un | TsukuyomiUn Nightfall Gun | StartsUsing | B130 | stackMarker | Un4TsukuyomiEnums.NightfallGun
+trial/tsukuyomi-un | TsukuyomiUn Nightfall Spear | StartsUsing | B131 | rolePositions | Un4TsukuyomiEnums.NightfallSpear
+trial/tsukuyomi-un | TsukuyomiUn Torment | StartsUsing | B12F/B16A | Get out of front | Un4TsukuyomiEnums.TormentUntoDeath1; Un4TsukuyomiEnums.TormentUntoDeath2
+trial/tsukuyomi-un | TsukuyomiUn Full Moon | GainsEffect |  | ? | NOT-IN-BMR
+trial/tsukuyomi-un | TsukuyomiUn New Moon | GainsEffect |  | ? | NOT-IN-BMR
+trial/tsukuyomi-un | TsukuyomiUn Dark Blade | StartsUsing | B14E | Left + Out | Un4TsukuyomiEnums.DarkBlade
+trial/tsukuyomi-un | TsukuyomiUn Bright Blade | StartsUsing | B14F | Right + Out | Un4TsukuyomiEnums.BrightBlade
+trial/tsukuyomi-un | TsukuyomiUn Meteor Marker | HeadMarker | 0083 | meteorOnYou | Un4TsukuyomiEnums.Moonfall
+trial/tsukuyomi-un | TsukuyomiUn Lunacy | HeadMarker | 003E | stackMarker | D061AntivirusX.Quarantine; D074GreatestSerpentOfTural.MightyBlorp1; FRUEnums.DelayedDarkWater; Un1ByakkoEnums.HighestStakes
+trial/tsukuyomi-un | TsukuyomiUn Hagetsu | HeadMarker | 0017 | spread | Ad012DaryaTheSeamaidEnums.IconLockon; DD20ForgivenEmulation.BareRootPlanting; Ex4ZeleniaEnums.SpearpointPush; Q1FinalVerseEnums.Spinelash; M06SSugarRiotEnums.ManxomeWindersnatch; M08SHowlingBladeEnums.StalkingStoneWind; Un4TsukuyomiEnums.Hagetsu
+trial/tsukuyomi-un | TsukuyomiUn Dance of the Dead | BattleTalk2 |  | aoe | NOT-IN-BMR
+trial/tsukuyomi-un | TsukuyomiUn Supreme Selenomancy | Ability | B169 | ? | Un4TsukuyomiEnums.SupremeSelenomancy
+trial/tsukuyomi-un | TsukuyomiUn Moonlit Debuff Logic | GainsEffect |  | ? | NOT-IN-BMR
+trial/tsukuyomi-un | TsukuyomiUn Moonlit Debuff | GainsEffect |  | Move to Black! | NOT-IN-BMR
+trial/tsukuyomi-un | TsukuyomiUn Moonshadowed Debuff Logic | GainsEffect |  | ? | NOT-IN-BMR
+trial/tsukuyomi-un | TsukuyomiUn Moonshadowed Debuff | GainsEffect |  | Move to White! | NOT-IN-BMR
+trial/valigarmanda-ex | Valigarmanda Ex Phase Tracker | StartsUsing | 95C3/8FD1 | ? | Ex1ValigarmandaEnums.SkyruinThunder; Ex1ValigarmandaEnums.SkyruinIce
+trial/valigarmanda-ex | Valigarmanda Ex Skyruin Fire | StartsUsing | 95C4 | bleedAoe | Ex1ValigarmandaEnums.SkyruinFire
+trial/valigarmanda-ex | Valigarmanda Ex Triscourge | StartsUsing | 8FE7 | aoe | Ex1ValigarmandaEnums.Triscourge
+trial/valigarmanda-ex | Valigarmanda Ex Big AOE + Partners | StartsUsing | 8FC7/8FCB/8FCF | ${type} => Stack w/Partner | Ex1ValigarmandaEnums.SusurrantBreathFire; Ex1ValigarmandaEnums.SlitheringStrikeFire; Ex1ValigarmandaEnums.StranglingCoilFire
+trial/valigarmanda-ex | Valigarmanda Ex Mountain Fire Tank | Ability | 900C | Tank Tower (soak/swap) | Ex1ValigarmandaEnums.MountainFire
+trial/valigarmanda-ex | Valigarmanda Ex Mountain Fire First Wedge | Ability | 900C | ? | Ex1ValigarmandaEnums.MountainFire
+trial/valigarmanda-ex | Valigarmanda Ex Mountain Fire Subsequent Wedge | Ability |  | ? | NOT-IN-BMR
+trial/valigarmanda-ex | Valigarmanda Ex Disaster Zone | StartsUsing | 8FD5/8FD7/8FD9 | bigAoe | Ex1ValigarmandaEnums.DisasterZoneIce; Ex1ValigarmandaEnums.DisasterZoneThunder; Ex1ValigarmandaEnums.DisasterZoneFire
+trial/valigarmanda-ex | Valigarmanda Ex Ruin Foretold | StartsUsing | 9692 | aoe | Ex1ValigarmandaEnums.RuinForetold
+trial/valigarmanda-ex | Valigarmanda Ex Adds + Wild Charge Stacks | GainsEffect |  | Kill Adds + Healer Groups ${role} | NOT-IN-BMR
+trial/valigarmanda-ex | Valigarmanda Ex Tulidisaster 1 | StartsUsing | 9008 | aoe | Ex1ValigarmandaEnums.Tulidisaster
+trial/valigarmanda-ex | Valigarmanda Ex Tulidisaster 2 | StartsUsing | 9008 | aoe | Ex1ValigarmandaEnums.Tulidisaster
+trial/valigarmanda-ex | Valigarmanda Ex Tulidisaster 3 | StartsUsing | 9008 | aoe | Ex1ValigarmandaEnums.Tulidisaster
+trial/valigarmanda-ex | Valigarmanda Ex Skyruin Storm | StartsUsing | 95C3 | bleedAoe | Ex1ValigarmandaEnums.SkyruinThunder
+trial/valigarmanda-ex | Valigarmanda Ex Storm Debuffs | GainsEffect |  | ? | NOT-IN-BMR
+trial/valigarmanda-ex | Valigarmanda Ex Feather of Ruin | Ability | 8FDE | Kill Feather => Stand in safe tile | Ex1ValigarmandaEnums.HailOfFeathersVisual
+trial/valigarmanda-ex | Valigarmanda Ex Post-Feather Spread | Ability | 8FDF | Spread - elevated tile | Ex1ValigarmandaEnums.BlightedBolt
+trial/valigarmanda-ex | Valigarmanda Ex Storm Big AOEs + Bait | StartsUsing | 8FC5/8FC9/8FCD | ${type} => Bait Puddles | Ex1ValigarmandaEnums.SusurrantBreathThunder; Ex1ValigarmandaEnums.SlitheringStrikeThunder; Ex1ValigarmandaEnums.StranglingCoilThunder
+trial/valigarmanda-ex | Valigarmanda Ex Crackling Cataclysm | StartsUsing | 8FC1 | moveAway | Ex1ValigarmandaEnums.CracklingCataclysm
+trial/valigarmanda-ex | Valigarmanda Ex Storm Arcane Sphere Safe | AddedCombatant |  | Dodge spheres - elevated tile | NOT-IN-BMR
+trial/valigarmanda-ex | Valigarmanda Ex Post-Arcane Sphere Spread | Ability | 985A | Spread - elevated tile | Ex1ValigarmandaEnums.ArcaneLightning
+trial/valigarmanda-ex | Valigarmanda Ex Ruinfall Tower | StartsUsing | 8FFD | Soak Tower | Ex1ValigarmandaEnums.RuinfallTower
+trial/valigarmanda-ex | Valigarmanda Ex Ruinfall Knockback | StartsUsing | 8FFF | knockback | Ex1ValigarmandaEnums.RuinfallKnockback
+trial/valigarmanda-ex | Valigarmanda Ex Skyruin Ice | StartsUsing | 8FD1 | bleedAoe | Ex1ValigarmandaEnums.SkyruinIce
+trial/valigarmanda-ex | Valigarmanda Ex Avalanche Collect | MapEffect |  | ? | NOT-IN-BMR
+trial/valigarmanda-ex | Valigarmanda Ex Big AOE + Avalanche | StartsUsing | 8FC6/8FCA/8FCE | Be Back/Left | Ex1ValigarmandaEnums.SusurrantBreathIce; Ex1ValigarmandaEnums.SlitheringStrikeIce; Ex1ValigarmandaEnums.StranglingCoilIce
+trial/valigarmanda-ex | Valigarmanda Spikecicle + Avalanche | Ability | 8FF2 | <= Go Left (Dodge Avalanche) | Ex1ValigarmandaEnums.Spikesicle
+trial/valigarmanda-ex | Valigarmanda Ex Ice Big AOE | StartsUsing | 8FC8/8FCC/8FD0 | ? | Ex1ValigarmandaEnums.SusurrantBreathAOE; Ex1ValigarmandaEnums.SlitheringStrikeAOE; Ex1ValigarmandaEnums.StranglingCoilAOE
+trial/valigarmanda-ex | Valigarmanda Ex Ice Arcane Sphere + Avalanche | Ability | 8FC2 | <= Go Left (Dodge Avalanche) | Ex1ValigarmandaEnums.ChillingCataclysm
+trial/valigarmanda-ex | Valigarmanda Ex Freezing Dust | StartsUsing | 8FF0 | moveAround | Ex1ValigarmandaEnums.FreezingDust
+trial/valigarmanda-ex | Valigarmanda Ex Wrath Unfurled | StartsUsing | 9945 | aoe | Ex1ValigarmandaEnums.WrathUnfurledAOE
+trial/valigarmanda | Valigarmanda Phase Tracker | StartsUsing | 8D41/95C2 | ? | T01ValigarmandaEnums.SkyruinVisual1; T01ValigarmandaEnums.SkyruinVisual2
+trial/valigarmanda | Valigarmanda Strangling Coil | StartsUsing | 8D3F | Donut (In) | T01ValigarmandaEnums.StranglingCoilVisual
+trial/valigarmanda | Valigarmanda Slithering Strike | StartsUsing | 8D3D | outOfMelee | T01ValigarmandaEnums.SlitheringStrikeVisual
+trial/valigarmanda | Valigarmanda Susurrant Breath | StartsUsing | 8D3B | Front Corner | T01ValigarmandaEnums.SusurrantBreathVisual
+trial/valigarmanda | Valigarmanda Ice Talon Headmarker Collect | HeadMarker |  | ? | NOT-IN-BMR
+trial/valigarmanda | Valigarmanda Ice Talon | StartsUsing | 8D58 | tankBusterOnYou | T01ValigarmandaEnums.IceTalonVisual
+trial/valigarmanda | Valigarmanda Skyruin | StartsUsing | 8D41/95C2 | aoe | T01ValigarmandaEnums.SkyruinVisual1; T01ValigarmandaEnums.SkyruinVisual2
+trial/valigarmanda | Valigarmanda Disaster Zone | StartsUsing | 8D44/8D46 | aoe | T01ValigarmandaEnums.DisasterZoneVisual1; T01ValigarmandaEnums.DisasterZoneVisual2
+trial/valigarmanda | Valigarmanda Ruinfall Tower | StartsUsing | 8D5B | Soak Tower | T01ValigarmandaEnums.RuinfallTower
+trial/valigarmanda | Valigarmanda Ruinfall Knockback | StartsUsing | 8D5D | knockback | T01ValigarmandaEnums.RuinfallKB
+trial/valigarmanda | Valigarmanda Thunderous Breath | StartsUsing | 8D4F | Be on elevated tile | T01ValigarmandaEnums.ThunderousBreathVisual
+trial/valigarmanda | Valigarmanda Blighted Bolt | StartsUsing | 8D4C | Be on ground tile - avoid feathers | T01ValigarmandaEnums.BlightedBoltVisual
+trial/valigarmanda | Valigarmanda Storm Arcane Sphere Safe | AddedCombatant |  | Dodge spheres | NOT-IN-BMR
+trial/valigarmanda | Valigarmanda Northern Cross | MapEffect |  | Be Back/Left | NOT-IN-BMR
+trial/valigarmanda | Valigarmanda Freezing Dust | HeadMarker |  | moveAround | NOT-IN-BMR
+trial/valigarmanda | Valigarmanda Ruin Foretold | StartsUsing | 9691 | aoe | T01ValigarmandaEnums.RuinForetold
+trial/valigarmanda | Valigarmanda Calamitous Cry | Ability | 87A2/6854 | stackMarkerOn | Ex1ValigarmandaEnums.CalamitousCryTargetFirst; M01SBlackCatEnums.TempestuousTearTargetSelect; T01ValigarmandaEnums.CalamitousCryMarker2; Ex1ValigarmandaEnums.CalamitousCryTargetRest; M01NBIackCatEnums.OverShadowMarker; M01SBlackCatEnums.OvershadowTargetSelect; T01ValigarmandaEnums.CalamitousCryMarker1
+trial/valigarmanda | Valigarmanda Tulidisaster 1 | StartsUsing | 8D65 | bigAoe | T01ValigarmandaEnums.TulidisasterVisual
+trial/valigarmanda | Valigarmanda Tulidisaster 2 | StartsUsing | 8D65 | bigAoe | T01ValigarmandaEnums.TulidisasterVisual
+trial/valigarmanda | Valigarmanda Tulidisaster 3 | StartsUsing | 8D65 | bigAoe | T01ValigarmandaEnums.TulidisasterVisual
+trial/valigarmanda | Valigarmanda Eruption | StartsUsing | 8D5E | Bait/dodge puddles x3 | T01ValigarmandaEnums.EruptionVisual
+trial/zelenia-ex | ZeleniaEx Tile Tracker | MapEffect |  | ? | NOT-IN-BMR
+trial/zelenia-ex | ZeleniaEx Phase Tracker | StartsUsing |  | ? | NOT-IN-BMR
+trial/zelenia-ex | ZeleniaEx Escelon Bait Collect | GainsEffect |  | ? | NOT-IN-BMR
+trial/zelenia-ex | ZeleniaEx Escelon Bait Cleanup | GainsEffect |  | ? | NOT-IN-BMR
+trial/zelenia-ex | ZeleniaEx Escelon Bait | GainsEffect |  | Near bait first | NOT-IN-BMR
+trial/zelenia-ex | ZeleniaEx Thorned Catharsis | StartsUsing | A89E | aoe | Ex4ZeleniaEnums.ThornedCatharsis
+trial/zelenia-ex | ZeleniaEx Shock P1 Tower | HeadMarker |  | Donut on you, get tower | NOT-IN-BMR
+trial/zelenia-ex | ZeleniaEx Shock Spread | HeadMarker |  | spread | NOT-IN-BMR
+trial/zelenia-ex | ZeleniaEx Shock Spread Move Reminder | HeadMarker |  | moveAway | NOT-IN-BMR
+trial/zelenia-ex | ZeleniaEx Bloom 4 Stack | HeadMarker |  | Support/DPS stacks | NOT-IN-BMR
+trial/zelenia-ex | ZeleniaEx Power Break | StartsUsing | A8B0/A8B1 | west | Ex4ZeleniaEnums.PowerBreak1; Ex4ZeleniaEnums.PowerBreak2
+trial/zelenia-ex | ZeleniaEx Specter of the Lost | StartsUsing | A89F | tetherBusters | Ex4ZeleniaEnums.SpecterOfTheLostVisual
+trial/zelenia-ex | ZeleniaEx Stock Break | StartsUsing | A8D5 | Stack x5 | Ex4ZeleniaEnums.StockBreakVisual
+trial/zelenia-ex | ZeleniaEx Blessed Barricade | StartsUsing | A8B5 | Supports west, DPS east | Ex4ZeleniaEnums.BlessedBarricade
+trial/zelenia-ex | ZeleniaEx Spearpoint Push | HeadMarker |  | Point sword cleave out | NOT-IN-BMR
+trial/zelenia-ex | ZeleniaEx Perfumed Quietus | StartsUsing | A8CD | bigAoe | Ex4ZeleniaEnums.PerfumedQuietus1
+trial/zelenia-ex | ZeleniaEx Bloom 1 | HeadMarker |  | Start ${dir}, rotate ${rotate} | NOT-IN-BMR
+trial/zelenia-ex | ZeleniaEx Bloom 2 | StartsUsing | A9BA/A9BB | In WSW => Out WNW => Out WSW | Ex4ZeleniaEnums.AlexandrianThunderIVCircle; Ex4ZeleniaEnums.AlexandrianThunderIVDonut
+trial/zelenia-ex | ZeleniaEx Bloom 3 Rose Headmarker | HeadMarker |  | Rose Marker on YOU | NOT-IN-BMR
+trial/zelenia-ex | ZeleniaEx Bloom 4 Find Roses Dir | MapEffect |  | Roses north, spreads south | NOT-IN-BMR
+trial/zelenia-ex | ZeleniaEx Bloom 4 Rose Headmarker | HeadMarker |  | Rose Marker on YOU, spread ${northSouth} | NOT-IN-BMR
+trial/zelenia-ex | ZeleniaEx Bloom 4 Thorns | StartsUsing | A8C3 | Stack for thorns => break tethers => stack in red tiles | Ex4ZeleniaEnums.EncirclingThorns
+trial/zelenia-ex | ZeleniaEx Bloom 5 Chakram Collector | ActorSetPos |  | Start ${startDir} | NOT-IN-BMR
+trial/zelenia-ex | ZeleniaEx Bloom 5 Movement | StartsUsing | A9BA/A9BB | ${inOutFirst} ${dirFirst} Clockwise => ${inOutSecond} ${dirSecond} | Ex4ZeleniaEnums.AlexandrianThunderIVCircle; Ex4ZeleniaEnums.AlexandrianThunderIVDonut
+trial/zelenia-ex | ZeleniaEx Bloom 6 Rose Headmarker | HeadMarker |  | Rose Marker on YOU | NOT-IN-BMR
+trial/zelenia-ex | ZeleniaEx Bloom 6 | StartsUsing | A8DF/A8E1 | Place rose ${inOut} => dodge cleaves | Ex4ZeleniaEnums.HolyHazardVisual1; Ex4ZeleniaEnums.HolyHazardVisual2
+trial/zoraal-ja-ex | Zoraal Ja Ex Phase Tracker | StartsUsing | 9397/938F/938A/93A2 | ? | Ex2ZoraalJaEnums.DawnOfAnAge; Ex2ZoraalJaEnums.DrumOfVollokAOE; Ex2ZoraalJaEnums.ProjectionOfTriumph; Ex2ZoraalJaEnums.MultidirectionalDivide
+trial/zoraal-ja-ex | Zoraal Ja Ex Actualize | StartsUsing | 9398 | aoe | Ex2ZoraalJaEnums.Actualize
+trial/zoraal-ja-ex | Zoraal Ja Ex Regicidal Rage | StartsUsing | 993B | tetherBusters | Ex2ZoraalJaEnums.RegicidalRage
+trial/zoraal-ja-ex | Zoraal Ja Ex Dawn Of An Age | StartsUsing | 9397 | aoe | Ex2ZoraalJaEnums.DawnOfAnAge
+trial/zoraal-ja-ex | Zoraal Ja Ex Chasm Of Vollok Sword Collect | StartsUsing | 9399 | ? | Ex2ZoraalJaEnums.ChasmOfVollokFangSmall
+trial/zoraal-ja-ex | Zoraal Ja Ex Chasm Of Vollok + Half Full | StartsUsing | 9368/9369 | Inner West Diamond | Ex2ZoraalJaEnums.HalfFullR; T02ZoraalJaP2Enums.HalfFul1Visual1; Ex2ZoraalJaEnums.HalfFullL; T02ZoraalJaP2Enums.HalfFullVisual2
+trial/zoraal-ja-ex | Zoraal Ja Ex Swords Spread Markers | HeadMarker | 00B9 | spread | C011DaryaTheSeaMaidEnums.YellowTile; Ex2ZoraalJaEnums.ChasmOfVollok
+trial/zoraal-ja-ex | Zoraal Ja Ex Forged Track MapEffect Collect | MapEffect |  | ? | NOT-IN-BMR
+trial/zoraal-ja-ex | Zoraal Ja Ex Forged Track Fire/Wind Sword Collect | StartsUsing | 939C | ? | Ex2ZoraalJaEnums.ForgedTrackPreview
+trial/zoraal-ja-ex | Zoraal Ja Ex Forged Track Cleave Swords Collect | StartsUsing | 939C | ? | Ex2ZoraalJaEnums.ForgedTrackPreview
+trial/zoraal-ja-ex | Zoraal Ja Ex Forged Track | StartsUsing | 935F | <= Inside Left (Facing Boss) | Ex2ZoraalJaEnums.ForgedTrack; T02ZoraalJaP2Enums.ForgedTrackVisual2
+trial/zoraal-ja-ex | Zoraal Ja Ex Bitter Whirlwind | StartsUsing | 993E | tankBusterSwap | Ex2ZoraalJaEnums.BitterWhirlwindAOEFirst
+trial/zoraal-ja-ex | Zoraal Ja Ex Drum Of Vollok Collect | StartsUsing | 938F | ? | Ex2ZoraalJaEnums.DrumOfVollokAOE
+trial/zoraal-ja-ex | Zoraal Ja Ex Drum Of Vollok | StartsUsing | 938F | Partner stack (on you) | Ex2ZoraalJaEnums.DrumOfVollokAOE
+trial/zoraal-ja-ex | Zoraal Ja Ex Knockaround Swords Collect | StartsUsing | 9393 | ? | Ex2ZoraalJaEnums.VollokLargeAOE
+trial/zoraal-ja-ex | Zoraal Ja Ex Knockaround Swords + Spread | StartsUsing | 9393 | Safe Quadrant + Spread Out | Ex2ZoraalJaEnums.VollokLargeAOE
+trial/zoraal-ja-ex | Zoraal Ja Ex Knockaround Tornado Debuff Gain | GainsEffect |  | ? | NOT-IN-BMR
+trial/zoraal-ja-ex | Zoraal Ja Ex Knockaround Tornado Debuff Lose | LosesEffect |  | ? | NOT-IN-BMR
+trial/zoraal-ja-ex | Zoraal Ja Ex Burning Chains | GainsEffect |  | ${breakChains} (${stayGo}) | NOT-IN-BMR
+trial/zoraal-ja-ex | Zoraal Ja Ex Half Circuit Left/Right Collect | StartsUsing | 936B/936C | ? | Ex2ZoraalJaEnums.HalfCircuitCircle; T02ZoraalJaP2Enums.HalfCircuitVisual1; Ex2ZoraalJaEnums.HalfCircuitDonut; T02ZoraalJaP2Enums.HalfCircuitVisual2
+trial/zoraal-ja-ex | Zoraal Ja Ex Half Circuit | StartsUsing | 93A0/93A1 | Boss\ | Ex2ZoraalJaEnums.HalfCircuitAOEDonut; Ex2ZoraalJaEnums.HalfCircuitAOECircle
+trial/zoraal-ja-ex | Zoraal Ja Ex Might Of Vollok Right Sword | StartsUsing | 9368 | Boss\ | Ex2ZoraalJaEnums.HalfFullR; T02ZoraalJaP2Enums.HalfFul1Visual1
+trial/zoraal-ja-ex | Zoraal Ja Ex Might Of Vollok Left Sword | StartsUsing | 9369 | Boss\ | Ex2ZoraalJaEnums.HalfFullL; T02ZoraalJaP2Enums.HalfFullVisual2
+trial/zoraal-ja | ZoraalJa Soul Overflow | StartsUsing | 934B | aoe | T02ZoraalJaEnums.SoulOverflow1
+trial/zoraal-ja | ZoraalJa Patricidal Pique | StartsUsing | 9353 | tankBuster | T02ZoraalJaEnums.PatricidalPique
+trial/zoraal-ja | ZoraalJa Shadow Burst | StartsUsing | 934D | Away from adds | T02ZoraalJaEnums.Burst
+trial/zoraal-ja | ZoraalJa Vorpal Trail First | StartsUsing | 934E | Dodge contracting swords (front/back combo after) | T02ZoraalJaEnums.VorpalTrailVisual1
+trial/zoraal-ja | ZoraalJa Vorpal Trail Subsequent | StartsUsing | 934E | Dodge expanding swords | T02ZoraalJaEnums.VorpalTrailVisual1
+trial/zoraal-ja | ZoraalJa Soul Overflow Phase Transition | StartsUsing | 9370 | bigAoe | T02ZoraalJaEnums.SoulOverflow2
+trial/zoraal-ja | ZoraalJa Dawn Of An Age | StartsUsing | 9354 | aoe | T02ZoraalJaP2Enums.DawnOfAnAge
+trial/zoraal-ja | ZoraalJa Actualize | StartsUsing | 9356 | aoe | T02ZoraalJaP2Enums.Actualize
+trial/zoraal-ja | ZoraalJa Smiting Circuit Outside | StartsUsing | 9366 | getUnder | T02ZoraalJaP2Enums.SmitingCircuitDonut
+trial/zoraal-ja | ZoraalJa Smiting Circuit Inside | StartsUsing | 9367 | getOut | T02ZoraalJaP2Enums.SmitingCircuitCircle
+trial/zoraal-ja | ZoraalJa Bitter Reaping Collect | StartsUsing | 937A | ? | T02ZoraalJaP2Enums.BitterReaping
+trial/zoraal-ja | ZoraalJa Bitter Reaping | StartsUsing | 937A | tankBusterOnYou | T02ZoraalJaP2Enums.BitterReaping
+trial/zoraal-ja | ZoraalJa Sync Tracker | StartsUsing | 9359 | ? | Ex2ZoraalJaEnums.Sync; T02ZoraalJaP2Enums.Sync
+trial/zoraal-ja | ZoraalJa Chasm Of Vollok Sword Collect | StartsUsing | 9358 | ? | T02ZoraalJaP2Enums.ChasmOfVollok1
+trial/zoraal-ja | ZoraalJa Chasm Of Vollok | StartsUsing | 9358 | Avoid swords | T02ZoraalJaP2Enums.ChasmOfVollok1
+trial/zoraal-ja | ZoraalJa Forged Track Sword Collect | StartsUsing | 9361 | ? | T02ZoraalJaP2Enums.ForgedTrackTelegraph
+trial/zoraal-ja | ZoraalJa Forged Track | StartsUsing | 9361 | Inner North Diamond | T02ZoraalJaP2Enums.ForgedTrackTelegraph
+trial/zoraal-ja | ZoraalJa Half Full Right Sword | StartsUsing | 9368 | left | Ex2ZoraalJaEnums.HalfFullR; T02ZoraalJaP2Enums.HalfFul1Visual1
+trial/zoraal-ja | ZoraalJa Half Full Left Sword | StartsUsing | 9369 | right | Ex2ZoraalJaEnums.HalfFullL; T02ZoraalJaP2Enums.HalfFullVisual2
+trial/zoraal-ja | ZoraalJa Half Circuit Left/Right Collect | StartsUsing | 936B/936C | ? | Ex2ZoraalJaEnums.HalfCircuitCircle; T02ZoraalJaP2Enums.HalfCircuitVisual1; Ex2ZoraalJaEnums.HalfCircuitDonut; T02ZoraalJaP2Enums.HalfCircuitVisual2
+trial/zoraal-ja | ZoraalJa Half Circuit | StartsUsing | 936E/936F | Boss\ | T02ZoraalJaP2Enums.HalfCircuitDonut; T02ZoraalJaP2Enums.HalfCircuitCircle
+ultimate/dancing_mad | DMU Phase 1-4 Tracker | StartsUsing |  | ? | NOT-IN-BMR
+ultimate/dancing_mad | DMU P1 Pulse Wave Tethers | Tether |  | Tether on YOU | NOT-IN-BMR
+ultimate/dancing_mad | DMU P1 and P4 Mystery Magic Collect | HeadMarker |  | ? | NOT-IN-BMR
+ultimate/dancing_mad | DMU P1 Fire Head Marker Collect | HeadMarker |  | ? | NOT-IN-BMR
+ultimate/dancing_mad | DMU P1 Double-trouble Trap Knockback | GainsEffect |  | ? | NOT-IN-BMR
+ultimate/dancing_mad | DMU P1 Double-trouble Trap 2 Early | GainsEffect |  | ? | NOT-IN-BMR
+ultimate/dancing_mad | DMU P1 Light of Judgment | StartsUsing | C622 | bigAoe | DMUEnums.P1LightOfJudgment
+ultimate/dancing_mad | DMU P1 Double-trouble Trap 3 Early | GainsEffect |  | ? | NOT-IN-BMR
+ultimate/dancing_mad | DMU P1 Impertinent Will | ActorControlExtra |  | getLeftAndWest | NOT-IN-BMR
+ultimate/dancing_mad | DMU P1 Gravitational Wave | ActorControlExtra |  | getRightAndEast | NOT-IN-BMR
+ultimate/dancing_mad | DMU P1 Gravitas and Vitrophyre Tethers 2 | Tether |  | Bait Puddle | NOT-IN-BMR
+ultimate/dancing_mad | DMU P1 Tele-Portents | GainsEffect |  | Up Portents | NOT-IN-BMR
+ultimate/dancing_mad | DMU P1 Tele-Portent Cleanup | LosesEffect |  | ? | NOT-IN-BMR
+ultimate/dancing_mad | DMU P1 Indulgent Will and Idyllic Will Tethers Reminder | Tether |  | Tether on YOU | NOT-IN-BMR
+ultimate/dancing_mad | DMU P2 Ultimate Embrace | StartsUsing | C24C | sharedTankBuster | DMUEnums.UltimateEmbrace
+ultimate/dancing_mad | DMU P2 Light of Judgment | StartsUsing | BABD | bigAoe | DMUEnums.LightOfJudgmentP2
+ultimate/dancing_mad | DMU P2 Trines 1 (Early) | CombatantMemory |  | ${dir1}/${dir2}/${dir3} Later | NOT-IN-BMR
+ultimate/dancing_mad | DMU P3 Epic Hero/Fated Hero Debuffs | GainsEffect |  | Attack Chaos | NOT-IN-BMR
+ultimate/dancing_mad | DMU P3 Bowels of Agony | StartsUsing | BAF2 | aoe | DMUEnums.BowelsOfAgony
+ultimate/dancing_mad | DMU P3 Short Crystal and Crystal Locations | CombatantMemory |  | ? | NOT-IN-BMR
+ultimate/dancing_mad | DMU P3 Thunder III AOE | StartsUsing | BB12 | Away from ${boss} | DMUEnums.ThunderIII
+ultimate/dancing_mad | DMU P3 Thunder III Tank Swap | Ability | BB09 | Be Near ${boss} (swap) | DMUEnums.ThunderIIITBCast
+ultimate/dancing_mad | DMU P3 Longitudinal Implosion | StartsUsing | BAFD | sidesThenFrontBack | DMUEnums.LongitudinalImplosion
+ultimate/dancing_mad | DMU P3 Latitudinal Implosion | StartsUsing | BAFE | frontBackThenSides | DMUEnums.LatitudinalImplosion
+ultimate/dancing_mad | DMU P3 Ultima Blaster Rotation | AbilityExtra | BAE3 | <== ${card} Clockwise (Later) | DMUEnums.UltimaBlaster
+ultimate/dancing_mad | DMU P3 Vacuum Wave Tank LB3 | StartsUsing | BB13 | TANK LB!! | DMUEnums.VacuumWave
+ultimate/dancing_mad | DMU P3 In Line Debuff + Accretion 1 | GainsEffect |  | YOU | NOT-IN-BMR
+ultimate/dancing_mad | DMU P3 Accretion Cleanup | LosesEffect |  | ? | NOT-IN-BMR
+ultimate/dancing_mad | DMU P3 Black Hole Tether Collect (NetworkTether) | Tether |  | ? | NOT-IN-BMR
+ultimate/dancing_mad | DMU P3 Damning Edict | StartsUsing | BB01 | Get Behind ${target} | DMUEnums.DamningEdict
+ultimate/dancing_mad | DMU P3 Knock Down 1 (Early) | HeadMarker |  | Puddle | NOT-IN-BMR
+ultimate/dancing_mad | DMU P3 Knock Down 2 | HeadMarker |  | Stack Middle | NOT-IN-BMR
+ultimate/dancing_mad | DMU P3 Blizzard III State | StartsUsing | BB11 | ? | DMUEnums.BlizzardIIIRaidwide
+ultimate/dancing_mad | DMU P4 Grand Cross Counter | StartsUsing | BB14 | ? | DMUEnums.GrandCross
+ultimate/dancing_mad | DMU P4 Flood of Naught | StartsUsing | C392/C393/C3A1/C3A2 | Stand in ${color} (${dir}) | DMUEnums.FloodOfNaught; DMUEnums.FloodOfNaught2; DMUEnums.FloodOfNaught1; DMUEnums.FloodOfNaught3
+ultimate/dancing_mad | DMU P4 First Cursed Shriek | GainsEffect |  | YOU | NOT-IN-BMR
+ultimate/dancing_mad | DMU P4 Ultima Upsurge | StartsUsing | C24A | YOU | DMUEnums.UltimaUpsurge
+ultimate/dancing_mad | DMU P4 Second Cursed Shriek | GainsEffect |  | YOU | NOT-IN-BMR
+ultimate/dancing_mad | DMU P5 Ultima Upsurge | StartsUsing | C24A | bigAoe | DMUEnums.UltimaUpsurge
+ultimate/futures_rewritten | FRU Phase Tracker | StartsUsing |  | ? | NOT-IN-BMR
+ultimate/futures_rewritten | FRU ActorSetPos Collector | ActorSetPos |  | ? | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P1 Cyclonic Break Fire | StartsUsing | 9CD0/9D89 | Clock spots => Pairs | FRUEnums.CyclonicBreakBossStack; FRUEnums.CyclonicBreakImageStack
+ultimate/futures_rewritten | FRU P1 Cyclonic Break Lightning | StartsUsing | 9CD4/9D8A | Clock spots => Spread | FRUEnums.CyclonicBreakBossSpread; FRUEnums.CyclonicBreakImageSpread
+ultimate/futures_rewritten | FRU P1 Powder Mark Trail | StartsUsing | 9CE8 | tankBusterSwap | FRUEnums.PowderMarkTrail
+ultimate/futures_rewritten | FRU P1 Utopian Sky Collector | StartsUsing | 9CDA/9CDB | ? | FRUEnums.UtopianSkyStack; FRUEnums.UtopianSkySpread
+ultimate/futures_rewritten | FRU Conceal Safe | ActorControlExtra |  | ${dir1} / ${dir2} => ${mech} | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P1 Burnished Glory | StartsUsing | 9CEA | bleedAoe | FRUEnums.BurnishedGlory
+ultimate/futures_rewritten | FRU P1 Burnt Strike Fire | StartsUsing | 9CC1 | Line Cleave => Knockback | FRUEnums.ExplosionBurntStrikeFire
+ultimate/futures_rewritten | FRU P1 Burnt Strike Lightning | StartsUsing | 9CC5 | Line Cleave => Out | FRUEnums.ExplosionBurntStrikeLightning
+ultimate/futures_rewritten | FRU P1 Turn of the Heavens Fire | StartsUsing | 9CD6 | Lightning Safe | FRUEnums.TurnOfHeavensFire
+ultimate/futures_rewritten | FRU P1 Turn of the Heavens Lightning | StartsUsing | 9CD7 | Fire Safe | FRUEnums.TurnOfHeavensLightning
+ultimate/futures_rewritten | FRU P1 Fall of Faith Collector | Tether | 00F9/011F | Fire | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P2 Quadruple Slap First | StartsUsing | 9CFF | tankBuster | FRUEnums.QuadrupleSlapFirst
+ultimate/futures_rewritten | FRU P2 Quadruple Slap Debuff Loss | LosesEffect |  | ? | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P2 Quadruple Slap Second | StartsUsing | 9D00 | ${buster} (Cleanse?) | FRUEnums.QuadrupleSlapSecond
+ultimate/futures_rewritten | FRU P2 Diamond Dust | StartsUsing | 9D05 | bigAoe | FRUEnums.DiamondDust
+ultimate/futures_rewritten | FRU P2 Axe/Scythe Kick Collect | StartsUsing | 9D0A/9D0B | ? | FRUEnums.AxeKick; FRUEnums.ScytheKick
+ultimate/futures_rewritten | FRU P2 Icicle Impact Initial Collect | StartsUsingExtra | 9D06 | ? | FRUEnums.IcicleImpact
+ultimate/futures_rewritten | FRU P2 House of Light/Frigid Stone | HeadMarker | 0159 | ${inOut} + ${dir} => ${mech} | M04NWickedThunderEnums.Thunderstorm; FRUEnums.FrigidStone
+ultimate/futures_rewritten | FRU P2 Heavenly Strike | Ability | 9D07 | ${kb} (${dir1}/${dir2}) | FRUEnums.FrigidStone
+ultimate/futures_rewritten | FRU P2 Shiva Cleave Add Collect | StartsUsing | 9D10 | ? | FRUEnums.SinboundHoly
+ultimate/futures_rewritten | FRU P2 Sinbound Holy Rotation | Ability | 9D0F | Cursed - Fast Clockwise | FRUEnums.HeavenlyStrike
+ultimate/futures_rewritten | FRU P2 Shining Armor | GainsEffect |  | lookAway | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P2 Twin Silence/Stillness First | StartsUsing | 9D01/9D02 | (stay in front) | FRUEnums.TwinStillnessFirst; FRUEnums.TwinSilenceFirst
+ultimate/futures_rewritten | FRU P2 Twin Silence/Stillness Second | StartsUsing | 9D01/9D02 | back | FRUEnums.TwinStillnessFirst; FRUEnums.TwinSilenceFirst
+ultimate/futures_rewritten | FRU P2 Mirror Mirror Initial Cleaves | StartsUsing | 9D0B | Bait cleave | FRUEnums.ScytheKick
+ultimate/futures_rewritten | FRU P2 Mirror Mirror Reflected Cleaves | StartsUsing | 9D0D | Bait cleave | FRUEnums.ReflectedScytheKickRed
+ultimate/futures_rewritten | FRU P2 Mirror Mirror Banish III | StartsUsing | 9D1C/9D1D | stackPartner | FRUEnums.BanishStack; FRUEnums.BanishSpread
+ultimate/futures_rewritten | FRU P2 Lightsteeped Counter | GainsEffect |  | ? | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P2 Light Rampant Setup | HeadMarker | 0177 | Puddles on you (w/ ${other}) | M02NHoneyBLovelyEnums.SplashOfVenom; M12SLindwurmEnums.DramaticLysis_Icon; FRUEnums.LuminousHammer
+ultimate/futures_rewritten | FRU P2 Light Rampant Tower | Ability | 9D1B | Soak middle tower | FRUEnums.HolyLightBurst
+ultimate/futures_rewritten | FRU P2 Light Rampant Banish III | StartsUsing | 9D1C/9D1D | ${partnerSpread} (after tower) | FRUEnums.BanishStack; FRUEnums.BanishSpread
+ultimate/futures_rewritten | FRU P2 The House of Light | StartsUsing | 9CFD | protean | FRUEnums.HouseOfLightBoss
+ultimate/futures_rewritten | FRU P2 Absolute Zero | StartsUsing | 9D20 | bigAoe | FRUEnums.AbsoluteZero
+ultimate/futures_rewritten | FRU Intermission Target Veil | LosesEffect |  | Target Ice Veil | NOT-IN-BMR
+ultimate/futures_rewritten | FRU Intermission Junction | WasDefeated |  | bigAoe | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P3 Ultimate Relativity AoE | StartsUsing | 9D4A | bigAoe | FRUEnums.UltimateRelativity
+ultimate/futures_rewritten | FRU P3 Ultimate Relativity Debuff Collect | GainsEffect |  | ? | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P3 Ultimate Relativity Initial Debuff | GainsEffect |  | ${debuff} | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P3 Ultimate Relativity Stoplight Collect | AddedCombatant |  | ? | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P3 Ultimate Relativity Y North Spot | Tether | 0086 | or | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P3 Ultimate Rel 1st Fire/Stack | GainsEffect |  | ? | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P3 Ultimate Rel 1st Bait/Rewind | GainsEffect |  | ? | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P3 Ultimate Rel 2nd Fire/Stack + Ice | GainsEffect |  | ? | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P3 Ultimate Rel 2nd Bait/Rewind | GainsEffect |  | ? | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P3 Ultimate Rel 3rd Fire/Stack | GainsEffect |  | ? | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P3 Ultimate Rel 3nd Bait | GainsEffect |  | ? | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P3 Ultimate Rel Rewind | GainsEffect |  | lookAway | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P3 Shockwave Pulsar | StartsUsing | 9D5A | bigAoe | FRUEnums.ShockwavePulsar
+ultimate/futures_rewritten | FRU P3 Black Halo | StartsUsing | 9D62 | Shared tank cleave on YOU | FRUEnums.BlackHalo
+ultimate/futures_rewritten | FRU P3 Apoc Dark Water Side Collect | GainsEffect |  | ? | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P3 Apoc Dark Water Swap Check | Ability | 9D4F | ? | FRUEnums.DarkWater
+ultimate/futures_rewritten | FRU P3 Apoc Dark Water Debuff | GainsEffect |  | Stack: ${debuff} (w/ ${same}) | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P3 Apoc Collect | CombatantMemory |  | ? | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P3 Apoc First Stacks | GainsEffect |  | stackThenSpread | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P3 Apoc Second Stacks | Ability | 9D52 | ${stacks} (Swapped) | FRUEnums.DarkEruption
+ultimate/futures_rewritten | FRU P3 Apoc Darkest Dance Jump Bait | StartsUsing | 9CF5 | Bait Jump (${dirs})? | FRUEnums.DarkestDance
+ultimate/futures_rewritten | FRU P3 Darkest Dance KB + Third Stacks | Ability | 9CF5 | Knockback => Stacks | FRUEnums.DarkestDance
+ultimate/futures_rewritten | FRU P4 Akh Morn | StartsUsing | 9D6E | stacks | FRUEnums.AkhMornOracle
+ultimate/futures_rewritten | FRU P4 Morn Afah | StartsUsing | 9D70 | getTogether | FRUEnums.MornAfahOracle
+ultimate/futures_rewritten | FRU P4 Darklit Dragonsong | StartsUsing | 9D6D | bigAoe | FRUEnums.DarklitDragonsongOracle
+ultimate/futures_rewritten | FRU P4 Darklit Stacks Collect | GainsEffect |  | ? | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P4 Darklit Tether + Cleave Collect | Tether | 006E | ? | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P4 Darklit Tower / Bait | Tether | 006E | Tower (no swaps) | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P4 Darklit Cleave Stack | Tether | 006E | (stack on you later) | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P4 Darklit Spirit Taker | StartsUsing | 9D60 | spread | FRUEnums.SpiritTaker
+ultimate/futures_rewritten | FRU P4 Hallowed Wings | StartsUsing | 9D23/9D24 | ${dir} => ${stacks} | FRUEnums.HallowedWingsL; FRUEnums.HallowedWingsR
+ultimate/futures_rewritten | FRU P4 Crystallize Time | StartsUsing | 9D6A | bigAoe | FRUEnums.CrystallizeTimeOracle
+ultimate/futures_rewritten | FRU P4 Crystallize Time Debuff Collect | GainsEffect |  | ? | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P4 Crystallize Time Debuff | GainsEffect |  | ${debuff} on You | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P4 Crystallize Time Stoplight Collect | AddedCombatant |  | ? | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P4 Crystallize Time Initial Position | Tether | 0085 | ${mech} (${dir}) | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P4 Crystallize Time Blue Cleanse | Ability | 9D55 | Cleanse: ${spot} | FRUEnums.UltimateRelativityUnholyDarkness
+ultimate/futures_rewritten | FRU P4 Crystallize Time Tidal Light Collect | StartsUsing | 9D3B | ? | FRUEnums.TidalLight
+ultimate/futures_rewritten | FRU P4 Crystallize Time Drop Rewind | GainsEffect |  | Drop Rewind: ${spot} | NOT-IN-BMR
+ultimate/futures_rewritten | FRU P4 Crystallize Time Spirit Taker | GainsEffect |  | Spread -- Avoid crystal | NOT-IN-BMR

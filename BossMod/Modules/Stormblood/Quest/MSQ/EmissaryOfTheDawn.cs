@@ -1,4 +1,4 @@
-﻿using BossMod.QuestBattle.Stormblood.MSQ;
+﻿// FORK: quest-partner AI rotation removed (was a QuestBattle using)
 
 namespace BossMod.Stormblood.Quest.MSQ.EmissaryOfTheDawn;
 
@@ -8,7 +8,6 @@ public enum OID : uint
     Helper = 0x233C
 }
 
-class AlphinaudAI(BossModule module) : QuestBattle.RotationModule<AutoAlphi>(module);
 
 class LB(BossModule module) : BossComponent(module)
 {
@@ -24,7 +23,7 @@ class HostileSkyArmorStates : StateMachineBuilder
     public HostileSkyArmorStates(BossModule module) : base(module)
     {
         TrivialPhase()
-            .ActivateOnEnter<AlphinaudAI>()
+            
             .ActivateOnEnter<LB>()
             .Raw.Update = () => module.WorldState.CurrentCFCID != 582;
     }

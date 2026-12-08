@@ -1,4 +1,4 @@
-﻿using BossMod.QuestBattle.Shadowbringers.SideQuests;
+﻿// FORK: quest-partner AI rotation removed (was a QuestBattle using)
 
 namespace BossMod.Shadowbringers.Quest.SorrowOfWerlyt.SleepNowInSapphire.P1GuidanceSystem;
 
@@ -16,14 +16,13 @@ public enum AID : uint
 
 class AerialBombardment(BossModule module) : Components.SimpleAOEs(module, (uint)AID.AerialBombardment, 12);
 
-class GWarrior(BossModule module) : QuestBattle.RotationModule<SapphireWeapon>(module);
 
 class GuidanceSystemStates : StateMachineBuilder
 {
     public GuidanceSystemStates(BossModule module) : base(module)
     {
         TrivialPhase()
-            .ActivateOnEnter<GWarrior>()
+            
             .ActivateOnEnter<AerialBombardment>();
     }
 }

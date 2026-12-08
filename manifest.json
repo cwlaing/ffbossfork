@@ -1,18 +1,15 @@
 {
-  "Author": "The Combat Reborn Team",
-  "Name": "BossMod Reborn",
-  "InternalName": "BossModReborn",
-  "RepoUrl": "https://github.com/FFXIV-CombatReborn/BossmodReborn",
-  "Description": "A bunch of utilities to simplify boss mechanics",
+  "Author": "cwlaing (fork of BossMod Reborn by The Combat Reborn Team; original BossMod by awgil)",
+  "Name": "BossMod Calls",
+  "InternalName": "BossModCalls",
+  "RepoUrl": "",
+  "Description": "Fork of BossMod Reborn: radar, hints, time-coloured AoEs, safe-spot arrows and big callouts. No automation.",
   "ApplicableVersion": "any",
   "Tags": [
     "combat",
     "boss",
-    "dodge",
-    "mechanics",
-    "pve",
-    "raids",
-    "trials"
+    "radar",
+    "callouts"
   ],
   "DalamudApiLevel": 15,
   "TestingDalamudApiLevel": 15,
@@ -21,12 +18,7 @@
   "CanUnloadAsync": false,
   "LoadPriority": 0,
   "IsTestingExclusive": false,
-  "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/BMR_Icon.png",
-  "Punchline": "Don't fail at raid mechanics anymore",
-  "AcceptsFeedback": true,
-  "ImageUrls": [
-    "https://raw.githubusercontent.com/FFXIV-CombatReborn/BossmodReborn/master/Data/image1.png",
-    "https://raw.githubusercontent.com/FFXIV-CombatReborn/BossmodReborn/master/Data/image2.png",
-    "https://raw.githubusercontent.com/FFXIV-CombatReborn/BossmodReborn/master/Data/image3.png"
-  ]
+  "Punchline": "BossMod radar and callouts, no automation",
+  "AcceptsFeedback": false,
+  "ImageUrls": []
 }

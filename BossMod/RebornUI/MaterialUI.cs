@@ -1,4 +1,3 @@
-using BossMod.AI;
 using BossMod.Autorotation;
 using Dalamud.Interface;
 using Dalamud.Plugin;
@@ -14,11 +13,11 @@ internal static class MaterialUI
     private static readonly List<FoldHost> _folds = [];
     private static bool _frameFailed;
 
-    public static void Start(IDalamudPluginInterface dalamud, WorldState ws, RotationDatabase rotationDB, RotationModuleManager rotation, AIManager ai, DirectoryInfo replayDir)
+    public static void Start(IDalamudPluginInterface dalamud, WorldState ws, RotationDatabase rotationDB, DirectoryInfo replayDir) // FORK: no autorotation / AI windows
     {
         try
         {
-            StartCore(dalamud, ws, rotationDB, rotation, ai, replayDir);
+            StartCore(dalamud, ws, rotationDB, replayDir);
         }
         catch (Exception ex)
         {
@@ -27,7 +26,7 @@ internal static class MaterialUI
         }
     }
 
-    private static void StartCore(IDalamudPluginInterface dalamud, WorldState ws, RotationDatabase rotationDB, RotationModuleManager rotation, AIManager ai, DirectoryInfo replayDir)
+    private static void StartCore(IDalamudPluginInterface dalamud, WorldState ws, RotationDatabase rotationDB, DirectoryInfo replayDir)
     {
         M3.ElementBaseline = 0.75f;
         M3.Initialize(dalamud, Service.Config.Get<InterfaceConfig>());
@@ -37,19 +36,7 @@ internal static class MaterialUI
 
         _settings = new(Service.Config, ws, replayDir, rotationDB);
 
-        var rotationHost = FoldHost.Wrap<UIRotationWindow>("Autorotation", new(400f, 400f), new() { MinimumSize = new(260f, 140f), MaximumSize = new(5000f, 5000f) },
-            () => RotationStatus(rotation), ["Edit autorotation presets"]);
-        if (rotationHost != null)
-        {
-            _folds.Add(rotationHost);
-        }
-
-        var aiHost = FoldHost.Wrap<AIManagementWindow>("Automovement", new(460f, 540f), new() { MinimumSize = new(300f, 160f), MaximumSize = new(5000f, 5000f) },
-            () => AIStatus(ai), null, new FoldHost.HostAction(FontAwesomeIcon.Cog, "Open the automovement settings", () => OpenSettings(nameof(AIConfig))));
-        if (aiHost != null)
-        {
-            _folds.Add(aiHost);
-        }
+        // FORK: "Autorotation" and "Automovement" fold windows removed
     }
 
     public static bool OpenSettings(string page = "")
@@ -95,8 +82,6 @@ internal static class MaterialUI
         Try(M3.Dispose);
         RebornFoldWindow.ResetLogoCache();
         ModuleViewer.ResetIconCache();
-        _lastRotationPresetName = null;
-        _lastRotationStatus = "";
         _dalamud = null;
         _frameFailed = false;
     }
@@ -131,32 +116,5 @@ internal static class MaterialUI
         }
     }
 
-    private static string? _lastRotationPresetName;
-    private static string _lastRotationStatus = "";
-
-    private static (string, Vector4?) RotationStatus(RotationModuleManager rotation)
-    {
-        var preset = rotation.Preset;
-        if (preset == RotationModuleManager.ForceDisable)
-        {
-            return ("Force-disabled", M3.Scheme.Error);
-        }
-        if (preset == null)
-        {
-            return ("No preset active", null);
-        }
-        var name = preset.Name;
-        if (_lastRotationPresetName != name)
-        {
-            _lastRotationPresetName = name;
-            _lastRotationStatus = $"Running {name}";
-        }
-        return (_lastRotationStatus, M3.Severity(M3Severity.Success));
-    }
-
-    private static (string, Vector4?) AIStatus(AIManager ai)
-    {
-        var (text, severity) = AIControls.Status(ai);
-        return (text, severity is { } s ? M3.Severity(s) : null);
-    }
+    // FORK: RotationStatus / AIStatus removed
 }

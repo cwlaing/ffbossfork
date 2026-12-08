@@ -10,7 +10,7 @@ sealed class Ex3TitanStates : StateMachineBuilder
         SimplePhase(0u, Phase1, "Phase 1")
             .ActivateOnEnter<LandslideBurst>()
             .ActivateOnEnter<WeightOfTheLand>() // note that these have to be activated before AI
-            .ActivateOnEnter<Ex3TitanAI>()
+            // FORK: removed .ActivateOnEnter<Ex3TitanAI>() (AI-only component)
             .Raw.Update = () => Module.PrimaryActor.IsDestroyed || !Module.PrimaryActor.IsTargetable; // lasts until first untargetable
         SimplePhase(1u, Intermission1, "Intermission 1")
             .Raw.Update = () => Module.PrimaryActor.IsDestroyed || Module.PrimaryActor.IsTargetable;
@@ -19,7 +19,7 @@ sealed class Ex3TitanStates : StateMachineBuilder
             .ActivateOnEnter<WeightOfTheLand>()
             .ActivateOnEnter<GraniteGaol>()
             .ActivateOnEnter<Upheaval>()
-            .ActivateOnEnter<Ex3TitanAI>()
+            // FORK: removed .ActivateOnEnter<Ex3TitanAI>() (AI-only component)
             .Raw.Update = () => Module.PrimaryActor.IsDestroyed || !Module.PrimaryActor.IsTargetable; // lasts until second untargetable
         SimplePhase(3u, Intermission2, "Intermission 2")
             .Raw.Update = () => Module.PrimaryActor.IsDestroyed || (module.Heart()?.IsTargetable ?? false);
@@ -28,7 +28,7 @@ sealed class Ex3TitanStates : StateMachineBuilder
             .ActivateOnEnter<WeightOfTheLand>()
             .ActivateOnEnter<GraniteGaol>()
             .ActivateOnEnter<Upheaval>()
-            .ActivateOnEnter<Ex3TitanAI>()
+            // FORK: removed .ActivateOnEnter<Ex3TitanAI>() (AI-only component)
             .Raw.Update = () => Module.PrimaryActor.IsDestroyed || !(module.Heart()?.IsTargetable ?? false);
         SimplePhase(5u, Intermission3, "Intermission 3")
             .Raw.Update = () => Module.PrimaryActor.IsDestroyed || Module.PrimaryActor.IsTargetable;
@@ -37,7 +37,7 @@ sealed class Ex3TitanStates : StateMachineBuilder
             .ActivateOnEnter<WeightOfTheLand>()
             .ActivateOnEnter<GraniteGaol>()
             .ActivateOnEnter<Upheaval>()
-            .ActivateOnEnter<Ex3TitanAI>()
+            // FORK: removed .ActivateOnEnter<Ex3TitanAI>() (AI-only component)
             .ActivateOnEnter<GaolerVoidzone>(); // note: activated after AI, so that it doesn't fuck up positioning
     }
 
@@ -270,7 +270,7 @@ sealed class Ex3TitanStates : StateMachineBuilder
     private void BombsTumultWeightOfTheLand(uint id, float delay)
     {
         Condition(id, delay, () => _module.Bombs.Any(a => a.IsTargetable), "Bombs to kill")
-            .ExecOnExit<Ex3TitanAI>(static comp => comp.KillNextBomb = true);
+            ; // FORK: removed .ExecOnExit<Ex3TitanAI>(...) (AI-only component)
         Tumult(id + 0x100u, 4.2f);
         WeightOfTheLand(id + 0x200u, 3.1f);
         // +4.3s: explosions start

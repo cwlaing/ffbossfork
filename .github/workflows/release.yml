@@ -1,0 +1,77 @@
+# FORK: builds BossMod Calls and publishes it so Dalamud can install it from repo.json.
+# Run it by pushing a version tag:  git tag 1.0.1.0 ; git push origin 1.0.1.0
+# (or from the Actions tab: "Release" -> "Run workflow" with a version).
+name: Release
+on:
+  push:
+    tags:
+      - '*.*.*.*'
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version (four numbers, e.g. 1.0.1.0)'
+        required: true
+
+jobs:
+  release:
+    permissions:
+      contents: write
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Version
+        run: |
+          $v = "${{ github.event.inputs.version }}"
+          if (-not $v) { $v = "${{ github.ref }}" -replace 'refs/tags/', '' }
+          if ($v -notmatch '^\d+\.\d+\.\d+\.\d+$') { throw "Version must be four numbers like 1.0.1.0, got '$v'" }
+          "version=$v" | Out-File -Append -FilePath $Env:GITHUB_ENV
+
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Download Dalamud
+        run: |
+          Invoke-WebRequest -Uri https://goatcorp.github.io/dalamud-distrib/latest.zip -OutFile latest.zip
+          Expand-Archive -Force latest.zip "$env:AppData\XIVLauncher\addon\Hooks\dev"
+
+      - name: Unit tests
+        run: dotnet test Tests/BossModCalls.Tests -c Release
+
+      - name: Build
+        run: dotnet build -c Release BossMod\BossModReborn.csproj -p:AssemblyVersion=${{ env.version }} -p:FileVersion=${{ env.version }} -p:InformationalVersion=${{ env.version }} --output .\build
+
+      - name: Package
+        run: |
+          New-Item -ItemType Directory -Force pkg | Out-Null
+          Copy-Item build\BossModCalls.dll, build\BossModCalls.json, build\RebornMaterial.dll, build\EmptyPresets.json pkg\
+          Copy-Item -Recurse build\Voice pkg\Voice
+          Copy-Item LICENSE, THIRD_PARTY_NOTICES.md pkg\
+          Compress-Archive -Path pkg\* -DestinationPath latest.zip -Force
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ env.version }}
+          name: BossMod Calls ${{ env.version }}
+          files: latest.zip
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Update repo.json
+        run: |
+          $repo = Get-Content repo.json -Raw | ConvertFrom-Json
+          $repo[0].AssemblyVersion = "${{ env.version }}"
+          $repo[0].LastUpdate = [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()
+          ConvertTo-Json -InputObject @($repo) -Depth 5 | Set-Content -Encoding utf8 repo.json
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git fetch origin main
+          git checkout main
+          git add repo.json
+          git commit -m "repo.json: ${{ env.version }}"
+          git push origin main

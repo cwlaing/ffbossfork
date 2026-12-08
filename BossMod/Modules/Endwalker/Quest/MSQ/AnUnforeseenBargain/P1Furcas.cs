@@ -1,4 +1,4 @@
-﻿using BossMod.QuestBattle.Endwalker.MSQ;
+﻿// FORK: quest-partner AI rotation removed (was a QuestBattle using)
 
 namespace BossMod.Endwalker.Quest.MSQ.AnUnforeseenBargain.P1Furcas;
 
@@ -37,7 +37,6 @@ public enum AID : uint
     JestersReward = 33031 // Boss->self, 6.0s cast, range 28 180-degree cone
 }
 
-class AutoZero(BossModule module) : QuestBattle.RotationModule<ZeroAI>(module);
 class Explosion(BossModule module) : Components.CastTowers(module, (uint)AID.Explosion, 5f);
 class VoidSlash(BossModule module) : Components.SimpleAOEs(module, (uint)AID.VoidSlash, new AOEShapeCone(9.7f, 45f.Degrees()));
 class JongleursX(BossModule module) : Components.SingleTargetCast(module, (uint)AID.JongleursX);
@@ -67,7 +66,7 @@ class FurcasStates : StateMachineBuilder
     public FurcasStates(BossModule module) : base(module)
     {
         TrivialPhase()
-            .ActivateOnEnter<AutoZero>()
+            
             .ActivateOnEnter<Explosion>()
             .ActivateOnEnter<VoidSlash>()
             .ActivateOnEnter<JongleursX>()

@@ -1,0 +1,28 @@
+## alliance/orbonne_monastery -> Alliance/A33ThunderGod
+   GAZE: Orbonne Harpy Devitalize=lookAway
+   TB: Orbonne Mustadio Arm Shot=tankBuster; Orbonne Agrias Thunder Slash=tankCleave; Orbonne Cid Crush Helm Healer=tankBuster; Orbonne Cid Crush Helm Feint=Feint Tank Buster; Orbonne Cid Crush Helm Tank=tankBuster; Orbonne Ultima Redemption=tankBuster
+## alliance/royal_city_of_rabanastre -> Alliance/A12Hashmal
+   TOWER: Rab Argath Trepidation=Get Towers
+   GAZE: Rab Argath Command Turn=lookAway
+## raid/o11n -> Raid/O11NOmega
+   TB: O11N Mustard Bomb=tankBuster
+## raid/o3n -> Raid/O3NHalicarnassus
+   SPREAD: O3N Spellblade Holy Cave=spread
+   STACK: O3N Spellblade Holy Mindjack=stackMarkerOn
+## raid/o3s -> Raid/O3NHalicarnassus
+   TB: O3S Critical Hit=tankBuster
+   RW: O3S Dimensional Wave=aoe
+   STACK: O3S Oink=doritoStack
+   GAZE: O3S Squelch=lookAway
+## raid/o5s -> Raid/O5NPhantomTrain
+   KB: O5S Remorse=knockback
+## raid/o7n -> Raid/O7NGuardian
+   TOWER: O7N Demon Simulation=Activate 3 person towers
+## trial/byakko-ex -> Extreme/Ex6Byakko
+   STACK: ByakkoEx Highest Stakes=Stack #${num}
+## trial/lakshmi-ex -> Extreme/Ex2Lakshmi
+   TB: LakshmiEx Pull of Light Tank=tankBuster; LakshmiEx Pull of Light Unexpected=tankBuster
+   KB: LakshmiEx Divine Denial=Vrill + Knockback
+
+fights checked: 53, with a mechanic type our module has no component for: 9
+no BossMod module found for: dungeon/bardams_mettle, raid/o10s, raid/o11s, raid/o2s, raid/o4s, raid/o6s, raid/o8s, raid/o9s, trial/yojimbo

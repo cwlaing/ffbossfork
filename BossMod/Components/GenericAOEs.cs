@@ -68,7 +68,7 @@ public abstract class GenericAOEs(BossModule module, uint aid = default, string 
             ref readonly var c = ref aoes[i];
             using (Arena.WorldProjectionLayer(c.ArenaProjectionLayer, c.RestrictToArenaProjectionLayer))
             {
-                c.Shape.Draw(Arena, c.Origin, c.Rotation, c.Color == default ? default : c.Color);
+                Fork.AoeTimeColors.Draw(Arena, c.Shape, c.Origin, c.Rotation, c.Activation, c.Color, WorldState.CurrentTime); // FORK: colour by time left (was c.Shape.Draw(...))
             }
         }
     }

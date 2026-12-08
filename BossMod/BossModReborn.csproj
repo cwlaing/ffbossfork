@@ -9,7 +9,7 @@
   </PropertyGroup>
 
 <PropertyGroup>
-  <AssemblyName>BossModReborn</AssemblyName>
+  <AssemblyName>BossModCalls</AssemblyName> <!-- FORK: own identity -->
 </PropertyGroup>
 
   <PropertyGroup>
@@ -106,16 +106,11 @@
   </ItemGroup>
 
   <ItemGroup>
-    <None Update="DefaultRotationPresets.json">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
+    <!-- FORK: upstream DefaultRotationPresets.json / RebornPresets.json deleted; an empty preset file keeps the replay viewer quiet -->
+    <None Include="Fork/EmptyPresets.json" Link="EmptyPresets.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Fork/Voice/*.wav" Link="Voice/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" /> <!-- FORK: callout voice clips -->
   </ItemGroup>
 
-	<ItemGroup>
-		<None Update="RebornPresets.json">
-			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-		</None>
-	</ItemGroup>
 
   <ItemGroup>
     <EmbeddedResource Include="Framework\Shaders\Compiled\*">
@@ -138,7 +133,7 @@
 
   <Target Name="CleanupOutput" AfterTargets="Build" BeforeTargets="DalamudPackage">
     <ItemGroup>
-      <_ExtraOutputFiles Include="$(OutputPath)*" Exclude="$(OutputPath)BossModReborn.*;$(OutputPath)RebornMaterial.dll;$(OutputPath)DefaultRotationPresets.json;$(OutputPath)RebornPresets.json;" />
+      <_ExtraOutputFiles Include="$(OutputPath)*" Exclude="$(OutputPath)BossModCalls.*;$(OutputPath)RebornMaterial.dll;$(OutputPath)EmptyPresets.json;" />
     </ItemGroup>
     <Delete Files="@(_ExtraOutputFiles)" />
   </Target>

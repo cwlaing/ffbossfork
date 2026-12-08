@@ -1,4 +1,4 @@
-﻿using BossMod.QuestBattle.Shadowbringers.MSQ;
+﻿// FORK: quest-partner AI rotation removed (was a QuestBattle using)
 
 namespace BossMod.Shadowbringers.Quest.MSQ.DeathUntoDawn.P1;
 
@@ -13,7 +13,6 @@ enum OID : uint
     Boss = 0x3376
 }
 
-class AlisaieAI(BossModule module) : QuestBattle.RotationModule<AutoAlisaie>(module);
 class AntiPersonnelMissile(BossModule module) : Components.SpreadFromCastTargets(module, (uint)AID.AntiPersonnelMissile, 6f);
 class MRVMissile(BossModule module) : Components.SimpleAOEs(module, (uint)AID.MRVMissile, 12f, 6);
 
@@ -22,7 +21,7 @@ public class TelotekGammaStates : StateMachineBuilder
     public TelotekGammaStates(BossModule module) : base(module)
     {
         TrivialPhase()
-            .ActivateOnEnter<AlisaieAI>()
+            
             .ActivateOnEnter<AntiPersonnelMissile>()
             .ActivateOnEnter<MRVMissile>();
     }
