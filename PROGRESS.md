@@ -193,6 +193,8 @@ Do these in game with BossMod Reborn disabled.
 - [ ] In a fight with a module, nothing doubles up badly (one callout at a time, no flicker between two calls).
 - [ ] `/bmc skill test`: RAIDWIDE with the Liturgy of the Bell icon and name right under it, then TANKBUSTER with AQUAVEIL ON TANK.
 - [ ] As WHM in The Interphos: LITURGY OF THE BELL before Royal Banishment (5 hits); plain raidwides suggest PLENARY INDULGENCE instead of TEMPERANCE when a big one is under 2 minutes away.
+- [ ] As WHM in Worqor Lar Dor: ASYLUM before Skyruin (DoT), LITURGY OF THE BELL before Hail of Feathers and Tulidisaster.
+- [ ] As WHM in The Windward Wilds: LITURGY OF THE BELL as Forged Fury starts casting (3 hits).
 - [ ] As WHM in a real fight: suggestions appear about 6 s before raidwides/tankbusters, only for skills off cooldown, and go away when used.
 - [ ] Alexandria adds phase: KILL: LIGHTNING GENERATOR x6 counts down as they die.
 - [ ] As a DPS, RAIDWIDE no longer shows (setting "Call RAIDWIDE for").

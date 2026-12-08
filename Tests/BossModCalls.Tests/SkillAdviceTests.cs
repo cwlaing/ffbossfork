@@ -103,6 +103,39 @@ public class SkillAdviceTests
         Assert.Equal(W.Asylum.ActionId, W.Advise([new(IncomingKind.Raidwide, 4, Bleed: true)], Healthy, 100, AllReady)!.Value.ActionId);
 
     [Fact]
+    public void BigRaidwideWithBleedIsTemperanceThenAsylum()
+    {
+        Assert.Equal(W.Temperance.ActionId, W.Advise([new(IncomingKind.Raidwide, 4, Big: true, Bleed: true)], Healthy, 100, AllReady)!.Value.ActionId);
+        Assert.Equal(W.Asylum.ActionId, W.Advise([new(IncomingKind.Raidwide, 4, Big: true, Bleed: true)], Healthy, 100, AllBut(W.Temperance))!.Value.ActionId);
+    }
+
+    // Dawntrail, checked against the Console Games Wiki (research/RAIDWIDES-DAWNTRAIL.md); IDs are the casts the overlay sees
+    [Theory]
+    [InlineData(0x8FB6u, true, false, 1)] // Alexandria, Eliminator: Holo Ark, high damage
+    [InlineData(0xAB15u, false, false, 1)] // Meso Terminal: Sensory Deprivation
+    [InlineData(0x8D41u, false, true, 1)] // Valigarmanda: Skyruin leaves a DoT
+    [InlineData(0x8D4Au, false, false, 4)] // Valigarmanda: Hail of Feathers, 4 hits
+    [InlineData(0x8D65u, true, true, 3)] // Valigarmanda: Tulidisaster, 3 hits + DoT
+    [InlineData(0x9A6Bu, false, false, 5)] // Queen Eternal: Absolute Authority pulses
+    [InlineData(0xA83Eu, false, false, 3)] // Zelenia: Valorous Ascension, 3 hits
+    [InlineData(0xAB5Du, false, true, 3)] // Guardian Arkveld: Forged Fury, 3 hits + Guardian Will DoT
+    [InlineData(0xB246u, true, false, 1)] // Doomtrain: Runaway Train, high damage
+    [InlineData(0xC327u, true, false, 6)] // Enuo: Lightless World, six massive hits
+    [InlineData(0x9008u, true, true, 3)] // Valigarmanda Ex: Tulidisaster
+    [InlineData(0xA04Au, true, false, 1)] // Queen Eternal Ex: Authority Eternal, high damage
+    [InlineData(0xA8C6u, false, false, 3)] // Zelenia Ex: Valorous Ascension
+    [InlineData(0xAB9Eu, false, true, 3)] // Guardian Arkveld Ex: Forged Fury
+    [InlineData(0xC36Du, true, false, 6)] // Enuo Ex: Lightless World
+    public void DawntrailRaidwidesAreClassified(uint id, bool big, bool bleed, int hits)
+    {
+        var p = RaidwideProfile.Find(id);
+        Assert.NotNull(p);
+        Assert.Equal(big, p.Value.Big);
+        Assert.Equal(bleed, p.Value.Bleed);
+        Assert.Equal(hits, p.Value.Hits);
+    }
+
+    [Fact]
     public void FightDataKnowsDawntrailRaidwides()
     {
         Assert.True(RaidwideProfile.Count > 300);

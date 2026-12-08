@@ -7,84 +7,207 @@ internal static class RaidwideProfileTable
     public static readonly RaidwideProfile[] Entries =
     [
         new(0x282, false, false, 1, 30f), // 02-arr/trial/titan-nm: Tumult
+        new(0x401, false, false, 1, 0f), // RealmReborn/Dungeon/D10StoneVigil: Rime Wreath
+        new(0x436, false, false, 1, 0f), // RealmReborn/Dungeon/D16Amdapor: Mind Melt
+        new(0x440, false, false, 1, 0f), // RealmReborn/Dungeon/D16Amdapor: Obliterate
         new(0x551, false, false, 2, 19f), // 02-arr/trial/titan-hm: Tumult
+        new(0x568, false, false, 1, 0f), // RealmReborn/Extreme/Ex2Garuda: Mistral Shriek
+        new(0x569, false, false, 1, 0f), // RealmReborn/Trial/T06GarudaH: Aerial Blast
         new(0x5B9, false, false, 4, 31f), // 02-arr/trial/titan-ex: Tumult
         new(0x5C4, false, false, 1, 67f), // 02-arr/trial/titan-ex: Gaoler Tumult
+        new(0x5CD, false, false, 1, 0f), // RealmReborn/Dungeon/D17PharosSirius: Lunatic Voice
+        new(0x5D3, false, false, 1, 0f), // RealmReborn/Dungeon/D17PharosSirius: Breath Wing
         new(0x5EA, true, false, 1, 48f), // 02-arr/trial/ultima-ex: Tank Purge
+        new(0x607, false, false, 1, 0f), // RealmReborn/Dungeon/D17PharosSirius: Breath Wing1
+        new(0x612, false, false, 1, 0f), // RealmReborn/Extreme/Ex2Garuda: Aerial Blast
+        new(0x688, false, false, 1, 0f), // RealmReborn/Dungeon/D17PharosSirius: Aero Blast
         new(0x89E, false, false, 1, 0f), // 02-arr/dungeon/hullbreaker_isle: Hullbreaker Isle Stool Pelt
         new(0x99C, false, false, 1, 0f), // 02-arr/trial/shiva-hm: Absolute Zero
         new(0xBE6, false, false, 1, 0f), // 02-arr/trial/shiva-ex: Absolute Zero
+        new(0xC07, false, false, 1, 0f), // RealmReborn/Dungeon/D26Snowcloak: Snow Drift
+        new(0xC08, false, false, 1, 0f), // RealmReborn/Dungeon/D26Snowcloak: Snow Drift Visual
+        new(0xE5C, false, false, 1, 0f), // Heavensward/Dungeon/D01DuskVigil: Prehistoric Trumpet
+        new(0xE6B, false, false, 1, 0f), // Heavensward/Dungeon/D01DuskVigil: Brain Drain
+        new(0xE93, false, false, 1, 0f), // Heavensward/Trial/T01Ravana: Bloody Fuller
+        new(0xE9A, false, false, 1, 0f), // Heavensward/Trial/T01Ravana: Pillars Of Heaven
+        new(0xEB3, false, false, 1, 0f), // Heavensward/Extreme/Ex2Ravana: Bloody Fuller
+        new(0xED6, false, false, 1, 0f), // 03-hw/dungeon/sohm_al: Leafstorm
+        new(0xEE2, false, false, 1, 0f), // 03-hw/dungeon/sohm_al: Primordial Roar
+        new(0xEE4, false, false, 1, 0f), // 03-hw/dungeon/sohm_al: Dark Star
+        new(0xF79, false, false, 1, 0f), // Heavensward/Dungeon/D05GreatGubalLibrary: Words Of Winter
         new(0xF7E, false, false, 1, 0f), // 03-hw/dungeon/fractal_continuum: Atmospheric Displacement
         new(0xF8A, false, false, 1, 0f), // 03-hw/dungeon/fractal_continuum: Unholy
+        new(0xFAA, false, false, 1, 0f), // Heavensward/Extreme/Ex2Bismarck: Cetacean Rage First
+        new(0x1014, false, false, 1, 0f), // Heavensward/Dungeon/D07Neverreap: Turbine
         new(0x101E, false, false, 1, 0f), // 03-hw/dungeon/the_vault: Holiest Of Holy
         new(0x1035, false, false, 1, 0f), // 03-hw/dungeon/the_vault: Altar Pyre
+        new(0x1066, false, false, 1, 0f), // Heavensward/Trial/T03Thordan: Ancient Quaga
+        new(0x106D, false, false, 1, 0f), // Heavensward/Trial/T03Thordan: Sacred Cross
+        new(0x10E3, false, false, 1, 0f), // 03-hw/dungeon/aetherochemical_research_facility: Self-detonate?
         new(0x1109, false, false, 1, 0f), // 03-hw/dungeon/aetherochemical_research_facility: Shadow Flare
         new(0x110A, false, false, 1, 0f), // 03-hw/dungeon/aetherochemical_research_facility: Annihilation
+        new(0x1336, false, false, 1, 0f), // Heavensward/Trial/T02Bismarck: Cetacean Rage
+        new(0x1383, false, false, 1, 0f), // Heavensward/Dungeon/D02SohmAl: The Last Song
+        new(0x1465, false, false, 1, 0f), // Heavensward/Dungeon/D09SaintMociannesArboretum: Soul Vacuum
         new(0x1485, false, false, 1, 0f), // 03-hw/trial/thordan-ex: Ancient Quaga
         new(0x148E, true, false, 1, 0f), // 03-hw/trial/thordan-ex: Ultimate End
         new(0x1495, false, false, 1, 0f), // 03-hw/trial/thordan-ex: Holiest Of Holy
         new(0x14B1, false, false, 1, 0f), // 03-hw/trial/thordan-ex: Pure Of Soul
         new(0x14B2, false, false, 1, 0f), // 03-hw/trial/thordan-ex: Pure Of Soul
+        new(0x14C6, false, false, 1, 0f), // Heavensward/Dungeon/D10PharosSiriusHard: Corrupture
+        new(0x14CE, false, false, 1, 0f), // Heavensward/Dungeon/D10PharosSiriusHard: Big Burst Grey
+        new(0x14D1, false, false, 1, 0f), // Heavensward/Dungeon/D10PharosSiriusHard: Blue Flame
+        new(0x14D3, false, false, 1, 0f), // Heavensward/Dungeon/D10PharosSiriusHard: Big Burst
         new(0x1568, false, false, 1, 0f), // 03-hw/trial/sephirot-ex: Tiferet
+        new(0x1578, false, false, 1, 0f), // 03-hw/trial/sephirot-ex: Chesed Gevurah
+        new(0x1579, false, false, 1, 0f), // 03-hw/trial/sephirot-ex: Chesed Gevurah
+        new(0x15C5, false, false, 1, 0f), // 03-hw/dungeon/the_lost_city_of_amdapor_hard: Neuro Squama
+        new(0x15D6, false, false, 1, 0f), // Heavensward/Dungeon/D12LostCityOfAmdaporHard: Ancient Libra
         new(0x15E0, false, false, 1, 0f), // 03-hw/dungeon/the_lost_city_of_amdapor_hard: Cure IV
+        new(0x167D, false, false, 1, 0f), // 03-hw/dungeon/the_lost_city_of_amdapor_hard: Ancient Libra
+        new(0x1784, false, false, 1, 0f), // Heavensward/Dungeon/D13SohrKhai: Pom Holy
+        new(0x17DB, false, false, 1, 0f), // Heavensward/Dungeon/D13SohrKhai: Breath Wing
+        new(0x17E7, false, false, 1, 0f), // Heavensward/Dungeon/D14HullbreakerIsleHard: Flash Freeze
+        new(0x17EC, false, false, 1, 0f), // Heavensward/Dungeon/D14HullbreakerIsleHard: Blanket Thunder
+        new(0x17F9, false, false, 1, 0f), // Heavensward/Dungeon/D14HullbreakerIsleHard: Bullet Hell
         new(0x1945, false, false, 1, 0f), // 03-hw/dungeon/gubal_library_hard: Bibliocide
         new(0x1955, false, false, 1, 0f), // 03-hw/dungeon/gubal_library_hard: Properties Of Darkness II
+        new(0x1980, false, false, 1, 0f), // Heavensward/Trial/T06Sophia: Cloudy Heavens
         new(0x19C5, false, false, 2, 21f), // 03-hw/trial/sophia-ex: Cintamani
         new(0x19C8, false, false, 1, 0f), // 03-hw/dungeon/xelphatol: Long Burst
         new(0x19D5, false, false, 1, 0f), // 03-hw/dungeon/xelphatol: Ixali Aero III
+        new(0x19DE, false, false, 1, 0f), // 03-hw/dungeon/xelphatol: Aerial Blast
+        new(0x19E5, false, false, 1, 0f), // Heavensward/Dungeon/D15Xelphatol: Ixali Aero III
+        new(0x1C30, false, false, 1, 0f), // 03-hw/dungeon/sohm_al_hard: Inflammable Fumes
+        new(0x1C31, false, false, 1, 0f), // 03-hw/dungeon/sohm_al_hard: Inflammable Fumes
         new(0x1CBC, false, false, 1, 0f), // 03-hw/dungeon/baelsars_wall: Launcher
         new(0x1CC3, false, false, 1, 0f), // 03-hw/dungeon/baelsars_wall: Beak Of The Griffin
+        new(0x1CCA, false, false, 1, 0f), // 03-hw/dungeon/baelsars_wall: Lionshead
         new(0x1E8E, false, false, 1, 0f), // 05-shb/dungeon/dohn_mheg: Landsblood
         new(0x1E93, false, false, 1, 0f), // 04-sb/dungeon/kugane_castle: Kenki Release
+        new(0x1E9F, false, false, 1, 0f), // 04-sb/dungeon/kugane_castle: Harakiri?
+        new(0x1EA3, false, false, 1, 0f), // 04-sb/dungeon/kugane_castle: Metta-Giri
+        new(0x1EA4, false, false, 1, 0f), // Stormblood/Dungeon/D07KuganeCastle: Zanmato
         new(0x1F0A, false, false, 1, 0f), // 04-sb/dungeon/bardams_mettle: Wind Unbound
         new(0x1F16, false, false, 1, 0f), // 04-sb/dungeon/castrum_abania: Magitek Fire III
+        new(0x1F58, false, false, 1, 0f), // 04-sb/dungeon/sirensong_sea: Sea Swallows All
+        new(0x1F59, false, false, 1, 0f), // 04-sb/dungeon/sirensong_sea: Overtow
         new(0x1F5C, false, false, 1, 0f), // 04-sb/dungeon/sirensong_sea: Bloodburst
         new(0x1F67, false, false, 1, 0f), // 04-sb/dungeon/sirensong_sea: Somber Melody
+        new(0x1F80, false, false, 1, 0f), // 04-sb/dungeon/shisui_of_the_violet_tides: Thick Fog
+        new(0x1F8C, false, false, 1, 0f), // Stormblood/Trial/T03Shinryu: Hellfire
+        new(0x1F8D, false, false, 1, 0f), // Stormblood/Trial/T03Shinryu: Judgment Bolt
+        new(0x1F8E, false, false, 1, 0f), // Stormblood/Trial/T03Shinryu: Diamond Dust
+        new(0x1F8F, false, false, 1, 0f), // Stormblood/Trial/T03Shinryu: Earthen Fury
+        new(0x1F95, false, false, 1, 0f), // 04-sb/trial/shinryu: Protostar
+        new(0x1F96, false, false, 1, 0f), // 04-sb/trial/shinryu: Meteor Impact
+        new(0x1F98, false, false, 1, 0f), // 04-sb/trial/shinryu: Dark Matter
         new(0x1FA2, false, false, 1, 0f), // 04-sb/trial/shinryu: Ice Storm
         new(0x1FD6, false, false, 1, 0f), // 04-sb/dungeon/temple_of_the_fist: Electric Burst
         new(0x1FDA, false, false, 1, 0f), // 04-sb/dungeon/temple_of_the_fist: Cardinal Shift
         new(0x1FE7, false, false, 1, 0f), // 04-sb/dungeon/temple_of_the_fist: Spirit Wave
+        new(0x1FEF, false, false, 1, 0f), // 04-sb/dungeon/temple_of_the_fist: Furious Fists
+        new(0x1FF0, false, false, 1, 0f), // Stormblood/Dungeon/D08TempleOfTheFist: Rhalgrs Fist
+        new(0x2021, false, false, 1, 0f), // Stormblood/Trial/T01Susano: Sheer Force
+        new(0x2022, false, false, 1, 0f), // 04-sb/trial/susano: Ame-No-Murakumo
         new(0x2026, false, false, 1, 0f), // 04-sb/trial/susano: Ukehi
+        new(0x2036, false, false, 2, 62f), // 04-sb/trial/susano-ex: Ukehi
         new(0x204D, false, false, 1, 0f), // 04-sb/dungeon/ala_mhigo: Electromagnetic Field
         new(0x204F, false, false, 1, 0f), // 04-sb/dungeon/ala_mhigo: Mana Burst
         new(0x206D, false, false, 1, 0f), // 04-sb/dungeon/ala_mhigo: Concentrativity
+        new(0x2070, false, false, 1, 0f), // 04-sb/dungeon/ala_mhigo: Storm, Swell, Sword
+        new(0x2149, false, false, 1, 0f), // 04-sb/trial/lakshmi-ex: Divine Denial
         new(0x22D3, false, false, 1, 0f), // 05-shb/dungeon/dohn_mheg: Tiiimbeeer
+        new(0x2342, false, false, 1, 0f), // 04-sb/trial/lakshmi-ex: Jagadishwari
+        new(0x2483, false, false, 1, 0f), // 04-sb/trial/lakshmi: Stotram
         new(0x249E, false, false, 1, 0f), // 04-sb/trial/lakshmi: Stotram
+        new(0x25DB, false, false, 1, 0f), // Stormblood/Extreme/Ex3Shinryu: Hellfire
+        new(0x25DC, false, false, 1, 0f), // 04-sb/trial/shinryu-ex: Judgment Bolt / Hellfire
+        new(0x25DD, false, false, 1, 0f), // Stormblood/Extreme/Ex3Shinryu: Diamond Dust
+        new(0x25DE, false, false, 1, 0f), // 04-sb/trial/shinryu-ex: Earthen Fury
+        new(0x25E4, false, false, 1, 0f), // 04-sb/trial/shinryu-ex: Protostar
+        new(0x25E7, false, false, 1, 0f), // 04-sb/trial/shinryu-ex: Dark Matter
+        new(0x25F1, false, false, 1, 0f), // 04-sb/trial/shinryu-ex: Ice Storm
+        new(0x25FA, false, false, 1, 0f), // 04-sb/trial/shinryu-ex: Judgment Bolt / Hellfire
+        new(0x2616, false, false, 1, 0f), // Stormblood/Extreme/Ex3Shinryu: Tail Spit
+        new(0x264E, false, false, 1, 0f), // 04-sb/trial/shinryu-ex: Tidal Wave
         new(0x2650, false, false, 1, 0f), // 04-sb/dungeon/drowned_city_of_skalla: Rising Seas
+        new(0x265A, false, false, 1, 0f), // 04-sb/dungeon/drowned_city_of_skalla: Shifting Light
+        new(0x265B, false, false, 1, 0f), // 04-sb/dungeon/drowned_city_of_skalla: Order To Detonate?
+        new(0x2718, false, false, 1, 0f), // Stormblood/Extreme/Ex3Shinryu: Judgment Bolt Enrage
+        new(0x2719, false, false, 1, 0f), // Stormblood/Extreme/Ex3Shinryu: Hellfire Enrage
+        new(0x2722, false, false, 1, 0f), // 04-sb/trial/shinryu-ex: Ice Storm
+        new(0x2794, false, false, 1, 0f), // 04-sb/dungeon/fractal_continuum_hard: Ceruleum Vent
         new(0x27B2, false, false, 1, 0f), // 04-sb/dungeon/fractal_continuum_hard: Demi Ultima
+        new(0x27CB, false, false, 1, 0f), // 04-sb/dungeon/hells_lid: Reaper's Gale
+        new(0x27D3, false, false, 1, 0f), // 04-sb/dungeon/hells_lid: Hell Of Waves
         new(0x27DC, false, false, 1, 38f), // 04-sb/trial/byakko-ex: Storm Pulse
         new(0x27FB, true, false, 1, 76f), // 04-sb/trial/byakko-ex: Fell Swoop
         new(0x2A2F, false, false, 1, 18f), // 04-sb/trial/byakko: Storm Pulse
+        new(0x2A4B, false, false, 1, 0f), // 04-sb/trial/byakko: The Roar Of Thunder
+        new(0x2A7E, false, false, 1, 0f), // Stormblood/Dungeon/D10HellsLid: Hell Of Waves Visual
         new(0x2B95, false, false, 1, 0f), // 04-sb/dungeon/swallows_compass: Clout Of The Tengu
         new(0x2BA3, false, false, 1, 0f), // 04-sb/dungeon/swallows_compass: 
+        new(0x2BA4, false, false, 1, 0f), // 04-sb/dungeon/swallows_compass: Mythmaker
         new(0x2BAA, false, false, 1, 0f), // 04-sb/dungeon/swallows_compass: Mount Huaguo
+        new(0x2BB1, false, false, 1, 0f), // 04-sb/dungeon/swallows_compass: Second Heaven
         new(0x2BBA, false, false, 1, 0f), // 04-sb/trial/tsukuyomi-ex: Reprimand
+        new(0x2BC7, false, false, 1, 0f), // 04-sb/trial/tsukuyomi-ex: Nightbloom
+        new(0x2BD7, false, false, 1, 0f), // 04-sb/trial/tsukuyomi-ex: Antitwilight/Perilune
+        new(0x2BD8, false, false, 1, 0f), // 04-sb/trial/tsukuyomi-ex: Antitwilight/Perilune
         new(0x2BE2, false, false, 1, 0f), // 04-sb/trial/tsukuyomi: Reprimand
+        new(0x2BEB, false, false, 1, 0f), // Stormblood/Trial/T04Tsukuyomi: To Ashes
+        new(0x2BEE, false, false, 1, 0f), // 04-sb/trial/tsukuyomi: Nightbloom
+        new(0x2BF8, false, false, 1, 0f), // 04-sb/trial/tsukuyomi: Antitwilight
+        new(0x2CAF, false, false, 1, 0f), // 04-sb/trial/tsukuyomi-ex: Nightbloom
         new(0x2CB0, false, false, 1, 0f), // 04-sb/trial/tsukuyomi: Nightbloom
+        new(0x2CD0, false, false, 1, 0f), // 04-sb/trial/tsukuyomi-ex: Dance Of The Dead
         new(0x2D08, false, false, 1, 0f), // 04-sb/dungeon/swallows_compass: Mount Huaguo
         new(0x2D73, false, false, 1, 0f), // 04-sb/dungeon/the_burn: Aetherochemical Flame
+        new(0x2E79, false, false, 1, 0f), // 04-sb/trial/tsukuyomi: Dance Of The Dead
         new(0x312C, false, false, 1, 0f), // 04-sb/dungeon/st_mocianne_hard: Tectonics
         new(0x314B, false, false, 1, 0f), // 04-sb/dungeon/the_burn: Rime Wreath
+        new(0x321F, false, false, 1, 0f), // 04-sb/trial/suzaku: Ashes To Ashes?
         new(0x3221, false, false, 1, 0f), // 04-sb/trial/suzaku: Screams Of The Damned
+        new(0x322C, false, false, 1, 0f), // 04-sb/trial/suzaku: Scarlet Fever
         new(0x3234, false, false, 1, 0f), // 04-sb/trial/suzaku: Southron Star
         new(0x32D2, false, false, 1, 0f), // 04-sb/trial/suzaku-ex: Screams Of The Damned
         new(0x32DF, false, false, 1, 0f), // 04-sb/trial/suzaku-ex: Southron Star
+        new(0x338D, false, false, 1, 0f), // Stormblood/Dungeon/D14SaintMociannesArboretumHard: Corrupture1
+        new(0x33A0, false, false, 1, 0f), // Stormblood/Dungeon/D14SaintMociannesArboretumHard: Corrupture2
         new(0x3455, false, false, 1, 0f), // 04-sb/dungeon/ghimlyt_dark: Nitrospin
         new(0x358C, false, false, 1, 0f), // 05-shb/dungeon/dohn_mheg: Virtuosic Capriccio
         new(0x3727, false, false, 1, 0f), // 04-sb/dungeon/ghimlyt_dark: Artificial Plasma
+        new(0x3728, false, false, 1, 0f), // 04-sb/dungeon/ghimlyt_dark: Artificial Plasma
         new(0x3773, false, false, 1, 0f), // 04-sb/dungeon/ghimlyt_dark: Ceruleum Vent
         new(0x37C3, false, false, 1, 0f), // 04-sb/trial/seiryu-ex: Fifth Element
+        new(0x37C9, false, false, 1, 0f), // 04-sb/trial/seiryu-ex: Strength of Spirit
+        new(0x37D3, false, false, 1, 0f), // Stormblood/Extreme/Ex8Seiryu: Karmic Curse
         new(0x37FE, false, false, 1, 0f), // 04-sb/trial/seiryu: Fifth Element
+        new(0x3800, false, false, 1, 0f), // 04-sb/trial/seiryu: Dragon's Wake
+        new(0x3828, false, false, 1, 0f), // 04-sb/trial/yojimbo: Metta-giri
+        new(0x383D, false, false, 1, 0f), // 04-sb/trial/yojimbo: Ame-no-Murakumo
+        new(0x3844, false, false, 1, 0f), // 04-sb/trial/yojimbo: Zanma Zanmai
         new(0x3C8B, false, false, 1, 0f), // 05-shb/dungeon/qitana_ravel: Lozatl's Scorn
         new(0x3C92, false, false, 1, 0f), // 05-shb/dungeon/qitana_ravel: Soundwave
         new(0x3C93, false, false, 1, 0f), // 05-shb/dungeon/qitana_ravel: Subsonics
         new(0x3C9B, false, false, 1, 0f), // 05-shb/dungeon/qitana_ravel: Glossolalia
+        new(0x3CCF, false, false, 1, 0f), // 05-shb/dungeon/amaurot: Shrill Shriek
         new(0x3CE3, false, false, 1, 0f), // 05-shb/dungeon/amaurot: Shadow Wreck
+        new(0x3CEC, false, false, 1, 0f), // 05-shb/dungeon/malikahs_well: High Pressure
         new(0x3CF1, false, false, 1, 0f), // 05-shb/dungeon/malikahs_well: Intestinal Crank
         new(0x3CFC, false, false, 1, 0f), // 05-shb/dungeon/mt_gulg: Cyclone Wing
+        new(0x3CFD, false, false, 1, 0f), // Shadowbringers/Dungeon/D05MtGulg: Cyclone Wing
         new(0x3D0B, false, false, 1, 0f), // 05-shb/dungeon/mt_gulg: Sacrament Of Penance
+        new(0x3D0C, false, false, 1, 0f), // Shadowbringers/Dungeon/D05MtGulg: Sacrament Of Penance
         new(0x3D14, false, false, 1, 0f), // 05-shb/dungeon/mt_gulg: Orison Fortissimo
+        new(0x3D15, false, false, 1, 0f), // Shadowbringers/Dungeon/D05MtGulg: Orison Fortissimo2
+        new(0x3D33, false, false, 1, 0f), // 05-shb/trial/titania-ex: Being Mortal
+        new(0x3D3A, false, false, 1, 0f), // 05-shb/trial/titania-ex: Puck's Caprice
+        new(0x3D46, false, false, 1, 0f), // Shadowbringers/Extreme/Ex1Titania: Spring Shower
         new(0x3D4B, false, false, 1, 0f), // 05-shb/trial/titania-ex: Bright Sabbath
+        new(0x3D51, false, false, 1, 0f), // 05-shb/trial/titania: Being Mortal
+        new(0x3D56, false, false, 1, 0f), // 05-shb/trial/titania: Puck's Caprice
         new(0x3D5C, false, false, 1, 0f), // 05-shb/trial/titania: Bright Sabbath
         new(0x3D64, false, false, 1, 0f), // 05-shb/dungeon/twinning: Beastly Roar
         new(0x3DC5, false, false, 1, 0f), // 05-shb/dungeon/holminster_switch: The Path Of Light
@@ -95,37 +218,73 @@ internal static class RaidwideProfileTable
         new(0x3E17, false, false, 1, 0f), // 05-shb/dungeon/akadaemia_anyder: Arbor Storm
         new(0x3E24, false, false, 1, 0f), // 05-shb/dungeon/akadaemia_anyder: Thunderbolt
         new(0x3E9A, false, false, 1, 0f), // 05-shb/trial/innocence: Realmrazer
+        new(0x3E9B, false, false, 1, 0f), // Shadowbringers/Trial/T02Innocence: Realmrazer1
+        new(0x3E9E, false, false, 1, 0f), // Shadowbringers/Trial/T02Innocence: Scolds Bridle
+        new(0x3EC8, false, false, 1, 0f), // 05-shb/trial/innocence-ex: Scold's Bridle
         new(0x3EEA, false, false, 1, 0f), // 05-shb/trial/innocence-ex: Shadowreaver
+        new(0x40E2, false, false, 1, 0f), // 05-shb/trial/titania-ex: Whispering Wind
+        new(0x415A, false, false, 1, 19f), // 05-shb/trial/hades: Black Cauldron
+        new(0x416C, false, false, 1, 0f), // 05-shb/trial/hades: Chorus Of The Lost
+        new(0x4175, false, false, 1, 57f), // 05-shb/trial/hades: Life In Captivity
+        new(0x4177, false, false, 5, 15f), // 05-shb/trial/hades: The Dark Devours
         new(0x4180, false, false, 1, 0f), // 05-shb/trial/hades: Titanomachy
+        new(0x4597, false, false, 1, 0f), // 05-shb/trial/hades: Ancient Dark IV
         new(0x471C, false, false, 1, 0f), // 05-shb/dungeon/the_grand_cosmos: Ode To Lost Love
         new(0x4765, false, false, 1, 0f), // 05-shb/dungeon/the_grand_cosmos: Culling Blade
         new(0x47B8, false, false, 1, 0f), // 05-shb/trial/hades-ex: Quake III
+        new(0x47BD, false, false, 1, 0f), // Shadowbringers/Extreme/Ex3Hades: Blizzard Sphere
+        new(0x47BE, false, false, 1, 0f), // Shadowbringers/Extreme/Ex3Hades: Fire Sphere
         new(0x47BF, false, false, 1, 0f), // 05-shb/trial/hades-ex: Annihilation
+        new(0x47C8, false, false, 1, 0f), // 05-shb/trial/hades-ex: Universal Manipulation
         new(0x47CC, false, true, 1, 0f), // 05-shb/trial/hades-ex: Blight
         new(0x47D0, false, false, 1, 0f), // 05-shb/trial/hades-ex: Shadow Flare
+        new(0x47DB, false, false, 1, 0f), // Shadowbringers/Extreme/Ex3Hades: Chorus Of The Lost
+        new(0x47EF, false, false, 1, 0f), // 05-shb/trial/hades-ex: Titanomachy Enrage
         new(0x47F3, false, false, 1, 0f), // 05-shb/trial/hades-ex: Gigantomachy
         new(0x47F4, false, false, 1, 0f), // 05-shb/trial/hades-ex: HadesEx Quadrastrike 1
         new(0x47F6, false, true, 1, 0f), // 05-shb/trial/hades-ex: Quadrastrike Tower
+        new(0x47FC, false, false, 1, 0f), // Shadowbringers/Extreme/Ex3Hades: Shadow Flare Raidwide
+        new(0x4948, false, false, 1, 0f), // 05-shb/trial/hades-ex: Life In Captivity
         new(0x49A3, false, false, 1, 0f), // 05-shb/dungeon/the_grand_cosmos: Immortal Anathema
         new(0x4AA8, false, false, 1, 0f), // 05-shb/trial/ruby_weapon: Optimized Ultima
         new(0x4ABE, false, false, 1, 0f), // 05-shb/trial/ruby_weapon-ex: Optimized Ultima
+        new(0x4AC1, false, false, 1, 0f), // Shadowbringers/Trial/T05RubyWeapon: Ruby Flare
         new(0x4AC8, false, false, 1, 0f), // 05-shb/trial/ruby_weapon: Outrage
+        new(0x4AFC, false, false, 1, 0f), // 05-shb/trial/ruby_weapon-ex: Change Of Heart
+        new(0x4B01, false, false, 1, 0f), // Shadowbringers/Extreme/Ex4RubyWeapon: Ruby Flare
         new(0x4B04, false, false, 1, 0f), // 05-shb/trial/ruby_weapon-ex: Outrage
         new(0x4B58, false, false, 1, 0f), // 05-shb/dungeon/anamnesis_anyder: The Final Verse
         new(0x4B6A, false, false, 1, 0f), // 05-shb/dungeon/anamnesis_anyder: Inscrutability
+        new(0x4B73, false, false, 1, 0f), // 05-shb/dungeon/anamnesis_anyder: Inscrutability
+        new(0x4B7C, false, false, 1, 0f), // Shadowbringers/Dungeon/D10AnamnesisAnyder: Seabed Ceremony
+        new(0x4B88, false, false, 1, 0f), // Shadowbringers/Dungeon/D10AnamnesisAnyder: Seafoam
+        new(0x4CCA, false, false, 1, 0f), // 05-shb/trial/varis-ex: Altius
+        new(0x4CEC, false, false, 1, 0f), // Shadowbringers/Extreme/Ex5Varis: Self Detonate
+        new(0x4F09, false, false, 1, 0f), // 05-shb/trial/wol-ex: Terror Unleashed
         new(0x4F0B, false, false, 1, 0f), // 05-shb/trial/wol-ex: Elddragon Dive
+        new(0x4F27, false, false, 1, 0f), // 05-shb/trial/wol: Terror Unleashed
         new(0x4F29, false, false, 1, 0f), // 05-shb/trial/wol: Elddragon Dive
+        new(0x4F48, false, false, 1, 0f), // Shadowbringers/Trial/T04WarriorOfLight: Radiant Sacrament
         new(0x4F60, false, false, 1, 0f), // 05-shb/dungeon/heroes_gauntlet: Chaos Storm
         new(0x4FCC, false, false, 1, 0f), // 05-shb/dungeon/heroes_gauntlet: Spectral Whirlwind
+        new(0x515A, false, false, 1, 0f), // Shadowbringers/Extreme/Ex6WarriorOfLight: Ultimate Crossover
+        new(0x5204, false, false, 1, 0f), // Shadowbringers/Dungeon/D11HeroesGauntlet: Wild Rage Knockback
         new(0x520C, false, false, 1, 0f), // 05-shb/dungeon/heroes_gauntlet: Beastly Fury
+        new(0x5331, false, false, 1, 0f), // 05-shb/trial/wol: Ascendance
         new(0x5370, false, false, 1, 0f), // 05-shb/trial/shiva-un: Absolute Zero
+        new(0x547C, false, false, 1, 0f), // 05-shb/trial/wol: Ultimate Crossover
         new(0x5491, false, false, 1, 0f), // 05-shb/dungeon/matoyas_relict: Stone Age
+        new(0x5492, false, false, 1, 0f), // Shadowbringers/Dungeon/D12MatoyasRelict: Stone Age
         new(0x5555, false, false, 1, 0f), // 05-shb/trial/emerald_weapon: Optimized Ultima
         new(0x5556, false, false, 1, 0f), // 05-shb/trial/emerald_weapon: Optimized Ultima
         new(0x55B1, false, false, 1, 0f), // 05-shb/trial/emerald_weapon-ex: Optimized Ultima
+        new(0x55B2, false, false, 1, 0f), // 05-shb/trial/emerald_weapon-ex: Optimized Ultima
+        new(0x55BE, false, false, 1, 0f), // 05-shb/trial/emerald_weapon-ex: Magitek Cannon
         new(0x58F8, false, false, 4, 31f), // 05-shb/trial/titan-un: Tumult
         new(0x5903, false, false, 1, 67f), // 05-shb/trial/titan-un: Gaoler Tumult
         new(0x5913, false, false, 1, 0f), // 05-shb/dungeon/matoyas_relict: Tender Loin
+        new(0x5914, false, false, 1, 0f), // Shadowbringers/Dungeon/D12MatoyasRelict: Tender Loin
+        new(0x5B02, false, false, 1, 0f), // 05-shb/trial/emerald_weapon-ex: 
         new(0x5B0F, false, false, 1, 0f), // 05-shb/trial/emerald_weapon: Optimized Ultima
         new(0x5B10, false, false, 1, 0f), // 05-shb/trial/emerald_weapon-ex: Optimized Ultima
         new(0x5B47, false, false, 1, 0f), // 05-shb/dungeon/paglthan: Twisted Scream
@@ -136,13 +295,20 @@ internal static class RaidwideProfileTable
         new(0x5FBC, false, false, 1, 0f), // 05-shb/trial/diamond_weapon-ex: Outrage
         new(0x5FD7, false, false, 1, 0f), // 05-shb/trial/diamond_weapon: Outrage
         new(0x6238, false, false, 1, 0f), // 06-ew/dungeon/vanaspati: Note of Despair
+        new(0x623B, false, false, 1, 0f), // 06-ew/dungeon/vanaspati: Aether Spray
+        new(0x623C, false, false, 1, 0f), // 06-ew/dungeon/vanaspati: Aether Spray
         new(0x6241, false, false, 1, 0f), // 06-ew/dungeon/vanaspati: Meaningless Destruction
+        new(0x6251, false, false, 1, 0f), // 06-ew/dungeon/vanaspati: Cosmic Kiss
         new(0x6252, false, false, 1, 0f), // 06-ew/dungeon/vanaspati: Flames of Decay
         new(0x625D, false, false, 1, 0f), // 06-ew/dungeon/ktisis_hyperboreia: Frigid Stomp
         new(0x62B9, false, false, 1, 0f), // 06-ew/dungeon/the_tower_of_zot: Samsara
         new(0x62FA, false, false, 1, 0f), // 06-ew/dungeon/the_tower_of_babil: Thermal Suppression
         new(0x6300, false, false, 1, 0f), // 06-ew/dungeon/the_tower_of_babil: Mega Graviton
+        new(0x630F, false, false, 1, 0f), // 06-ew/dungeon/the_tower_of_babil: Oblivion
         new(0x63B4, false, false, 1, 0f), // 06-ew/dungeon/stigma_dreamscape: Atomic Flame
+        new(0x642C, false, false, 1, 0f), // Endwalker/Dungeon/D08Stigma: Self Destruct Omega
+        new(0x642F, false, false, 1, 0f), // Endwalker/Dungeon/D08Stigma: Self Destruct Dragon
+        new(0x6430, false, false, 1, 0f), // 06-ew/dungeon/stigma_dreamscape: Mindhack
         new(0x6436, false, true, 1, 0f), // 06-ew/dungeon/stigma_dreamscape: Atomic Ray
         new(0x6448, false, false, 1, 0f), // 06-ew/dungeon/the_aitiascope: Frustration
         new(0x6455, false, false, 1, 0f), // 06-ew/dungeon/the_aitiascope: Tartarean Impact
@@ -150,6 +316,7 @@ internal static class RaidwideProfileTable
         new(0x648D, false, false, 1, 0f), // 06-ew/dungeon/ktisis_hyperboreia: Intimidation
         new(0x651E, false, false, 1, 0f), // 06-ew/dungeon/ktisis_hyperboreia: Trismegistos
         new(0x653C, false, false, 1, 0f), // 06-ew/dungeon/the_dead_ends: Miasmata
+        new(0x654B, false, false, 1, 0f), // 06-ew/dungeon/the_dead_ends: Eclipsing Exhaust
         new(0x6550, false, false, 1, 0f), // 06-ew/dungeon/the_dead_ends: Decimation
         new(0x655E, false, false, 1, 0f), // 06-ew/dungeon/the_dead_ends: Warm Glow
         new(0x65A5, false, false, 1, 0f), // 06-ew/trial/hydaelyn-ex: Halo
@@ -158,9 +325,13 @@ internal static class RaidwideProfileTable
         new(0x65C1, false, false, 1, 0f), // 06-ew/trial/hydaelyn-ex: Heros's Radiance
         new(0x65C2, false, false, 1, 0f), // 06-ew/trial/hydaelyn-ex: Magos's Radiance/Mousa's Scorn?
         new(0x65D0, false, false, 1, 0f), // 06-ew/trial/hydaelyn: Radiant Halo
+        new(0x65D2, false, false, 1, 0f), // 06-ew/trial/hydaelyn: Exodus
         new(0x65D7, false, false, 1, 0f), // 06-ew/trial/hydaelyn: Heros's Radiance
         new(0x65D8, false, false, 1, 0f), // 06-ew/trial/hydaelyn: Magos's Radiance
         new(0x662C, false, false, 1, 0f), // 06-ew/trial/endsinger: Elegeia
+        new(0x665B, false, false, 1, 0f), // 06-ew/trial/endsinger: Katastrophe
+        new(0x665E, false, false, 1, 0f), // 06-ew/trial/endsinger: Telos
+        new(0x665F, false, false, 1, 72f), // 06-ew/trial/endsinger-ex: Telomania (small)
         new(0x6682, false, false, 1, 0f), // 06-ew/trial/endsinger: Elegeia
         new(0x6743, false, false, 1, 0f), // 06-ew/dungeon/smileton: Temper's Flare
         new(0x6745, false, false, 1, 0f), // 06-ew/dungeon/smileton: Circular Saw
@@ -168,23 +339,50 @@ internal static class RaidwideProfileTable
         new(0x67F0, false, true, 1, 0f), // 06-ew/trial/zodiark-ex: Phobos
         new(0x6B54, false, false, 1, 0f), // 06-ew/trial/hydaelyn-ex: HydaelynEx Radiant Halo
         new(0x6B55, false, false, 1, 0f), // 06-ew/trial/hydaelyn-ex: HydaelynEx Exodus
+        new(0x6B59, false, false, 1, 0f), // 06-ew/trial/endsinger: Ultimate Fate
+        new(0x6C27, false, false, 1, 0f), // 06-ew/trial/zodiark: Kokytos
+        new(0x6C5F, false, false, 1, 0f), // 06-ew/trial/zodiark: Kokytos
         new(0x6C60, true, false, 1, 0f), // 06-ew/trial/zodiark-ex: Kokytos
+        new(0x6D81, false, false, 1, 0f), // RealmReborn/Dungeon/D13CastrumMeridianum: Artificial Plasma
         new(0x6EF9, true, false, 1, 48f), // 06-ew/trial/ultima-un: Tank Purge
         new(0x6F1E, false, false, 1, 0f), // 06-ew/dungeon/alzadaals_legacy: Diffusion Ray
+        new(0x6F3A, false, false, 1, 0f), // RealmReborn/Dungeon/D14Praetorium: Ceruleum Vent
+        new(0x6F4F, false, false, 1, 0f), // RealmReborn/Dungeon/D14Praetorium: Horrida Bella
         new(0x6F60, false, true, 1, 0f), // 06-ew/dungeon/alzadaals_legacy: Big Wave
         new(0x6F70, false, false, 1, 0f), // 06-ew/dungeon/alzadaals_legacy: Billowing Bolts
         new(0x6FF6, false, false, 1, 45f), // 06-ew/trial/endsinger-ex: Elegeia Unforgotten
         new(0x702E, true, false, 1, 47f), // 06-ew/trial/endsinger-ex: Telos
         new(0x70EB, false, false, 1, 0f), // 06-ew/dungeon/the_sildihn_subterrane: Cogwheel
+        new(0x7144, false, false, 1, 0f), // RealmReborn/Trial/T04PortaDecumana: Aerial Blast AOE
+        new(0x7146, false, false, 1, 0f), // RealmReborn/Trial/T04PortaDecumana: Earthen Fury AOE
+        new(0x714A, false, false, 1, 0f), // RealmReborn/Trial/T04PortaDecumana: Hellfire AOE
+        new(0x715E, false, false, 1, 0f), // RealmReborn/Trial/T04PortaDecumana: Tank Purge
+        new(0x721A, false, false, 1, 0f), // RealmReborn/Trial/T08ThornmarchH: Pom Holy Boss
+        new(0x721B, false, false, 1, 0f), // RealmReborn/Trial/T08ThornmarchH: Pom Holy
+        new(0x7221, false, false, 1, 0f), // RealmReborn/Trial/T08ThornmarchH: Memento Moogle
+        new(0x7254, false, false, 1, 0f), // RealmReborn/Dungeon/D13CastrumMeridianum: Incendiary Support Visual
+        new(0x7255, false, false, 1, 0f), // RealmReborn/Dungeon/D13CastrumMeridianum: Incendiary Support
+        new(0x7259, false, false, 1, 0f), // RealmReborn/Dungeon/D29KeeperOfTheLake: Aero Blast
+        new(0x7261, false, false, 1, 0f), // RealmReborn/Dungeon/D29KeeperOfTheLake: Animadversion
+        new(0x738E, false, false, 1, 0f), // RealmReborn/Dungeon/D26Snowcloak: Northerlies
+        new(0x739B, false, false, 1, 0f), // RealmReborn/Dungeon/D26Snowcloak: Thousand Year Storm
         new(0x747A, false, false, 1, 0f), // 06-ew/dungeon/the_fell_court_of_troia: Eye of Troia
         new(0x74AE, false, false, 1, 0f), // 06-ew/dungeon/the_sildihn_subterrane: Show of Strength
         new(0x74AF, false, false, 1, 0f), // 06-ew/dungeon/another_sildihn_subterrane: Show of Strength
+        new(0x74C3, false, false, 1, 0f), // RealmReborn/Dungeon/D29KeeperOfTheLake: Disgust Visual
+        new(0x74C4, false, false, 1, 0f), // RealmReborn/Dungeon/D29KeeperOfTheLake: Disgust
         new(0x74C7, false, false, 1, 0f), // 06-ew/dungeon/the_sildihn_subterrane: Exploding Catapult?
         new(0x74D2, false, false, 1, 0f), // 06-ew/dungeon/the_sildihn_subterrane: Subterranean Shudder
         new(0x7570, false, false, 1, 40f), // 06-ew/trial/barbariccia-ex: Void Aero IV
         new(0x7597, true, false, 1, 18f), // 06-ew/trial/barbariccia: Knuckle Drum
         new(0x7598, true, false, 1, 68f), // 06-ew/trial/barbariccia-ex: Knuckle Drum
         new(0x75B6, false, false, 1, 127f), // 06-ew/trial/barbariccia: Void Aero IV
+        new(0x75BC, false, false, 1, 0f), // Endwalker/Trial/T04Barbariccia: Catabasis
+        new(0x75F7, false, false, 1, 0f), // Heavensward/Dungeon/D03Aery: Touchdown
+        new(0x75FE, false, false, 1, 0f), // Heavensward/Dungeon/D03Aery: Deafening Bellow
+        new(0x75FF, false, false, 1, 0f), // Heavensward/Dungeon/D03Aery: Massacre
+        new(0x7625, false, false, 1, 0f), // 06-ew/dungeon/the_fell_court_of_troia: Corruptor's Pitch
+        new(0x7629, false, false, 1, 0f), // Endwalker/Dungeon/D10FellCourtOfTroia: Corruptors Pitch3
         new(0x7631, false, true, 1, 0f), // 06-ew/dungeon/the_fell_court_of_troia: 
         new(0x7656, false, false, 1, 0f), // 06-ew/dungeon/the_sildihn_subterrane: Flash of Steel
         new(0x7671, false, false, 1, 0f), // 06-ew/dungeon/another_sildihn_subterrane: Flash of Steel
@@ -200,22 +398,42 @@ internal static class RaidwideProfileTable
         new(0x7986, false, false, 1, 0f), // 06-ew/dungeon/lapis_manalis: 
         new(0x79A1, true, false, 1, 0f), // 06-ew/dungeon/lapis_manalis: Tsunami
         new(0x79A3, false, false, 1, 0f), // 06-ew/dungeon/lapis_manalis: Stygian Deluge
+        new(0x7A01, false, false, 1, 0f), // Heavensward/Dungeon/D03Aery: Deafening Bellow
         new(0x7A9E, false, false, 1, 0f), // 06-ew/dungeon/lapis_manalis: Soul Nebula
+        new(0x7C5B, false, false, 1, 0f), // Heavensward/Dungeon/D11Antitower: Gyrating Glare
+        new(0x7C8D, false, false, 1, 0f), // Heavensward/Dungeon/D06AetherochemicalResearchFacility: Shadow Flare
+        new(0x7C9C, false, false, 1, 0f), // Heavensward/Dungeon/D06AetherochemicalResearchFacility: Universal Manipulation
+        new(0x7CA6, false, false, 1, 0f), // Heavensward/Dungeon/D06AetherochemicalResearchFacility: Shadow Flare1
+        new(0x7CB5, false, false, 1, 0f), // Heavensward/Dungeon/D06AetherochemicalResearchFacility: Shadow Flare2
         new(0x7CD2, true, false, 1, 0f), // 06-ew/trial/rubicante: Blazing Rapture
+        new(0x7CD4, false, false, 1, 0f), // 06-ew/trial/rubicante: Ghastly Torch
         new(0x7CEA, false, false, 1, 0f), // 06-ew/trial/rubicante: Inferno
         new(0x7D07, true, false, 1, 0f), // 06-ew/trial/rubicante-ex: Blazing Rapture
+        new(0x7D09, false, false, 1, 0f), // 06-ew/trial/rubicante-ex: Ghastly Torch
         new(0x7D2C, false, false, 1, 0f), // 06-ew/trial/rubicante-ex: Inferno
+        new(0x7D7F, false, false, 1, 0f), // Heavensward/Dungeon/D13SohrKhai: Holy Storm
+        new(0x7D80, false, false, 1, 0f), // Heavensward/Dungeon/D13SohrKhai: Diamond Storm
         new(0x7DBF, false, false, 2, 21f), // 06-ew/trial/sophia-un: Cintamani
         new(0x8011, false, false, 1, 0f), // 06-ew/dungeon/lapis_manalis: Lapis Manalis Albus Griffin Winds of Winter
         new(0x8042, false, false, 1, 0f), // 06-ew/dungeon/mount_rokkon: Flagrant Combustion
+        new(0x8100, false, false, 1, 0f), // Heavensward/Dungeon/D06AetherochemicalResearchFacility: Annihilation AOE
         new(0x8237, false, false, 1, 0f), // 06-ew/dungeon/aetherfont: Body Slam
         new(0x823A, false, false, 1, 0f), // 06-ew/dungeon/aetherfont: Upsweep
         new(0x824C, false, false, 1, 0f), // 06-ew/dungeon/aetherfont: Tidal Roar
+        new(0x8254, false, false, 1, 0f), // 06-ew/dungeon/aetherfont: Battle Cry
+        new(0x82A8, false, false, 1, 0f), // Stormblood/Dungeon/D05CastrumAbania: Elemental Overload5
+        new(0x82A9, false, false, 1, 0f), // Stormblood/Dungeon/D05CastrumAbania: Elemental Overload6
+        new(0x82AA, false, false, 1, 0f), // Stormblood/Dungeon/D05CastrumAbania: Elemental Overload1
+        new(0x82AB, false, false, 1, 0f), // Stormblood/Dungeon/D05CastrumAbania: Elemental Overload3
+        new(0x82AC, false, false, 1, 0f), // 04-sb/dungeon/castrum_abania: Elemental Overload
+        new(0x82AD, false, false, 1, 0f), // Stormblood/Dungeon/D05CastrumAbania: Elemental Overload4
+        new(0x834F, false, false, 1, 0f), // 06-ew/dungeon/aetherfont: Electric Eruption
         new(0x83AA, false, false, 1, 0f), // 06-ew/dungeon/mount_rokkon: Kuge Rantsui
         new(0x83F5, false, false, 1, 0f), // 06-ew/dungeon/mount_rokkon: Enkyo
         new(0x841A, false, false, 1, 0f), // 06-ew/dungeon/another_mount_rokkon: Enkyo
         new(0x8441, false, false, 1, 0f), // 06-ew/dungeon/another_mount_rokkon-savage: Enkyo
         new(0x8471, true, false, 1, 0f), // 06-ew/trial/golbez-ex: Black Fang
+        new(0x8473, false, false, 1, 0f), // Endwalker/Trial/T06Golbez: Black Fang AOE
         new(0x84B2, false, true, 1, 36f), // 06-ew/trial/golbez: Binding Cold
         new(0x84B3, false, true, 1, 37f), // 06-ew/trial/golbez-ex: Binding Cold
         new(0x84F8, false, false, 1, 30f), // 06-ew/dungeon/mount_rokkon: Fighting Spirits?
@@ -229,12 +447,14 @@ internal static class RaidwideProfileTable
         new(0x8660, false, true, 1, 0f), // 06-ew/dungeon/another_mount_rokkon: AMR Shishu Kotengu Wrath of the Tengu
         new(0x8666, false, false, 1, 0f), // 06-ew/dungeon/another_mount_rokkon-savage: AMRS Shishu Raiko Howl
         new(0x8672, false, true, 1, 0f), // 06-ew/dungeon/another_mount_rokkon-savage: AMRS Shishu Kotengu Wrath of the Tengu
+        new(0x872D, false, false, 1, 0f), // 06-ew/dungeon/aetherfont: Battle Cry
         new(0x87BC, false, false, 1, 0f), // 06-ew/dungeon/aloalo_island: Long-lost Light
         new(0x87DE, false, false, 1, 0f), // 06-ew/dungeon/the_lunar_subterrane: Abyssal Outburst
         new(0x87FD, false, false, 1, 0f), // 06-ew/dungeon/the_lunar_subterrane: Sandblast
         new(0x8869, false, false, 1, 0f), // 06-ew/dungeon/aloalo_island: Aloalo Ahool Soundwave
         new(0x887F, false, false, 1, 0f), // 06-ew/dungeon/aloalo_island: Inferno Theorem
         new(0x88AE, false, false, 1, 0f), // 06-ew/dungeon/another_aloalo_island: Inferno Theorem
+        new(0x88C2, false, false, 1, 0f), // 06-ew/dungeon/the_lunar_subterrane: Arcane Edge
         new(0x88C3, false, false, 1, 0f), // 06-ew/dungeon/the_lunar_subterrane: Old Magic
         new(0x8929, false, false, 1, 0f), // 06-ew/dungeon/aloalo_island: Aero IV
         new(0x8949, false, false, 1, 0f), // 06-ew/dungeon/another_aloalo_island: Aero IV
@@ -248,8 +468,10 @@ internal static class RaidwideProfileTable
         new(0x8AAD, false, false, 1, 0f), // 06-ew/dungeon/another_aloalo_island-savage: Bubble Net
         new(0x8AC5, false, false, 1, 0f), // 06-ew/dungeon/another_aloalo_island-savage: Bubble Net
         new(0x8AD4, false, true, 1, 0f), // 06-ew/dungeon/another_aloalo_island-savage: Tidal Roar
+        new(0x8AF7, false, false, 1, 0f), // 06-ew/trial/zeromus: Abyssal Nox
         new(0x8B03, false, false, 1, 0f), // 06-ew/trial/zeromus: Big Bang
         new(0x8B04, false, false, 1, 0f), // 06-ew/trial/zeromus: Big Crunch
+        new(0x8B19, false, false, 1, 17f), // 06-ew/trial/zeromus: Rend the Rift
         new(0x8B1A, true, false, 1, 59f), // 06-ew/trial/zeromus: Nostalgia
         new(0x8B4C, false, true, 1, 0f), // 06-ew/trial/zeromus-ex: Big Bang
         new(0x8B4D, false, true, 1, 0f), // 06-ew/trial/zeromus-ex: Big Crunch
@@ -258,47 +480,84 @@ internal static class RaidwideProfileTable
         new(0x8C05, false, false, 1, 0f), // 06-ew/dungeon/another_aloalo_island-savage: Inferno Theorem
         new(0x8C0D, false, false, 1, 17f), // 06-ew/trial/zeromus-ex: Rend the Rift
         new(0x8C39, false, true, 1, 0f), // 06-ew/dungeon/another_aloalo_island-savage: AAIS Islekeeper Ancient Quaga
+        new(0x8C41, false, false, 1, 0f), // 06-ew/dungeon/the_lunar_subterrane: Contrapasso
         new(0x8C4E, false, true, 1, 0f), // 06-ew/dungeon/another_aloalo_island: AAI Islekeeper Ancient Quaga
+        new(0x8C96, false, false, 1, 0f), // 06-ew/trial/asura: Ephemerality
         new(0x8CA1, false, false, 1, 0f), // 06-ew/trial/asura: Lower Realm
-        new(0x8D41, false, false, 1, 0f), // 07-dt/trial/valigarmanda: Valigarmanda Skyruin
-        new(0x8D44, false, false, 1, 0f), // 07-dt/trial/valigarmanda: Disaster Zone
-        new(0x8D46, false, false, 1, 0f), // 07-dt/trial/valigarmanda: Disaster Zone
-        new(0x8D65, true, false, 1, 0f), // 07-dt/trial/valigarmanda: Valigarmanda Tulidisaster 1
+        new(0x8D41, false, true, 1, 0f), // 07-dt/trial/valigarmanda: Skyruin
+        new(0x8D42, false, true, 1, 117f), // 07-dt/trial/valigarmanda: Skyruin
+        new(0x8D43, false, true, 1, 24f), // 07-dt/trial/valigarmanda: Skyruin
+        new(0x8D44, false, false, 1, 42f), // 07-dt/trial/valigarmanda: Disaster Zone
+        new(0x8D45, false, false, 1, 0f), // Dawntrail/Trial/T01Valigarmanda: Disaster Zone1
+        new(0x8D46, false, false, 1, 42f), // 07-dt/trial/valigarmanda: Disaster Zone
+        new(0x8D47, false, false, 1, 0f), // Dawntrail/Trial/T01Valigarmanda: Disaster Zone2
+        new(0x8D4A, false, false, 4, 0f), // 07-dt/trial/valigarmanda: Hail of Feathers
+        new(0x8D65, true, true, 3, 0f), // 07-dt/trial/valigarmanda: Tulidisaster
+        new(0x8D66, true, true, 3, 0f), // 07-dt/trial/valigarmanda: Tulidisaster
+        new(0x8D67, true, true, 3, 9f), // 07-dt/trial/valigarmanda: Tulidisaster
+        new(0x8D68, true, true, 3, 8f), // 07-dt/trial/valigarmanda: Tulidisaster
         new(0x8DAD, false, false, 1, 0f), // 07-dt/dungeon/worqor-zormor: Heaving Haymaker
         new(0x8DB8, false, false, 1, 0f), // 07-dt/dungeon/worqor-zormor: Frosting Fracas
         new(0x8DBA, false, false, 1, 0f), // 07-dt/dungeon/worqor-zormor: Wind Unbound
+        new(0x8DD3, false, false, 1, 0f), // 07-dt/dungeon/worqor-zormor: Great Flood
+        new(0x8DD6, false, false, 1, 0f), // 07-dt/dungeon/worqor-zormor: Windswrath
         new(0x8DE0, true, false, 1, 0f), // 07-dt/dungeon/worqor-zormor: Enduring Glory
         new(0x8DE3, false, false, 1, 0f), // 07-dt/dungeon/alexandria: Disassembly
         new(0x8DF1, false, false, 1, 0f), // 07-dt/dungeon/alexandria: Alexandria Amalgam Electrowave
+        new(0x8DF2, false, false, 1, 0f), // 07-dt/dungeon/alexandria: Electrowave
         new(0x8DF5, false, false, 1, 0f), // 07-dt/dungeon/ihuykatumu: High Wind
+        new(0x8E09, false, false, 4, 0f), // Dawntrail/Trial/T01Valigarmanda: Hail of Feathers
         new(0x8E13, false, false, 1, 0f), // 07-dt/dungeon/origenics: Electrowave
+        new(0x8E17, false, false, 1, 0f), // Dawntrail/Dungeon/D02WorqorZormor: Heaving Haymaker
         new(0x8E23, false, false, 1, 0f), // 07-dt/dungeon/alexandria: Cytolysis
         new(0x8E54, false, false, 1, 0f), // 07-dt/dungeon/origenics: Psychic Wave
         new(0x8E60, false, false, 1, 0f), // 07-dt/dungeon/skydeep-cenote: Dynamic Dominance
         new(0x8E8C, false, false, 1, 0f), // 07-dt/dungeon/ihuykatumu: Punutiy Press
         new(0x8EA7, false, false, 1, 0f), // 07-dt/dungeon/origenics: Strident Shriek
         new(0x8EB1, false, false, 1, 0f), // 07-dt/dungeon/strayborough-deadwalk: Malicious Mist
+        new(0x8ECD, false, false, 1, 0f), // Dawntrail/Dungeon/D07TenderValley: Carbonaceous Combustion
         new(0x8EDB, false, false, 1, 0f), // 07-dt/dungeon/vanguard: Electrowave
         new(0x8EF2, false, false, 1, 0f), // 07-dt/dungeon/vanguard: Electrothermia
         new(0x8EF4, false, false, 1, 0f), // 07-dt/dungeon/vanguard: Screech
+        new(0x8EFB, false, false, 1, 34f), // 07-dt/trial/queen-eternal: Royal Domain
         new(0x8EFC, false, false, 3, 110f), // 07-dt/trial/queen-eternal: Aethertithe
+        new(0x8EFD, false, false, 3, 0f), // T03 Queen Eternal: Aethertithe
         new(0x8EFE, false, false, 1, 16f), // 07-dt/trial/queen-eternal: Virtual Shift
         new(0x8EFF, false, false, 1, 16f), // 07-dt/trial/queen-eternal: Virtual Shift
         new(0x8F00, false, false, 1, 16f), // 07-dt/trial/queen-eternal: Virtual Shift
+        new(0x8F02, false, false, 1, 50f), // 07-dt/trial/queen-eternal: Downburst
+        new(0x8F04, false, false, 1, 29f), // 07-dt/trial/queen-eternal: Powerful Gust
         new(0x8F24, false, false, 5, 19f), // 07-dt/trial/queen-eternal: Royal Banishment AoE
         new(0x8F67, false, false, 1, 0f), // 07-dt/dungeon/skydeep-cenote: SkydeepCenote Maulskull Ashlayer
+        new(0x8F68, false, false, 1, 0f), // 07-dt/dungeon/skydeep-cenote: Ashlayer
         new(0x8F75, false, false, 1, 0f), // 07-dt/dungeon/strayborough-deadwalk: Sordid Steam
+        new(0x8F77, false, false, 1, 0f), // 07-dt/dungeon/skydeep-cenote: Troublesome Tail
         new(0x8F83, false, false, 1, 0f), // 07-dt/dungeon/skydeep-cenote: Immersion
-        new(0x8F9D, false, false, 1, 0f), // 07-dt/dungeon/alexandria: Disruption
-        new(0x8FB5, false, false, 1, 0f), // 07-dt/dungeon/alexandria: 
-        new(0x8FD1, false, true, 1, 0f), // 07-dt/trial/valigarmanda-ex: 
+        new(0x8F89, false, false, 1, 0f), // Dawntrail/Dungeon/D07TenderValley: Greatest Labyrinth
+        new(0x8F8C, false, false, 1, 0f), // Dawntrail/Dungeon/D07TenderValley: Dubious Tulidisaster
+        new(0x8F94, false, false, 1, 0f), // Dawntrail/Dungeon/D07TenderValley: Greatest Flood
+        new(0x8F9D, false, false, 1, 137f), // 07-dt/dungeon/alexandria: Disruption
+        new(0x8FB5, true, false, 1, 10f), // 07-dt/dungeon/alexandria: Holo Ark
+        new(0x8FB6, true, false, 1, 0f), // 07-dt/dungeon/alexandria: Holo Ark
+        new(0x8FBB, false, false, 1, 0f), // 07-dt/dungeon/alexandria: Elimination
+        new(0x8FBC, false, false, 1, 0f), // D06 Alexandria, Eliminator: Elimination
+        new(0x8FD1, true, true, 1, 5f), // 07-dt/trial/valigarmanda-ex: Skyruin
+        new(0x8FD2, true, true, 1, 0f), // 07-dt/trial/valigarmanda-ex: Skyruin
+        new(0x8FD3, true, true, 1, 0f), // 07-dt/trial/valigarmanda-ex: Skyruin
+        new(0x8FD4, true, true, 1, 0f), // 07-dt/trial/valigarmanda-ex: Skyruin
         new(0x8FD5, true, false, 1, 0f), // 07-dt/trial/valigarmanda-ex: Valigarmanda Ex Disaster Zone
         new(0x8FD7, true, false, 1, 0f), // 07-dt/trial/valigarmanda-ex: Valigarmanda Ex Disaster Zone
         new(0x8FD9, true, false, 1, 0f), // 07-dt/trial/valigarmanda-ex: Valigarmanda Ex Disaster Zone
         new(0x8FE7, false, false, 1, 0f), // 07-dt/trial/valigarmanda-ex: Triscourge
-        new(0x9008, false, false, 1, 0f), // 07-dt/trial/valigarmanda-ex: Tulidisaster
+        new(0x9007, false, false, 2, 60f), // 07-dt/trial/valigarmanda-ex: Wrath Unfurled
+        new(0x9008, true, true, 3, 12f), // 07-dt/trial/valigarmanda-ex: Tulidisaster
+        new(0x9009, true, true, 3, 0f), // 07-dt/trial/valigarmanda-ex: Tulidisaster
+        new(0x900A, true, true, 3, 0f), // Ex1 Valigarmanda: Tulidisaster
+        new(0x900B, true, true, 3, 8f), // 07-dt/trial/valigarmanda-ex: Tulidisaster
         new(0x9129, false, false, 1, 0f), // 07-dt/dungeon/vanguard: Electrowave
         new(0x9130, false, true, 1, 0f), // 07-dt/dungeon/strayborough-deadwalk: Malicious Mist
+        new(0x9210, false, false, 1, 0f), // Dawntrail/Dungeon/D07TenderValley: Barbed Bellow
+        new(0x924C, true, true, 3, 0f), // 07-dt/trial/valigarmanda-ex: Tulidisaster
         new(0x934B, false, false, 1, 0f), // 07-dt/trial/zoraal-ja: Soul Overflow
         new(0x934C, false, false, 1, 125f), // 07-dt/trial/zoraal-ja: Calamity's Edge
         new(0x9354, false, false, 1, 0f), // 07-dt/trial/zoraal-ja: Dawn Of An Age
@@ -306,60 +565,130 @@ internal static class RaidwideProfileTable
         new(0x9370, true, false, 1, 0f), // 07-dt/trial/zoraal-ja: Soul Overflow
         new(0x9397, false, false, 1, 0f), // 07-dt/trial/zoraal-ja-ex: Dawn Of An Age
         new(0x9398, false, false, 1, 0f), // 07-dt/trial/zoraal-ja-ex: Actualize
-        new(0x95C2, false, false, 1, 0f), // 07-dt/trial/valigarmanda: Valigarmanda Skyruin
-        new(0x95C3, false, true, 1, 0f), // 07-dt/trial/valigarmanda-ex: 
-        new(0x95C4, false, true, 1, 0f), // 07-dt/trial/valigarmanda-ex: 
+        new(0x95C2, false, true, 1, 0f), // 07-dt/trial/valigarmanda: Skyruin
+        new(0x95C3, true, true, 1, 5f), // 07-dt/trial/valigarmanda-ex: Skyruin
+        new(0x95C4, true, true, 1, 5f), // 07-dt/trial/valigarmanda-ex: Skyruin
         new(0x9691, false, false, 1, 0f), // 07-dt/trial/valigarmanda: Ruin Foretold
         new(0x9692, false, false, 1, 0f), // 07-dt/trial/valigarmanda-ex: Ruin Foretold
+        new(0x98A2, false, false, 1, 0f), // 07-dt/dungeon/worqor-zormor: Windswrath
         new(0x9945, false, false, 1, 0f), // 07-dt/trial/valigarmanda-ex: Wrath Unfurled
-        new(0x9A6B, false, false, 1, 63f), // 07-dt/trial/queen-eternal: Absolute Authority
+        new(0x9A6B, false, false, 5, 63f), // 07-dt/trial/queen-eternal: Absolute Authority
         new(0x9BFD, false, false, 1, 38f), // 07-dt/trial/byakko-un: Storm Pulse
         new(0x9C1B, true, false, 1, 76f), // 07-dt/trial/byakko-un: Fell Swoop
         new(0x9E9B, false, false, 1, 0f), // 07-dt/dungeon/yuweyawata: Leporine Loaf
+        new(0x9EA2, false, false, 1, 0f), // 07-dt/dungeon/yuweyawata: Beastly Roar
         new(0x9EAA, false, false, 1, 0f), // 07-dt/dungeon/yuweyawata: Sonic Howl
         new(0x9EB7, false, false, 1, 22f), // 07-dt/dungeon/yuweyawata: Sparking Fissure
+        new(0x9EB8, true, false, 1, 0f), // D09 Yuweyawata, Lindblum Zaghnal: Sparking Fissure
         new(0x9EBB, false, false, 1, 100f), // 07-dt/dungeon/yuweyawata: Electrical Overload
         new(0x9EBF, false, false, 1, 68f), // 07-dt/dungeon/yuweyawata: Free Spirits
         new(0x9EC0, false, false, 1, 68f), // 07-dt/dungeon/yuweyawata: Free Spirits
         new(0x9EC6, true, false, 1, 0f), // 07-dt/dungeon/yuweyawata: Necrohazard
         new(0x9EC7, false, false, 1, 0f), // 07-dt/dungeon/yuweyawata: Bloodburst
+        new(0xA00C, false, false, 3, 44f), // 07-dt/trial/queen-eternal-ex: Aethertithe
+        new(0xA00D, false, false, 3, 0f), // Ex3 Queen Eternal: Aethertithe
         new(0xA019, true, false, 1, 99f), // 07-dt/trial/queen-eternal-ex: Virtual Shift
         new(0xA01A, true, false, 1, 99f), // 07-dt/trial/queen-eternal-ex: Virtual Shift
         new(0xA01B, true, false, 1, 99f), // 07-dt/trial/queen-eternal-ex: Virtual Shift
         new(0xA01C, false, false, 1, 27f), // 07-dt/trial/queen-eternal-ex: World Shatter
+        new(0xA041, false, false, 3, 38f), // 07-dt/trial/queen-eternal-ex: Absolute Authority
+        new(0xA04A, true, false, 1, 0f), // 07-dt/trial/queen-eternal-ex: Authority Eternal
+        new(0xA04B, true, false, 1, 40f), // 07-dt/trial/queen-eternal-ex: Authority Eternal
         new(0xA04E, false, false, 1, 13f), // 07-dt/trial/queen-eternal-ex: Royal Domain
         new(0xA04F, true, false, 1, 19f), // 07-dt/trial/queen-eternal-ex: Radical Shift
         new(0xA059, false, false, 8, 16f), // 07-dt/trial/queen-eternal-ex: Dying Memory
         new(0xA05A, false, false, 8, 32f), // 07-dt/trial/queen-eternal-ex: Royal Banishment
         new(0xA12A, true, false, 1, 0f), // 07-dt/dungeon/yuweyawata: Sparking Fissure
         new(0xA133, false, false, 1, 22f), // 07-dt/dungeon/yuweyawata: Sparking Fissure
+        new(0xA4FE, false, false, 1, 0f), // RealmReborn/Dungeon/D08Qarn: Obliterate
+        new(0xA502, false, false, 1, 0f), // RealmReborn/Dungeon/D08Qarn: Self Destruct
+        new(0xA507, false, false, 1, 0f), // RealmReborn/Dungeon/D08Qarn: Creeping Darkness
         new(0xA61D, false, false, 1, 0f), // 07-dt/dungeon/the_underkeep: Entropic Sphere
+        new(0xA630, false, false, 1, 0f), // 07-dt/dungeon/the_underkeep: Earthsong
         new(0xA633, false, false, 1, 0f), // 07-dt/dungeon/the_underkeep: Chilling Chirp
         new(0xA653, false, false, 1, 0f), // 07-dt/dungeon/the_underkeep: Field of Scorn
         new(0xA7FC, false, false, 1, 0f), // 07-dt/trial/suzaku-un: Screams Of The Damned
         new(0xA807, false, false, 1, 0f), // 07-dt/trial/suzaku-un: Southron Star
-        new(0xA89E, false, false, 1, 145f), // 07-dt/trial/zelenia-ex: Thorned Catharsis
+        new(0xA83E, false, false, 3, 0f), // T04 Zelenia: Valorous Ascension
+        new(0xA83F, false, false, 3, 0f), // Dawntrail/Trial/T04Zelenia: Valorous Ascension
+        new(0xA856, true, false, 1, 0f), // T04 Zelenia: Perfumed Quietus
+        new(0xA857, true, false, 1, 0f), // T04 Zelenia: Perfumed Quietus
+        new(0xA877, false, false, 1, 0f), // Dawntrail/Trial/T04Zelenia: Thorned Catharsis
+        new(0xA89E, false, false, 1, 67f), // 07-dt/trial/zelenia-ex: Thorned Catharsis
+        new(0xA8C6, false, false, 3, 0f), // 07-dt/trial/zelenia-ex: Valorous Ascension
+        new(0xA8C7, false, false, 3, 0f), // Ex4 Zelenia: Valorous Ascension
         new(0xA8CD, true, false, 1, 0f), // 07-dt/trial/zelenia-ex: Perfumed Quietus
         new(0xA93F, false, false, 1, 0f), // 07-dt/dungeon/mistwake: Earthquake
+        new(0xA9D7, false, false, 1, 0f), // Dawntrail/Trial/T04Zelenia: Roseblood Bloom
         new(0xAA3B, false, false, 1, 0f), // 07-dt/dungeon/meso-terminal: Head-splitting Roar
+        new(0xAB15, false, false, 1, 0f), // 07-dt/dungeon/meso-terminal: Sensory Deprivation
         new(0xAB16, false, false, 1, 0f), // 07-dt/dungeon/meso-terminal: Medicine Field
+        new(0xAB1D, false, false, 1, 0f), // 07-dt/dungeon/meso-terminal: Sterile Sphere/Pungent Aerosol
+        new(0xAB1E, false, false, 1, 0f), // 07-dt/dungeon/meso-terminal: Sterile Sphere/Pungent Aerosol
+        new(0xAB1F, false, false, 1, 0f), // 07-dt/dungeon/meso-terminal: Pungent Aerosol
+        new(0xAB2B, false, false, 1, 0f), // Dawntrail/Dungeon/D11MesoTerminal: Impression KB
         new(0xAB31, false, false, 1, 0f), // 07-dt/dungeon/meso-terminal: Recollection
+        new(0xAB5D, false, true, 3, 0f), // 07-dt/trial/arkveld: Forged Fury
+        new(0xAB5E, false, true, 3, 0f), // Dawntrail/Trial/T06Arkveld: Forged Fury
+        new(0xAB6E, false, false, 1, 0f), // 07-dt/trial/arkveld: Roar
+        new(0xAB9E, false, true, 3, 0f), // 07-dt/trial/arkveld-ex: Forged Fury
+        new(0xAB9F, false, true, 3, 0f), // 07-dt/trial/arkveld-ex: Forged Fury
+        new(0xABAE, false, false, 1, 13f), // 07-dt/trial/arkveld-ex: Roar
+        new(0xABAF, false, false, 1, 0f), // 07-dt/trial/arkveld-ex: Roar
+        new(0xABB2, false, false, 3, 0f), // 07-dt/trial/arkveld-ex: Forged Fury
         new(0xABBA, false, false, 1, 0f), // 07-dt/trial/seiryu-un: Fifth Element
+        new(0xADE9, false, false, 1, 0f), // Dawntrail/Trial/T05Necron: Fear Of Death
+        new(0xADF5, false, false, 1, 0f), // Dawntrail/Trial/T05Necron: Grand Cross
+        new(0xADF7, false, false, 1, 0f), // Dawntrail/Trial/T05Necron: Grand Cross Proximity
+        new(0xADFA, false, false, 1, 0f), // Dawntrail/Trial/T05Necron: Neutron Ring Visual
+        new(0xADFB, false, false, 1, 0f), // Dawntrail/Trial/T05Necron: Neutron Ring
+        new(0xADFD, false, false, 1, 0f), // Dawntrail/Trial/T05Necron: Darkness Of Eternity Visual
+        new(0xADFE, false, false, 1, 0f), // Dawntrail/Trial/T05Necron: Darkness Of Eternity
         new(0xAE06, false, false, 1, 47f), // 07-dt/trial/necron-ex: Fear of Death
         new(0xAE18, true, false, 1, 111f), // 07-dt/trial/necron-ex: Grand Cross
+        new(0xAE1A, false, false, 1, 77f), // 07-dt/trial/necron-ex: Grand Cross
         new(0xAE1F, false, false, 1, 67f), // 07-dt/trial/necron-ex: Neutron Ring
+        new(0xAE20, false, false, 1, 0f), // Dawntrail/Extreme/Ex5Necron: Neutron Ring
         new(0xAE24, true, false, 1, 0f), // 07-dt/trial/necron-ex: Darkness of Eternity
+        new(0xAE25, false, false, 1, 0f), // 07-dt/trial/necron-ex: Darkness of Eternity
+        new(0xAEF6, false, false, 1, 0f), // Dawntrail/Trial/T06Arkveld: Forged Fury Hit2
+        new(0xAEF7, false, false, 1, 0f), // Dawntrail/Trial/T06Arkveld: Forged Fury Hit3
+        new(0xAEF8, false, false, 1, 0f), // Dawntrail/Extreme/Ex6GuardianArkveld: Forged Fury2
+        new(0xAEF9, false, false, 1, 0f), // Dawntrail/Extreme/Ex6GuardianArkveld: Forged Fury3
+        new(0xB091, false, false, 1, 0f), // 07-dt/trial/arkveld: Roar
+        new(0xB092, false, false, 1, 0f), // 07-dt/trial/arkveld-ex: Roar
         new(0xB0EB, false, false, 1, 0f), // 07-dt/dungeon/mistwake: Thunderspark
         new(0xB120, false, false, 1, 0f), // 07-dt/dungeon/mistwake: Bio II
+        new(0xB121, false, false, 1, 0f), // Dawntrail/Dungeon/D12Mistwake: Bio II
         new(0xB126, false, false, 1, 0f), // 07-dt/dungeon/mistwake: Thunder IV
+        new(0xB127, false, false, 1, 0f), // Dawntrail/Dungeon/D12Mistwake: Thunder IV
         new(0xB12E, false, false, 1, 0f), // 07-dt/trial/tsukuyomi-un: Reprimand
+        new(0xB201, false, false, 1, 0f), // RealmReborn/Dungeon/D11DzemaelDarkhold: Eyes On Me
+        new(0xB232, false, false, 1, 36f), // 07-dt/trial/doomtrain: Lightning Express
         new(0xB237, false, false, 1, 0f), // 07-dt/trial/doomtrain: Doomtrain Unlimited Express
+        new(0xB238, false, false, 1, 15f), // 07-dt/trial/doomtrain: Unlimited Express
+        new(0xB246, true, false, 1, 0f), // 07-dt/trial/doomtrain-ex: Runaway Train
+        new(0xB24D, true, false, 1, 0f), // 07-dt/trial/doomtrain-ex: Runaway Train
         new(0xB24E, false, false, 1, 0f), // 07-dt/trial/doomtrain: Doomtrain Shockwave
+        new(0xB24F, false, false, 1, 0f), // 07-dt/trial/doomtrain: Shockwave
+        new(0xB263, false, false, 1, 0f), // 07-dt/trial/doomtrain: Windpipe/Lightning Express
+        new(0xB270, false, false, 1, 28f), // 07-dt/trial/doomtrain-ex: Unlimited Express
+        new(0xB283, false, false, 1, 0f), // 07-dt/trial/doomtrain-ex: Shockwave
+        new(0xB2AD, false, false, 1, 0f), // RealmReborn/Dungeon/D12AurumVale: Gold Dust
+        new(0xB3AE, false, false, 1, 0f), // RealmReborn/Dungeon/D12AurumVale: Burr Burrow
+        new(0xBF00, false, false, 1, 0f), // Dawntrail/Dungeon/D13TheClyteum: Eyes On Me
+        new(0xBF18, false, false, 1, 0f), // Dawntrail/Dungeon/D13TheClyteum: Rubbish Disposal
         new(0xC308, false, false, 1, 0f), // 07-dt/trial/enuo: Almagest
         new(0xC327, true, false, 6, 0f), // 07-dt/trial/enuo: Lightless World
+        new(0xC328, true, false, 6, 0f), // T08 Enuo: Lightless World
+        new(0xC329, true, false, 6, 0f), // T08 Enuo: Lightless World
         new(0xC333, false, false, 1, 0f), // 07-dt/trial/enuo: Meteorain
         new(0xC334, false, false, 1, 0f), // 07-dt/trial/enuo-ex: Almagest
-        new(0xC36D, true, false, 1, 0f), // 07-dt/trial/enuo-ex: EnuoEx Lightless World
+        new(0xC36D, true, false, 6, 0f), // 07-dt/trial/enuo-ex: Lightless World
+        new(0xC36E, true, false, 6, 0f), // 07-dt/trial/enuo-ex: Lightless World
+        new(0xC36F, true, false, 6, 0f), // Ex8 Enuo: Lightless World
         new(0xC381, false, false, 1, 0f), // 07-dt/trial/enuo-ex: Meteorain
+        new(0xC4E8, false, false, 1, 0f), // Dawntrail/Dungeon/D13TheClyteum: Ripples Of Gloom1
+        new(0xC66F, false, false, 1, 0f), // Dawntrail/Extreme/Ex8Enuo: Self Destruct
     ];
 }

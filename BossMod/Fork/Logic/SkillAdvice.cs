@@ -41,6 +41,8 @@ public static class SkillAdvice
         private static readonly Skill[] SingleHit = [Temperance, PlenaryIndulgence, LiturgyOfTheBell];
         // Raidwide that leaves a bleed: healing over time first (bleed ticks don't set off Liturgy).
         private static readonly Skill[] Bleed = [Asylum, Temperance, PlenaryIndulgence];
+        // Big hit that also leaves a bleed: soften the hit first, then heal through the DoT.
+        private static readonly Skill[] BigBleed = [Temperance, Asylum, PlenaryIndulgence];
         // Tankbuster on another player: shields and mitigation on them.
         private static readonly Skill[] Buster = [Aquaveil, DivineBenison];
 
@@ -100,7 +102,7 @@ public static class SkillAdvice
                 var heavy = big || raidwideHits > 1;
                 // a plain raidwide with a big or multi-hit one coming before a strong cooldown would be back: save it
                 bool Saved(Skill s) => s.Strong && !heavy && rw.NextBigIn > 0 && rw.NextBigIn < s.Cooldown;
-                foreach (var s in raidwideHits > 1 ? MultiHit : bleed ? Bleed : SingleHit)
+                foreach (var s in raidwideHits > 1 ? MultiHit : bleed ? (big ? BigBleed : Bleed) : SingleHit)
                 {
                     if (Usable(s) && !Saved(s))
                     {

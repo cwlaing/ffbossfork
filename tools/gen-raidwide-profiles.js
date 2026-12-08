@@ -38,6 +38,45 @@ function r0(rs) { return rs.includes('hpTo1Aoe') ? 'big' : 'normal'; }
 
 const baseName = n => n.replace(/\s*\(.*?\)\s*$/, '').replace(/\s+(\d+|x\d+)$/i, '').trim();
 
+const ovFile = path.join(__dirname, 'raidwide-overrides.json');
+const overrides = fs.existsSync(ovFile) ? JSON.parse(fs.readFileSync(ovFile, 'utf8')) : {};
+// BossMod's own raidwide components in dungeon, trial and extreme modules: IDs Cactbot doesn't call get a plain profile
+// (BossMod already warns about them; this lets the suggestion pick a skill and lets the overrides below mark them)
+const bmRoot = path.join(__dirname, '../BossMod/Modules');
+const csWalk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? csWalk(path.join(d, e.name)) : e.name.endsWith('.cs') ? [path.join(d, e.name)] : []);
+const bmList = [];
+for (const exp of fs.readdirSync(bmRoot, { withFileTypes: true }).filter(e => e.isDirectory())) {
+  for (const kindDir of ['Dungeon', 'Trial', 'Extreme']) {
+    const root = path.join(bmRoot, exp.name, kindDir);
+    if (!fs.existsSync(root)) continue;
+    for (const fightDir of fs.readdirSync(root, { withFileTypes: true }).filter(e => e.isDirectory())) {
+      const files = csWalk(path.join(root, fightDir.name)).map(f => ({ f, s: fs.readFileSync(f, 'utf8') }));
+      // AID names per file, falling back to the folder (some fights keep their enums in a shared file)
+      const folderAid = new Map();
+      const fileAid = new Map();
+      for (const { f, s } of files) {
+        const m = new Map();
+        const en = s.match(/enum AID\s*:?\s*\w*\s*\{([\s\S]*?)\n\}/);
+        if (en) for (const x of en[1].matchAll(/^\s*(\w+)\s*=\s*(0x[0-9A-Fa-f]+|\d+)/gm)) { const v = Number(x[2]).toString(16).toUpperCase(); m.set(x[1], v); if (!folderAid.has(x[1])) folderAid.set(x[1], v); }
+        fileAid.set(f, m);
+      }
+      for (const { f, s } of files) {
+        const rel = path.relative(bmRoot, f).split(path.sep).join('/');
+        for (const c of s.matchAll(/Components\.Raidwide(Cast|Casts|CastDelay|Instant)\(module,\s*([^;]*?)\)\s*[;{]/g)) {
+          // RaidwideCastDelay(visual, aoe, ...) - both IDs; the others list every ID they react to
+          for (const n of c[2].matchAll(/\(uint\)AID\.(\w+)/g)) {
+            const id = fileAid.get(f).get(n[1]) ?? folderAid.get(n[1]);
+            if (!id) continue;
+            bmList.push({ id, rel, name: n[1].replace(/([a-z])([A-Z])/g, '$1 $2') });
+          }
+        }
+      }
+    }
+  }
+}
+
+const bmIds = new Set(bmList.map(x => x.id));
+const heavyId = id => overrides[id] && (overrides[id].big || overrides[id].hits > 1);
 const profiles = new Map(); // id -> profile
 const extra = [];
 const report = [];
@@ -79,15 +118,20 @@ for (const f of walk(dataRoot)) {
     const mh = kind.startsWith('multi') ? +kind.slice(5) : 1;
     rw.push({ hits: mh, ids: new Set(), re, kind: mh > 1 ? 'normal' : kind, trigger: t[2] });
   }
-  if (!rw.length) continue;
+  if (!rw.length && !hasTl) continue;
   for (const r of rw) for (const id of r.ids) extra.push({ id, kind: r.kind, hits: r.hits, fight: rel, trigger: r.trigger.replace(/\\'/g, "'") });
 
   // every raidwide occurrence on the timeline: where its damage line is, its kind and hit count
   const occ = [];
   for (let i = 0; i < lines.length; ++i) {
     const L = lines[i];
-    const r = rw.find(r => L.ids.some(id => r.ids.has(id)) || r.re && r.re.test(L.name));
-    if (!r) continue;
+    let r = rw.find(r => L.ids.some(id => r.ids.has(id)) || r.re && r.re.test(L.name));
+    if (!r) {
+      const known = L.ids.find(id => bmIds.has(id) || overrides[id] && !overrides[id].exclude);
+      if (!known) continue;
+      const ov = overrides[known] ?? {};
+      r = { ids: new Set(), kind: ov.big ? 'big' : 'normal', hits: ov.hits ?? 1, trigger: L.name };
+    }
     // the damage line: this one if it's named; a "--sync--" hit belongs to the named line just before it (same attack, logged
     // twice), never to whatever comes next, which is usually a different attack
     let j = i;
@@ -100,7 +144,7 @@ for (const f of walk(dataRoot)) {
     const base = baseName(D.name);
     // hits: "x5" counts 5; a "(cast)" line is no hit itself; "(puddles)" and other side effects aren't hits on the party
     const castOnly = n => /\((cast|castbar|pre-cast|telegraph|rotate)\)/i.test(n);
-    const isHit = n => !/\(/.test(n) || /\((big|damage|hit|final|enrage)\)/i.test(n);
+    const isHit = n => !/\(/.test(n) || /\((big|damage|hit|final)\)/i.test(n);
     const count = n => { const x = n.match(/\bx(\d+)\b/i); return x ? +x[1] : 1; };
     let hits = castOnly(D.name) ? 0 : count(D.name), last = D.t + (D.dur || 0), k = (j >= 0 ? j : i) + 1;
     for (; k < lines.length; ++k) {
@@ -119,7 +163,7 @@ for (const f of walk(dataRoot)) {
     const o = occ[a];
     let nextBig = 0;
     for (let b = a + 1; b < occ.length && occ[b].t - o.t <= LOOKAHEAD; ++b) {
-      if (occ[b].kind === 'big' || occ[b].hits > 1) { nextBig = occ[b].t - o.t; break; }
+      if (occ[b].kind === 'big' || occ[b].hits > 1 || [...occ[b].ids].some(heavyId)) { nextBig = occ[b].t - o.t; break; }
     }
     for (const id of o.ids) {
       const prev = profiles.get(id);
@@ -135,6 +179,31 @@ for (const f of walk(dataRoot)) {
 
 // trigger IDs the timeline never showed (no timeline, or cast-only IDs): kind and hits, no look-ahead
 for (const x of extra) if (!profiles.has(x.id)) profiles.set(x.id, { id: x.id, kinds: new Set([x.kind]), hits: x.hits, nextBig: [0], fight: x.fight, name: x.trigger });
+for (const p of profiles.values()) p.src = 'cactbot';
+let bmAdded = 0;
+for (const { id, rel, name } of bmList) {
+  const p = profiles.get(id);
+  if (p) { if (p.src === 'cactbot') p.src = 'both'; p.bm = rel; continue; }
+  profiles.set(id, { id, kinds: new Set(['normal']), hits: 1, nextBig: [0], fight: rel.replace(/[/][^/]*$/, ''), name, src: 'bossmod', bm: rel });
+  ++bmAdded;
+}
+
+// hand-checked corrections (wiki and fight notes): tools/raidwide-overrides.json, keyed by hex action ID
+let ovUsed = 0;
+for (const [hex, o] of Object.entries(overrides)) {
+  if (hex.startsWith('_')) continue;
+  const id = hex.toUpperCase();
+  const p = profiles.get(id) ?? { id, kinds: new Set(['normal']), hits: 1, nextBig: [0], fight: o.fight ?? '?', name: o.name ?? '?', src: 'manual' };
+  if (o.exclude) { profiles.delete(id); ++ovUsed; continue; }
+  if (o.big !== undefined) { p.kinds.delete('big'); p.kinds.delete('normal'); if (o.big) p.kinds.add('big'); else if (!p.kinds.size) p.kinds.add('normal'); }
+  if (o.bleed !== undefined) { if (o.bleed) p.kinds.add('bleed'); else p.kinds.delete('bleed'); }
+  if (o.hits !== undefined) p.hits = o.hits;
+  if (o.nextBigIn !== undefined) p.nextBig = [o.nextBigIn];
+  if (o.name) p.name = o.name;
+  p.checked = o.note ?? 'checked';
+  profiles.set(id, p);
+  ++ovUsed;
+}
 // one profile per id: the strongest kind seen; "next big" = the shortest gap seen (0 = none), so we save when in doubt
 const rows = [...profiles.values()].sort((a, b) => parseInt(a.id, 16) - parseInt(b.id, 16)).map(p => {
   const big = p.kinds.has('big'), bleed = p.kinds.has('bleed');
@@ -154,5 +223,14 @@ ${rows.join('\n')}
     ];
 }
 `);
-if (reportFile) fs.writeFileSync(reportFile, ['fight\ttime\tname\tkind\thits\tnext big in\tids', ...report].join('\n'));
+if (reportFile) {
+  fs.writeFileSync(reportFile, ['fight\ttime\tname\tkind\thits\tnext big in\tids', ...report].join('\n'));
+  // one line per ID, for checking fight by fight
+  const byId = [...profiles.values()].sort((a, b) => (a.bm ?? a.fight).localeCompare(b.bm ?? b.fight) || parseInt(a.id, 16) - parseInt(b.id, 16)).map(p => {
+    const gaps = p.nextBig.filter(x => x > 0);
+    return [p.bm ?? p.fight, p.id, p.name, p.kinds.has('big') ? 'big' : '', p.kinds.has('bleed') ? 'bleed' : '', p.hits, gaps.length ? Math.min(...gaps).toFixed(0) : '', p.src, p.checked ?? ''].join('\t');
+  });
+  fs.writeFileSync(reportFile.replace(/\.tsv$/, '-by-id.tsv'), ['fight\tid\tname\tbig\tbleed\thits\tnext big in\tsource\tchecked', ...byId].join('\n'));
+}
+console.log(`BossMod modules added ${bmAdded} raidwide IDs; ${ovUsed} hand-checked overrides`);
 console.log(`${fights} dungeon/trial timelines, ${report.length} raidwides on them, ${rows.length} ids; big ${[...profiles.values()].filter(p => p.kinds.has('big')).length}, multi-hit ${[...profiles.values()].filter(p => p.hits > 1).length}`);

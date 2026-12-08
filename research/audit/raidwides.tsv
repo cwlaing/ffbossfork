@@ -79,6 +79,8 @@ fight	time	name	kind	hits	next big in	ids
 02-arr/trial/ultima-ex	810.6	Tank Purge	big	1		5EA
 02-arr/trial/ultima-ex	1045.9	Tank Purge	big	1	71	5EA
 02-arr/trial/ultima-ex	1116.8	Tank Purge	big	1		5EA
+03-hw/dungeon/aetherochemical_research_facility	188.8	Self-detonate?	normal	1		10E3
+03-hw/dungeon/aetherochemical_research_facility	368.0	Self-detonate?	normal	1		10E3
 03-hw/dungeon/aetherochemical_research_facility	3022.1	Shadow Flare	normal	1		1109
 03-hw/dungeon/aetherochemical_research_facility	3054.3	Shadow Flare	normal	1		1109
 03-hw/dungeon/aetherochemical_research_facility	3123.1	Annihilation	normal	1		110A
@@ -94,6 +96,7 @@ fight	time	name	kind	hits	next big in	ids
 03-hw/dungeon/baelsars_wall	1175.9	Launcher	normal	1		1CBC
 03-hw/dungeon/baelsars_wall	1200.0	Launcher	normal	1		1CBC
 03-hw/dungeon/baelsars_wall	2012.2	Beak Of The Griffin	normal	1		1CC3
+03-hw/dungeon/baelsars_wall	2053.1	Lionshead	normal	1		1CCA
 03-hw/dungeon/baelsars_wall	2104.7	Beak Of The Griffin	normal	1		1CC3
 03-hw/dungeon/baelsars_wall	2125.3	Beak Of The Griffin	normal	1		1CC3
 03-hw/dungeon/fractal_continuum	16.6	Atmospheric Displacement	normal	1		F7E
@@ -134,6 +137,32 @@ fight	time	name	kind	hits	next big in	ids
 03-hw/dungeon/gubal_library_hard	2203.5	Properties Of Darkness II	normal	1		1955
 03-hw/dungeon/gubal_library_hard	2238.6	Properties Of Darkness II	normal	1		1955
 03-hw/dungeon/gubal_library_hard	2263.5	Properties Of Darkness II	normal	1		1955
+03-hw/dungeon/sohm_al	303.0	Leafstorm	normal	1		ED6
+03-hw/dungeon/sohm_al	342.8	Leafstorm	normal	1		ED6
+03-hw/dungeon/sohm_al	1200.0	Primordial Roar	normal	1		EE2
+03-hw/dungeon/sohm_al	2223.5	Dark Star	normal	1		EE4
+03-hw/dungeon/sohm_al	2246.9	Dark Star	normal	1		EE4
+03-hw/dungeon/sohm_al	2270.4	Dark Star	normal	1		EE4
+03-hw/dungeon/sohm_al	2293.8	Dark Star	normal	1		EE4
+03-hw/dungeon/sohm_al	2317.3	Dark Star	normal	1		EE4
+03-hw/dungeon/sohm_al_hard	13.2	Inflammable Fumes	normal	1		1C30
+03-hw/dungeon/sohm_al_hard	17.2	Inflammable Fumes	normal	1		1C31
+03-hw/dungeon/sohm_al_hard	33.6	Inflammable Fumes	normal	1		1C30
+03-hw/dungeon/sohm_al_hard	37.6	Inflammable Fumes	normal	1		1C31
+03-hw/dungeon/sohm_al_hard	66.3	Inflammable Fumes	normal	1		1C30
+03-hw/dungeon/sohm_al_hard	70.3	Inflammable Fumes	normal	1		1C31
+03-hw/dungeon/sohm_al_hard	104.2	Inflammable Fumes	normal	1		1C30
+03-hw/dungeon/sohm_al_hard	108.2	Inflammable Fumes	normal	1		1C31
+03-hw/dungeon/sohm_al_hard	137.6	Inflammable Fumes	normal	1		1C30
+03-hw/dungeon/sohm_al_hard	141.6	Inflammable Fumes	normal	1		1C31
+03-hw/dungeon/the_lost_city_of_amdapor_hard	1055.1	Neuro Squama	normal	1		15C5
+03-hw/dungeon/the_lost_city_of_amdapor_hard	1130.0	Neuro Squama	normal	1		15C5
+03-hw/dungeon/the_lost_city_of_amdapor_hard	1212.0	Neuro Squama	normal	1		15C5
+03-hw/dungeon/the_lost_city_of_amdapor_hard	2120.0	Ancient Libra	normal	1		167D
+03-hw/dungeon/the_lost_city_of_amdapor_hard	2176.5	Ancient Libra	normal	1		167D
+03-hw/dungeon/the_lost_city_of_amdapor_hard	2241.1	Ancient Libra	normal	1		167D
+03-hw/dungeon/the_lost_city_of_amdapor_hard	2297.6	Ancient Libra	normal	1		167D
+03-hw/dungeon/the_lost_city_of_amdapor_hard	2362.2	Ancient Libra	normal	1		167D
 03-hw/dungeon/the_lost_city_of_amdapor_hard	3326.1	Cure IV	normal	1		15E0
 03-hw/dungeon/the_lost_city_of_amdapor_hard	3378.7	Cure IV	normal	1		15E0
 03-hw/dungeon/the_lost_city_of_amdapor_hard	3579.7	Cure IV	normal	1		15E0
@@ -155,6 +184,7 @@ fight	time	name	kind	hits	next big in	ids
 03-hw/dungeon/xelphatol	2050.9	Ixali Aero III	normal	1		19D5
 03-hw/dungeon/xelphatol	2091.8	Ixali Aero III	normal	1		19D5
 03-hw/dungeon/xelphatol	2112.2	Ixali Aero III	normal	1		19D5
+03-hw/dungeon/xelphatol	2145.2	Aerial Blast	normal	1		19DE
 03-hw/dungeon/xelphatol	2150.7	Ixali Aero III	normal	1		19D5
 03-hw/dungeon/xelphatol	2168.1	Ixali Aero III	normal	1		19D5
 03-hw/dungeon/xelphatol	2188.5	Ixali Aero III	normal	1		19D5
@@ -175,6 +205,20 @@ fight	time	name	kind	hits	next big in	ids
 03-hw/trial/sephirot-ex	182.3	Tiferet	normal	1		
 03-hw/trial/sephirot-ex	201.8	Tiferet	normal	1		
 03-hw/trial/sephirot-ex	205.9	Tiferet	normal	1		
+03-hw/trial/sephirot-ex	1028.4	Chesed Gevurah	normal	1		1578/1579
+03-hw/trial/sephirot-ex	1060.3	Chesed Gevurah	normal	1		1578/1579
+03-hw/trial/sephirot-ex	1092.2	Chesed Gevurah	normal	1		1578/1579
+03-hw/trial/sephirot-ex	1143.2	Chesed Gevurah	normal	1		1578/1579
+03-hw/trial/sephirot-ex	1158.7	Chesed Gevurah	normal	1		1578/1579
+03-hw/trial/sephirot-ex	1172.2	Chesed Gevurah	normal	1		1578/1579
+03-hw/trial/sephirot-ex	1188.4	Chesed Gevurah	normal	1		1578/1579
+03-hw/trial/sephirot-ex	1225.7	Chesed Gevurah	normal	1		1578/1579
+03-hw/trial/sephirot-ex	1257.6	Chesed Gevurah	normal	1		1578/1579
+03-hw/trial/sephirot-ex	1289.5	Chesed Gevurah	normal	1		1578/1579
+03-hw/trial/sephirot-ex	1340.5	Chesed Gevurah	normal	1		1578/1579
+03-hw/trial/sephirot-ex	1356.0	Chesed Gevurah	normal	1		1578/1579
+03-hw/trial/sephirot-ex	1369.5	Chesed Gevurah	normal	1		1578/1579
+03-hw/trial/sephirot-ex	1385.7	Chesed Gevurah	normal	1		1578/1579
 03-hw/trial/sophia-ex	310.7	Cintamani	normal	2	51	19C5
 03-hw/trial/sophia-ex	361.5	Cintamani	normal	2	21	19C5
 03-hw/trial/sophia-ex	382.0	Cintamani	normal	3	47	19C5
@@ -213,6 +257,7 @@ fight	time	name	kind	hits	next big in	ids
 04-sb/dungeon/ala_mhigo	2551.4	Concentrativity	normal	1		206D
 04-sb/dungeon/ala_mhigo	2627.0	Concentrativity	normal	1		206D
 04-sb/dungeon/ala_mhigo	2651.8	Concentrativity	normal	1		206D
+04-sb/dungeon/ala_mhigo	2843.1	Storm, Swell, Sword	normal	1		2070
 04-sb/dungeon/ala_mhigo	2855.9	Concentrativity	normal	1		206D
 04-sb/dungeon/ala_mhigo	2866.1	Concentrativity	normal	1		206D
 04-sb/dungeon/ala_mhigo	2876.3	Concentrativity	normal	1		206D
@@ -229,10 +274,17 @@ fight	time	name	kind	hits	next big in	ids
 04-sb/dungeon/castrum_abania	25.7	Magitek Fire III	normal	1		1F16
 04-sb/dungeon/castrum_abania	73.2	Magitek Fire III	normal	1		1F16
 04-sb/dungeon/castrum_abania	101.6	Magitek Fire III	normal	1		1F16
+04-sb/dungeon/castrum_abania	1251.2	Elemental Overload	normal	1		82AC
 04-sb/dungeon/drowned_city_of_skalla	15.0	Rising Seas	normal	1		2650
 04-sb/dungeon/drowned_city_of_skalla	51.1	Rising Seas	normal	1		2650
 04-sb/dungeon/drowned_city_of_skalla	92.6	Rising Seas	normal	1		2650
 04-sb/dungeon/drowned_city_of_skalla	107.8	Rising Seas	normal	1		2650
+04-sb/dungeon/drowned_city_of_skalla	1037.8	Order To Detonate?	normal	1		265B
+04-sb/dungeon/drowned_city_of_skalla	1202.7	Shifting Light	normal	1		265A
+04-sb/dungeon/drowned_city_of_skalla	1402.7	Shifting Light	normal	1		265A
+04-sb/dungeon/fractal_continuum_hard	1029.8	Ceruleum Vent	normal	1		2794
+04-sb/dungeon/fractal_continuum_hard	1218.1	Ceruleum Vent	normal	1		2794
+04-sb/dungeon/fractal_continuum_hard	1319.1	Ceruleum Vent	normal	1		2794
 04-sb/dungeon/fractal_continuum_hard	2085.0	Demi Ultima	normal	1		27B2
 04-sb/dungeon/ghimlyt_dark	55.7	Ceruleum Vent	normal	1		3773
 04-sb/dungeon/ghimlyt_dark	116.8	Ceruleum Vent	normal	1		3773
@@ -245,12 +297,32 @@ fight	time	name	kind	hits	next big in	ids
 04-sb/dungeon/ghimlyt_dark	2164.6	Artificial Plasma	normal	1		3727
 04-sb/dungeon/ghimlyt_dark	2174.9	Artificial Plasma	normal	1		3727
 04-sb/dungeon/ghimlyt_dark	2220.2	Artificial Plasma	normal	1		3727
+04-sb/dungeon/ghimlyt_dark	2341.9	Artificial Plasma	normal	1		3728
+04-sb/dungeon/ghimlyt_dark	2370.8	Artificial Plasma	normal	1		3728
+04-sb/dungeon/hells_lid	1099.2	Reaper's Gale	normal	1		27CB
+04-sb/dungeon/hells_lid	2113.9	Hell Of Waves	normal	1		27D3
 04-sb/dungeon/kugane_castle	21.8	Kenki Release	normal	1		1E93
 04-sb/dungeon/kugane_castle	40.0	Kenki Release	normal	1		1E93
 04-sb/dungeon/kugane_castle	65.5	Kenki Release	normal	1		1E93
 04-sb/dungeon/kugane_castle	86.0	Kenki Release	normal	1		1E93
 04-sb/dungeon/kugane_castle	113.6	Kenki Release	normal	1		1E93
 04-sb/dungeon/kugane_castle	121.7	Kenki Release	normal	1		1E93
+04-sb/dungeon/kugane_castle	1068.2	Harakiri?	normal	1		1E9F
+04-sb/dungeon/kugane_castle	2079.8	Metta-Giri	normal	1		1EA3
+04-sb/dungeon/kugane_castle	2176.9	Metta-Giri	normal	1		1EA3
+04-sb/dungeon/kugane_castle	2194.3	Metta-Giri	normal	1		1EA3
+04-sb/dungeon/kugane_castle	2255.2	Metta-Giri	normal	1		1EA3
+04-sb/dungeon/kugane_castle	2278.7	Metta-Giri	normal	1		1EA3
+04-sb/dungeon/shisui_of_the_violet_tides	2105.0	Thick Fog	normal	1		1F80
+04-sb/dungeon/shisui_of_the_violet_tides	2405.0	Thick Fog	normal	1		1F80
+04-sb/dungeon/shisui_of_the_violet_tides	2477.0	Thick Fog	normal	1		1F80
+04-sb/dungeon/shisui_of_the_violet_tides74	2105.0	Thick Fog	normal	1		1F80
+04-sb/dungeon/shisui_of_the_violet_tides74	2405.0	Thick Fog	normal	1		1F80
+04-sb/dungeon/shisui_of_the_violet_tides74	2477.0	Thick Fog	normal	1		1F80
+04-sb/dungeon/sirensong_sea	41.4	Sea Swallows All	normal	1		1F58
+04-sb/dungeon/sirensong_sea	80.0	Overtow	normal	1		1F59
+04-sb/dungeon/sirensong_sea	120.2	Sea Swallows All	normal	1		1F58
+04-sb/dungeon/sirensong_sea	158.8	Overtow	normal	1		1F59
 04-sb/dungeon/sirensong_sea	1034.6	Bloodburst	normal	1		1F5C
 04-sb/dungeon/sirensong_sea	1059.9	Bloodburst	normal	1		1F5C
 04-sb/dungeon/sirensong_sea	1093.4	Bloodburst	normal	1		1F5C
@@ -269,9 +341,11 @@ fight	time	name	kind	hits	next big in	ids
 04-sb/dungeon/swallows_compass	148.6	Clout Of The Tengu	normal	1		2B95
 04-sb/dungeon/swallows_compass	177.9	Clout Of The Tengu	normal	1		2B95
 04-sb/dungeon/swallows_compass	1062.5		normal	1		2BA3
+04-sb/dungeon/swallows_compass	1067.5	Mythmaker	normal	1		2BA4
 04-sb/dungeon/swallows_compass	1203.7		normal	1		2BA3
 04-sb/dungeon/swallows_compass	2036.1	Mount Huaguo	normal	1		2BAA/2D08
 04-sb/dungeon/swallows_compass	2113.3	Mount Huaguo	normal	1		2BAA/2D08
+04-sb/dungeon/swallows_compass	2373.9	Second Heaven	normal	1		2BB1
 04-sb/dungeon/swallows_compass	2407.6	Mount Huaguo	normal	1		2D08/2BAA
 04-sb/dungeon/swallows_compass	2464.7	Mount Huaguo	normal	1		2D08/2BAA
 04-sb/dungeon/temple_of_the_fist	156.2	Electric Burst	normal	1		1FD6
@@ -287,6 +361,7 @@ fight	time	name	kind	hits	next big in	ids
 04-sb/dungeon/temple_of_the_fist	1191.0	Cardinal Shift	normal	1		
 04-sb/dungeon/temple_of_the_fist	1211.3	Cardinal Shift	normal	1		
 04-sb/dungeon/temple_of_the_fist	2010.9	Spirit Wave	normal	1		1FE7
+04-sb/dungeon/temple_of_the_fist	2106.2	Furious Fists	normal	1		1FEF
 04-sb/dungeon/temple_of_the_fist	2125.3	Spirit Wave	normal	1		1FE7
 04-sb/dungeon/temple_of_the_fist	2175.8	Spirit Wave	normal	1		1FE7
 04-sb/dungeon/temple_of_the_fist	2210.5	Spirit Wave	normal	1		1FE7
@@ -316,14 +391,22 @@ fight	time	name	kind	hits	next big in	ids
 04-sb/trial/byakko-ex	680.2	Storm Pulse	normal	4		27DC
 04-sb/trial/byakko	11.4	Storm Pulse	normal	1		2A2F
 04-sb/trial/byakko	72.3	Storm Pulse	normal	1		2A2F
+04-sb/trial/byakko	173.4	The Roar Of Thunder	normal	1		2A4B
 04-sb/trial/byakko	409.8	Storm Pulse	normal	2	46	2A2F
 04-sb/trial/byakko	455.7	Storm Pulse	normal	2	18	2A2F
 04-sb/trial/byakko	474.0	Storm Pulse	normal	2	36	2A2F
 04-sb/trial/byakko	509.6	Storm Pulse	normal	2		2A2F
+04-sb/trial/lakshmi-ex	601.8	Divine Denial	normal	1		2149
+04-sb/trial/lakshmi-ex	2000.0	Jagadishwari	normal	1		2342
+04-sb/trial/lakshmi	13.0	Stotram	normal	1		2483
+04-sb/trial/lakshmi	1065.7	Stotram	normal	1		2483
+04-sb/trial/lakshmi	1069.9	Jagadishwari	normal	1		2342
 04-sb/trial/lakshmi	1122.6	Stotram	normal	1		249E
 04-sb/trial/lakshmi	1205.3	Stotram	normal	1		249E
 04-sb/trial/lakshmi	1302.6	Stotram	normal	1		249E
+04-sb/trial/lakshmi	1392.1	Stotram	normal	1		2483
 04-sb/trial/seiryu-ex	12.5	Fifth Element	normal	1		37C3
+04-sb/trial/seiryu-ex	400.0	Strength of Spirit	normal	1		37C9
 04-sb/trial/seiryu-ex	466.5	Fifth Element	normal	1		37C3
 04-sb/trial/seiryu-ex	558.6	Fifth Element	normal	1		37C3
 04-sb/trial/seiryu-ex	599.0	Fifth Element	normal	1		37C3
@@ -335,6 +418,8 @@ fight	time	name	kind	hits	next big in	ids
 04-sb/trial/seiryu-ex	876.9	Fifth Element	normal	1		37C3
 04-sb/trial/seiryu-ex	883.9	Fifth Element	normal	1		37C3
 04-sb/trial/seiryu	12.7	Fifth Element	normal	1		37FE
+04-sb/trial/seiryu	205.0	Strength Of Spirit	normal	1		37C9
+04-sb/trial/seiryu	232.1	Dragon's Wake	normal	1		3800
 04-sb/trial/seiryu	309.8	Fifth Element	normal	1		37FE
 04-sb/trial/seiryu	356.8	Fifth Element	normal	1		37FE
 04-sb/trial/seiryu	376.1	Fifth Element	normal	1		37FE
@@ -343,12 +428,36 @@ fight	time	name	kind	hits	next big in	ids
 04-sb/trial/seiryu	558.8	Fifth Element	normal	1		37FE
 04-sb/trial/seiryu	588.5	Fifth Element	normal	1		37FE
 04-sb/trial/seiryu	595.6	Fifth Element	normal	1		37FE
+04-sb/trial/shinryu-ex	21.3	Earthen Fury	normal	1		25DE
+04-sb/trial/shinryu-ex	94.8	Ice Storm	normal	1		25F1
+04-sb/trial/shinryu-ex	123.3	Judgment Bolt / Hellfire	normal	1		25FA/25DC
+04-sb/trial/shinryu-ex	164.5	Ice Storm	normal	1		25F1
+04-sb/trial/shinryu-ex	194.0	Ice Storm	normal	1		25F1
+04-sb/trial/shinryu-ex	321.9	Ice Storm	normal	1		25F1
+04-sb/trial/shinryu-ex	394.8	Dark Matter	normal	1		25E7
+04-sb/trial/shinryu-ex	503.0	Dark Matter	normal	1		25E7
+04-sb/trial/shinryu-ex	806.0	Protostar	normal	1		25E4
+04-sb/trial/shinryu-ex	885.9	Ice Storm	normal	1		2722
+04-sb/trial/shinryu-ex	983.8	Ice Storm	normal	1		2722
+04-sb/trial/shinryu-ex	1116.0	Tidal Wave	normal	1		264E
 04-sb/trial/shinryu	75.2	Ice Storm	normal	1		1FA2
+04-sb/trial/shinryu	129.1	Meteor Impact	normal	1		1F96
+04-sb/trial/shinryu	150.9	Meteor Impact	normal	1		1F96
+04-sb/trial/shinryu	180.8	Meteor Impact	normal	1		1F96
+04-sb/trial/shinryu	225.2	Protostar	normal	1		1F95
+04-sb/trial/shinryu	234.3	Dark Matter	normal	1		1F98
 04-sb/trial/shinryu	311.3	Ice Storm	normal	1		1FA2
 04-sb/trial/shinryu	328.4	Ice Storm	normal	1		1FA2
 04-sb/trial/shinryu	377.8	Ice Storm	normal	1		1FA2
 04-sb/trial/shinryu	466.4	Ice Storm	normal	1		1FA2
 04-sb/trial/shinryu	548.9	Ice Storm	normal	1		1FA2
+04-sb/trial/susano-ex	458.9	Ukehi	normal	2	62	2036
+04-sb/trial/susano-ex	521.1	Ukehi	normal	3	72	2036
+04-sb/trial/susano-ex	592.6	Ukehi	normal	3	77	2036
+04-sb/trial/susano-ex	669.8	Ukehi	normal	3	79	2036
+04-sb/trial/susano-ex	748.5	Ukehi	normal	3	84	2036
+04-sb/trial/susano-ex	832.1	Ukehi	normal	3		2036
+04-sb/trial/susano	400.0	Ame-No-Murakumo	normal	1		2022
 04-sb/trial/susano	466.8	Ukehi	normal	1		2026
 04-sb/trial/susano	507.6	Ukehi	normal	1		2026
 04-sb/trial/susano	573.1	Ukehi	normal	1		2026
@@ -363,8 +472,10 @@ fight	time	name	kind	hits	next big in	ids
 04-sb/trial/suzaku-ex	624.8	Southron Star	normal	1		32DF
 04-sb/trial/suzaku-ex	650.8	Southron Star	normal	1		32DF
 04-sb/trial/suzaku-ex	707.6	Southron Star	normal	1		32DF
-04-sb/trial/suzaku	42.5	Screams Of The Damned	normal	1		3221
+04-sb/trial/suzaku	40.0	Ashes To Ashes?	normal	1		321F
 04-sb/trial/suzaku	71.6	Screams Of The Damned	normal	1		3221
+04-sb/trial/suzaku	93.7	Ashes To Ashes?	normal	1		321F
+04-sb/trial/suzaku	182.8	Scarlet Fever	normal	1		322C
 04-sb/trial/suzaku	197.6	Southron Star	normal	1		3234
 04-sb/trial/suzaku	335.6	Southron Star	normal	1		3234
 04-sb/trial/suzaku	395.8	Southron Star	normal	1		3234
@@ -375,15 +486,25 @@ fight	time	name	kind	hits	next big in	ids
 04-sb/trial/suzaku	596.9	Southron Star	normal	1		3234
 04-sb/trial/tsukuyomi-ex	15.4	Reprimand	normal	1		2BBA
 04-sb/trial/tsukuyomi-ex	246.8	Reprimand	normal	1		2BBA
+04-sb/trial/tsukuyomi-ex	260.8	Nightbloom	normal	1		2BC7
 04-sb/trial/tsukuyomi-ex	546.5	Reprimand	normal	1		2BBA
+04-sb/trial/tsukuyomi-ex	560.5	Nightbloom	normal	1		2BC7
+04-sb/trial/tsukuyomi-ex	805.9	Nightbloom	normal	1		2BC7
+04-sb/trial/tsukuyomi-ex	1114.1	Nightbloom	normal	1		2CAF
+04-sb/trial/tsukuyomi-ex	1207.8	Antitwilight/Perilune	normal	1		2BD7/2BD8
 04-sb/trial/tsukuyomi-ex	1222.9	Reprimand	normal	1		2BBA
+04-sb/trial/tsukuyomi-ex	1346.7	Antitwilight/Perilune	normal	1		2BD7/2BD8
+04-sb/trial/tsukuyomi-ex	1362.2	Dance Of The Dead	normal	1		2CD0
 04-sb/trial/tsukuyomi-ex	1404.0	Reprimand	normal	1		2BBA
 04-sb/trial/tsukuyomi-ex	1471.7	Reprimand	normal	1		2BBA
 04-sb/trial/tsukuyomi-ex	1478.7	Reprimand	normal	1		2BBA
 04-sb/trial/tsukuyomi-ex	1547.2	Reprimand	normal	1		2BBA
 04-sb/trial/tsukuyomi-ex	1554.4	Reprimand	normal	1		2BBA
 04-sb/trial/tsukuyomi	49.9	Reprimand	normal	1		2BE2
+04-sb/trial/tsukuyomi	107.0	Nightbloom	normal	1		2BEE
 04-sb/trial/tsukuyomi	504.0	Nightbloom	normal	1		2CB0
+04-sb/trial/tsukuyomi	565.3	Antitwilight	normal	1		2BF8
+04-sb/trial/tsukuyomi	683.2	Dance Of The Dead	normal	1		2E79
 04-sb/trial/tsukuyomi	709.0	Reprimand	normal	1		2BE2
 04-sb/trial/tsukuyomi	738.8	Reprimand	normal	1		2BE2
 04-sb/trial/tsukuyomi	758.2	Reprimand	normal	1		2BE2
@@ -395,6 +516,9 @@ fight	time	name	kind	hits	next big in	ids
 04-sb/trial/tsukuyomi	883.4	Reprimand	normal	1		2BE2
 04-sb/trial/tsukuyomi	895.8	Reprimand	normal	1		2BE2
 04-sb/trial/tsukuyomi	926.7	Reprimand	normal	1		2BE2
+04-sb/trial/yojimbo	28.8	Metta-giri	normal	1		3828
+04-sb/trial/yojimbo	300.0	Ame-no-Murakumo	normal	1		383D
+04-sb/trial/yojimbo	380.4	Zanma Zanmai	normal	1		3844
 05-shb/dungeon/akadaemia_anyder	189.4	Marine Mayhem	normal	1		3E06
 05-shb/dungeon/akadaemia_anyder	305.5	Marine Mayhem	normal	1		3E06
 05-shb/dungeon/akadaemia_anyder	524.7	Arbor Storm	normal	1		3E17
@@ -404,6 +528,7 @@ fight	time	name	kind	hits	next big in	ids
 05-shb/dungeon/akadaemia_anyder	1017.9	Thunderbolt	normal	1		3E24
 05-shb/dungeon/akadaemia_anyder	1122.1	Thunderbolt	normal	1		3E24
 05-shb/dungeon/akadaemia_anyder	1155.2	Thunderbolt	normal	1		3E24
+05-shb/dungeon/amaurot	523.0	Shrill Shriek	normal	1		3CCF
 05-shb/dungeon/amaurot	1013.0	Shadow Wreck	normal	1		3CE3
 05-shb/dungeon/amaurot	1051.1	Shadow Wreck	normal	1		3CE3
 05-shb/dungeon/amaurot	1081.6	Shadow Wreck	normal	1		3CE3
@@ -414,6 +539,9 @@ fight	time	name	kind	hits	next big in	ids
 05-shb/dungeon/anamnesis_anyder	1090.9	Inscrutability	normal	1		4B6A
 05-shb/dungeon/anamnesis_anyder	1147.8	Inscrutability	normal	1		4B6A
 05-shb/dungeon/anamnesis_anyder	1187.4	Inscrutability	normal	1		4B6A
+05-shb/dungeon/anamnesis_anyder	1319.2	Inscrutability	normal	1		4B73
+05-shb/dungeon/anamnesis_anyder	1362.5	Inscrutability	normal	1		4B73
+05-shb/dungeon/anamnesis_anyder	1401.5	Inscrutability	normal	1		4B73
 05-shb/dungeon/anamnesis_anyder	2011.0	The Final Verse	normal	1		4B58
 05-shb/dungeon/anamnesis_anyder	2073.2	The Final Verse	normal	1		4B58
 05-shb/dungeon/anamnesis_anyder	2117.5	The Final Verse	normal	1		4B58
@@ -450,6 +578,8 @@ fight	time	name	kind	hits	next big in	ids
 05-shb/dungeon/holminster_switch	619.2	Scold's Bridle	normal	1		3DD0
 05-shb/dungeon/holminster_switch	1012.5	Scavenger's Daughter	normal	1		3DD8
 05-shb/dungeon/holminster_switch	1225.6	Scavenger's Daughter	normal	1		3DD8
+05-shb/dungeon/malikahs_well	534.1	High Pressure	normal	1		3CEC
+05-shb/dungeon/malikahs_well	597.4	High Pressure	normal	1		3CEC
 05-shb/dungeon/malikahs_well	1015.0	Intestinal Crank	normal	1		3CF1
 05-shb/dungeon/malikahs_well	2105.6	Intestinal Crank	normal	1		3CF1
 05-shb/dungeon/malikahs_well	2119.7	Intestinal Crank	normal	1		3CF1
@@ -527,28 +657,45 @@ fight	time	name	kind	hits	next big in	ids
 05-shb/trial/emerald_weapon-ex	28.2	Optimized Ultima	normal	1		55B1/5B10
 05-shb/trial/emerald_weapon-ex	160.3	Optimized Ultima	normal	1		55B1/5B10
 05-shb/trial/emerald_weapon-ex	278.1	Optimized Ultima	normal	1		55B1/5B10
+05-shb/trial/emerald_weapon-ex	312.5	Optimized Ultima	normal	1		55B2
+05-shb/trial/emerald_weapon-ex	800.0		normal	1		5B02
+05-shb/trial/emerald_weapon-ex	1117.6	Magitek Cannon	normal	1		55BE
 05-shb/trial/emerald_weapon-ex	1135.4	Optimized Ultima	normal	1		5B10/55B1
+05-shb/trial/emerald_weapon-ex	1247.5	Magitek Cannon	normal	1		55BE
 05-shb/trial/emerald_weapon	73.9	Optimized Ultima	normal	1		5555/5556/5B0F
 05-shb/trial/emerald_weapon	284.2	Optimized Ultima	normal	1		5556/5555/5B0F
 05-shb/trial/emerald_weapon	308.7	Optimized Ultima	normal	1		5556/5555/5B0F
+05-shb/trial/emerald_weapon	940.7	Disruption Field	normal	1		5B02
 05-shb/trial/emerald_weapon	1157.9	Optimized Ultima	normal	1		5B0F/5555/5556
 05-shb/trial/hades-ex	259.7	Quake III	normal	1		47B8
 05-shb/trial/hades-ex	277.5	Annihilation	normal	1		47BF
 05-shb/trial/hades-ex	307.6	Annihilation	normal	1		47BF
+05-shb/trial/hades-ex	510.0	Universal Manipulation	normal	1		47C8
 05-shb/trial/hades-ex	531.2	Blight	bleed	1		47CC
 05-shb/trial/hades-ex	561.9	Shadow Flare	normal	1		47D0
 05-shb/trial/hades-ex	580.8	Shadow Flare	normal	1		47D0
+05-shb/trial/hades-ex	950.2	Titanomachy Enrage	normal	1		47EF
+05-shb/trial/hades-ex	1204.0	Life In Captivity	normal	1		4948
 05-shb/trial/hades-ex	1311.2	Gigantomachy	normal	1		47F3
 05-shb/trial/hades-ex	1323.8	Quadrastrike Tower	bleed	1		47F6
 05-shb/trial/hades-ex	1369.0	Gigantomachy	normal	1		47F3
 05-shb/trial/hades-ex	1381.7	Quadrastrike Tower	bleed	1		47F6
+05-shb/trial/hades	605.0	Ancient Dark IV	normal	1		4597
 05-shb/trial/hades	680.8	Titanomachy	normal	1		4180
 05-shb/trial/hades	729.8	Titanomachy	normal	1		4180
 05-shb/trial/hades	780.1	Titanomachy	normal	1		4180
+05-shb/trial/hades	936.2	Chorus Of The Lost	normal	1		416C
 05-shb/trial/hades	1002.0	Titanomachy	normal	1		4180
 05-shb/trial/hades	1039.0	Titanomachy	normal	1		4180
+05-shb/trial/hades	1098.2	Chorus Of The Lost	normal	1		416C
+05-shb/trial/hades	1304.0	Life In Captivity	normal	1	57	4175
+05-shb/trial/hades	1342.0	Black Cauldron	normal	1	19	415A
+05-shb/trial/hades	1361.0	The Dark Devours	normal	5	15	4177
+05-shb/trial/hades	1376.0	The Dark Devours	normal	5	15	4177
+05-shb/trial/hades	1391.0	The Dark Devours	normal	5		4177
 05-shb/trial/innocence-ex	17.0	Shadowreaver	normal	1		3EEA
 05-shb/trial/innocence-ex	144.0	Shadowreaver	normal	1		3EEA
+05-shb/trial/innocence-ex	190.3	Scold's Bridle	normal	1		3EC8
 05-shb/trial/innocence-ex	336.0	Shadowreaver	normal	1		3EEA
 05-shb/trial/innocence-ex	469.9	Shadowreaver	normal	1		3EEA
 05-shb/trial/innocence-ex	523.2	Shadowreaver	normal	1		3EEA
@@ -564,6 +711,7 @@ fight	time	name	kind	hits	next big in	ids
 05-shb/trial/ruby_weapon-ex	314.3	Optimized Ultima	normal	1		4ABE
 05-shb/trial/ruby_weapon-ex	375.5	Optimized Ultima	normal	1		4ABE
 05-shb/trial/ruby_weapon-ex	431.7	Optimized Ultima	normal	1		4ABE
+05-shb/trial/ruby_weapon-ex	1061.8	Change Of Heart	normal	1		4AFC
 05-shb/trial/ruby_weapon-ex	1235.1	Outrage	normal	1		4B04
 05-shb/trial/ruby_weapon-ex	1245.2	Outrage	normal	1		4B04
 05-shb/trial/ruby_weapon	24.1	Optimized Ultima	normal	1		4AA8
@@ -604,14 +752,27 @@ fight	time	name	kind	hits	next big in	ids
 05-shb/trial/titan-un	837.0	Tumult	normal	4		58F8
 05-shb/trial/titan-un	876.7	Gaoler Tumult	normal	1		5903
 05-shb/trial/titania-ex	12.0	Bright Sabbath	normal	1		3D4B
+05-shb/trial/titania-ex	545.0	Whispering Wind	normal	1		40E2
+05-shb/trial/titania-ex	577.0	Puck's Caprice	normal	1		3D3A
+05-shb/trial/titania-ex	808.5	Being Mortal	normal	1		3D33
 05-shb/trial/titania-ex	891.2	Bright Sabbath	normal	1		3D4B
 05-shb/trial/titania-ex	942.2	Bright Sabbath	normal	1		3D4B
 05-shb/trial/titania-ex	1043.7	Bright Sabbath	normal	1		3D4B
 05-shb/trial/titania	12.5	Bright Sabbath	normal	1		3D5C
 05-shb/trial/titania	151.1	Bright Sabbath	normal	1		3D5C
+05-shb/trial/titania	567.0	Puck's Caprice	normal	1		3D56
+05-shb/trial/titania	808.5	Being Mortal	normal	1		3D51
 05-shb/trial/titania	903.3	Bright Sabbath	normal	1		3D5C
 05-shb/trial/titania	949.3	Bright Sabbath	normal	1		3D5C
 05-shb/trial/titania	956.3	Bright Sabbath	normal	1		3D5C
+05-shb/trial/varis-ex	19.0	Altius	normal	1		4CCA
+05-shb/trial/varis-ex	91.5	Altius	normal	1		4CCA
+05-shb/trial/varis-ex	288.4	Altius?	normal	1		4CCA
+05-shb/trial/varis-ex	568.4	Altius?	normal	1		4CCA
+05-shb/trial/varis-ex	714.1	Altius	normal	1		4CCA
+05-shb/trial/varis-ex	972.8	Altius?	normal	1		4CCA
+05-shb/trial/varis-ex	1412.9	Altius	normal	1		4CCA
+05-shb/trial/wol-ex	9.7	Terror Unleashed	normal	1		4F09
 05-shb/trial/wol-ex	209.0	Elddragon Dive	normal	1		4F0B
 05-shb/trial/wol-ex	1651.4	Elddragon Dive	normal	1		4F0B
 05-shb/trial/wol-ex	2642.4	Elddragon Dive	normal	1		4F0B
@@ -621,7 +782,10 @@ fight	time	name	kind	hits	next big in	ids
 05-shb/trial/wol-ex	4660.9	Elddragon Dive	normal	1		4F0B
 05-shb/trial/wol-ex	8058.2	Elddragon Dive	normal	1		4F0B
 05-shb/trial/wol-ex	9076.9	Elddragon Dive	normal	1		4F0B
+05-shb/trial/wol	9.3	Terror Unleashed	normal	1		4F27
 05-shb/trial/wol	139.5	Elddragon Dive	normal	1		4F29
+05-shb/trial/wol	308.3	Ascendance	normal	1		5331
+05-shb/trial/wol	463.2	Ultimate Crossover	normal	1		547C
 05-shb/trial/wol	537.3	Elddragon Dive	normal	1		4F29
 05-shb/trial/wol	678.9	Elddragon Dive	normal	1		4F29
 05-shb/trial/wol	772.8	Elddragon Dive	normal	1		4F29
@@ -636,6 +800,10 @@ fight	time	name	kind	hits	next big in	ids
 06-ew/dungeon/aetherfont	252.4	Upsweep	normal	1		823A
 06-ew/dungeon/aetherfont	264.5	Body Slam	normal	1		8237
 06-ew/dungeon/aetherfont	273.2	Upsweep	normal	1		823A
+06-ew/dungeon/aetherfont	510.0	Battle Cry	normal	1		872D
+06-ew/dungeon/aetherfont	572.3	Battle Cry	normal	1		8254
+06-ew/dungeon/aetherfont	641.8	Electric Eruption	normal	1		834F
+06-ew/dungeon/aetherfont	665.0	Battle Cry	normal	1		8254
 06-ew/dungeon/aetherfont	1009.6	Tidal Roar	normal	1		824C
 06-ew/dungeon/aetherfont	1078.8	Tidal Roar	normal	1		824C
 06-ew/dungeon/aetherfont	1178.4	Tidal Roar	normal	1		824C
@@ -834,7 +1002,9 @@ fight	time	name	kind	hits	next big in	ids
 06-ew/dungeon/smileton	3275.7	Violent Discharge	normal	1		6752
 06-ew/dungeon/stigma_dreamscape	1049.5	Atomic Flame	normal	1		63B4
 06-ew/dungeon/stigma_dreamscape	1119.6	Atomic Flame	normal	1		63B4
+06-ew/dungeon/stigma_dreamscape	2108.2	Mindhack	normal	1		6430
 06-ew/dungeon/stigma_dreamscape	2132.5	Atomic Ray	bleed	1		6436
+06-ew/dungeon/stigma_dreamscape	2168.1	Mindhack	normal	1		6430
 06-ew/dungeon/stigma_dreamscape	2217.6	Atomic Ray	bleed	1		6436
 06-ew/dungeon/the_aitiascope	1012.0	Frustration	normal	1		6448
 06-ew/dungeon/the_aitiascope	1105.6	Frustration	normal	1		6448
@@ -857,6 +1027,7 @@ fight	time	name	kind	hits	next big in	ids
 06-ew/dungeon/the_dead_ends	1080.8	Miasmata	normal	1		653C
 06-ew/dungeon/the_dead_ends	1181.0	Miasmata	normal	1		653C
 06-ew/dungeon/the_dead_ends	2012.0	Decimation	normal	1		6550
+06-ew/dungeon/the_dead_ends	2114.0	Eclipsing Exhaust	normal	1		654B
 06-ew/dungeon/the_dead_ends	2171.3	Decimation	normal	1		6550
 06-ew/dungeon/the_dead_ends	2194.6	Decimation	normal	1		6550
 06-ew/dungeon/the_dead_ends	3013.5	Warm Glow	normal	1		655E
@@ -871,6 +1042,7 @@ fight	time	name	kind	hits	next big in	ids
 06-ew/dungeon/the_fell_court_of_troia	2179.6	Eye of Troia	normal	1		747A
 06-ew/dungeon/the_fell_court_of_troia	3005.1		bleed	1		7631
 06-ew/dungeon/the_fell_court_of_troia	3009.1	Cursed Echo	bleed	1		7631
+06-ew/dungeon/the_fell_court_of_troia	3191.8	Corruptor's Pitch	normal	1		7625
 06-ew/dungeon/the_fell_court_of_troia	3301.5	Cursed Echo	bleed	1		7631
 06-ew/dungeon/the_lunar_subterrane	1120.6	Abyssal Outburst	normal	1		87DE
 06-ew/dungeon/the_lunar_subterrane	1129.7	Abyssal Outburst	normal	1		87DE
@@ -881,8 +1053,12 @@ fight	time	name	kind	hits	next big in	ids
 06-ew/dungeon/the_lunar_subterrane	2263.9	Sandblast	normal	1		87FD
 06-ew/dungeon/the_lunar_subterrane	2324.2	Sandblast	normal	1		87FD
 06-ew/dungeon/the_lunar_subterrane	3012.3	Old Magic	normal	1		88C3
+06-ew/dungeon/the_lunar_subterrane	3081.2	Contrapasso	normal	1		8C41
+06-ew/dungeon/the_lunar_subterrane	3104.9	Contrapasso	normal	1		8C41
 06-ew/dungeon/the_lunar_subterrane	3123.2	Old Magic	normal	1		88C3
+06-ew/dungeon/the_lunar_subterrane	3196.1	Contrapasso	normal	1		8C41
 06-ew/dungeon/the_lunar_subterrane	3212.3	Old Magic	normal	1		88C3
+06-ew/dungeon/the_lunar_subterrane	3287.2	Arcane Edge	normal	1		88C2
 06-ew/dungeon/the_sildihn_subterrane	1024.7	Exploding Catapult?	normal	1		74C7
 06-ew/dungeon/the_sildihn_subterrane	1224.7	Exploding Catapult	normal	1		74C7
 06-ew/dungeon/the_sildihn_subterrane	1246.1	Exploding Catapult	normal	1		74C7
@@ -993,6 +1169,7 @@ fight	time	name	kind	hits	next big in	ids
 06-ew/dungeon/the_tower_of_babil	1227.0	Thermal Suppression	normal	1		62FA
 06-ew/dungeon/the_tower_of_babil	1294.9	Thermal Suppression	normal	1		62FA
 06-ew/dungeon/the_tower_of_babil	2029.8	Mega Graviton	normal	1		6300
+06-ew/dungeon/the_tower_of_babil	2199.1	Oblivion	normal	1		630F
 06-ew/dungeon/the_tower_of_babil	2302.1	Mega Graviton	normal	1		6300
 06-ew/dungeon/the_tower_of_zot	2009.8	Samsara	normal	1		62B9
 06-ew/dungeon/the_tower_of_zot	2067.0	Samsara	normal	1		62B9
@@ -1001,14 +1178,25 @@ fight	time	name	kind	hits	next big in	ids
 06-ew/dungeon/vanaspati	72.1	Note of Despair	normal	1		6238
 06-ew/dungeon/vanaspati	149.3	Note of Despair	normal	1		6238
 06-ew/dungeon/vanaspati	1011.2	Meaningless Destruction	normal	1		6241
+06-ew/dungeon/vanaspati	1036.2	Aether Spray	normal	1		623C
+06-ew/dungeon/vanaspati	1068.5	Aether Spray	normal	1		623B
 06-ew/dungeon/vanaspati	1080.7	Meaningless Destruction	normal	1		6241
+06-ew/dungeon/vanaspati	1105.8	Aether Spray	normal	1		623C
+06-ew/dungeon/vanaspati	1150.2	Aether Spray	normal	1		623B
 06-ew/dungeon/vanaspati	1162.4	Meaningless Destruction	normal	1		6241
+06-ew/dungeon/vanaspati	1187.5	Aether Spray	normal	1		623C
+06-ew/dungeon/vanaspati	1231.9	Aether Spray	normal	1		623B
 06-ew/dungeon/vanaspati	2010.1	Flames of Decay	normal	1		6252
+06-ew/dungeon/vanaspati	2080.4	Cosmic Kiss	normal	1		6251
 06-ew/dungeon/vanaspati	2136.2	Flames of Decay	normal	1		6252
+06-ew/dungeon/vanaspati	2155.6	Cosmic Kiss	normal	1		6251
 06-ew/dungeon/vanaspati	2187.7	Flames of Decay	normal	1		6252
+06-ew/dungeon/vanaspati	2207.1	Cosmic Kiss	normal	1		6251
 06-ew/trial/asura	11.3	Lower Realm	normal	1		8CA1
+06-ew/trial/asura	55.0	Ephemerality	normal	1		8C96
 06-ew/trial/asura	228.8	Lower Realm	normal	1		8CA1
 06-ew/trial/asura	406.6	Lower Realm	normal	1		8CA1
+06-ew/trial/asura	420.8	Ephemerality	normal	1		8C96
 06-ew/trial/barbariccia-ex	15.1	Void Aero IV	normal	1		7570
 06-ew/trial/barbariccia-ex	85.8	Void Aero IV	normal	1	139	7570
 06-ew/trial/barbariccia-ex	130.7	Void Aero IV	normal	1	95	7570
@@ -1037,8 +1225,10 @@ fight	time	name	kind	hits	next big in	ids
 06-ew/trial/endsinger-ex	29.9	Elegeia Unforgotten	normal	1	45	6FF6
 06-ew/trial/endsinger-ex	74.5	Telos	big	1		702E
 06-ew/trial/endsinger-ex	96.8	Elegeia Unforgotten	normal	1		6FF6
-06-ew/trial/endsinger-ex	363.1	Telos	big	1		702E
-06-ew/trial/endsinger-ex	387.4	Elegeia Unforgotten	normal	1		6FF6
+06-ew/trial/endsinger-ex	291.4	Telomania (small)	normal	4	72	665F
+06-ew/trial/endsinger-ex	363.1	Telos	big	1	95	702E
+06-ew/trial/endsinger-ex	387.4	Elegeia Unforgotten	normal	1	71	6FF6
+06-ew/trial/endsinger-ex	458.2	Telomania (small)	normal	4	142	665F
 06-ew/trial/endsinger-ex	599.8	Telos	big	1	47	702E
 06-ew/trial/endsinger-ex	647.2	Telos	big	1		702E
 06-ew/trial/endsinger	13.7	Elegeia	normal	1		662C/6682
@@ -1049,6 +1239,12 @@ fight	time	name	kind	hits	next big in	ids
 06-ew/trial/endsinger	332.3	Elegeia Unforgotten	normal	1		6682/662C
 06-ew/trial/endsinger	464.0	Elegeia	normal	1		662C/6682
 06-ew/trial/endsinger	576.7	Elegeia	normal	1		662C/6682
+06-ew/trial/endsinger	1067.8	Katastrophe	normal	1		665B
+06-ew/trial/endsinger	1078.9	Katastrophe	normal	1		665B
+06-ew/trial/endsinger	1212.2	Ultimate Fate	normal	1		6B59
+06-ew/trial/endsinger	2086.1	Telos	normal	1		665E
+06-ew/trial/endsinger	2099.3	Telomania	normal	1		665F
+06-ew/trial/endsinger	2124.5	Telomania	normal	1		665F
 06-ew/trial/golbez-ex	44.6	Binding Cold	bleed	1	92	84B3
 06-ew/trial/golbez-ex	99.7	Binding Cold	bleed	1	37	84B3
 06-ew/trial/golbez-ex	136.4	Black Fang	big	1		8471
@@ -1077,14 +1273,19 @@ fight	time	name	kind	hits	next big in	ids
 06-ew/trial/hydaelyn	129.5	Magos's Radiance?	normal	1		65D8
 06-ew/trial/hydaelyn	329.5	Magos's Radiance	normal	1		65D8
 06-ew/trial/hydaelyn	1000.0	Exodus	normal	1		65BB
+06-ew/trial/hydaelyn	1014.8	Exodus	normal	1		65D2
 06-ew/trial/hydaelyn	2077.2	Magos's Radiance	normal	1		65D8
 06-ew/trial/hydaelyn	3136.9	Magos's Radiance	normal	1		65D8
 06-ew/trial/hydaelyn	3186.5	Radiant Halo	normal	1		65D0
 06-ew/trial/rubicante-ex	12.0	Inferno	normal	1		7D2C
 06-ew/trial/rubicante-ex	152.6	Inferno	normal	1		7D2C
+06-ew/trial/rubicante-ex	244.8	Ghastly Torch	normal	1		7D09
+06-ew/trial/rubicante-ex	250.8	Ghastly Torch	normal	1		7D09
 06-ew/trial/rubicante-ex	1009.8	Blazing Rapture	big	1		7D07
 06-ew/trial/rubicante-ex	1190.2	Inferno	normal	1		7D2C
 06-ew/trial/rubicante	12.0	Inferno	normal	1		7CEA
+06-ew/trial/rubicante	1011.1	Ghastly Torch	normal	1		7CD4
+06-ew/trial/rubicante	1017.2	Ghastly Torch	normal	1		7CD4
 06-ew/trial/rubicante	2000.0	Blazing Rapture	big	1		7CD2
 06-ew/trial/rubicante	2201.7	Inferno	normal	1		7CEA
 06-ew/trial/sephirot-un	11.2	Tiferet	normal	1		7695
@@ -1137,19 +1338,29 @@ fight	time	name	kind	hits	next big in	ids
 06-ew/trial/zeromus-ex	1006.0	Rend the Rift	normal	1	17	8C0D
 06-ew/trial/zeromus-ex	1023.1	Nostalgia	big	1	92	8B6B
 06-ew/trial/zeromus-ex	1114.7	Nostalgia	big	1		8B6B
+06-ew/trial/zeromus	11.7	Abyssal Nox	normal	1		8AF7
 06-ew/trial/zeromus	145.8	Big Bang	normal	1		8B03
 06-ew/trial/zeromus	319.9	Big Crunch	normal	1		8B04
+06-ew/trial/zeromus	335.1	Abyssal Nox	normal	1		8AF7
+06-ew/trial/zeromus	460.9	Abyssal Nox	normal	1		8AF7
+06-ew/trial/zeromus	1006.0	Rend the Rift	normal	1	17	8B19
 06-ew/trial/zeromus	1023.3	Nostalgia	big	1	59	8B1A
 06-ew/trial/zeromus	1082.1	Nostalgia	big	1		8B1A
 06-ew/trial/zodiark-ex	10.8	Kokytos	big	1		6C60
 06-ew/trial/zodiark-ex	106.1	Phobos	bleed	1		67F0
 06-ew/trial/zodiark-ex	693.9	Phobos	bleed	1		67F0
+06-ew/trial/zodiark	11.1	Kokytos	normal	1		6C27
+06-ew/trial/zodiark	333.2	Kokytos	normal	1		6C5F
 07-dt/dungeon/alexandria	1111.5	Cytolysis	normal	1		8E23
+07-dt/dungeon/alexandria	2011.1	Electrowave	normal	1		8DF2
 07-dt/dungeon/alexandria	2019.7	Disassembly	normal	1		8DE3
 07-dt/dungeon/alexandria	2063.7	Disassembly	normal	1		8DE3
 07-dt/dungeon/alexandria	2109.4	Disassembly	normal	1		8DE3
-07-dt/dungeon/alexandria	3010.1	Disruption	normal	1		8F9D
-07-dt/dungeon/alexandria	3147.4		normal	1		8FB5
+07-dt/dungeon/alexandria	2164.6	Electrowave	normal	1		8DF2
+07-dt/dungeon/alexandria	3010.1	Disruption	normal	1	137	8F9D
+07-dt/dungeon/alexandria	3147.4		normal	1	10	8FB5
+07-dt/dungeon/alexandria	3157.3	Holo Ark	big	1		8FB6
+07-dt/dungeon/alexandria	3202.6	Elimination	normal	1		8FBB
 07-dt/dungeon/alexandria	3242.6	Disruption	normal	1		8F9D
 07-dt/dungeon/ihuykatumu	1010.1	Punutiy Press	normal	1		8E8C
 07-dt/dungeon/ihuykatumu	1165.2	Punutiy Press	normal	1		8E8C
@@ -1159,6 +1370,12 @@ fight	time	name	kind	hits	next big in	ids
 07-dt/dungeon/ihuykatumu	3117.2	High Wind	normal	1		8DF5
 07-dt/dungeon/ihuykatumu	3223.0	High Wind	normal	1		8DF5
 07-dt/dungeon/meso-terminal	1009.1	Medicine Field	normal	1		AB16
+07-dt/dungeon/meso-terminal	1027.1	Pungent Aerosol	normal	1		AB1F
+07-dt/dungeon/meso-terminal	1051.8	Sensory Deprivation	normal	1		AB15
+07-dt/dungeon/meso-terminal	1063.2	Pungent Aerosol	normal	1		AB1F
+07-dt/dungeon/meso-terminal	1077.1	Sensory Deprivation	normal	1		AB15
+07-dt/dungeon/meso-terminal	1086.7	Sterile Sphere/Pungent Aerosol	normal	1		AB1D/AB1E/AB1F
+07-dt/dungeon/meso-terminal	1094.7	Pungent Aerosol/Sterile Sphere	normal	1		AB1D/AB1E/AB1F
 07-dt/dungeon/meso-terminal	1108.3	Medicine Field	normal	1		AB16
 07-dt/dungeon/meso-terminal	2011.8	Head-splitting Roar	normal	1		AA3B
 07-dt/dungeon/meso-terminal	2104.8	Head-splitting Roar	normal	1		AA3B
@@ -1186,9 +1403,13 @@ fight	time	name	kind	hits	next big in	ids
 07-dt/dungeon/origenics	3173.7	Psychic Wave	normal	1		8E54
 07-dt/dungeon/origenics	3209.6	Psychic Wave	normal	1		8E54
 07-dt/dungeon/skydeep-cenote	1011.1	Immersion	normal	1		8F83
+07-dt/dungeon/skydeep-cenote	1019.1	Troublesome Tail	normal	1		8F77
+07-dt/dungeon/skydeep-cenote	1100.4	Troublesome Tail	normal	1		8F77
 07-dt/dungeon/skydeep-cenote	1136.1	Immersion	normal	1		8F83
 07-dt/dungeon/skydeep-cenote	2013.1	Dynamic Dominance	normal	1		8E60
 07-dt/dungeon/skydeep-cenote	2106.7	Dynamic Dominance	normal	1		8E60
+07-dt/dungeon/skydeep-cenote	3144.1	Ashlayer	normal	1		8F68
+07-dt/dungeon/skydeep-cenote	3237.7	Ashlayer	normal	1		8F68
 07-dt/dungeon/strayborough-deadwalk	1011.1	Malicious Mist	normal	1		8EB1
 07-dt/dungeon/strayborough-deadwalk	1151.3	Malicious Mist	normal	1		8EB1
 07-dt/dungeon/strayborough-deadwalk	1172.1	Malicious Mist	normal	1		8EB1
@@ -1196,8 +1417,11 @@ fight	time	name	kind	hits	next big in	ids
 07-dt/dungeon/strayborough-deadwalk	3070.4	Malicious Mist	bleed	1		9130
 07-dt/dungeon/the_underkeep	1010.1	Chilling Chirp	normal	1		A633
 07-dt/dungeon/the_underkeep	1050.4	Chilling Chirp	normal	1		A633
+07-dt/dungeon/the_underkeep	1075.1	Earthsong	normal	1		A630
 07-dt/dungeon/the_underkeep	1128.6	Chilling Chirp	normal	1		A633
+07-dt/dungeon/the_underkeep	1152.7	Earthsong	normal	1		A630
 07-dt/dungeon/the_underkeep	1195.2	Chilling Chirp	normal	1		A633
+07-dt/dungeon/the_underkeep	1219.4	Earthsong	normal	1		A630
 07-dt/dungeon/the_underkeep	2010.1	Field of Scorn	normal	1		A653
 07-dt/dungeon/the_underkeep	2117.7	Field of Scorn	normal	1		A653
 07-dt/dungeon/the_underkeep	2151.7	Field of Scorn	normal	1		A653
@@ -1225,7 +1449,12 @@ fight	time	name	kind	hits	next big in	ids
 07-dt/dungeon/worqor-zormor	2179.9	Wind Unbound	normal	1		8DBA
 07-dt/dungeon/worqor-zormor	2226.2	Wind Unbound	normal	1		8DBA
 07-dt/dungeon/worqor-zormor	3010.1	Heaving Haymaker	normal	1		8DAD
+07-dt/dungeon/worqor-zormor	3156.3	Great Flood	normal	1		8DD3
+07-dt/dungeon/worqor-zormor	3229.7	Great Flood	normal	1		8DD3
 07-dt/dungeon/worqor-zormor	3550.7	Enduring Glory	big	1		8DE0
+07-dt/dungeon/worqor-zormor	3578.4	Windswrath	normal	1		8DD6
+07-dt/dungeon/worqor-zormor	3594.3	Windswrath	normal	1		98A2
+07-dt/dungeon/worqor-zormor	3623.6	Great Flood	normal	1		8DD3
 07-dt/dungeon/worqor-zormor	3640.8	Heaving Haymaker	normal	1		8DAD
 07-dt/dungeon/worqor-zormor	3668.2	Heaving Haymaker	normal	1		8DAD
 07-dt/dungeon/yuweyawata	1010.1	Electrical Overload	normal	1	100	9EBB
@@ -1241,8 +1470,29 @@ fight	time	name	kind	hits	next big in	ids
 07-dt/dungeon/yuweyawata	2153.6	Bloodburst	normal	1		9EC7
 07-dt/dungeon/yuweyawata	2162.7	Bloodburst	normal	1		9EC7
 07-dt/dungeon/yuweyawata	3027.5	Leporine Loaf	normal	1		9E9B
+07-dt/dungeon/yuweyawata	3525.1	Beastly Roar	normal	1		9EA2
 07-dt/dungeon/yuweyawata	3562.6	Sonic Howl	normal	1		9EAA
 07-dt/dungeon/yuweyawata	3571.7	Sonic Howl	normal	1		9EAA
+07-dt/dungeon/yuweyawata	3599.9	Beastly Roar	normal	1		9EA2
+07-dt/trial/arkveld-ex	5.0	Roar	normal	1		ABAE
+07-dt/trial/arkveld-ex	73.0	Roar	normal	1	142	ABAE
+07-dt/trial/arkveld-ex	148.6	Roar	normal	1	67	ABAE
+07-dt/trial/arkveld-ex	215.1	Forged Fury	normal	3		AB9E
+07-dt/trial/arkveld-ex	236.5	Roar	normal	1		B092
+07-dt/trial/arkveld-ex	277.4	Roar	normal	1		ABAE
+07-dt/trial/arkveld-ex	358.0	Roar	normal	1		ABAE
+07-dt/trial/arkveld-ex	388.8	Roar	normal	1		ABAE
+07-dt/trial/arkveld-ex	463.1	Roar	normal	1		ABAE
+07-dt/trial/arkveld-ex	495.8	Roar	normal	1		ABAF
+07-dt/trial/arkveld-ex	587.7	Roar	normal	1	104	ABAE
+07-dt/trial/arkveld-ex	662.1	Roar	normal	1	30	ABAE
+07-dt/trial/arkveld-ex	679.1	Roar	normal	1	13	ABAE
+07-dt/trial/arkveld-ex	692.0	Forged Fury	normal	3		AB9F/ABB2
+07-dt/trial/arkveld	5.6	Roar	normal	1		AB6E
+07-dt/trial/arkveld	192.1	Forged Fury	normal	3		AB5D
+07-dt/trial/arkveld	213.4	Roar	normal	1		B091
+07-dt/trial/arkveld	450.3	Roar	normal	1		AB6E
+07-dt/trial/arkveld	588.3	Roar	normal	1		AB6E
 07-dt/trial/byakko-un	10.9	Storm Pulse	normal	1		9BFD
 07-dt/trial/byakko-un	65.8	Storm Pulse	normal	1		9BFD
 07-dt/trial/byakko-un	103.4	Storm Pulse	normal	1		9BFD
@@ -1255,8 +1505,26 @@ fight	time	name	kind	hits	next big in	ids
 07-dt/trial/byakko-un	582.4	Storm Pulse	normal	2	44	9BFD
 07-dt/trial/byakko-un	626.2	Storm Pulse	normal	2	54	9BFD
 07-dt/trial/byakko-un	680.2	Storm Pulse	normal	4		9BFD
+07-dt/trial/doomtrain-ex	52.3	Unlimited Express	normal	1	97	B270
+07-dt/trial/doomtrain-ex	120.7	Unlimited Express	normal	1	28	B270
+07-dt/trial/doomtrain-ex	149.2	Runaway Train	big	1		B246
+07-dt/trial/doomtrain-ex	515.1	Runaway Train	big	1		B24D
+07-dt/trial/doomtrain-ex	533.4	Shockwave	normal	1		B283
+07-dt/trial/doomtrain-ex	2019.3	Runaway Train	big	1		B24D
+07-dt/trial/doomtrain	22.5	Lightning Express	normal	1		B232
+07-dt/trial/doomtrain	46.4	Unlimited Express	normal	1	143	B238
+07-dt/trial/doomtrain	79.7	Lightning Express	normal	1	110	B232
+07-dt/trial/doomtrain	115.8	Unlimited Express	normal	1	74	B238
+07-dt/trial/doomtrain	154.0	Lightning Express	normal	1	36	B232
+07-dt/trial/doomtrain	174.3	Unlimited Express	normal	1	15	B238
+07-dt/trial/doomtrain	189.7	Runaway Train	big	1		B246
+07-dt/trial/doomtrain	515.1	Runaway Train	big	1		B24D
+07-dt/trial/doomtrain	533.2	Shockwave	normal	1		B24F
+07-dt/trial/doomtrain	675.1	Windpipe/Lightning Express	normal	1		B263/B232
+07-dt/trial/doomtrain	2019.3	Runaway Train	big	1		B24D
 07-dt/trial/enuo-ex	14.2	Meteorain	normal	1		C381
 07-dt/trial/enuo-ex	141.2	Meteorain	normal	1		C381
+07-dt/trial/enuo-ex	505.7	Lightless World	big	6		C36E
 07-dt/trial/enuo-ex	519.7	Almagest	normal	1		C334
 07-dt/trial/enuo-ex	664.2	Almagest	normal	1		C334
 07-dt/trial/enuo-ex	774.7	Almagest	normal	1		C334
@@ -1274,20 +1542,27 @@ fight	time	name	kind	hits	next big in	ids
 07-dt/trial/necron-ex	28.8	Fear of Death	normal	1	111	AE06
 07-dt/trial/necron-ex	92.7	Fear of Death	normal	1	47	AE06
 07-dt/trial/necron-ex	140.1	Grand Cross	big	1	111	AE18
+07-dt/trial/necron-ex	173.8	Grand Cross	normal	1	77	AE1A
 07-dt/trial/necron-ex	184.0	Neutron Ring	normal	1	67	AE1F
 07-dt/trial/necron-ex	250.7	Darkness of Eternity	big	1		AE24
+07-dt/trial/necron-ex	257.1	Darkness of Eternity	normal	1		AE25
 07-dt/trial/necron-ex	1217.2	Fear of Death	normal	1	72	AE06
 07-dt/trial/necron-ex	1289.2	Grand Cross	big	1		AE18
+07-dt/trial/necron-ex	1323.1	Grand Cross	normal	1		AE1A
 07-dt/trial/necron-ex	1333.3	Neutron Ring	normal	1		AE1F
+07-dt/trial/queen-eternal-ex	15.8	Aethertithe	normal	3	44	A00C
 07-dt/trial/queen-eternal-ex	59.7	Virtual Shift	big	1	99	A019/A01A/A01B
 07-dt/trial/queen-eternal-ex	100.9	World Shatter	normal	1	58	A01C/7692
 07-dt/trial/queen-eternal-ex	145.9	Royal Domain	normal	1	13	A04E
-07-dt/trial/queen-eternal-ex	159.1	Virtual Shift	big	1		A01A/A019/A01B
-07-dt/trial/queen-eternal-ex	241.8	World Shatter	normal	1	89	A01C/7692
+07-dt/trial/queen-eternal-ex	159.1	Virtual Shift	big	1	133	A01A/A019/A01B
+07-dt/trial/queen-eternal-ex	241.8	World Shatter	normal	1	51	A01C/7692
+07-dt/trial/queen-eternal-ex	292.5	Absolute Authority	normal	3	38	A041
 07-dt/trial/queen-eternal-ex	330.7	Virtual Shift	big	1		A01B/A019/A01A
-07-dt/trial/queen-eternal-ex	414.5	World Shatter	normal	1		A01C/7692
-07-dt/trial/queen-eternal-ex	443.6	Royal Domain	normal	1		A04E
-07-dt/trial/queen-eternal-ex	468.8	Royal Domain	normal	1		A04E
+07-dt/trial/queen-eternal-ex	414.5	World Shatter	normal	1	72	A01C/7692
+07-dt/trial/queen-eternal-ex	443.6	Royal Domain	normal	1	43	A04E
+07-dt/trial/queen-eternal-ex	468.8	Royal Domain	normal	1	18	A04E
+07-dt/trial/queen-eternal-ex	486.9	Authority Eternal	big	1		A04A
+07-dt/trial/queen-eternal-ex	1000.0	Authority Eternal	big	1	40	A04B
 07-dt/trial/queen-eternal-ex	1039.8	Radical Shift	big	1	19	A04F
 07-dt/trial/queen-eternal-ex	1058.9	Radical Shift	big	1	41	A04F
 07-dt/trial/queen-eternal-ex	1072.0	World Shatter	normal	1	27	7692/A01C
@@ -1298,14 +1573,19 @@ fight	time	name	kind	hits	next big in	ids
 07-dt/trial/queen-eternal-ex	1179.6	World Shatter	normal	1		7692/A01C
 07-dt/trial/queen-eternal	28.9	Aethertithe	normal	3		8EFC
 07-dt/trial/queen-eternal	112.9	Virtual Shift	normal	1	82	8EFE/8EFF/8F00
+07-dt/trial/queen-eternal	145.2	Downburst	normal	1	50	8F02
+07-dt/trial/queen-eternal	166.3	Powerful Gust	normal	1	29	8F04
 07-dt/trial/queen-eternal	178.5	Virtual Shift	normal	1	16	8F00/8EFE/8EFF
 07-dt/trial/queen-eternal	194.8	Aethertithe	normal	3		8EFC
 07-dt/trial/queen-eternal	245.7	Virtual Shift?	normal	1		8EFF/8EFE/8F00
+07-dt/trial/queen-eternal	259.2	Royal Domain	normal	1		8EFB
 07-dt/trial/queen-eternal	404.7	Virtual Shift	normal	1		8EFF/8EFE/8F00
-07-dt/trial/queen-eternal	468.5	Virtual Shift	normal	1		8F00/8EFE/8EFF
+07-dt/trial/queen-eternal	468.5	Virtual Shift	normal	1	132	8F00/8EFE/8EFF
+07-dt/trial/queen-eternal	510.0	Royal Domain	normal	1	90	8EFB
 07-dt/trial/queen-eternal	600.0	Absolute Authority	normal	1	63	9A6B
 07-dt/trial/queen-eternal	662.8	Aethertithe	normal	3	110	8EFC
-07-dt/trial/queen-eternal	772.9	Aethertithe	normal	3		8EFC
+07-dt/trial/queen-eternal	738.5	Royal Domain	normal	1	34	8EFB
+07-dt/trial/queen-eternal	772.9	Aethertithe	normal	3	146	8EFC
 07-dt/trial/queen-eternal	918.7	Absolute Authority	normal	1	109	9A6B
 07-dt/trial/queen-eternal	1028.1	Royal Banishment AoE	normal	5	19	8F24
 07-dt/trial/queen-eternal	1047.4	Royal Banishment AoE	normal	5	47	8F24
@@ -1340,30 +1620,52 @@ fight	time	name	kind	hits	next big in	ids
 07-dt/trial/tsukuyomi-un	1478.7	Reprimand	normal	1		B12E
 07-dt/trial/tsukuyomi-un	1547.2	Reprimand	normal	1		B12E
 07-dt/trial/tsukuyomi-un	1554.4	Reprimand	normal	1		B12E
-07-dt/trial/valigarmanda-ex	40.7		bleed	1		95C4
+07-dt/trial/valigarmanda-ex	40.7		bleed	1	5	95C4
+07-dt/trial/valigarmanda-ex	46.1	Skyruin	big	1		8FD4
 07-dt/trial/valigarmanda-ex	54.8	Triscourge	normal	1		8FE7
 07-dt/trial/valigarmanda-ex	195.0	Ruin Foretold	normal	1		9692
-07-dt/trial/valigarmanda-ex	1006.7	Tulidisaster	normal	1		9008
-07-dt/trial/valigarmanda-ex	2005.7		bleed	1		95C3
+07-dt/trial/valigarmanda-ex	1006.7	Tulidisaster	normal	1	12	9008
+07-dt/trial/valigarmanda-ex	1018.4	Tulidisaster (damage)	big	3	8	900B
+07-dt/trial/valigarmanda-ex	1026.4	Tulidisaster (damage)	big	3		9009
+07-dt/trial/valigarmanda-ex	2005.7		bleed	1	5	95C3
+07-dt/trial/valigarmanda-ex	2011.1	Skyruin	big	1		8FD3
 07-dt/trial/valigarmanda-ex	2019.8	Triscourge	normal	1		8FE7
-07-dt/trial/valigarmanda-ex	3005.7		bleed	1		8FD1
+07-dt/trial/valigarmanda-ex	3005.7		bleed	1	5	8FD1
+07-dt/trial/valigarmanda-ex	3011.1	Skyruin	big	1		8FD2
 07-dt/trial/valigarmanda-ex	3019.8	Triscourge	normal	1		8FE7
-07-dt/trial/valigarmanda-ex	4007.0	Wrath Unfurled	normal	1		9945
+07-dt/trial/valigarmanda-ex	4003.7	Wrath Unfurled	normal	2	60	9007
+07-dt/trial/valigarmanda-ex	4063.3	Tulidisaster	big	3		924C
+07-dt/trial/valigarmanda	519.8	Skyruin	normal	1	26	8D43
+07-dt/trial/valigarmanda	545.9	Hail of Feathers	normal	4		8D4A
 07-dt/trial/valigarmanda	582.8	Disaster Zone	normal	1		8D46/8D44
+07-dt/trial/valigarmanda	611.7	Skyruin	normal	1		8D42
 07-dt/trial/valigarmanda	686.7	Disaster Zone	normal	1		8D44/8D46
 07-dt/trial/valigarmanda	695.8	Ruin Foretold	normal	1		9691
-07-dt/trial/valigarmanda	1094.5	Disaster Zone	normal	1		8D44/8D46
+07-dt/trial/valigarmanda	1019.8	Skyruin	normal	1	117	8D42
+07-dt/trial/valigarmanda	1094.5	Disaster Zone	normal	1	42	8D44/8D46
+07-dt/trial/valigarmanda	1110.2	Skyruin	normal	1	26	8D43
+07-dt/trial/valigarmanda	1136.3	Hail of Feathers	normal	4		8D4A
 07-dt/trial/valigarmanda	1173.0	Disaster Zone	normal	1		8D46/8D44
 07-dt/trial/valigarmanda	1195.8	Ruin Foretold	normal	1		9691
+07-dt/trial/valigarmanda	1816.0	Tulidisaster	big	3	9	8D67
+07-dt/trial/valigarmanda	1824.6	Tulidisaster	big	3	8	8D68
+07-dt/trial/valigarmanda	1832.6	Tulidisaster	big	3		8D66
+07-dt/trial/valigarmanda	2011.4	Skyruin	normal	1	24	8D43
+07-dt/trial/valigarmanda	2035.5	Hail of Feathers	normal	4		8D4A
 07-dt/trial/valigarmanda	2091.2	Disaster Zone	normal	1		8D46/8D44
+07-dt/trial/valigarmanda	2120.1	Skyruin	normal	1		8D42
 07-dt/trial/valigarmanda	2197.1	Disaster Zone	normal	1		8D44/8D46
-07-dt/trial/valigarmanda	2588.3	Disaster Zone	normal	1		8D44/8D46
+07-dt/trial/valigarmanda	2511.4	Skyruin	normal	1	131	8D42
+07-dt/trial/valigarmanda	2588.3	Disaster Zone	normal	1	54	8D44/8D46
+07-dt/trial/valigarmanda	2618.6	Skyruin	normal	1	24	8D43
+07-dt/trial/valigarmanda	2642.7	Hail of Feathers	normal	4		8D4A
 07-dt/trial/valigarmanda	2698.3	Disaster Zone	normal	1		8D46/8D44
 07-dt/trial/zelenia-ex	11.4	Thorned Catharsis	normal	1	145	A89E
 07-dt/trial/zelenia-ex	155.9	Perfumed Quietus	big	1		A8CD
 07-dt/trial/zelenia-ex	207.0	Thorned Catharsis	normal	1		A89E
 07-dt/trial/zelenia-ex	286.2	Thorned Catharsis	normal	1		A89E
-07-dt/trial/zelenia-ex	390.1	Thorned Catharsis	normal	1		A89E
+07-dt/trial/zelenia-ex	390.1	Thorned Catharsis	normal	1	67	A89E
+07-dt/trial/zelenia-ex	457.4	Valorous Ascension	normal	3		A8C6
 07-dt/trial/zelenia-ex	569.9	Thorned Catharsis	normal	1		A89E
 07-dt/trial/zoraal-ja-ex	16.0	Actualize	normal	1		9398
 07-dt/trial/zoraal-ja-ex	74.2	Dawn Of An Age	normal	1		9397
