@@ -207,6 +207,15 @@ public sealed class CalloutOverlay : IDisposable
                         }
                     }
                     break;
+                // line stacks and other "bait stacks" are baits in code but you stack in them: never AWAY FROM PARTY
+                case Components.GenericBaitStack bs:
+                    if (slot >= 0 && !bs.ForbiddenPlayers[slot] && bs.ActiveBaits.Count > 0)
+                    {
+                        var onMe = bs.ActiveBaits.FindIndex(b => b.Target == pc);
+                        var bait = bs.ActiveBaits[onMe >= 0 ? onMe : 0];
+                        Add(onMe >= 0 ? CalloutId.StackOnYou : CalloutId.Stack, bait.Activation);
+                    }
+                    break;
                 case Components.GenericBaitAway ba:
                     if (slot >= 0 && !ba.ForbiddenPlayers[slot])
                     {
