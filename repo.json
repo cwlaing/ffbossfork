@@ -3,7 +3,7 @@
     "Author": "cwlaing (fork of BossMod Reborn by The Combat Reborn Team; original BossMod by awgil)",
     "Name": "BossMod Calls",
     "InternalName": "BossModCalls",
-    "AssemblyVersion": "0.1.0.0",
+    "AssemblyVersion": "0.1.1.0",
     "Description": "A fork of BossMod Reborn focused on reading fights at a glance: radar and hints, AoEs coloured by time left, green safe ground with an arrow, big Cactbot-style callouts with sounds, and practice drills. All automation (AI, rotations, auto-actions) is removed.",
     "Punchline": "BossMod radar and big callouts, no automation",
     "ApplicableVersion": "any",
@@ -18,6 +18,6 @@
     "DownloadLinkInstall": "https://github.com/cwlaing/ffbossfork/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/cwlaing/ffbossfork/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/cwlaing/ffbossfork/releases/latest/download/latest.zip",
-    "LastUpdate": 1796748381
+    "LastUpdate": 1796754909
   }
 ]
