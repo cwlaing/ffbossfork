@@ -1,4 +1,16 @@
 {
+  "4177": {
+    "fight": "ShB T03 Hades",
+    "name": "The Dark Devours",
+    "big": true,
+    "note": "Console Games Wiki: \"tremendous AoE damage\", cast repeatedly in the finale"
+  },
+  "4179": {
+    "fight": "ShB T03 Hades",
+    "name": "The Dark Devours",
+    "big": true,
+    "note": "Console Games Wiki: \"tremendous AoE damage\", cast repeatedly in the finale"
+  },
   "7597": {
     "fight": "EW T04 Barbariccia",
     "name": "Knuckle Drum",
@@ -620,5 +632,145 @@
     "big": true,
     "hits": 7,
     "note": "Console Games Wiki: \"Seven hits of raidwide damage\""
+  },
+  "1E8E": {
+    "fight": "ShB D02 Dohn Mheg, Aenc Thon",
+    "name": "Landsblood",
+    "hits": 3,
+    "note": "Console Games Wiki: \"Constant party-wide damage every few seconds\""
+  },
+  "1EDB": {
+    "fight": "ShB D02 Dohn Mheg, Aenc Thon",
+    "name": "Landsblood",
+    "hits": 3,
+    "note": "Console Games Wiki: \"Constant party-wide damage every few seconds\""
+  },
+  "358C": {
+    "fight": "ShB D02 Dohn Mheg, Lakelord",
+    "name": "Virtuosic Capriccio",
+    "bleed": true,
+    "note": "Console Games Wiki: party-wide damage and \"a weak Bleeding debuff on all players\""
+  },
+  "4B6A": {
+    "fight": "ShB D10 Anamnesis Anyder, Unknown",
+    "name": "Inscrutability",
+    "bleed": true,
+    "note": "Console Games Wiki: party-wide damage plus an incurable 12 s Bleeding"
+  },
+  "4B73": {
+    "fight": "ShB D10 Anamnesis Anyder, Unknown",
+    "name": "Inscrutability",
+    "bleed": true,
+    "note": "Console Games Wiki: party-wide damage plus an incurable 12 s Bleeding"
+  },
+  "5C9E": {
+    "fight": "ShB D13 Paglthan, Magitek Fortress",
+    "name": "Defensive Reaction",
+    "big": true,
+    "note": "Console Games Wiki: \"High party-wide damage\""
+  },
+  "5B57": {
+    "fight": "ShB D13 Paglthan, Lunar Bahamut",
+    "name": "Gigaflare",
+    "big": true,
+    "note": "Console Games Wiki: \"High unavoidable party-wide damage\""
+  },
+  "3EEA": {
+    "fight": "ShB T02 Innocence",
+    "name": "Shadowreaver",
+    "big": true,
+    "note": "Console Games Wiki: \"High party-wide damage\" (normal; the Extreme uses the same action)"
+  },
+  "417A": {
+    "fight": "ShB T03 Hades",
+    "name": "The Dark Devours",
+    "big": true,
+    "note": "Console Games Wiki: \"tremendous AoE damage\", cast repeatedly in the finale"
+  },
+  "4F27": {
+    "fight": "ShB T04 Warrior of Light",
+    "name": "Terror Unleashed",
+    "hpTo1": true,
+    "note": "Console Games Wiki: \"Reduces the entire party's HP to 1\""
+  },
+  "4F29": {
+    "fight": "ShB T04 Warrior of Light",
+    "name": "Elddragon Dive",
+    "big": true,
+    "note": "Console Games Wiki: \"High damage to the entire party\""
+  },
+  "4AAA": {
+    "fight": "ShB T05 Ruby Weapon",
+    "name": "Meteor Project",
+    "big": true,
+    "note": "Console Games Wiki: Dalamud \"heavily damages the entire raid\""
+  },
+  "4AAE": {
+    "fight": "ShB T05 Ruby Weapon",
+    "name": "Dalamud Impact",
+    "big": true,
+    "note": "Console Games Wiki: \"the entire raid will take tremendous damage\""
+  },
+  "5FD7": {
+    "fight": "ShB T07 Diamond Weapon",
+    "name": "Outrage",
+    "big": true,
+    "note": "Console Games Wiki: \"High Raid-wide damage\""
+  },
+  "3D32": {
+    "fight": "ShB Ex1 Titania",
+    "name": "Being Mortal",
+    "big": true,
+    "note": "Console Games Wiki: \"high party-wide damage\""
+  },
+  "3D33": {
+    "fight": "ShB Ex1 Titania",
+    "name": "Being Mortal",
+    "big": true,
+    "note": "Console Games Wiki: \"high party-wide damage\""
+  },
+  "3EC8": {
+    "fight": "ShB Ex2 Innocence",
+    "name": "Scold's Bridle",
+    "big": true,
+    "note": "Console Games Wiki: \"high party-wide damage\""
+  },
+  "47C8": {
+    "fight": "ShB Ex3 Hades",
+    "name": "Universal Manipulation",
+    "big": true,
+    "note": "Console Games Wiki: \"extreme party-wide damage\""
+  },
+  "47CC": {
+    "fight": "ShB Ex3 Hades",
+    "name": "Blight",
+    "bleed": false,
+    "note": "Console Games Wiki: Blight increases damage taken for 30 s; not a damage-over-time (Cactbot calls it a bleed)"
+  },
+  "47F4": {
+    "fight": "ShB Ex3 Hades",
+    "name": "Quadrastrike",
+    "hits": 2,
+    "bleed": true,
+    "note": "Console Games Wiki: two party-wide hits, then \"a painful 30 second incurable Bleeding\""
+  },
+  "47F5": {
+    "fight": "ShB Ex3 Hades",
+    "name": "Quadrastrike",
+    "hits": 2,
+    "bleed": true,
+    "note": "Console Games Wiki: two party-wide hits, then \"a painful 30 second incurable Bleeding\""
+  },
+  "4B0B": {
+    "fight": "ShB Ex4 Ruby Weapon",
+    "name": "Dalamud Impact",
+    "big": true,
+    "note": "Console Games Wiki: \"extreme party-wide damage\""
+  },
+  "4F09": {
+    "fight": "ShB Ex6 Warrior of Light",
+    "name": "Terror Unleashed",
+    "hpTo1": true,
+    "note": "Console Games Wiki: \"All players are set to 1 HP\""
   }
 }

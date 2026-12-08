@@ -54,6 +54,27 @@ const rows = [
   ['EW Ex7 Zeromus', 'Big Bang', [35660], { big: true, bleed: true }, `${W}: "deals high raidwide damage", Big Bounce DoT`],
   ['EW Ex7 Zeromus', 'Big Crunch', [35661], { bleed: true }, `${W}: like Big Bang, Big Bounce DoT`],
   ['EW Ex7 Zeromus', 'Nostalgia', [35691, 35693], { big: true, hits: 7 }, `${W}: "Seven hits of raidwide damage"`],
+
+  // Shadowbringers
+  ['ShB D02 Dohn Mheg, Aenc Thon', 'Landsblood', [7822, 7899], { hits: 3 }, `${W}: "Constant party-wide damage every few seconds"`],
+  ['ShB D02 Dohn Mheg, Lakelord', 'Virtuosic Capriccio', [13708], { bleed: true }, `${W}: party-wide damage and "a weak Bleeding debuff on all players"`],
+  ['ShB D10 Anamnesis Anyder, Unknown', 'Inscrutability', [19306, 19315], { bleed: true }, `${W}: party-wide damage plus an incurable 12 s Bleeding`],
+  ['ShB D13 Paglthan, Magitek Fortress', 'Defensive Reaction', [23710], { big: true }, `${W}: "High party-wide damage"`],
+  ['ShB D13 Paglthan, Lunar Bahamut', 'Gigaflare', [23383], { big: true }, `${W}: "High unavoidable party-wide damage"`],
+  ['ShB T02 Innocence', 'Shadowreaver', [16106], { big: true }, `${W}: "High party-wide damage" (normal; the Extreme uses the same action)`],
+  ['ShB T03 Hades', 'The Dark Devours', [16759, 16761, 16762], { big: true }, `${W}: "tremendous AoE damage", cast repeatedly in the finale`],
+  ['ShB T04 Warrior of Light', 'Terror Unleashed', [20263], { hpTo1: true }, `${W}: "Reduces the entire party's HP to 1"`],
+  ['ShB T04 Warrior of Light', 'Elddragon Dive', [20265], { big: true }, `${W}: "High damage to the entire party"`],
+  ['ShB T05 Ruby Weapon', 'Meteor Project', [19114], { big: true }, `${W}: Dalamud "heavily damages the entire raid"`],
+  ['ShB T05 Ruby Weapon', 'Dalamud Impact', [19118], { big: true }, `${W}: "the entire raid will take tremendous damage"`],
+  ['ShB T07 Diamond Weapon', 'Outrage', [24535], { big: true }, `${W}: "High Raid-wide damage"`],
+  ['ShB Ex1 Titania', 'Being Mortal', [15666, 15667], { big: true }, `${W}: "high party-wide damage"`],
+  ['ShB Ex2 Innocence', "Scold's Bridle", [16072], { big: true }, `${W}: "high party-wide damage"`],
+  ['ShB Ex3 Hades', 'Universal Manipulation', [18376], { big: true }, `${W}: "extreme party-wide damage"`],
+  ['ShB Ex3 Hades', 'Blight', [18380], { bleed: false }, `${W}: Blight increases damage taken for 30 s; not a damage-over-time (Cactbot calls it a bleed)`],
+  ['ShB Ex3 Hades', 'Quadrastrike', [18420, 18421], { hits: 2, bleed: true }, `${W}: two party-wide hits, then "a painful 30 second incurable Bleeding"`],
+  ['ShB Ex4 Ruby Weapon', 'Dalamud Impact', [19211], { big: true }, `${W}: "extreme party-wide damage"`],
+  ['ShB Ex6 Warrior of Light', 'Terror Unleashed', [20233], { hpTo1: true }, `${W}: "All players are set to 1 HP"`],
 ];
 const out = { _about: 'Hand-checked raidwide corrections, keyed by hex action ID. Read by tools/gen-raidwide-profiles.js. Fields: big, bleed, hits, hpTo1, nextBigIn, exclude, name, fight, note. fight starts with the expansion (DT, EW, ...).' };
 for (const [fight, name, ids, props, note] of rows)

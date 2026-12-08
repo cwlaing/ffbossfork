@@ -544,7 +544,7 @@ fight	time	name	kind	hits	next big in	ids
 05-shb/dungeon/anamnesis_anyder	2011.0	The Final Verse	normal	1		4B58
 05-shb/dungeon/anamnesis_anyder	2073.2	The Final Verse	normal	1		4B58
 05-shb/dungeon/anamnesis_anyder	2117.5	The Final Verse	normal	1		4B58
-05-shb/dungeon/dohn_mheg	133.8	Landsblood	normal	1		1E8E
+05-shb/dungeon/dohn_mheg	133.8	Landsblood	normal	1	72	1E8E
 05-shb/dungeon/dohn_mheg	206.2	Landsblood	normal	1		1E8E
 05-shb/dungeon/dohn_mheg	533.5	Tiiimbeeer	normal	1		22D3
 05-shb/dungeon/dohn_mheg	541.7	Tiiimbeeer	normal	1		22D3
@@ -606,10 +606,10 @@ fight	time	name	kind	hits	next big in	ids
 05-shb/dungeon/paglthan	36.8	Electric Burst	normal	1		5C4D
 05-shb/dungeon/paglthan	84.2	Electric Burst	normal	1		5C4D
 05-shb/dungeon/paglthan	127.6	Electric Burst	normal	1		5C4D
-05-shb/dungeon/paglthan	2010.0	Twisted Scream	normal	1		5B47
-05-shb/dungeon/paglthan	2071.0	Twisted Scream	normal	1		5B47
-05-shb/dungeon/paglthan	2131.6	Gigaflare	normal	1		5B57
-05-shb/dungeon/paglthan	2168.1	Twisted Scream	normal	1		5B47
+05-shb/dungeon/paglthan	2010.0	Twisted Scream	normal	1	122	5B47
+05-shb/dungeon/paglthan	2071.0	Twisted Scream	normal	1	61	5B47
+05-shb/dungeon/paglthan	2131.6	Gigaflare	normal	1	110	5B57
+05-shb/dungeon/paglthan	2168.1	Twisted Scream	normal	1	74	5B47
 05-shb/dungeon/paglthan	2241.6	Gigaflare	normal	1		5B57
 05-shb/dungeon/qitana_ravel	127.2	Lozatl's Scorn	normal	1		3C8B
 05-shb/dungeon/qitana_ravel	173.2	Lozatl's Scorn	normal	1		3C8B
@@ -649,8 +649,8 @@ fight	time	name	kind	hits	next big in	ids
 05-shb/trial/diamond_weapon-ex	597.8	Diamond Rain	normal	1		5FA7
 05-shb/trial/diamond_weapon-ex	700.2	Diamond Rain	normal	1		5FA7
 05-shb/trial/diamond_weapon	11.0	Diamond Rain	normal	1		5FA7
-05-shb/trial/diamond_weapon	91.2	Diamond Rain	normal	1		5FA7
-05-shb/trial/diamond_weapon	186.3	Outrage	normal	1		5FD7
+05-shb/trial/diamond_weapon	91.2	Diamond Rain	normal	1	95	5FA7
+05-shb/trial/diamond_weapon	186.3	Outrage	normal	1	59	5FD7
 05-shb/trial/diamond_weapon	245.0	Outrage	normal	1		5FD7
 05-shb/trial/diamond_weapon	446.8	Diamond Rain	normal	1		5FA7
 05-shb/trial/emerald_weapon-ex	28.2	Optimized Ultima	normal	1		55B1/5B10
@@ -669,15 +669,17 @@ fight	time	name	kind	hits	next big in	ids
 05-shb/trial/hades-ex	259.7	Quake III	normal	1		47B8
 05-shb/trial/hades-ex	277.5	Annihilation	normal	1		47BF
 05-shb/trial/hades-ex	307.6	Annihilation	normal	1		47BF
-05-shb/trial/hades-ex	510.0	Universal Manipulation	normal	1		47C8
+05-shb/trial/hades-ex	510.0	Universal Manipulation	big	1		47C8
 05-shb/trial/hades-ex	531.2	Blight	bleed	1		47CC
 05-shb/trial/hades-ex	561.9	Shadow Flare	normal	1		47D0
 05-shb/trial/hades-ex	580.8	Shadow Flare	normal	1		47D0
 05-shb/trial/hades-ex	950.2	Titanomachy Enrage	normal	1		47EF
-05-shb/trial/hades-ex	1204.0	Life In Captivity	normal	1		4948
-05-shb/trial/hades-ex	1311.2	Gigantomachy	normal	1		47F3
-05-shb/trial/hades-ex	1323.8	Quadrastrike Tower	bleed	1		47F6
-05-shb/trial/hades-ex	1369.0	Gigantomachy	normal	1		47F3
+05-shb/trial/hades-ex	1204.0	Life In Captivity	normal	1	115	4948
+05-shb/trial/hades-ex	1311.2	Gigantomachy	normal	1	8	47F3
+05-shb/trial/hades-ex	1318.8	Quadrastrike	normal	2	58	47F5
+05-shb/trial/hades-ex	1323.8	Quadrastrike Tower	bleed	1	53	47F6
+05-shb/trial/hades-ex	1369.0	Gigantomachy	normal	1	8	47F3
+05-shb/trial/hades-ex	1376.6	Quadrastrike	normal	2		47F5
 05-shb/trial/hades-ex	1381.7	Quadrastrike Tower	bleed	1		47F6
 05-shb/trial/hades	605.0	Ancient Dark IV	normal	1		4597
 05-shb/trial/hades	680.8	Titanomachy	normal	1		4180
@@ -687,16 +689,16 @@ fight	time	name	kind	hits	next big in	ids
 05-shb/trial/hades	1002.0	Titanomachy	normal	1		4180
 05-shb/trial/hades	1039.0	Titanomachy	normal	1		4180
 05-shb/trial/hades	1098.2	Chorus Of The Lost	normal	1		416C
-05-shb/trial/hades	1304.0	Life In Captivity	normal	1		4175
-05-shb/trial/hades	1342.0	Black Cauldron	normal	1		415A
-05-shb/trial/hades	1361.0	The Dark Devours	normal	1		4177
-05-shb/trial/hades	1376.0	The Dark Devours	normal	1		4177
-05-shb/trial/hades	1391.0	The Dark Devours	normal	1		4177
-05-shb/trial/innocence-ex	17.0	Shadowreaver	normal	1		3EEA
-05-shb/trial/innocence-ex	144.0	Shadowreaver	normal	1		3EEA
-05-shb/trial/innocence-ex	190.3	Scold's Bridle	normal	1		3EC8
-05-shb/trial/innocence-ex	336.0	Shadowreaver	normal	1		3EEA
-05-shb/trial/innocence-ex	469.9	Shadowreaver	normal	1		3EEA
+05-shb/trial/hades	1304.0	Life In Captivity	normal	1	57	4175
+05-shb/trial/hades	1342.0	Black Cauldron	normal	1	19	415A
+05-shb/trial/hades	1361.0	The Dark Devours	big	1	15	4177
+05-shb/trial/hades	1376.0	The Dark Devours	big	1	15	4177
+05-shb/trial/hades	1391.0	The Dark Devours	big	1		4177
+05-shb/trial/innocence-ex	17.0	Shadowreaver	normal	1	127	3EEA
+05-shb/trial/innocence-ex	144.0	Shadowreaver	normal	1	46	3EEA
+05-shb/trial/innocence-ex	190.3	Scold's Bridle	big	1	146	3EC8
+05-shb/trial/innocence-ex	336.0	Shadowreaver	normal	1	134	3EEA
+05-shb/trial/innocence-ex	469.9	Shadowreaver	normal	1	53	3EEA
 05-shb/trial/innocence-ex	523.2	Shadowreaver	normal	1		3EEA
 05-shb/trial/innocence-ex	703.9	Shadowreaver	normal	1		3EEA
 05-shb/trial/innocence	15.0	Realmrazer	normal	1		3E9A
@@ -710,13 +712,19 @@ fight	time	name	kind	hits	next big in	ids
 05-shb/trial/ruby_weapon-ex	314.3	Optimized Ultima	normal	1		4ABE
 05-shb/trial/ruby_weapon-ex	375.5	Optimized Ultima	normal	1		4ABE
 05-shb/trial/ruby_weapon-ex	431.7	Optimized Ultima	normal	1		4ABE
-05-shb/trial/ruby_weapon-ex	1061.8	Change Of Heart	normal	1		4AFC
+05-shb/trial/ruby_weapon-ex	1007.0	Meteor Project	big	1	99	4AAA
+05-shb/trial/ruby_weapon-ex	1061.8	Change Of Heart	normal	1	44	4AFC
+05-shb/trial/ruby_weapon-ex	1106.0	Dalamud Impact	big	1	14	4B0B
+05-shb/trial/ruby_weapon-ex	1120.4	Meteor Project	big	1		4AAA
 05-shb/trial/ruby_weapon-ex	1235.1	Outrage	normal	1		4B04
 05-shb/trial/ruby_weapon-ex	1245.2	Outrage	normal	1		4B04
 05-shb/trial/ruby_weapon	24.1	Optimized Ultima	normal	1		4AA8
 05-shb/trial/ruby_weapon	79.7	Optimized Ultima	normal	1		4AA8
 05-shb/trial/ruby_weapon	186.0	Optimized Ultima	normal	1		4AA8
 05-shb/trial/ruby_weapon	233.9	Optimized Ultima	normal	1		4AA8
+05-shb/trial/ruby_weapon	1007.0	Meteor Project	big	1	62	4AAA
+05-shb/trial/ruby_weapon	1069.0	Dalamud Impact	big	1	12	4AAE
+05-shb/trial/ruby_weapon	1080.9	Meteor Project	big	1		4AAA
 05-shb/trial/ruby_weapon	1181.9	Outrage	normal	1		4AC8
 05-shb/trial/ruby_weapon	1192.0	Outrage	normal	1		4AC8
 05-shb/trial/ruby_weapon	1202.1	Outrage	normal	1		4AC8
@@ -753,13 +761,15 @@ fight	time	name	kind	hits	next big in	ids
 05-shb/trial/titania-ex	12.0	Bright Sabbath	normal	1		3D4B
 05-shb/trial/titania-ex	545.0	Whispering Wind	normal	1		40E2
 05-shb/trial/titania-ex	577.0	Puck's Caprice	normal	1		3D3A
-05-shb/trial/titania-ex	808.5	Being Mortal	normal	1		3D33
+05-shb/trial/titania-ex	800.0	Being Mortal	big	1	9	3D32
+05-shb/trial/titania-ex	808.5	Being Mortal	big	1		3D33
 05-shb/trial/titania-ex	891.2	Bright Sabbath	normal	1		3D4B
 05-shb/trial/titania-ex	942.2	Bright Sabbath	normal	1		3D4B
 05-shb/trial/titania-ex	1043.7	Bright Sabbath	normal	1		3D4B
 05-shb/trial/titania	12.5	Bright Sabbath	normal	1		3D5C
 05-shb/trial/titania	151.1	Bright Sabbath	normal	1		3D5C
 05-shb/trial/titania	567.0	Puck's Caprice	normal	1		3D56
+05-shb/trial/titania	800.0	Being Mortal	big	1		3D32
 05-shb/trial/titania	808.5	Being Mortal	normal	1		3D51
 05-shb/trial/titania	903.3	Bright Sabbath	normal	1		3D5C
 05-shb/trial/titania	949.3	Bright Sabbath	normal	1		3D5C
@@ -781,12 +791,12 @@ fight	time	name	kind	hits	next big in	ids
 05-shb/trial/wol-ex	4660.9	Elddragon Dive	normal	1		4F0B
 05-shb/trial/wol-ex	8058.2	Elddragon Dive	normal	1		4F0B
 05-shb/trial/wol-ex	9076.9	Elddragon Dive	normal	1		4F0B
-05-shb/trial/wol	9.3	Terror Unleashed	normal	1		4F27
+05-shb/trial/wol	9.3	Terror Unleashed	normal	1	130	4F27
 05-shb/trial/wol	139.5	Elddragon Dive	normal	1		4F29
 05-shb/trial/wol	308.3	Ascendance	normal	1		5331
-05-shb/trial/wol	463.2	Ultimate Crossover	normal	1		547C
-05-shb/trial/wol	537.3	Elddragon Dive	normal	1		4F29
-05-shb/trial/wol	678.9	Elddragon Dive	normal	1		4F29
+05-shb/trial/wol	463.2	Ultimate Crossover	normal	1	74	547C
+05-shb/trial/wol	537.3	Elddragon Dive	normal	1	142	4F29
+05-shb/trial/wol	678.9	Elddragon Dive	normal	1	94	4F29
 05-shb/trial/wol	772.8	Elddragon Dive	normal	1		4F29
 06-ew/dungeon/aetherfont	111.3	Upsweep	normal	1		823A
 06-ew/dungeon/aetherfont	131.8	Body Slam	normal	1		8237

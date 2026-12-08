@@ -33,11 +33,16 @@ fight	id	name	big	bleed	hits	next big in	source	checked	cactbot
 05-shb/trial/emerald_weapon	5556	Optimized Ultima			1		cactbot		05-shb/trial/emerald_weapon
 05-shb/trial/emerald_weapon-ex	5B10	Optimized Ultima			1		cactbot		05-shb/trial/emerald_weapon-ex
 05-shb/trial/hades-ex	47B8	Quake III			1		cactbot		05-shb/trial/hades-ex
-05-shb/trial/hades-ex	47F4	HadesEx Quadrastrike 1			1		cactbot		05-shb/trial/hades-ex
-05-shb/trial/hades-ex	47F6	Quadrastrike Tower		bleed	1		cactbot		05-shb/trial/hades-ex
+05-shb/trial/hades-ex	47F4	Quadrastrike		bleed	2		cactbot	Console Games Wiki: two party-wide hits, then "a painful 30 second incurable Bleeding"	05-shb/trial/hades-ex
+05-shb/trial/hades-ex	47F5	Quadrastrike		bleed	2	58	cactbot	Console Games Wiki: two party-wide hits, then "a painful 30 second incurable Bleeding"	05-shb/trial/hades-ex
+05-shb/trial/hades-ex	47F6	Quadrastrike Tower		bleed	1	53	cactbot		05-shb/trial/hades-ex
+05-shb/trial/ruby_weapon	4AAE	Dalamud Impact	big		1	12	cactbot	Console Games Wiki: "the entire raid will take tremendous damage"	05-shb/trial/ruby_weapon
+05-shb/trial/ruby_weapon-ex	4AAA	Meteor Project	big		1	62	cactbot	Console Games Wiki: Dalamud "heavily damages the entire raid"	05-shb/trial/ruby_weapon-ex
+05-shb/trial/ruby_weapon-ex	4B0B	Dalamud Impact	big		1	14	cactbot	Console Games Wiki: "extreme party-wide damage"	05-shb/trial/ruby_weapon-ex
 05-shb/trial/shiva-un	5370	Absolute Zero			1		cactbot		05-shb/trial/shiva-un
 05-shb/trial/titan-un	58F8	Tumult			4	31	cactbot		05-shb/trial/titan-un
 05-shb/trial/titan-un	5903	Gaoler Tumult			1	67	cactbot		05-shb/trial/titan-un
+05-shb/trial/titania-ex	3D32	Being Mortal	big		1	9	cactbot	Console Games Wiki: "high party-wide damage"	05-shb/trial/titania-ex
 06-ew/dungeon/aloalo_island	87BC	Long-lost Light			1		cactbot		06-ew/dungeon/aloalo_island
 06-ew/dungeon/aloalo_island	8869	Aloalo Ahool Soundwave			1		cactbot		06-ew/dungeon/aloalo_island
 06-ew/dungeon/aloalo_island	887F	Inferno Theorem			1		cactbot		06-ew/dungeon/aloalo_island
@@ -503,9 +508,9 @@ RealmReborn/Trial/T08ThornmarchH/T08ThornmarchH.cs	7221	Memento Moogle			1		boss
 Shadowbringers/Dungeon/D01Holminster/D011ForgivenDissonance.cs	3DC5	The Path Of Light			1		both		05-shb/dungeon/holminster_switch
 Shadowbringers/Dungeon/D01Holminster/D012TesleentheForgiven.cs	3DD0	Scold's Bridle			1		both		05-shb/dungeon/holminster_switch
 Shadowbringers/Dungeon/D01Holminster/D013Philia.cs	3DD8	Scavenger's Daughter			1		both		05-shb/dungeon/holminster_switch
-Shadowbringers/Dungeon/D02DohnMheg/D021AencThon.cs	1E8E	Landsblood			1		both		05-shb/dungeon/dohn_mheg
+Shadowbringers/Dungeon/D02DohnMheg/D021AencThon.cs	1E8E	Landsblood			3	72	both	Console Games Wiki: "Constant party-wide damage every few seconds"	05-shb/dungeon/dohn_mheg
 Shadowbringers/Dungeon/D02DohnMheg/D022Griaule.cs	22D3	Tiiimbeeer			1		both		05-shb/dungeon/dohn_mheg
-Shadowbringers/Dungeon/D02DohnMheg/D023AencThon.cs	358C	Virtuosic Capriccio			1		both		05-shb/dungeon/dohn_mheg
+Shadowbringers/Dungeon/D02DohnMheg/D023AencThon.cs	358C	Virtuosic Capriccio		bleed	1		both	Console Games Wiki: party-wide damage and "a weak Bleeding debuff on all players"	05-shb/dungeon/dohn_mheg
 Shadowbringers/Dungeon/D03QitanaRavel/D031Lozatl.cs	3C8B	Lozatl's Scorn			1		both		05-shb/dungeon/qitana_ravel
 Shadowbringers/Dungeon/D03QitanaRavel/D032Batsquatch.cs	3C92	Soundwave			1		both		05-shb/dungeon/qitana_ravel
 Shadowbringers/Dungeon/D03QitanaRavel/D032Batsquatch.cs	3C93	Subsonics			1		both		05-shb/dungeon/qitana_ravel
@@ -527,8 +532,8 @@ Shadowbringers/Dungeon/D08AkadaemiaAnyder/D083Quetzalcoatl.cs	3E24	Thunderbolt		
 Shadowbringers/Dungeon/D09GrandCosmos/D091SeekerOfSolitude.cs	49A3	Immortal Anathema			1		both		05-shb/dungeon/the_grand_cosmos
 Shadowbringers/Dungeon/D09GrandCosmos/D092LeannanSith.cs	471C	Ode To Lost Love			1		both		05-shb/dungeon/the_grand_cosmos
 Shadowbringers/Dungeon/D09GrandCosmos/D093Lugus.cs	4765	Culling Blade			1		both		05-shb/dungeon/the_grand_cosmos
-Shadowbringers/Dungeon/D10AnamnesisAnyder/D101Unknown.cs	4B6A	Inscrutability			1		both		05-shb/dungeon/anamnesis_anyder
-Shadowbringers/Dungeon/D10AnamnesisAnyder/D101Unknown.cs	4B73	Inscrutability			1		both		05-shb/dungeon/anamnesis_anyder
+Shadowbringers/Dungeon/D10AnamnesisAnyder/D101Unknown.cs	4B6A	Inscrutability		bleed	1		both	Console Games Wiki: party-wide damage plus an incurable 12 s Bleeding	05-shb/dungeon/anamnesis_anyder
+Shadowbringers/Dungeon/D10AnamnesisAnyder/D101Unknown.cs	4B73	Inscrutability		bleed	1		both	Console Games Wiki: party-wide damage plus an incurable 12 s Bleeding	05-shb/dungeon/anamnesis_anyder
 Shadowbringers/Dungeon/D10AnamnesisAnyder/D102Kyklops.cs	4B58	The Final Verse			1		both		05-shb/dungeon/anamnesis_anyder
 Shadowbringers/Dungeon/D10AnamnesisAnyder/D103RukshsDheem.cs	4B7C	Seabed Ceremony			1		bossmod		
 Shadowbringers/Dungeon/D10AnamnesisAnyder/D103RukshsDheem.cs	4B88	Seafoam			1		bossmod		
@@ -540,41 +545,41 @@ Shadowbringers/Dungeon/D12MatoyasRelict/D121Mudman.cs	5492	Stone Age			1		bossmo
 Shadowbringers/Dungeon/D12MatoyasRelict/D123MotherPorxie.cs	5913	Tender Loin			1		both		05-shb/dungeon/matoyas_relict
 Shadowbringers/Dungeon/D12MatoyasRelict/D123MotherPorxie.cs	5914	Tender Loin			1		bossmod		
 Shadowbringers/Dungeon/D13Paglthan/D131Amhuluk.cs	5C4D	Electric Burst			1		both		05-shb/dungeon/paglthan
-Shadowbringers/Dungeon/D13Paglthan/D132MagitekFortress.cs	5C9E	Paglthan Defensive Reaction			1		both		05-shb/dungeon/paglthan
-Shadowbringers/Dungeon/D13Paglthan/D133LunarBahamut.cs	5B47	Twisted Scream			1		both		05-shb/dungeon/paglthan
-Shadowbringers/Dungeon/D13Paglthan/D133LunarBahamut.cs	5B57	Gigaflare			1		both		05-shb/dungeon/paglthan
-Shadowbringers/Extreme/Ex1Titania/Ex1Titania.cs	3D33	Being Mortal			1		both		05-shb/trial/titania-ex
+Shadowbringers/Dungeon/D13Paglthan/D132MagitekFortress.cs	5C9E	Defensive Reaction	big		1		both	Console Games Wiki: "High party-wide damage"	05-shb/dungeon/paglthan
+Shadowbringers/Dungeon/D13Paglthan/D133LunarBahamut.cs	5B47	Twisted Scream			1	61	both		05-shb/dungeon/paglthan
+Shadowbringers/Dungeon/D13Paglthan/D133LunarBahamut.cs	5B57	Gigaflare	big		1	110	both	Console Games Wiki: "High unavoidable party-wide damage"	05-shb/dungeon/paglthan
+Shadowbringers/Extreme/Ex1Titania/Ex1Titania.cs	3D33	Being Mortal	big		1		both	Console Games Wiki: "high party-wide damage"	05-shb/trial/titania-ex
 Shadowbringers/Extreme/Ex1Titania/Ex1Titania.cs	3D3A	Puck's Caprice			1		both		05-shb/trial/titania-ex
 Shadowbringers/Extreme/Ex1Titania/Ex1Titania.cs	3D46	Spring Shower			1		bossmod		
 Shadowbringers/Extreme/Ex1Titania/Ex1Titania.cs	3D4B	Bright Sabbath			1		both		05-shb/trial/titania-ex
 Shadowbringers/Extreme/Ex1Titania/Ex1Titania.cs	40E2	Whispering Wind			1		both		05-shb/trial/titania-ex
-Shadowbringers/Extreme/Ex2Innocence/Ex2Innocence.cs	3EC8	Scold's Bridle			1		both		05-shb/trial/innocence-ex
-Shadowbringers/Extreme/Ex2Innocence/Ex2Innocence.cs	3EEA	Shadowreaver			1		both		05-shb/trial/innocence-ex
+Shadowbringers/Extreme/Ex2Innocence/Ex2Innocence.cs	3EC8	Scold's Bridle	big		1	146	both	Console Games Wiki: "high party-wide damage"	05-shb/trial/innocence-ex
+Shadowbringers/Extreme/Ex2Innocence/Ex2Innocence.cs	3EEA	Shadowreaver	big		1	46	both	Console Games Wiki: "High party-wide damage" (normal; the Extreme uses the same action)	05-shb/trial/innocence-ex
 Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47BD	Blizzard Sphere			1		bossmod		
 Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47BE	Fire Sphere			1		bossmod		
 Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47BF	Annihilation			1		both		05-shb/trial/hades-ex
-Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47C8	Universal Manipulation			1		both		05-shb/trial/hades-ex
-Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47CC	Blight		bleed	1		both		05-shb/trial/hades-ex
+Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47C8	Universal Manipulation	big		1		both	Console Games Wiki: "extreme party-wide damage"	05-shb/trial/hades-ex
+Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47CC	Blight			1		both	Console Games Wiki: Blight increases damage taken for 30 s; not a damage-over-time (Cactbot calls it a bleed)	05-shb/trial/hades-ex
 Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47D0	Shadow Flare			1		both		05-shb/trial/hades-ex
 Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47DB	Chorus Of The Lost			1		bossmod		
 Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47EF	Titanomachy Enrage			1		both		05-shb/trial/hades-ex
-Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47F3	Gigantomachy			1		both		05-shb/trial/hades-ex
+Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47F3	Gigantomachy			1	8	both		05-shb/trial/hades-ex
 Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	47FC	Shadow Flare Raidwide			1		bossmod		
-Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	4948	Life In Captivity			1		both		05-shb/trial/hades-ex
+Shadowbringers/Extreme/Ex3Hades/Ex3Hades.cs	4948	Life In Captivity			1	115	both		05-shb/trial/hades-ex
 Shadowbringers/Extreme/Ex4RubyWeapon/Ex4RubyWeapon.cs	4ABE	Optimized Ultima			1		both		05-shb/trial/ruby_weapon-ex
-Shadowbringers/Extreme/Ex4RubyWeapon/Ex4RubyWeapon.cs	4AFC	Change Of Heart			1		both		05-shb/trial/ruby_weapon-ex
+Shadowbringers/Extreme/Ex4RubyWeapon/Ex4RubyWeapon.cs	4AFC	Change Of Heart			1	44	both		05-shb/trial/ruby_weapon-ex
 Shadowbringers/Extreme/Ex4RubyWeapon/Ex4RubyWeapon.cs	4B01	Ruby Flare			1		bossmod		
 Shadowbringers/Extreme/Ex4RubyWeapon/Ex4RubyWeapon.cs	4B04	Outrage			1		both		05-shb/trial/ruby_weapon-ex
 Shadowbringers/Extreme/Ex5Varis/Ex5Varis.cs	4CCA	Altius			1		both		05-shb/trial/varis-ex
 Shadowbringers/Extreme/Ex5Varis/Ex5Varis.cs	4CEC	Self Detonate			1		bossmod		
-Shadowbringers/Extreme/Ex6WarriorOfLight/Ex6WarriorOfLight.cs	4F09	Terror Unleashed			1		both		05-shb/trial/wol-ex
+Shadowbringers/Extreme/Ex6WarriorOfLight/Ex6WarriorOfLight.cs	4F09	Terror Unleashed	hp1		1		both	Console Games Wiki: "All players are set to 1 HP"	05-shb/trial/wol-ex
 Shadowbringers/Extreme/Ex6WarriorOfLight/Ex6WarriorOfLight.cs	4F0B	Elddragon Dive			1		both		05-shb/trial/wol-ex
 Shadowbringers/Extreme/Ex6WarriorOfLight/Ex6WarriorOfLight.cs	515A	Ultimate Crossover			1		bossmod		
 Shadowbringers/Extreme/Ex7EmeraldWeapon/Ex7EmeraldWeapon.cs	55B1	Optimized Ultima			1		both		05-shb/trial/emerald_weapon-ex
 Shadowbringers/Extreme/Ex7EmeraldWeapon/Ex7EmeraldWeapon.cs	55B2	Optimized Ultima			1		both		05-shb/trial/emerald_weapon-ex
 Shadowbringers/Extreme/Ex7EmeraldWeapon/Ex7EmeraldWeapon.cs	55BE	Magitek Cannon			1		both		05-shb/trial/emerald_weapon-ex
 Shadowbringers/Extreme/Ex7EmeraldWeapon/Ex7EmeraldWeapon.cs	5B02	Disruption Field			1		both		05-shb/trial/emerald_weapon-ex
-Shadowbringers/Extreme/Ex8DiamondWeapon/Ex8DiamondWeapon.cs	5FA7	Diamond Rain			1		both		05-shb/trial/diamond_weapon-ex
+Shadowbringers/Extreme/Ex8DiamondWeapon/Ex8DiamondWeapon.cs	5FA7	Diamond Rain			1	95	both		05-shb/trial/diamond_weapon-ex
 Shadowbringers/Extreme/Ex8DiamondWeapon/Ex8DiamondWeapon.cs	5FBC	Outrage			1		both		05-shb/trial/diamond_weapon-ex
 Shadowbringers/Trial/T01Titania/T01Titania.cs	3D51	Being Mortal			1		both		05-shb/trial/titania
 Shadowbringers/Trial/T01Titania/T01Titania.cs	3D56	Puck's Caprice			1		both		05-shb/trial/titania
@@ -582,23 +587,26 @@ Shadowbringers/Trial/T01Titania/T01Titania.cs	3D5C	Bright Sabbath			1		both		05-
 Shadowbringers/Trial/T02Innocence/T02Innocence.cs	3E9A	Realmrazer			1		both		05-shb/trial/innocence
 Shadowbringers/Trial/T02Innocence/T02Innocence.cs	3E9B	Realmrazer1			1		bossmod		
 Shadowbringers/Trial/T02Innocence/T02Innocence.cs	3E9E	Scolds Bridle			1		bossmod		
-Shadowbringers/Trial/T03Hades/T03Hades.cs	415A	Black Cauldron			1		both		05-shb/trial/hades
+Shadowbringers/Trial/T03Hades/T03Hades.cs	415A	Black Cauldron			1	19	both		05-shb/trial/hades
 Shadowbringers/Trial/T03Hades/T03Hades.cs	416C	Chorus Of The Lost			1		both		05-shb/trial/hades
-Shadowbringers/Trial/T03Hades/T03Hades.cs	4175	Life In Captivity			1		both		05-shb/trial/hades
-Shadowbringers/Trial/T03Hades/T03Hades.cs	4177	The Dark Devours			1		both		05-shb/trial/hades
+Shadowbringers/Trial/T03Hades/T03Hades.cs	4175	Life In Captivity			1	57	both		05-shb/trial/hades
+Shadowbringers/Trial/T03Hades/T03Hades.cs	4177	The Dark Devours	big		1	15	both	Console Games Wiki: "tremendous AoE damage", cast repeatedly in the finale	05-shb/trial/hades
 Shadowbringers/Trial/T03Hades/T03Hades.cs	4180	Titanomachy			1		both		05-shb/trial/hades
 Shadowbringers/Trial/T03Hades/T03Hades.cs	4597	Ancient Dark IV			1		both		05-shb/trial/hades
-Shadowbringers/Trial/T04WarriorOfLight/T04WarriorOfLightP1.cs	4F27	Terror Unleashed			1		both		05-shb/trial/wol
-Shadowbringers/Trial/T04WarriorOfLight/T04WarriorOfLightP1.cs	4F29	Elddragon Dive			1		both		05-shb/trial/wol
+Shadowbringers/Trial/T04WarriorOfLight/T04WarriorOfLightP1.cs	4F27	Terror Unleashed	hp1		1	130	both	Console Games Wiki: "Reduces the entire party's HP to 1"	05-shb/trial/wol
+Shadowbringers/Trial/T04WarriorOfLight/T04WarriorOfLightP1.cs	4F29	Elddragon Dive	big		1	94	both	Console Games Wiki: "High damage to the entire party"	05-shb/trial/wol
 Shadowbringers/Trial/T04WarriorOfLight/T04WarriorOfLightP1.cs	4F48	Radiant Sacrament			1		bossmod		
 Shadowbringers/Trial/T04WarriorOfLight/T04WarriorOfLightP1.cs	5331	Ascendance			1		both		05-shb/trial/wol
-Shadowbringers/Trial/T04WarriorOfLight/T04WarriorOfLightP1.cs	547C	Ultimate Crossover			1		both		05-shb/trial/wol
+Shadowbringers/Trial/T04WarriorOfLight/T04WarriorOfLightP1.cs	547C	Ultimate Crossover			1	74	both		05-shb/trial/wol
 Shadowbringers/Trial/T05RubyWeapon/T05RubyWeapon.cs	4AA8	Optimized Ultima			1		both		05-shb/trial/ruby_weapon
 Shadowbringers/Trial/T05RubyWeapon/T05RubyWeapon.cs	4AC1	Ruby Flare			1		bossmod		
 Shadowbringers/Trial/T05RubyWeapon/T05RubyWeapon.cs	4AC8	Outrage			1		both		05-shb/trial/ruby_weapon
 Shadowbringers/Trial/T06EmeraldWeapon/T06EmeraldWeapon.cs	5555	Optimized Ultima			1		both		05-shb/trial/emerald_weapon
 Shadowbringers/Trial/T06EmeraldWeapon/T06EmeraldWeapon.cs	5B0F	Optimized Ultima			1		both		05-shb/trial/emerald_weapon
-Shadowbringers/Trial/T07DiamondWeapon/T07DiamondWeapon.cs	5FD7	Outrage			1		both		05-shb/trial/diamond_weapon
+Shadowbringers/Trial/T07DiamondWeapon/T07DiamondWeapon.cs	5FD7	Outrage	big		1	59	both	Console Games Wiki: "High Raid-wide damage"	05-shb/trial/diamond_weapon
+ShB D02 Dohn Mheg, Aenc Thon	1EDB	Landsblood			3		manual	Console Games Wiki: "Constant party-wide damage every few seconds"	
+ShB T03 Hades	4179	The Dark Devours	big		1		manual	Console Games Wiki: "tremendous AoE damage", cast repeatedly in the finale	
+ShB T03 Hades	417A	The Dark Devours	big		1		manual	Console Games Wiki: "tremendous AoE damage", cast repeatedly in the finale	
 Stormblood/Dungeon/D01SirensongSea/D011Lugat.cs	1F58	Sea Swallows All			1		both		04-sb/dungeon/sirensong_sea
 Stormblood/Dungeon/D01SirensongSea/D011Lugat.cs	1F59	Overtow			1		both		04-sb/dungeon/sirensong_sea
 Stormblood/Dungeon/D01SirensongSea/D013Lorelei.cs	1F67	Somber Melody			1		both		04-sb/dungeon/sirensong_sea

@@ -83,11 +83,12 @@ internal static class RaidwideProfileTable
         new(0x1CBC, false, false, 1, 0f), // 03-hw/dungeon/baelsars_wall: Launcher
         new(0x1CC3, false, false, 1, 0f), // 03-hw/dungeon/baelsars_wall: Beak Of The Griffin
         new(0x1CCA, false, false, 1, 0f), // 03-hw/dungeon/baelsars_wall: Lionshead
-        new(0x1E8E, false, false, 1, 0f), // 05-shb/dungeon/dohn_mheg: Landsblood
+        new(0x1E8E, false, false, 3, 72f), // 05-shb/dungeon/dohn_mheg: Landsblood
         new(0x1E93, false, false, 1, 0f), // 04-sb/dungeon/kugane_castle: Kenki Release
         new(0x1E9F, false, false, 1, 0f), // 04-sb/dungeon/kugane_castle: Harakiri?
         new(0x1EA3, false, false, 1, 0f), // 04-sb/dungeon/kugane_castle: Metta-Giri
         new(0x1EA4, false, false, 1, 0f), // Stormblood/Dungeon/D07KuganeCastle: Zanmato
+        new(0x1EDB, false, false, 3, 0f), // ShB D02 Dohn Mheg, Aenc Thon: Landsblood
         new(0x1F0A, false, false, 1, 0f), // 04-sb/dungeon/bardams_mettle: Wind Unbound
         new(0x1F16, false, false, 1, 0f), // 04-sb/dungeon/castrum_abania: Magitek Fire III
         new(0x1F58, false, false, 1, 0f), // 04-sb/dungeon/sirensong_sea: Sea Swallows All
@@ -176,7 +177,7 @@ internal static class RaidwideProfileTable
         new(0x338D, false, false, 1, 0f), // Stormblood/Dungeon/D14SaintMociannesArboretumHard: Corrupture1
         new(0x33A0, false, false, 1, 0f), // Stormblood/Dungeon/D14SaintMociannesArboretumHard: Corrupture2
         new(0x3455, false, false, 1, 0f), // 04-sb/dungeon/ghimlyt_dark: Nitrospin
-        new(0x358C, false, false, 1, 0f), // 05-shb/dungeon/dohn_mheg: Virtuosic Capriccio
+        new(0x358C, false, true, 1, 0f), // 05-shb/dungeon/dohn_mheg: Virtuosic Capriccio
         new(0x3727, false, false, 1, 0f), // 04-sb/dungeon/ghimlyt_dark: Artificial Plasma
         new(0x3728, false, false, 1, 0f), // 04-sb/dungeon/ghimlyt_dark: Artificial Plasma
         new(0x3773, false, false, 1, 0f), // 04-sb/dungeon/ghimlyt_dark: Ceruleum Vent
@@ -202,7 +203,8 @@ internal static class RaidwideProfileTable
         new(0x3D0C, false, false, 1, 0f), // Shadowbringers/Dungeon/D05MtGulg: Sacrament Of Penance
         new(0x3D14, false, false, 1, 0f), // 05-shb/dungeon/mt_gulg: Orison Fortissimo
         new(0x3D15, false, false, 1, 0f), // Shadowbringers/Dungeon/D05MtGulg: Orison Fortissimo2
-        new(0x3D33, false, false, 1, 0f), // 05-shb/trial/titania-ex: Being Mortal
+        new(0x3D32, true, false, 1, 9f), // 05-shb/trial/titania-ex: Being Mortal
+        new(0x3D33, true, false, 1, 0f), // 05-shb/trial/titania-ex: Being Mortal
         new(0x3D3A, false, false, 1, 0f), // 05-shb/trial/titania-ex: Puck's Caprice
         new(0x3D46, false, false, 1, 0f), // Shadowbringers/Extreme/Ex1Titania: Spring Shower
         new(0x3D4B, false, false, 1, 0f), // 05-shb/trial/titania-ex: Bright Sabbath
@@ -220,13 +222,15 @@ internal static class RaidwideProfileTable
         new(0x3E9A, false, false, 1, 0f), // 05-shb/trial/innocence: Realmrazer
         new(0x3E9B, false, false, 1, 0f), // Shadowbringers/Trial/T02Innocence: Realmrazer1
         new(0x3E9E, false, false, 1, 0f), // Shadowbringers/Trial/T02Innocence: Scolds Bridle
-        new(0x3EC8, false, false, 1, 0f), // 05-shb/trial/innocence-ex: Scold's Bridle
-        new(0x3EEA, false, false, 1, 0f), // 05-shb/trial/innocence-ex: Shadowreaver
+        new(0x3EC8, true, false, 1, 146f), // 05-shb/trial/innocence-ex: Scold's Bridle
+        new(0x3EEA, true, false, 1, 46f), // 05-shb/trial/innocence-ex: Shadowreaver
         new(0x40E2, false, false, 1, 0f), // 05-shb/trial/titania-ex: Whispering Wind
-        new(0x415A, false, false, 1, 0f), // 05-shb/trial/hades: Black Cauldron
+        new(0x415A, false, false, 1, 19f), // 05-shb/trial/hades: Black Cauldron
         new(0x416C, false, false, 1, 0f), // 05-shb/trial/hades: Chorus Of The Lost
-        new(0x4175, false, false, 1, 0f), // 05-shb/trial/hades: Life In Captivity
-        new(0x4177, false, false, 1, 0f), // 05-shb/trial/hades: The Dark Devours
+        new(0x4175, false, false, 1, 57f), // 05-shb/trial/hades: Life In Captivity
+        new(0x4177, true, false, 1, 15f), // 05-shb/trial/hades: The Dark Devours
+        new(0x4179, true, false, 1, 0f), // ShB T03 Hades: The Dark Devours
+        new(0x417A, true, false, 1, 0f), // ShB T03 Hades: The Dark Devours
         new(0x4180, false, false, 1, 0f), // 05-shb/trial/hades: Titanomachy
         new(0x4597, false, false, 1, 0f), // 05-shb/trial/hades: Ancient Dark IV
         new(0x471C, false, false, 1, 0f), // 05-shb/dungeon/the_grand_cosmos: Ode To Lost Love
@@ -235,35 +239,39 @@ internal static class RaidwideProfileTable
         new(0x47BD, false, false, 1, 0f), // Shadowbringers/Extreme/Ex3Hades: Blizzard Sphere
         new(0x47BE, false, false, 1, 0f), // Shadowbringers/Extreme/Ex3Hades: Fire Sphere
         new(0x47BF, false, false, 1, 0f), // 05-shb/trial/hades-ex: Annihilation
-        new(0x47C8, false, false, 1, 0f), // 05-shb/trial/hades-ex: Universal Manipulation
-        new(0x47CC, false, true, 1, 0f), // 05-shb/trial/hades-ex: Blight
+        new(0x47C8, true, false, 1, 0f), // 05-shb/trial/hades-ex: Universal Manipulation
+        new(0x47CC, false, false, 1, 0f), // 05-shb/trial/hades-ex: Blight
         new(0x47D0, false, false, 1, 0f), // 05-shb/trial/hades-ex: Shadow Flare
         new(0x47DB, false, false, 1, 0f), // Shadowbringers/Extreme/Ex3Hades: Chorus Of The Lost
         new(0x47EF, false, false, 1, 0f), // 05-shb/trial/hades-ex: Titanomachy Enrage
-        new(0x47F3, false, false, 1, 0f), // 05-shb/trial/hades-ex: Gigantomachy
-        new(0x47F4, false, false, 1, 0f), // 05-shb/trial/hades-ex: HadesEx Quadrastrike 1
-        new(0x47F6, false, true, 1, 0f), // 05-shb/trial/hades-ex: Quadrastrike Tower
+        new(0x47F3, false, false, 1, 8f), // 05-shb/trial/hades-ex: Gigantomachy
+        new(0x47F4, false, true, 2, 0f), // 05-shb/trial/hades-ex: Quadrastrike
+        new(0x47F5, false, true, 2, 58f), // 05-shb/trial/hades-ex: Quadrastrike
+        new(0x47F6, false, true, 1, 53f), // 05-shb/trial/hades-ex: Quadrastrike Tower
         new(0x47FC, false, false, 1, 0f), // Shadowbringers/Extreme/Ex3Hades: Shadow Flare Raidwide
-        new(0x4948, false, false, 1, 0f), // 05-shb/trial/hades-ex: Life In Captivity
+        new(0x4948, false, false, 1, 115f), // 05-shb/trial/hades-ex: Life In Captivity
         new(0x49A3, false, false, 1, 0f), // 05-shb/dungeon/the_grand_cosmos: Immortal Anathema
         new(0x4AA8, false, false, 1, 0f), // 05-shb/trial/ruby_weapon: Optimized Ultima
+        new(0x4AAA, true, false, 1, 62f), // 05-shb/trial/ruby_weapon-ex: Meteor Project
+        new(0x4AAE, true, false, 1, 12f), // 05-shb/trial/ruby_weapon: Dalamud Impact
         new(0x4ABE, false, false, 1, 0f), // 05-shb/trial/ruby_weapon-ex: Optimized Ultima
         new(0x4AC1, false, false, 1, 0f), // Shadowbringers/Trial/T05RubyWeapon: Ruby Flare
         new(0x4AC8, false, false, 1, 0f), // 05-shb/trial/ruby_weapon: Outrage
-        new(0x4AFC, false, false, 1, 0f), // 05-shb/trial/ruby_weapon-ex: Change Of Heart
+        new(0x4AFC, false, false, 1, 44f), // 05-shb/trial/ruby_weapon-ex: Change Of Heart
         new(0x4B01, false, false, 1, 0f), // Shadowbringers/Extreme/Ex4RubyWeapon: Ruby Flare
         new(0x4B04, false, false, 1, 0f), // 05-shb/trial/ruby_weapon-ex: Outrage
+        new(0x4B0B, true, false, 1, 14f), // 05-shb/trial/ruby_weapon-ex: Dalamud Impact
         new(0x4B58, false, false, 1, 0f), // 05-shb/dungeon/anamnesis_anyder: The Final Verse
-        new(0x4B6A, false, false, 1, 0f), // 05-shb/dungeon/anamnesis_anyder: Inscrutability
-        new(0x4B73, false, false, 1, 0f), // 05-shb/dungeon/anamnesis_anyder: Inscrutability
+        new(0x4B6A, false, true, 1, 0f), // 05-shb/dungeon/anamnesis_anyder: Inscrutability
+        new(0x4B73, false, true, 1, 0f), // 05-shb/dungeon/anamnesis_anyder: Inscrutability
         new(0x4B7C, false, false, 1, 0f), // Shadowbringers/Dungeon/D10AnamnesisAnyder: Seabed Ceremony
         new(0x4B88, false, false, 1, 0f), // Shadowbringers/Dungeon/D10AnamnesisAnyder: Seafoam
         new(0x4CCA, false, false, 1, 0f), // 05-shb/trial/varis-ex: Altius
         new(0x4CEC, false, false, 1, 0f), // Shadowbringers/Extreme/Ex5Varis: Self Detonate
-        new(0x4F09, false, false, 1, 0f), // 05-shb/trial/wol-ex: Terror Unleashed
+        new(0x4F09, false, false, 1, 0f, HpTo1: true), // 05-shb/trial/wol-ex: Terror Unleashed
         new(0x4F0B, false, false, 1, 0f), // 05-shb/trial/wol-ex: Elddragon Dive
-        new(0x4F27, false, false, 1, 0f), // 05-shb/trial/wol: Terror Unleashed
-        new(0x4F29, false, false, 1, 0f), // 05-shb/trial/wol: Elddragon Dive
+        new(0x4F27, false, false, 1, 130f, HpTo1: true), // 05-shb/trial/wol: Terror Unleashed
+        new(0x4F29, true, false, 1, 94f), // 05-shb/trial/wol: Elddragon Dive
         new(0x4F48, false, false, 1, 0f), // Shadowbringers/Trial/T04WarriorOfLight: Radiant Sacrament
         new(0x4F60, false, false, 1, 0f), // 05-shb/dungeon/heroes_gauntlet: Chaos Storm
         new(0x4FCC, false, false, 1, 0f), // 05-shb/dungeon/heroes_gauntlet: Spectral Whirlwind
@@ -272,7 +280,7 @@ internal static class RaidwideProfileTable
         new(0x520C, false, false, 1, 0f), // 05-shb/dungeon/heroes_gauntlet: Beastly Fury
         new(0x5331, false, false, 1, 0f), // 05-shb/trial/wol: Ascendance
         new(0x5370, false, false, 1, 0f), // 05-shb/trial/shiva-un: Absolute Zero
-        new(0x547C, false, false, 1, 0f), // 05-shb/trial/wol: Ultimate Crossover
+        new(0x547C, false, false, 1, 74f), // 05-shb/trial/wol: Ultimate Crossover
         new(0x5491, false, false, 1, 0f), // 05-shb/dungeon/matoyas_relict: Stone Age
         new(0x5492, false, false, 1, 0f), // Shadowbringers/Dungeon/D12MatoyasRelict: Stone Age
         new(0x5555, false, false, 1, 0f), // 05-shb/trial/emerald_weapon: Optimized Ultima
@@ -287,13 +295,13 @@ internal static class RaidwideProfileTable
         new(0x5B02, false, false, 1, 0f), // 05-shb/trial/emerald_weapon-ex: Disruption Field
         new(0x5B0F, false, false, 1, 0f), // 05-shb/trial/emerald_weapon: Optimized Ultima
         new(0x5B10, false, false, 1, 0f), // 05-shb/trial/emerald_weapon-ex: Optimized Ultima
-        new(0x5B47, false, false, 1, 0f), // 05-shb/dungeon/paglthan: Twisted Scream
-        new(0x5B57, false, false, 1, 0f), // 05-shb/dungeon/paglthan: Gigaflare
+        new(0x5B47, false, false, 1, 61f), // 05-shb/dungeon/paglthan: Twisted Scream
+        new(0x5B57, true, false, 1, 110f), // 05-shb/dungeon/paglthan: Gigaflare
         new(0x5C4D, false, false, 1, 0f), // 05-shb/dungeon/paglthan: Electric Burst
-        new(0x5C9E, false, false, 1, 0f), // 05-shb/dungeon/paglthan: Paglthan Defensive Reaction
-        new(0x5FA7, false, false, 1, 0f), // 05-shb/trial/diamond_weapon-ex: Diamond Rain
+        new(0x5C9E, true, false, 1, 0f), // 05-shb/dungeon/paglthan: Defensive Reaction
+        new(0x5FA7, false, false, 1, 95f), // 05-shb/trial/diamond_weapon-ex: Diamond Rain
         new(0x5FBC, false, false, 1, 0f), // 05-shb/trial/diamond_weapon-ex: Outrage
-        new(0x5FD7, false, false, 1, 0f), // 05-shb/trial/diamond_weapon: Outrage
+        new(0x5FD7, true, false, 1, 59f), // 05-shb/trial/diamond_weapon: Outrage
         new(0x6238, false, false, 1, 0f), // 06-ew/dungeon/vanaspati: Note of Despair
         new(0x623B, false, false, 1, 0f), // 06-ew/dungeon/vanaspati: Aether Spray
         new(0x623C, false, false, 1, 0f), // 06-ew/dungeon/vanaspati: Aether Spray

@@ -170,6 +170,28 @@ public class SkillAdviceTests
         Assert.Equal(hpTo1, p.Value.HpTo1);
     }
 
+    // Shadowbringers, checked against the Console Games Wiki (research/RAIDWIDES-SHADOWBRINGERS.md)
+    [Theory]
+    [InlineData(0x358Cu, false, true, 1, false)] // Dohn Mheg: Virtuosic Capriccio bleeds
+    [InlineData(0x4B6Au, false, true, 1, false)] // Anamnesis Anyder: Inscrutability, incurable bleed
+    [InlineData(0x5B57u, true, false, 1, false)] // Paglth'an: Gigaflare, high damage
+    [InlineData(0x4F27u, false, false, 1, true)] // Warrior of Light: Terror Unleashed, HP to 1
+    [InlineData(0x4F29u, true, false, 1, false)] // Warrior of Light: Elddragon Dive, high damage
+    [InlineData(0x4AAEu, true, false, 1, false)] // Ruby Weapon: Dalamud Impact
+    [InlineData(0x47C8u, true, false, 1, false)] // Hades Ex: Universal Manipulation, extreme damage
+    [InlineData(0x47CCu, false, false, 1, false)] // Hades Ex: Blight raises damage taken; not a DoT
+    [InlineData(0x47F4u, false, true, 2, false)] // Hades Ex: Quadrastrike, 2 hits then a 30 s bleed
+    [InlineData(0x4F09u, false, false, 1, true)] // Warrior of Light Ex: Terror Unleashed
+    public void ShadowbringersRaidwidesAreClassified(uint id, bool big, bool bleed, int hits, bool hpTo1)
+    {
+        var p = RaidwideProfile.Find(id);
+        Assert.NotNull(p);
+        Assert.Equal(big, p.Value.Big);
+        Assert.Equal(bleed, p.Value.Bleed);
+        Assert.Equal(hits, p.Value.Hits);
+        Assert.Equal(hpTo1, p.Value.HpTo1);
+    }
+
     [Fact]
     public void BarbaricciaUpbraidIsNotARaidwide() => Assert.Null(RaidwideProfile.Find(0x75A8)); // a pair stack next to Knuckle Drum on the timeline
 
