@@ -130,13 +130,32 @@ public sealed class CalloutOverlay : IDisposable
 
     private SkillSuggestion? BuildAdvice(WorldState ws, AIHints hints, Actor pc)
     {
-        // a boss cast known to start several raidwide hits in a row
-        var multi = 1;
+        // what the boss is casting, from the fight data: big, bleed, several hits, and when the next big one comes
+        int multi = 1;
+        bool big = false, bleed = false;
+        float nextBig = 0;
+        double? castLeft = null;
         foreach (var a in ws.Actors)
         {
-            if (!a.IsAlly && a.CastInfo is { } ci && SkillAdvice.MultiHitCasts.TryGetValue(ci.Action.ID, out var n))
+            if (a.IsAlly || a.CastInfo is not { } ci)
+            {
+                continue;
+            }
+            if (SkillAdvice.MultiHitCasts.TryGetValue(ci.Action.ID, out var n))
             {
                 multi = Math.Max(multi, n);
+            }
+            if (RaidwideProfile.Find(ci.Action.ID) is { } p)
+            {
+                multi = Math.Max(multi, p.Hits);
+                big |= p.Big;
+                bleed |= p.Bleed;
+                if (p.NextBigIn > 0 && (nextBig == 0 || p.NextBigIn < nextBig))
+                {
+                    nextBig = p.NextBigIn;
+                }
+                var left = (double)ci.NPCRemainingTime;
+                castLeft = castLeft is { } c ? Math.Min(c, left) : left;
             }
         }
 
@@ -146,8 +165,13 @@ public sealed class CalloutOverlay : IDisposable
         {
             if (s.Id == CalloutId.Raidwide && s.SecondsLeft is { } t)
             {
-                _hits.Add(new(IncomingKind.Raidwide, t, Hits: multi));
+                _hits.Add(new(IncomingKind.Raidwide, t, Hits: multi, Big: big, Bleed: bleed, NextBigIn: nextBig));
             }
+        }
+        // a raidwide cast nothing else warned about
+        if (castLeft is { } cl && !_hits.Any(h => h.Kind == IncomingKind.Raidwide))
+        {
+            _hits.Add(new(IncomingKind.Raidwide, cl, Hits: multi, Big: big, Bleed: bleed, NextBigIn: nextBig));
         }
         // tankbusters with a known target
         foreach (var p in hints.PredictedDamage)

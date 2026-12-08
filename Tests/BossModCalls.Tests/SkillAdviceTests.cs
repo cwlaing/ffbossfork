@@ -82,4 +82,35 @@ public class SkillAdviceTests
 
     [Fact]
     public void RoyalBanishmentIsKnownMultiHit() => Assert.Equal(5, SkillAdvice.MultiHitCasts[0x8F24]);
+
+    [Fact]
+    public void PlainRaidwideSavesStrongCooldownsForABigOneSoon()
+    {
+        // big hit 40 s later: Temperance (120 s) and Liturgy (180 s) wait, Plenary goes now
+        Assert.Equal(W.PlenaryIndulgence.ActionId, W.Advise([new(IncomingKind.Raidwide, 4, NextBigIn: 40)], Healthy, 100, AllReady)!.Value.ActionId);
+        // next big one is past Temperance's cooldown: use it
+        Assert.Equal(W.Temperance.ActionId, W.Advise([new(IncomingKind.Raidwide, 4, NextBigIn: 150)], Healthy, 100, AllReady)!.Value.ActionId);
+        // nothing else ready: say nothing rather than burn Temperance
+        Assert.Null(W.Advise([new(IncomingKind.Raidwide, 4, NextBigIn: 40)], Healthy, 100, AllBut(W.PlenaryIndulgence)));
+    }
+
+    [Fact]
+    public void BigRaidwideUsesStrongCooldownsEvenWithMoreComing() =>
+        Assert.Equal(W.Temperance.ActionId, W.Advise([new(IncomingKind.Raidwide, 4, Big: true, NextBigIn: 40)], Healthy, 100, AllReady)!.Value.ActionId);
+
+    [Fact]
+    public void BleedRaidwideIsAsylum() =>
+        Assert.Equal(W.Asylum.ActionId, W.Advise([new(IncomingKind.Raidwide, 4, Bleed: true)], Healthy, 100, AllReady)!.Value.ActionId);
+
+    [Fact]
+    public void FightDataKnowsDawntrailRaidwides()
+    {
+        Assert.True(RaidwideProfile.Count > 300);
+        Assert.Equal(5, RaidwideProfile.Find(0x8F24)!.Value.Hits); // Queen Eternal: Royal Banishment
+        Assert.True(RaidwideProfile.Find(0x8EFC)!.Value.Hits > 1); // Queen Eternal: Aethertithe
+        Assert.True(RaidwideProfile.Find(0x9370)!.Value.Big); // Zoraal Ja: Soul Overflow
+        Assert.True(RaidwideProfile.Find(0x9130)!.Value.Bleed); // Strayborough Deadwalk: Malicious Mist
+        Assert.False(RaidwideProfile.Find(0x8E23)!.Value.Big); // Alexandria: Cytolysis
+        Assert.Null(RaidwideProfile.Find(0x1));
+    }
 }

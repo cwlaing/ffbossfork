@@ -1,0 +1,1387 @@
+fight	time	name	kind	hits	next big in	ids
+02-arr/trial/shiva-ex	117.6	Absolute Zero	normal	1		BE6
+02-arr/trial/shiva-ex	127.0	Absolute Zero	normal	1		BE6
+02-arr/trial/shiva-ex	140.5	Absolute Zero	normal	1		BE6
+02-arr/trial/shiva-ex	149.9	Absolute Zero	normal	1		BE6
+02-arr/trial/shiva-ex	163.4	Absolute Zero	normal	1		BE6
+02-arr/trial/shiva-ex	173.8	Absolute Zero	normal	1		BE6
+02-arr/trial/shiva-ex	642.6	Absolute Zero	normal	1		BE6
+02-arr/trial/shiva-ex	652.0	Absolute Zero	normal	1		BE6
+02-arr/trial/shiva-ex	665.5	Absolute Zero	normal	1		BE6
+02-arr/trial/shiva-ex	674.9	Absolute Zero	normal	1		BE6
+02-arr/trial/shiva-ex	688.4	Absolute Zero	normal	1		BE6
+02-arr/trial/shiva-ex	698.8	Absolute Zero	normal	1		BE6
+02-arr/trial/shiva-ex	908.6	Absolute Zero	normal	1		BE6
+02-arr/trial/shiva-ex	920.2	Absolute Zero	normal	1		BE6
+02-arr/trial/shiva-ex	1117.8	Absolute Zero	normal	1		BE6
+02-arr/trial/shiva-ex	1125.6	Absolute Zero	normal	1		BE6
+02-arr/trial/shiva-ex	1133.0	Absolute Zero	normal	1		BE6
+02-arr/trial/shiva-ex	1138.0	Absolute Zero	normal	1		BE6
+02-arr/trial/shiva-hm	221.7	Absolute Zero	normal	1		99C
+02-arr/trial/shiva-hm	244.7	Absolute Zero	normal	1		99C
+02-arr/trial/shiva-hm	267.7	Absolute Zero	normal	1		99C
+02-arr/trial/shiva-hm	1044.3	Absolute Zero	normal	1		99C
+02-arr/trial/shiva-hm	1421.7	Absolute Zero	normal	1		99C
+02-arr/trial/shiva-hm	1818.6	Absolute Zero	normal	1		99C
+02-arr/trial/shiva-hm	1823.9	Absolute Zero	normal	1		99C
+02-arr/trial/titan-ex	27.5	Tumult	normal	4	52	5B9
+02-arr/trial/titan-ex	79.5	Tumult	normal	4		5B9
+02-arr/trial/titan-ex	242.0	Tumult	normal	4	76	5B9
+02-arr/trial/titan-ex	317.5	Tumult	normal	4	70	5B9
+02-arr/trial/titan-ex	387.3	Tumult	normal	4		
+02-arr/trial/titan-ex	544.0	Tumult	normal	4	31	5B9
+02-arr/trial/titan-ex	574.9	Tumult	normal	4		5B9
+02-arr/trial/titan-ex	715.8	Gaoler Tumult	normal	1	67	5C4
+02-arr/trial/titan-ex	783.2	Tumult	normal	4	54	5B9
+02-arr/trial/titan-ex	837.0	Tumult	normal	4		5B9
+02-arr/trial/titan-ex	876.7	Gaoler Tumult	normal	1		5C4
+02-arr/trial/titan-hm	17.4	Tumult	normal	2	19	551
+02-arr/trial/titan-hm	36.1	Tumult	normal	2	19	551
+02-arr/trial/titan-hm	54.8	Tumult	normal	2		551
+02-arr/trial/titan-hm	229.9	Tumult	normal	3	28	551
+02-arr/trial/titan-hm	257.9	Tumult	normal	3	28	551
+02-arr/trial/titan-hm	285.9	Tumult	normal	3		551
+02-arr/trial/titan-hm	459.8	Tumult	normal	3	58	551
+02-arr/trial/titan-hm	517.8	Tumult	normal	3	58	551
+02-arr/trial/titan-hm	576.0	Tumult	normal	3		551
+02-arr/trial/titan-hm	834.8	Tumult	normal	3	52	551
+02-arr/trial/titan-hm	886.6	Tumult	normal	4	63	551
+02-arr/trial/titan-hm	949.7	Tumult	normal	4	64	551
+02-arr/trial/titan-hm	1013.3	Tumult	normal	4	64	551
+02-arr/trial/titan-hm	1077.0	Tumult	normal	4	64	551
+02-arr/trial/titan-hm	1140.7	Tumult	normal	5	64	551
+02-arr/trial/titan-hm	1205.0	Tumult	normal	4		551
+02-arr/trial/titan-nm	7.0	Tumult	normal	1		282
+02-arr/trial/titan-nm	16.1	Tumult	normal	1		282
+02-arr/trial/titan-nm	25.2	Tumult	normal	1		282
+02-arr/trial/titan-nm	34.3	Tumult	normal	1		282
+02-arr/trial/titan-nm	43.4	Tumult	normal	1		282
+02-arr/trial/titan-nm	52.5	Tumult	normal	1		282
+02-arr/trial/titan-nm	221.8	Tumult	normal	1		282
+02-arr/trial/titan-nm	239.3	Tumult	normal	1		282
+02-arr/trial/titan-nm	256.8	Tumult	normal	1		282
+02-arr/trial/titan-nm	274.2	Tumult	normal	1		282
+02-arr/trial/titan-nm	291.8	Tumult	normal	1		282
+02-arr/trial/titan-nm	309.2	Tumult	normal	1		282
+02-arr/trial/titan-nm	431.6	Tumult	normal	1		282
+02-arr/trial/titan-nm	453.1	Tumult	normal	1		282
+02-arr/trial/titan-nm	630.3	Tumult	normal	2	30	282
+02-arr/trial/titan-nm	659.8	Tumult	normal	2	31	282
+02-arr/trial/titan-nm	690.3	Tumult	normal	2	30	282
+02-arr/trial/titan-nm	719.8	Tumult	normal	2		282
+02-arr/trial/ultima-ex	115.9	Tank Purge	big	1	49	5EA
+02-arr/trial/ultima-ex	164.8	Tank Purge	big	1	48	5EA
+02-arr/trial/ultima-ex	212.5	Tank Purge	big	1	103	5EA
+02-arr/trial/ultima-ex	315.3	Tank Purge	big	1	62	5EA
+02-arr/trial/ultima-ex	377.2	Tank Purge	big	1	107	5EA
+02-arr/trial/ultima-ex	483.8	Tank Purge	big	1		5EA
+02-arr/trial/ultima-ex	658.7	Tank Purge?	big	1		5EA
+02-arr/trial/ultima-ex	810.6	Tank Purge	big	1		5EA
+02-arr/trial/ultima-ex	1045.9	Tank Purge	big	1	71	5EA
+02-arr/trial/ultima-ex	1116.8	Tank Purge	big	1		5EA
+03-hw/dungeon/aetherochemical_research_facility	3022.1	Shadow Flare	normal	1		1109
+03-hw/dungeon/aetherochemical_research_facility	3054.3	Shadow Flare	normal	1		1109
+03-hw/dungeon/aetherochemical_research_facility	3123.1	Annihilation	normal	1		110A
+03-hw/dungeon/aetherochemical_research_facility	3184.8	Shadow Flare	normal	1		1109
+03-hw/dungeon/aetherochemical_research_facility	3222.4	Shadow Flare	normal	1		1109
+03-hw/dungeon/aetherochemical_research_facility	3322.8	Annihilation	normal	1		110A
+03-hw/dungeon/aetherochemical_research_facility	3384.8	Shadow Flare	normal	1		1109
+03-hw/dungeon/aetherochemical_research_facility	3431.3	Shadow Flare	normal	1		1109
+03-hw/dungeon/baelsars_wall	1013.2	Launcher	normal	1		1CBC
+03-hw/dungeon/baelsars_wall	1109.2	Launcher	normal	1		1CBC
+03-hw/dungeon/baelsars_wall	1120.4	Launcher	normal	1		1CBC
+03-hw/dungeon/baelsars_wall	1144.4	Launcher	normal	1		1CBC
+03-hw/dungeon/baelsars_wall	1175.9	Launcher	normal	1		1CBC
+03-hw/dungeon/baelsars_wall	1200.0	Launcher	normal	1		1CBC
+03-hw/dungeon/baelsars_wall	2012.2	Beak Of The Griffin	normal	1		1CC3
+03-hw/dungeon/baelsars_wall	2104.7	Beak Of The Griffin	normal	1		1CC3
+03-hw/dungeon/baelsars_wall	2125.3	Beak Of The Griffin	normal	1		1CC3
+03-hw/dungeon/fractal_continuum	16.6	Atmospheric Displacement	normal	1		F7E
+03-hw/dungeon/fractal_continuum	27.4	Atmospheric Displacement	normal	1		F7E
+03-hw/dungeon/fractal_continuum	47.7	Atmospheric Displacement	normal	1		F7E
+03-hw/dungeon/fractal_continuum	58.3	Atmospheric Displacement	normal	1		F7E
+03-hw/dungeon/fractal_continuum	78.6	Atmospheric Displacement	normal	1		
+03-hw/dungeon/fractal_continuum	89.2	Atmospheric Displacement	normal	1		
+03-hw/dungeon/fractal_continuum	111.8	Atmospheric Displacement	normal	1		F7E
+03-hw/dungeon/fractal_continuum	128.2	Atmospheric Displacement	normal	1		F7E
+03-hw/dungeon/fractal_continuum	139.0	Atmospheric Displacement	normal	1		F7E
+03-hw/dungeon/fractal_continuum	146.1	Atmospheric Displacement	normal	1		F7E
+03-hw/dungeon/fractal_continuum	160.2	Atmospheric Displacement	normal	1		
+03-hw/dungeon/fractal_continuum	176.6	Atmospheric Displacement	normal	1		
+03-hw/dungeon/fractal_continuum	2011.4	Unholy	normal	1		F8A
+03-hw/dungeon/fractal_continuum	2033.0	Unholy	normal	1		F8A
+03-hw/dungeon/fractal_continuum	2042.0	Unholy	normal	1		F8A
+03-hw/dungeon/fractal_continuum	2078.4	Unholy	normal	1		F8A
+03-hw/dungeon/fractal_continuum	2100.0	Unholy	normal	1		F8A
+03-hw/dungeon/fractal_continuum	2109.0	Unholy	normal	1		F8A
+03-hw/dungeon/fractal_continuum	2145.4	Unholy	normal	1		
+03-hw/dungeon/fractal_continuum	2167.0	Unholy	normal	1		
+03-hw/dungeon/fractal_continuum	2205.2	Unholy	normal	1		F8A
+03-hw/dungeon/fractal_continuum	2226.8	Unholy	normal	1		F8A
+03-hw/dungeon/fractal_continuum	2235.0	Unholy	normal	1		F8A
+03-hw/dungeon/fractal_continuum	2272.2	Unholy	normal	1		
+03-hw/dungeon/fractal_continuum	2293.8	Unholy	normal	1		
+03-hw/dungeon/gubal_library_hard	1014.3	Bibliocide	normal	1		1945
+03-hw/dungeon/gubal_library_hard	1042.7	Bibliocide	normal	1		1945
+03-hw/dungeon/gubal_library_hard	1204.5	Bibliocide	normal	1		1945
+03-hw/dungeon/gubal_library_hard	1226.9	Bibliocide	normal	1		1945
+03-hw/dungeon/gubal_library_hard	1314.7	Bibliocide	normal	1		1945
+03-hw/dungeon/gubal_library_hard	1343.8	Bibliocide	normal	1		1945
+03-hw/dungeon/gubal_library_hard	1362.4	Bibliocide	normal	1		1945
+03-hw/dungeon/gubal_library_hard	1391.5	Bibliocide	normal	1		1945
+03-hw/dungeon/gubal_library_hard	2056.7	Properties Of Darkness II	normal	1		1955
+03-hw/dungeon/gubal_library_hard	2178.6	Properties Of Darkness II	normal	1		1955
+03-hw/dungeon/gubal_library_hard	2203.5	Properties Of Darkness II	normal	1		1955
+03-hw/dungeon/gubal_library_hard	2238.6	Properties Of Darkness II	normal	1		1955
+03-hw/dungeon/gubal_library_hard	2263.5	Properties Of Darkness II	normal	1		1955
+03-hw/dungeon/the_lost_city_of_amdapor_hard	3326.1	Cure IV	normal	1		15E0
+03-hw/dungeon/the_lost_city_of_amdapor_hard	3378.7	Cure IV	normal	1		15E0
+03-hw/dungeon/the_lost_city_of_amdapor_hard	3579.7	Cure IV	normal	1		15E0
+03-hw/dungeon/the_vault	110.3	Holiest Of Holy	normal	1		101E
+03-hw/dungeon/the_vault	140.0	Holiest Of Holy	normal	1		101E
+03-hw/dungeon/the_vault	322.8	Holiest Of Holy	normal	1		101E
+03-hw/dungeon/the_vault	349.1	Holiest Of Holy	normal	1		101E
+03-hw/dungeon/the_vault	380.2	Holiest Of Holy	normal	1		101E
+03-hw/dungeon/the_vault	406.5	Holiest Of Holy	normal	1		101E
+03-hw/dungeon/the_vault	2037.6	Altar Pyre	normal	1		1035
+03-hw/dungeon/the_vault	2077.9	Altar Pyre	normal	1		1035
+03-hw/dungeon/the_vault	2309.0	Altar Pyre	normal	1		1035
+03-hw/dungeon/the_vault	2332.0	Altar Pyre	normal	1		1035
+03-hw/dungeon/the_vault	2354.3	Altar Pyre	normal	1		1035
+03-hw/dungeon/the_vault	2377.3	Altar Pyre	normal	1		1035
+03-hw/dungeon/xelphatol	129.5	Long Burst	normal	1		19C8
+03-hw/dungeon/xelphatol	323.5	Long Burst	normal	1		19C8
+03-hw/dungeon/xelphatol	2014.2	Ixali Aero III	normal	1		19D5
+03-hw/dungeon/xelphatol	2050.9	Ixali Aero III	normal	1		19D5
+03-hw/dungeon/xelphatol	2091.8	Ixali Aero III	normal	1		19D5
+03-hw/dungeon/xelphatol	2112.2	Ixali Aero III	normal	1		19D5
+03-hw/dungeon/xelphatol	2150.7	Ixali Aero III	normal	1		19D5
+03-hw/dungeon/xelphatol	2168.1	Ixali Aero III	normal	1		19D5
+03-hw/dungeon/xelphatol	2188.5	Ixali Aero III	normal	1		19D5
+03-hw/trial/sephirot-ex	11.2	Tiferet	normal	1		1568
+03-hw/trial/sephirot-ex	17.4	Tiferet	normal	1		1568
+03-hw/trial/sephirot-ex	29.7	Tiferet	normal	1		1568
+03-hw/trial/sephirot-ex	49.2	Tiferet	normal	1		1568
+03-hw/trial/sephirot-ex	53.3	Tiferet	normal	1		1568
+03-hw/trial/sephirot-ex	70.9	Tiferet	normal	1		1568
+03-hw/trial/sephirot-ex	85.5	Tiferet	normal	1		1568
+03-hw/trial/sephirot-ex	89.6	Tiferet	normal	1		1568
+03-hw/trial/sephirot-ex	106.0	Tiferet	normal	1		1568
+03-hw/trial/sephirot-ex	125.5	Tiferet	normal	1		1568
+03-hw/trial/sephirot-ex	129.6	Tiferet	normal	1		1568
+03-hw/trial/sephirot-ex	147.2	Tiferet	normal	1		1568
+03-hw/trial/sephirot-ex	161.8	Tiferet	normal	1		1568
+03-hw/trial/sephirot-ex	165.9	Tiferet	normal	1		1568
+03-hw/trial/sephirot-ex	182.3	Tiferet	normal	1		
+03-hw/trial/sephirot-ex	201.8	Tiferet	normal	1		
+03-hw/trial/sephirot-ex	205.9	Tiferet	normal	1		
+03-hw/trial/sophia-ex	310.7	Cintamani	normal	2	51	19C5
+03-hw/trial/sophia-ex	361.5	Cintamani	normal	2	21	19C5
+03-hw/trial/sophia-ex	382.0	Cintamani	normal	3	47	19C5
+03-hw/trial/sophia-ex	429.3	Cintamani	normal	3	78	19C5
+03-hw/trial/sophia-ex	507.1	Cintamani	normal	3	74	19C5
+03-hw/trial/sophia-ex	581.5	Cintamani	normal	3	69	19C5
+03-hw/trial/sophia-ex	650.9	Cintamani	normal	3		
+03-hw/trial/thordan-ex	63.3	Ancient Quaga	normal	1		1485
+03-hw/trial/thordan-ex	192.4	Holiest Of Holy	normal	1		1495
+03-hw/trial/thordan-ex	212.7	Holiest Of Holy	normal	1		1495
+03-hw/trial/thordan-ex	275.2	Holiest Of Holy	normal	1		1495
+03-hw/trial/thordan-ex	295.4	Holiest Of Holy	normal	1		1495
+03-hw/trial/thordan-ex	455.8	Ultimate End	big	1		148E
+03-hw/trial/thordan-ex	516.6	Ancient Quaga	normal	1		1485
+03-hw/trial/thordan-ex	656.8	Ancient Quaga	normal	1		1485
+03-hw/trial/thordan-ex	668.0	Ancient Quaga	normal	1		1485
+03-hw/trial/thordan-ex	693.4	Holiest Of Holy	normal	1		1495
+03-hw/trial/thordan-ex	724.6	Pure Of Soul	normal	1		14B1/14B2
+03-hw/trial/thordan-ex	750.7	Ancient Quaga	normal	1		1485
+04-sb/dungeon/ala_mhigo	9.6	Electromagnetic Field	normal	1		204D
+04-sb/dungeon/ala_mhigo	56.7	Electromagnetic Field	normal	1		204D
+04-sb/dungeon/ala_mhigo	101.6	Electromagnetic Field	normal	1		204D
+04-sb/dungeon/ala_mhigo	111.8	Electromagnetic Field	normal	1		204D
+04-sb/dungeon/ala_mhigo	126.0	Electromagnetic Field	normal	1		204D
+04-sb/dungeon/ala_mhigo	1013.0	Mana Burst	normal	1		204F
+04-sb/dungeon/ala_mhigo	1053.3	Mana Burst	normal	1		204F
+04-sb/dungeon/ala_mhigo	1093.7	Mana Burst	normal	1		204F
+04-sb/dungeon/ala_mhigo	1615.0	Mana Burst	normal	1		204F
+04-sb/dungeon/ala_mhigo	1645.3	Mana Burst	normal	1		204F
+04-sb/dungeon/ala_mhigo	1658.5	Mana Burst	normal	1		204F
+04-sb/dungeon/ala_mhigo	1688.9	Mana Burst	normal	1		204F
+04-sb/dungeon/ala_mhigo	1702.1	Mana Burst	normal	1		204F
+04-sb/dungeon/ala_mhigo	2341.7	Concentrativity	normal	1		206D
+04-sb/dungeon/ala_mhigo	2366.5	Concentrativity	normal	1		206D
+04-sb/dungeon/ala_mhigo	2527.0	Concentrativity	normal	1		206D
+04-sb/dungeon/ala_mhigo	2551.4	Concentrativity	normal	1		206D
+04-sb/dungeon/ala_mhigo	2627.0	Concentrativity	normal	1		206D
+04-sb/dungeon/ala_mhigo	2651.8	Concentrativity	normal	1		206D
+04-sb/dungeon/ala_mhigo	2855.9	Concentrativity	normal	1		206D
+04-sb/dungeon/ala_mhigo	2866.1	Concentrativity	normal	1		206D
+04-sb/dungeon/ala_mhigo	2876.3	Concentrativity	normal	1		206D
+04-sb/dungeon/ala_mhigo	2886.5	Concentrativity	normal	1		206D
+04-sb/dungeon/bardams_mettle	2015.2	Wind Unbound	normal	1		1F0A
+04-sb/dungeon/bardams_mettle	2042.2	Wind Unbound	normal	1		1F0A
+04-sb/dungeon/bardams_mettle	2069.3	Wind Unbound	normal	1		1F0A
+04-sb/dungeon/bardams_mettle	2204.0	Wind Unbound	normal	1		1F0A
+04-sb/dungeon/bardams_mettle	2230.7	Wind Unbound	normal	1		1F0A
+04-sb/dungeon/bardams_mettle	2376.0	Wind Unbound	normal	1		1F0A
+04-sb/dungeon/bardams_mettle	2402.9	Wind Unbound	normal	1		1F0A
+04-sb/dungeon/bardams_mettle	2440.2	Wind Unbound	normal	1		1F0A
+04-sb/dungeon/bardams_mettle	2467.0	Wind Unbound	normal	1		1F0A
+04-sb/dungeon/castrum_abania	25.7	Magitek Fire III	normal	1		1F16
+04-sb/dungeon/castrum_abania	73.2	Magitek Fire III	normal	1		1F16
+04-sb/dungeon/castrum_abania	101.6	Magitek Fire III	normal	1		1F16
+04-sb/dungeon/drowned_city_of_skalla	15.0	Rising Seas	normal	1		2650
+04-sb/dungeon/drowned_city_of_skalla	51.1	Rising Seas	normal	1		2650
+04-sb/dungeon/drowned_city_of_skalla	92.6	Rising Seas	normal	1		2650
+04-sb/dungeon/drowned_city_of_skalla	107.8	Rising Seas	normal	1		2650
+04-sb/dungeon/fractal_continuum_hard	2085.0	Demi Ultima	normal	1		27B2
+04-sb/dungeon/ghimlyt_dark	55.7	Ceruleum Vent	normal	1		3773
+04-sb/dungeon/ghimlyt_dark	116.8	Ceruleum Vent	normal	1		3773
+04-sb/dungeon/ghimlyt_dark	162.1	Ceruleum Vent	normal	1		3773
+04-sb/dungeon/ghimlyt_dark	169.3	Ceruleum Vent	normal	1		3773
+04-sb/dungeon/ghimlyt_dark	1012.2	Nitrospin	normal	1		3455
+04-sb/dungeon/ghimlyt_dark	1086.4	Nitrospin	normal	1		3455
+04-sb/dungeon/ghimlyt_dark	2100.0	Artificial Plasma	normal	1		3727
+04-sb/dungeon/ghimlyt_dark	2145.2	Artificial Plasma	normal	1		3727
+04-sb/dungeon/ghimlyt_dark	2164.6	Artificial Plasma	normal	1		3727
+04-sb/dungeon/ghimlyt_dark	2174.9	Artificial Plasma	normal	1		3727
+04-sb/dungeon/ghimlyt_dark	2220.2	Artificial Plasma	normal	1		3727
+04-sb/dungeon/kugane_castle	21.8	Kenki Release	normal	1		1E93
+04-sb/dungeon/kugane_castle	40.0	Kenki Release	normal	1		1E93
+04-sb/dungeon/kugane_castle	65.5	Kenki Release	normal	1		1E93
+04-sb/dungeon/kugane_castle	86.0	Kenki Release	normal	1		1E93
+04-sb/dungeon/kugane_castle	113.6	Kenki Release	normal	1		1E93
+04-sb/dungeon/kugane_castle	121.7	Kenki Release	normal	1		1E93
+04-sb/dungeon/sirensong_sea	1034.6	Bloodburst	normal	1		1F5C
+04-sb/dungeon/sirensong_sea	1059.9	Bloodburst	normal	1		1F5C
+04-sb/dungeon/sirensong_sea	1093.4	Bloodburst	normal	1		1F5C
+04-sb/dungeon/sirensong_sea	1119.7	Bloodburst	normal	1		1F5C
+04-sb/dungeon/sirensong_sea	1153.2	Bloodburst	normal	1		1F5C
+04-sb/dungeon/sirensong_sea	2062.3	Somber Melody	normal	1		1F67
+04-sb/dungeon/sirensong_sea	2129.8	Somber Melody	normal	1		1F67
+04-sb/dungeon/sirensong_sea	2182.5	Somber Melody	normal	1		1F67
+04-sb/dungeon/sirensong_sea	2235.1	Somber Melody	normal	1		1F67
+04-sb/dungeon/st_mocianne_hard	1019.5	Tectonics	normal	1		312C
+04-sb/dungeon/st_mocianne_hard	1219.6	Tectonics	normal	1		312C
+04-sb/dungeon/st_mocianne_hard	1414.7	Tectonics	normal	1		312C
+04-sb/dungeon/swallows_compass	11.6	Clout Of The Tengu	normal	1		2B95
+04-sb/dungeon/swallows_compass	76.7	Clout Of The Tengu	normal	1		2B95
+04-sb/dungeon/swallows_compass	106.1	Clout Of The Tengu	normal	1		2B95
+04-sb/dungeon/swallows_compass	148.6	Clout Of The Tengu	normal	1		2B95
+04-sb/dungeon/swallows_compass	177.9	Clout Of The Tengu	normal	1		2B95
+04-sb/dungeon/swallows_compass	1062.5		normal	1		2BA3
+04-sb/dungeon/swallows_compass	1203.7		normal	1		2BA3
+04-sb/dungeon/swallows_compass	2036.1	Mount Huaguo	normal	1		2BAA/2D08
+04-sb/dungeon/swallows_compass	2113.3	Mount Huaguo	normal	1		2BAA/2D08
+04-sb/dungeon/swallows_compass	2407.6	Mount Huaguo	normal	1		2D08/2BAA
+04-sb/dungeon/swallows_compass	2464.7	Mount Huaguo	normal	1		2D08/2BAA
+04-sb/dungeon/temple_of_the_fist	156.2	Electric Burst	normal	1		1FD6
+04-sb/dungeon/temple_of_the_fist	191.6	Electric Burst	normal	1		1FD6
+04-sb/dungeon/temple_of_the_fist	1006.5	Cardinal Shift	normal	1		1FDA
+04-sb/dungeon/temple_of_the_fist	1026.7	Cardinal Shift	normal	1		1FDA
+04-sb/dungeon/temple_of_the_fist	1075.6	Cardinal Shift	normal	1		1FDA
+04-sb/dungeon/temple_of_the_fist	1079.7	Cardinal Shift	normal	1		1FDA
+04-sb/dungeon/temple_of_the_fist	1099.0	Cardinal Shift	normal	1		1FDA
+04-sb/dungeon/temple_of_the_fist	1119.3	Cardinal Shift	normal	1		1FDA
+04-sb/dungeon/temple_of_the_fist	1167.6	Cardinal Shift	normal	1		1FDA
+04-sb/dungeon/temple_of_the_fist	1171.7	Cardinal Shift	normal	1		1FDA
+04-sb/dungeon/temple_of_the_fist	1191.0	Cardinal Shift	normal	1		
+04-sb/dungeon/temple_of_the_fist	1211.3	Cardinal Shift	normal	1		
+04-sb/dungeon/temple_of_the_fist	2010.9	Spirit Wave	normal	1		1FE7
+04-sb/dungeon/temple_of_the_fist	2125.3	Spirit Wave	normal	1		1FE7
+04-sb/dungeon/temple_of_the_fist	2175.8	Spirit Wave	normal	1		1FE7
+04-sb/dungeon/temple_of_the_fist	2210.5	Spirit Wave	normal	1		1FE7
+04-sb/dungeon/temple_of_the_fist	2261.0	Spirit Wave	normal	1		1FE7
+04-sb/dungeon/the_burn	1012.7	Aetherochemical Flame	normal	1		2D73
+04-sb/dungeon/the_burn	1080.4	Aetherochemical Flame	normal	1		2D73
+04-sb/dungeon/the_burn	2013.2	Rime Wreath	normal	1		314B
+04-sb/dungeon/the_burn	2050.9	Rime Wreath	normal	1		314B
+04-sb/dungeon/the_burn	2137.9	Rime Wreath	normal	1		314B
+04-sb/dungeon/the_burn	2196.2	Rime Wreath	normal	1		314B
+04-sb/dungeon/the_burn	2205.4	Rime Wreath	normal	1		314B
+04-sb/dungeon/the_burn	2214.6	Rime Wreath	normal	1		314B
+04-sb/dungeon/the_burn	2254.3	Rime Wreath	normal	1		314B
+04-sb/dungeon/the_burn	2263.5	Rime Wreath	normal	1		314B
+04-sb/dungeon/the_burn	2317.7	Rime Wreath	normal	1		314B
+04-sb/trial/byakko-ex	10.9	Storm Pulse	normal	1		27DC
+04-sb/trial/byakko-ex	65.8	Storm Pulse	normal	1		27DC
+04-sb/trial/byakko-ex	103.4	Storm Pulse	normal	1		27DC
+04-sb/trial/byakko-ex	133.0	Storm Pulse	normal	1	132	27DC
+04-sb/trial/byakko-ex	265.1	Fell Swoop	big	1	76	27FB
+04-sb/trial/byakko-ex	341.4	Storm Pulse	normal	2	95	27DC
+04-sb/trial/byakko-ex	436.5	Storm Pulse	normal	2	38	27DC
+04-sb/trial/byakko-ex	474.5	Storm Pulse	normal	2	70	27DC
+04-sb/trial/byakko-ex	544.5	Storm Pulse	normal	2	38	27DC
+04-sb/trial/byakko-ex	582.4	Storm Pulse	normal	2	44	27DC
+04-sb/trial/byakko-ex	626.2	Storm Pulse	normal	2	54	27DC
+04-sb/trial/byakko-ex	680.2	Storm Pulse	normal	4		27DC
+04-sb/trial/byakko	11.4	Storm Pulse	normal	1		2A2F
+04-sb/trial/byakko	72.3	Storm Pulse	normal	1		2A2F
+04-sb/trial/byakko	409.8	Storm Pulse	normal	2	46	2A2F
+04-sb/trial/byakko	455.7	Storm Pulse	normal	2	18	2A2F
+04-sb/trial/byakko	474.0	Storm Pulse	normal	2	36	2A2F
+04-sb/trial/byakko	509.6	Storm Pulse	normal	2		2A2F
+04-sb/trial/lakshmi	1122.6	Stotram	normal	1		249E
+04-sb/trial/lakshmi	1205.3	Stotram	normal	1		249E
+04-sb/trial/lakshmi	1302.6	Stotram	normal	1		249E
+04-sb/trial/seiryu-ex	12.5	Fifth Element	normal	1		37C3
+04-sb/trial/seiryu-ex	466.5	Fifth Element	normal	1		37C3
+04-sb/trial/seiryu-ex	558.6	Fifth Element	normal	1		37C3
+04-sb/trial/seiryu-ex	599.0	Fifth Element	normal	1		37C3
+04-sb/trial/seiryu-ex	633.3	Fifth Element	normal	1		37C3
+04-sb/trial/seiryu-ex	697.1	Fifth Element	normal	1		37C3
+04-sb/trial/seiryu-ex	777.6	Fifth Element	normal	1		37C3
+04-sb/trial/seiryu-ex	817.0	Fifth Element	normal	1		37C3
+04-sb/trial/seiryu-ex	857.6	Fifth Element	normal	1		37C3
+04-sb/trial/seiryu-ex	876.9	Fifth Element	normal	1		37C3
+04-sb/trial/seiryu-ex	883.9	Fifth Element	normal	1		37C3
+04-sb/trial/seiryu	12.7	Fifth Element	normal	1		37FE
+04-sb/trial/seiryu	309.8	Fifth Element	normal	1		37FE
+04-sb/trial/seiryu	356.8	Fifth Element	normal	1		37FE
+04-sb/trial/seiryu	376.1	Fifth Element	normal	1		37FE
+04-sb/trial/seiryu	484.4	Fifth Element	normal	1		37FE
+04-sb/trial/seiryu	530.2	Fifth Element	normal	1		37FE
+04-sb/trial/seiryu	558.8	Fifth Element	normal	1		37FE
+04-sb/trial/seiryu	588.5	Fifth Element	normal	1		37FE
+04-sb/trial/seiryu	595.6	Fifth Element	normal	1		37FE
+04-sb/trial/shinryu	75.2	Ice Storm	normal	1		1FA2
+04-sb/trial/shinryu	311.3	Ice Storm	normal	1		1FA2
+04-sb/trial/shinryu	328.4	Ice Storm	normal	1		1FA2
+04-sb/trial/shinryu	377.8	Ice Storm	normal	1		1FA2
+04-sb/trial/shinryu	466.4	Ice Storm	normal	1		1FA2
+04-sb/trial/shinryu	548.9	Ice Storm	normal	1		1FA2
+04-sb/trial/susano	466.8	Ukehi	normal	1		2026
+04-sb/trial/susano	507.6	Ukehi	normal	1		2026
+04-sb/trial/susano	573.1	Ukehi	normal	1		2026
+04-sb/trial/susano	633.3	Ukehi	normal	1		2026
+04-sb/trial/susano	676.1	Ukehi	normal	1		2026
+04-sb/trial/suzaku-ex	9.5	Screams Of The Damned	normal	1		32D2
+04-sb/trial/suzaku-ex	90.8	Screams Of The Damned	normal	1		32D2
+04-sb/trial/suzaku-ex	187.7	Southron Star	normal	1		32DF
+04-sb/trial/suzaku-ex	383.7	Southron Star	normal	1		32DF
+04-sb/trial/suzaku-ex	428.2	Southron Star	normal	1		32DF
+04-sb/trial/suzaku-ex	570.3	Southron Star	normal	1		32DF
+04-sb/trial/suzaku-ex	624.8	Southron Star	normal	1		32DF
+04-sb/trial/suzaku-ex	650.8	Southron Star	normal	1		32DF
+04-sb/trial/suzaku-ex	707.6	Southron Star	normal	1		32DF
+04-sb/trial/suzaku	42.5	Screams Of The Damned	normal	1		3221
+04-sb/trial/suzaku	71.6	Screams Of The Damned	normal	1		3221
+04-sb/trial/suzaku	197.6	Southron Star	normal	1		3234
+04-sb/trial/suzaku	335.6	Southron Star	normal	1		3234
+04-sb/trial/suzaku	395.8	Southron Star	normal	1		3234
+04-sb/trial/suzaku	420.0	Southron Star	normal	1		3234
+04-sb/trial/suzaku	512.1	Southron Star	normal	1		3234
+04-sb/trial/suzaku	542.5	Southron Star	normal	1		3234
+04-sb/trial/suzaku	554.2	Southron Star	normal	1		3234
+04-sb/trial/suzaku	596.9	Southron Star	normal	1		3234
+04-sb/trial/tsukuyomi-ex	15.4	Reprimand	normal	1		2BBA
+04-sb/trial/tsukuyomi-ex	246.8	Reprimand	normal	1		2BBA
+04-sb/trial/tsukuyomi-ex	546.5	Reprimand	normal	1		2BBA
+04-sb/trial/tsukuyomi-ex	1222.9	Reprimand	normal	1		2BBA
+04-sb/trial/tsukuyomi-ex	1404.0	Reprimand	normal	1		2BBA
+04-sb/trial/tsukuyomi-ex	1471.7	Reprimand	normal	1		2BBA
+04-sb/trial/tsukuyomi-ex	1478.7	Reprimand	normal	1		2BBA
+04-sb/trial/tsukuyomi-ex	1547.2	Reprimand	normal	1		2BBA
+04-sb/trial/tsukuyomi-ex	1554.4	Reprimand	normal	1		2BBA
+04-sb/trial/tsukuyomi	49.9	Reprimand	normal	1		2BE2
+04-sb/trial/tsukuyomi	504.0	Nightbloom	normal	1		2CB0
+04-sb/trial/tsukuyomi	709.0	Reprimand	normal	1		2BE2
+04-sb/trial/tsukuyomi	738.8	Reprimand	normal	1		2BE2
+04-sb/trial/tsukuyomi	758.2	Reprimand	normal	1		2BE2
+04-sb/trial/tsukuyomi	770.6	Reprimand	normal	1		2BE2
+04-sb/trial/tsukuyomi	801.5	Reprimand	normal	1		2BE2
+04-sb/trial/tsukuyomi	820.8	Reprimand	normal	1		2BE2
+04-sb/trial/tsukuyomi	833.2	Reprimand	normal	1		2BE2
+04-sb/trial/tsukuyomi	864.1	Reprimand	normal	1		2BE2
+04-sb/trial/tsukuyomi	883.4	Reprimand	normal	1		2BE2
+04-sb/trial/tsukuyomi	895.8	Reprimand	normal	1		2BE2
+04-sb/trial/tsukuyomi	926.7	Reprimand	normal	1		2BE2
+05-shb/dungeon/akadaemia_anyder	189.4	Marine Mayhem	normal	1		3E06
+05-shb/dungeon/akadaemia_anyder	305.5	Marine Mayhem	normal	1		3E06
+05-shb/dungeon/akadaemia_anyder	524.7	Arbor Storm	normal	1		3E17
+05-shb/dungeon/akadaemia_anyder	589.7	Arbor Storm	normal	1		3E17
+05-shb/dungeon/akadaemia_anyder	699.0	Arbor Storm	normal	1		3E17
+05-shb/dungeon/akadaemia_anyder	716.1	Arbor Storm	normal	1		3E17
+05-shb/dungeon/akadaemia_anyder	1017.9	Thunderbolt	normal	1		3E24
+05-shb/dungeon/akadaemia_anyder	1122.1	Thunderbolt	normal	1		3E24
+05-shb/dungeon/akadaemia_anyder	1155.2	Thunderbolt	normal	1		3E24
+05-shb/dungeon/amaurot	1013.0	Shadow Wreck	normal	1		3CE3
+05-shb/dungeon/amaurot	1051.1	Shadow Wreck	normal	1		3CE3
+05-shb/dungeon/amaurot	1081.6	Shadow Wreck	normal	1		3CE3
+05-shb/dungeon/amaurot	1140.0	Shadow Wreck	normal	1		3CE3
+05-shb/dungeon/amaurot	1170.3	Shadow Wreck	normal	1		3CE3
+05-shb/dungeon/amaurot	1202.5	Shadow Wreck	normal	1		3CE3
+05-shb/dungeon/anamnesis_anyder	1051.4	Inscrutability	normal	1		4B6A
+05-shb/dungeon/anamnesis_anyder	1090.9	Inscrutability	normal	1		4B6A
+05-shb/dungeon/anamnesis_anyder	1147.8	Inscrutability	normal	1		4B6A
+05-shb/dungeon/anamnesis_anyder	1187.4	Inscrutability	normal	1		4B6A
+05-shb/dungeon/anamnesis_anyder	2011.0	The Final Verse	normal	1		4B58
+05-shb/dungeon/anamnesis_anyder	2073.2	The Final Verse	normal	1		4B58
+05-shb/dungeon/anamnesis_anyder	2117.5	The Final Verse	normal	1		4B58
+05-shb/dungeon/dohn_mheg	133.8	Landsblood	normal	1		1E8E
+05-shb/dungeon/dohn_mheg	206.2	Landsblood	normal	1		1E8E
+05-shb/dungeon/dohn_mheg	533.5	Tiiimbeeer	normal	1		22D3
+05-shb/dungeon/dohn_mheg	541.7	Tiiimbeeer	normal	1		22D3
+05-shb/dungeon/dohn_mheg	568.3	Tiiimbeeer	normal	1		22D3
+05-shb/dungeon/dohn_mheg	605.4	Tiiimbeeer	normal	1		22D3
+05-shb/dungeon/dohn_mheg	639.4	Tiiimbeeer	normal	1		22D3
+05-shb/dungeon/dohn_mheg	647.6	Tiiimbeeer	normal	1		22D3
+05-shb/dungeon/dohn_mheg	1018.2	Virtuosic Capriccio	normal	1		358C
+05-shb/dungeon/dohn_mheg	1389.0	Virtuosic Capriccio	normal	1		358C
+05-shb/dungeon/dohn_mheg	1396.1	Virtuosic Capriccio	normal	1		358C
+05-shb/dungeon/dohn_mheg	1403.2	Virtuosic Capriccio	normal	1		358C
+05-shb/dungeon/heroes_gauntlet	37.8	Spectral Whirlwind	normal	1		4FCC
+05-shb/dungeon/heroes_gauntlet	121.5	Spectral Whirlwind	normal	1		4FCC
+05-shb/dungeon/heroes_gauntlet	1096.8	Chaos Storm	normal	1		4F60
+05-shb/dungeon/heroes_gauntlet	1164.9	Chaos Storm	normal	1		4F60
+05-shb/dungeon/heroes_gauntlet	1230.1	Chaos Storm	normal	1		4F60
+05-shb/dungeon/heroes_gauntlet	2012.0	Beastly Fury	normal	1		520C
+05-shb/dungeon/heroes_gauntlet	2051.8	Beastly Fury	normal	1		520C
+05-shb/dungeon/heroes_gauntlet	2182.5	Beastly Fury	normal	1		520C
+05-shb/dungeon/heroes_gauntlet	2198.7	Beastly Fury	normal	1		520C
+05-shb/dungeon/heroes_gauntlet	2240.2	Beastly Fury	normal	1		520C
+05-shb/dungeon/holminster_switch	112.0	The Path Of Light	normal	1		3DC5
+05-shb/dungeon/holminster_switch	154.2	The Path Of Light	normal	1		3DC5
+05-shb/dungeon/holminster_switch	202.8	The Path Of Light	normal	1		3DC5
+05-shb/dungeon/holminster_switch	261.3	The Path Of Light	normal	1		3DC5
+05-shb/dungeon/holminster_switch	523.6	Scold's Bridle	normal	1		3DD0
+05-shb/dungeon/holminster_switch	548.3	Scold's Bridle	normal	1		3DD0
+05-shb/dungeon/holminster_switch	594.8	Scold's Bridle	normal	1		3DD0
+05-shb/dungeon/holminster_switch	602.0	Scold's Bridle	normal	1		3DD0
+05-shb/dungeon/holminster_switch	619.2	Scold's Bridle	normal	1		3DD0
+05-shb/dungeon/holminster_switch	1012.5	Scavenger's Daughter	normal	1		3DD8
+05-shb/dungeon/holminster_switch	1225.6	Scavenger's Daughter	normal	1		3DD8
+05-shb/dungeon/malikahs_well	1015.0	Intestinal Crank	normal	1		3CF1
+05-shb/dungeon/malikahs_well	2105.6	Intestinal Crank	normal	1		3CF1
+05-shb/dungeon/malikahs_well	2119.7	Intestinal Crank	normal	1		3CF1
+05-shb/dungeon/malikahs_well	2133.8	Intestinal Crank	normal	1		3CF1
+05-shb/dungeon/malikahs_well	2212.4	Intestinal Crank	normal	1		3CF1
+05-shb/dungeon/malikahs_well	2226.5	Intestinal Crank	normal	1		3CF1
+05-shb/dungeon/malikahs_well	2240.6	Intestinal Crank	normal	1		3CF1
+05-shb/dungeon/matoyas_relict	1066.7	Stone Age	normal	1		5491
+05-shb/dungeon/matoyas_relict	1133.5	Stone Age	normal	1		5491
+05-shb/dungeon/matoyas_relict	1200.3	Stone Age	normal	1		5491
+05-shb/dungeon/matoyas_relict	3011.3	Tender Loin	normal	1		5913
+05-shb/dungeon/matoyas_relict	3172.7	Tender Loin	normal	1		5913
+05-shb/dungeon/matoyas_relict	3186.8	Tender Loin	normal	1		5913
+05-shb/dungeon/matoyas_relict	3249.6	Tender Loin	normal	1		5913
+05-shb/dungeon/matoyas_relict	3263.7	Tender Loin	normal	1		5913
+05-shb/dungeon/mt_gulg	147.2	Cyclone Wing	normal	1		3CFC
+05-shb/dungeon/mt_gulg	197.0	Cyclone Wing	normal	1		3CFC
+05-shb/dungeon/mt_gulg	239.8	Cyclone Wing	normal	1		3CFC
+05-shb/dungeon/mt_gulg	283.0	Cyclone Wing	normal	1		3CFC
+05-shb/dungeon/mt_gulg	514.5	Sacrament Of Penance	normal	1		3D0B
+05-shb/dungeon/mt_gulg	636.9	Sacrament Of Penance	normal	1		3D0B
+05-shb/dungeon/mt_gulg	1014.0	Orison Fortissimo	normal	1		3D14
+05-shb/dungeon/mt_gulg	1107.7	Orison Fortissimo	normal	1		3D14
+05-shb/dungeon/mt_gulg	1158.6	Orison Fortissimo	normal	1		3D14
+05-shb/dungeon/paglthan	36.8	Electric Burst	normal	1		5C4D
+05-shb/dungeon/paglthan	84.2	Electric Burst	normal	1		5C4D
+05-shb/dungeon/paglthan	127.6	Electric Burst	normal	1		5C4D
+05-shb/dungeon/paglthan	2010.0	Twisted Scream	normal	1		5B47
+05-shb/dungeon/paglthan	2071.0	Twisted Scream	normal	1		5B47
+05-shb/dungeon/paglthan	2131.6	Gigaflare	normal	1		5B57
+05-shb/dungeon/paglthan	2168.1	Twisted Scream	normal	1		5B47
+05-shb/dungeon/paglthan	2241.6	Gigaflare	normal	1		5B57
+05-shb/dungeon/qitana_ravel	127.2	Lozatl's Scorn	normal	1		3C8B
+05-shb/dungeon/qitana_ravel	173.2	Lozatl's Scorn	normal	1		3C8B
+05-shb/dungeon/qitana_ravel	228.1	Lozatl's Scorn	normal	1		3C8B
+05-shb/dungeon/qitana_ravel	525.7	Soundwave	normal	1		3C92
+05-shb/dungeon/qitana_ravel	542.2	Subsonics	normal	1		3C93
+05-shb/dungeon/qitana_ravel	559.8	Soundwave	normal	1		3C92
+05-shb/dungeon/qitana_ravel	588.0	Subsonics	normal	1		3C93
+05-shb/dungeon/qitana_ravel	605.6	Soundwave	normal	1		3C92
+05-shb/dungeon/qitana_ravel	636.9	Subsonics	normal	1		3C93
+05-shb/dungeon/qitana_ravel	654.5	Soundwave	normal	1		3C92
+05-shb/dungeon/qitana_ravel	1036.1	Glossolalia	normal	1		3C9B
+05-shb/dungeon/qitana_ravel	1193.1	Glossolalia	normal	1		3C9B
+05-shb/dungeon/qitana_ravel	1202.3	Glossolalia	normal	1		3C9B
+05-shb/dungeon/the_grand_cosmos	119.4	Immortal Anathema	normal	1		49A3
+05-shb/dungeon/the_grand_cosmos	183.6	Immortal Anathema	normal	1		49A3
+05-shb/dungeon/the_grand_cosmos	252.9	Immortal Anathema	normal	1		49A3
+05-shb/dungeon/the_grand_cosmos	522.3	Ode To Lost Love	normal	1		471C
+05-shb/dungeon/the_grand_cosmos	562.1	Ode To Lost Love	normal	1		471C
+05-shb/dungeon/the_grand_cosmos	594.5	Ode To Lost Love	normal	1		471C
+05-shb/dungeon/the_grand_cosmos	653.7	Ode To Lost Love	normal	1		471C
+05-shb/dungeon/the_grand_cosmos	691.1	Ode To Lost Love	normal	1		471C
+05-shb/dungeon/the_grand_cosmos	1122.9	Culling Blade	normal	1		4765
+05-shb/dungeon/the_grand_cosmos	1226.1	Culling Blade	normal	1		4765
+05-shb/dungeon/twinning	117.6	Beastly Roar	normal	1		3D64
+05-shb/dungeon/twinning	149.3	Beastly Roar	normal	1		3D64
+05-shb/dungeon/twinning	1105.9	High-Tension Discharger	normal	1		3DFC
+05-shb/trial/diamond_weapon-ex	21.3	Diamond Rain	normal	1		5FA7
+05-shb/trial/diamond_weapon-ex	104.8	Diamond Rain	normal	1		5FA7
+05-shb/trial/diamond_weapon-ex	210.0	Outrage	normal	1		5FBC
+05-shb/trial/diamond_weapon-ex	218.2	Outrage	normal	1		5FBC
+05-shb/trial/diamond_weapon-ex	250.4	Outrage	normal	1		5FBC
+05-shb/trial/diamond_weapon-ex	291.1	Outrage	normal	1		5FBC
+05-shb/trial/diamond_weapon-ex	333.7	Outrage	normal	1		5FBC
+05-shb/trial/diamond_weapon-ex	382.4	Outrage	normal	1		5FBC
+05-shb/trial/diamond_weapon-ex	501.3	Diamond Rain	normal	1		5FA7
+05-shb/trial/diamond_weapon-ex	597.8	Diamond Rain	normal	1		5FA7
+05-shb/trial/diamond_weapon-ex	700.2	Diamond Rain	normal	1		5FA7
+05-shb/trial/diamond_weapon	11.0	Diamond Rain	normal	1		5FA7
+05-shb/trial/diamond_weapon	91.2	Diamond Rain	normal	1		5FA7
+05-shb/trial/diamond_weapon	186.3	Outrage	normal	1		5FD7
+05-shb/trial/diamond_weapon	245.0	Outrage	normal	1		5FD7
+05-shb/trial/diamond_weapon	446.8	Diamond Rain	normal	1		5FA7
+05-shb/trial/emerald_weapon-ex	28.2	Optimized Ultima	normal	1		55B1/5B10
+05-shb/trial/emerald_weapon-ex	160.3	Optimized Ultima	normal	1		55B1/5B10
+05-shb/trial/emerald_weapon-ex	278.1	Optimized Ultima	normal	1		55B1/5B10
+05-shb/trial/emerald_weapon-ex	1135.4	Optimized Ultima	normal	1		5B10/55B1
+05-shb/trial/emerald_weapon	73.9	Optimized Ultima	normal	1		5555/5556/5B0F
+05-shb/trial/emerald_weapon	284.2	Optimized Ultima	normal	1		5556/5555/5B0F
+05-shb/trial/emerald_weapon	308.7	Optimized Ultima	normal	1		5556/5555/5B0F
+05-shb/trial/emerald_weapon	1157.9	Optimized Ultima	normal	1		5B0F/5555/5556
+05-shb/trial/hades-ex	259.7	Quake III	normal	1		47B8
+05-shb/trial/hades-ex	277.5	Annihilation	normal	1		47BF
+05-shb/trial/hades-ex	307.6	Annihilation	normal	1		47BF
+05-shb/trial/hades-ex	531.2	Blight	bleed	1		47CC
+05-shb/trial/hades-ex	561.9	Shadow Flare	normal	1		47D0
+05-shb/trial/hades-ex	580.8	Shadow Flare	normal	1		47D0
+05-shb/trial/hades-ex	1311.2	Gigantomachy	normal	1		47F3
+05-shb/trial/hades-ex	1323.8	Quadrastrike Tower	bleed	1		47F6
+05-shb/trial/hades-ex	1369.0	Gigantomachy	normal	1		47F3
+05-shb/trial/hades-ex	1381.7	Quadrastrike Tower	bleed	1		47F6
+05-shb/trial/hades	680.8	Titanomachy	normal	1		4180
+05-shb/trial/hades	729.8	Titanomachy	normal	1		4180
+05-shb/trial/hades	780.1	Titanomachy	normal	1		4180
+05-shb/trial/hades	1002.0	Titanomachy	normal	1		4180
+05-shb/trial/hades	1039.0	Titanomachy	normal	1		4180
+05-shb/trial/innocence-ex	17.0	Shadowreaver	normal	1		3EEA
+05-shb/trial/innocence-ex	144.0	Shadowreaver	normal	1		3EEA
+05-shb/trial/innocence-ex	336.0	Shadowreaver	normal	1		3EEA
+05-shb/trial/innocence-ex	469.9	Shadowreaver	normal	1		3EEA
+05-shb/trial/innocence-ex	523.2	Shadowreaver	normal	1		3EEA
+05-shb/trial/innocence-ex	703.9	Shadowreaver	normal	1		3EEA
+05-shb/trial/innocence	15.0	Realmrazer	normal	1		3E9A
+05-shb/trial/innocence	111.5	Realmrazer	normal	1		3E9A
+05-shb/trial/innocence	439.3	Shadowreaver	normal	1		3EEA
+05-shb/trial/innocence	676.8	Shadowreaver	normal	1		3EEA
+05-shb/trial/ruby_weapon-ex	14.5	Optimized Ultima	normal	1		4ABE
+05-shb/trial/ruby_weapon-ex	134.7	Optimized Ultima	normal	1		4ABE
+05-shb/trial/ruby_weapon-ex	196.9	Optimized Ultima	normal	1		4ABE
+05-shb/trial/ruby_weapon-ex	253.3	Optimized Ultima	normal	1		4ABE
+05-shb/trial/ruby_weapon-ex	314.3	Optimized Ultima	normal	1		4ABE
+05-shb/trial/ruby_weapon-ex	375.5	Optimized Ultima	normal	1		4ABE
+05-shb/trial/ruby_weapon-ex	431.7	Optimized Ultima	normal	1		4ABE
+05-shb/trial/ruby_weapon-ex	1235.1	Outrage	normal	1		4B04
+05-shb/trial/ruby_weapon-ex	1245.2	Outrage	normal	1		4B04
+05-shb/trial/ruby_weapon	24.1	Optimized Ultima	normal	1		4AA8
+05-shb/trial/ruby_weapon	79.7	Optimized Ultima	normal	1		4AA8
+05-shb/trial/ruby_weapon	186.0	Optimized Ultima	normal	1		4AA8
+05-shb/trial/ruby_weapon	233.9	Optimized Ultima	normal	1		4AA8
+05-shb/trial/ruby_weapon	1181.9	Outrage	normal	1		4AC8
+05-shb/trial/ruby_weapon	1192.0	Outrage	normal	1		4AC8
+05-shb/trial/ruby_weapon	1202.1	Outrage	normal	1		4AC8
+05-shb/trial/ruby_weapon	1230.7	Outrage	normal	1		4AC8
+05-shb/trial/shiva-un	117.6	Absolute Zero	normal	1		5370
+05-shb/trial/shiva-un	127.0	Absolute Zero	normal	1		5370
+05-shb/trial/shiva-un	140.5	Absolute Zero	normal	1		5370
+05-shb/trial/shiva-un	149.9	Absolute Zero	normal	1		5370
+05-shb/trial/shiva-un	163.4	Absolute Zero	normal	1		5370
+05-shb/trial/shiva-un	173.8	Absolute Zero	normal	1		5370
+05-shb/trial/shiva-un	642.6	Absolute Zero	normal	1		5370
+05-shb/trial/shiva-un	652.0	Absolute Zero	normal	1		5370
+05-shb/trial/shiva-un	665.5	Absolute Zero	normal	1		5370
+05-shb/trial/shiva-un	674.9	Absolute Zero	normal	1		5370
+05-shb/trial/shiva-un	688.4	Absolute Zero	normal	1		5370
+05-shb/trial/shiva-un	698.8	Absolute Zero	normal	1		5370
+05-shb/trial/shiva-un	908.6	Absolute Zero	normal	1		5370
+05-shb/trial/shiva-un	920.2	Absolute Zero	normal	1		5370
+05-shb/trial/shiva-un	1117.8	Absolute Zero	normal	1		5370
+05-shb/trial/shiva-un	1125.6	Absolute Zero	normal	1		5370
+05-shb/trial/shiva-un	1133.0	Absolute Zero	normal	1		5370
+05-shb/trial/shiva-un	1138.0	Absolute Zero	normal	1		5370
+05-shb/trial/titan-un	27.5	Tumult	normal	4	52	58F8
+05-shb/trial/titan-un	79.5	Tumult	normal	4		58F8
+05-shb/trial/titan-un	242.0	Tumult	normal	4	76	58F8
+05-shb/trial/titan-un	317.5	Tumult	normal	4	70	58F8
+05-shb/trial/titan-un	387.3	Tumult	normal	4		
+05-shb/trial/titan-un	544.0	Tumult	normal	4	31	58F8
+05-shb/trial/titan-un	574.9	Tumult	normal	4		58F8
+05-shb/trial/titan-un	715.8	Gaoler Tumult	normal	1	67	5903
+05-shb/trial/titan-un	783.2	Tumult	normal	4	54	58F8
+05-shb/trial/titan-un	837.0	Tumult	normal	4		58F8
+05-shb/trial/titan-un	876.7	Gaoler Tumult	normal	1		5903
+05-shb/trial/titania-ex	12.0	Bright Sabbath	normal	1		3D4B
+05-shb/trial/titania-ex	891.2	Bright Sabbath	normal	1		3D4B
+05-shb/trial/titania-ex	942.2	Bright Sabbath	normal	1		3D4B
+05-shb/trial/titania-ex	1043.7	Bright Sabbath	normal	1		3D4B
+05-shb/trial/titania	12.5	Bright Sabbath	normal	1		3D5C
+05-shb/trial/titania	151.1	Bright Sabbath	normal	1		3D5C
+05-shb/trial/titania	903.3	Bright Sabbath	normal	1		3D5C
+05-shb/trial/titania	949.3	Bright Sabbath	normal	1		3D5C
+05-shb/trial/titania	956.3	Bright Sabbath	normal	1		3D5C
+05-shb/trial/wol-ex	209.0	Elddragon Dive	normal	1		4F0B
+05-shb/trial/wol-ex	1651.4	Elddragon Dive	normal	1		4F0B
+05-shb/trial/wol-ex	2642.4	Elddragon Dive	normal	1		4F0B
+05-shb/trial/wol-ex	3575.7	Elddragon Dive	normal	1		4F0B
+05-shb/trial/wol-ex	3642.3	Elddragon Dive	normal	1		4F0B
+05-shb/trial/wol-ex	4594.3	Elddragon Dive	normal	1		4F0B
+05-shb/trial/wol-ex	4660.9	Elddragon Dive	normal	1		4F0B
+05-shb/trial/wol-ex	8058.2	Elddragon Dive	normal	1		4F0B
+05-shb/trial/wol-ex	9076.9	Elddragon Dive	normal	1		4F0B
+05-shb/trial/wol	139.5	Elddragon Dive	normal	1		4F29
+05-shb/trial/wol	537.3	Elddragon Dive	normal	1		4F29
+05-shb/trial/wol	678.9	Elddragon Dive	normal	1		4F29
+05-shb/trial/wol	772.8	Elddragon Dive	normal	1		4F29
+06-ew/dungeon/aetherfont	111.3	Upsweep	normal	1		823A
+06-ew/dungeon/aetherfont	131.8	Body Slam	normal	1		8237
+06-ew/dungeon/aetherfont	140.5	Upsweep	normal	1		823A
+06-ew/dungeon/aetherfont	154.8	Body Slam	normal	1		8237
+06-ew/dungeon/aetherfont	163.5	Upsweep	normal	1		823A
+06-ew/dungeon/aetherfont	203.2	Body Slam	normal	1		8237
+06-ew/dungeon/aetherfont	211.9	Upsweep	normal	1		823A
+06-ew/dungeon/aetherfont	245.3	Upsweep	normal	1		823A
+06-ew/dungeon/aetherfont	252.4	Upsweep	normal	1		823A
+06-ew/dungeon/aetherfont	264.5	Body Slam	normal	1		8237
+06-ew/dungeon/aetherfont	273.2	Upsweep	normal	1		823A
+06-ew/dungeon/aetherfont	1009.6	Tidal Roar	normal	1		824C
+06-ew/dungeon/aetherfont	1078.8	Tidal Roar	normal	1		824C
+06-ew/dungeon/aetherfont	1178.4	Tidal Roar	normal	1		824C
+06-ew/dungeon/aetherfont	1232.8	Tidal Roar	normal	1		824C
+06-ew/dungeon/aetherfont	1291.1	Tidal Roar	normal	1		824C
+06-ew/dungeon/aloalo_island	1012.4	Made Magic	normal	1		8B94
+06-ew/dungeon/aloalo_island	1031.2	Made Magic	normal	1		8B94
+06-ew/dungeon/aloalo_island	1337.1	Made Magic	normal	1		8B94
+06-ew/dungeon/aloalo_island	1435.3	Made Magic	normal	1		8B94
+06-ew/dungeon/aloalo_island	1738.4	Made Magic	normal	1		8B94
+06-ew/dungeon/aloalo_island	1833.1	Made Magic	normal	1		8B94
+06-ew/dungeon/aloalo_island	2014.0	Tidal Roar	normal	1		8AA5
+06-ew/dungeon/aloalo_island	2867.5	Tidal Roar	normal	1		8AA5
+06-ew/dungeon/aloalo_island	2914.8	Tidal Roar	normal	1		8AA5
+06-ew/dungeon/aloalo_island	3013.4	Made Magic	normal	1		8B94
+06-ew/dungeon/aloalo_island	3032.0	Made Magic	normal	1		8B94
+06-ew/dungeon/aloalo_island	3259.2	Made Magic	normal	1		8B94
+06-ew/dungeon/aloalo_island	3377.4	Made Magic	normal	1		8B94
+06-ew/dungeon/aloalo_island	3544.7	Made Magic	normal	1		8B94
+06-ew/dungeon/aloalo_island	3636.7	Made Magic	normal	1		8B94
+06-ew/dungeon/aloalo_island	4016.2	Inferno Theorem	normal	1		887F
+06-ew/dungeon/aloalo_island	4062.6	Inferno Theorem	normal	1		887F
+06-ew/dungeon/aloalo_island	4314.8	Inferno Theorem	normal	1		887F
+06-ew/dungeon/aloalo_island	4353.1	Inferno Theorem	normal	1		887F
+06-ew/dungeon/aloalo_island	4514.8	Inferno Theorem	normal	1		887F
+06-ew/dungeon/aloalo_island	4558.4	Inferno Theorem	normal	1		887F
+06-ew/dungeon/aloalo_island	4714.4	Inferno Theorem	normal	1		887F
+06-ew/dungeon/aloalo_island	4752.6	Inferno Theorem	normal	1		887F
+06-ew/dungeon/aloalo_island	4915.5	Inferno Theorem	normal	1		887F
+06-ew/dungeon/aloalo_island	4954.9	Inferno Theorem	normal	1		887F
+06-ew/dungeon/aloalo_island	5014.1	Made Magic	normal	1		8B94
+06-ew/dungeon/aloalo_island	5032.8	Made Magic	normal	1		8B94
+06-ew/dungeon/aloalo_island	5254.6	Made Magic	normal	1		8B94
+06-ew/dungeon/aloalo_island	5345.0	Made Magic	normal	1		8B94
+06-ew/dungeon/aloalo_island	5548.3	Made Magic	normal	1		8B94
+06-ew/dungeon/aloalo_island	5639.7	Made Magic	normal	1		8B94
+06-ew/dungeon/aloalo_island	6116.9	Aero IV	normal	1		8929
+06-ew/dungeon/aloalo_island	6343.2	Aero IV	normal	1		8929
+06-ew/dungeon/aloalo_island	6540.5	Aero IV	normal	1		8929
+06-ew/dungeon/aloalo_island	6739.7	Aero IV	normal	1		8929
+06-ew/dungeon/aloalo_island	7011.8	Long-lost Light	normal	1		87BC
+06-ew/dungeon/aloalo_island	7156.7	Long-lost Light	normal	1		87BC
+06-ew/dungeon/aloalo_island	7276.3	Long-lost Light	normal	1		87BC
+06-ew/dungeon/alzadaals_legacy	11.0	Big Wave	bleed	1		6F60
+06-ew/dungeon/alzadaals_legacy	104.4	Big Wave	bleed	1		6F60
+06-ew/dungeon/alzadaals_legacy	1047.4	Diffusion Ray	normal	1		6F1E
+06-ew/dungeon/alzadaals_legacy	1145.1	Diffusion Ray	normal	1		6F1E
+06-ew/dungeon/alzadaals_legacy	1256.6	Diffusion Ray	normal	1		6F1E
+06-ew/dungeon/alzadaals_legacy	2015.2	Billowing Bolts	normal	1		6F70
+06-ew/dungeon/alzadaals_legacy	2061.4	Billowing Bolts	normal	1		6F70
+06-ew/dungeon/alzadaals_legacy	2158.2	Billowing Bolts	normal	1		6F70
+06-ew/dungeon/alzadaals_legacy	2206.5	Billowing Bolts	normal	1		6F70
+06-ew/dungeon/another_aloalo_island-savage	1015.2	Tidal Roar	bleed	1		8AD4
+06-ew/dungeon/another_aloalo_island-savage	1034.0	Bubble Net	normal	1		8AAD/8AC5
+06-ew/dungeon/another_aloalo_island-savage	1164.6	Bubble Net	normal	1		8AC5/8AAD
+06-ew/dungeon/another_aloalo_island-savage	1221.8	Bubble Net	normal	1		8AAD/8AC5
+06-ew/dungeon/another_aloalo_island-savage	1253.7	Bubble Net	normal	1		8AAD/8AC5
+06-ew/dungeon/another_aloalo_island-savage	1325.0	Tidal Roar	bleed	1		8AD4
+06-ew/dungeon/another_aloalo_island-savage	2011.1	Inferno Theorem	normal	1		8C05
+06-ew/dungeon/another_aloalo_island-savage	2112.8	Inferno Theorem	normal	1		8C05
+06-ew/dungeon/another_aloalo_island-savage	2173.7	Inferno Theorem	normal	1		8C05
+06-ew/dungeon/another_aloalo_island-savage	2184.8	Inferno Theorem	normal	1		8C05
+06-ew/dungeon/another_aloalo_island-savage	2256.5	Inferno Theorem	normal	1		8C05
+06-ew/dungeon/another_aloalo_island-savage	2316.8	Inferno Theorem	normal	1		8C05
+06-ew/dungeon/another_aloalo_island-savage	3013.8	Aero IV	normal	1		8966
+06-ew/dungeon/another_aloalo_island-savage	3172.5	Aero IV	normal	1		8966
+06-ew/dungeon/another_aloalo_island-savage	3253.6	Aero IV	normal	1		8966
+06-ew/dungeon/another_aloalo_island-savage	3327.6	Aero IV	normal	1		8966
+06-ew/dungeon/another_aloalo_island-savage	3335.7	Aero IV	normal	1		8966
+06-ew/dungeon/another_aloalo_island	1015.2	Tidal Roar	bleed	1		8AD4
+06-ew/dungeon/another_aloalo_island	1034.0	Bubble Net	normal	1		8AAD/8AC5
+06-ew/dungeon/another_aloalo_island	1164.6	Bubble Net	normal	1		8AC5/8AAD
+06-ew/dungeon/another_aloalo_island	1221.8	Bubble Net	normal	1		8AAD/8AC5
+06-ew/dungeon/another_aloalo_island	1253.7	Bubble Net	normal	1		8AAD/8AC5
+06-ew/dungeon/another_aloalo_island	1325.0	Tidal Roar	bleed	1		8AD4
+06-ew/dungeon/another_aloalo_island	2011.1	Inferno Theorem	normal	1		88AE
+06-ew/dungeon/another_aloalo_island	2112.8	Inferno Theorem	normal	1		88AE
+06-ew/dungeon/another_aloalo_island	2173.7	Inferno Theorem	normal	1		88AE
+06-ew/dungeon/another_aloalo_island	2184.8	Inferno Theorem	normal	1		88AE
+06-ew/dungeon/another_aloalo_island	2256.5	Inferno Theorem	normal	1		88AE
+06-ew/dungeon/another_aloalo_island	2316.8	Inferno Theorem	normal	1		88AE
+06-ew/dungeon/another_aloalo_island	3013.8	Aero IV	normal	1		8949
+06-ew/dungeon/another_aloalo_island	3172.5	Aero IV	normal	1		8949
+06-ew/dungeon/another_aloalo_island	3253.6	Aero IV	normal	1		8949
+06-ew/dungeon/another_aloalo_island	3327.6	Aero IV	normal	1		8949
+06-ew/dungeon/another_aloalo_island	3335.7	Aero IV	normal	1		8949
+06-ew/dungeon/another_mount_rokkon-savage	1012.0	Enkyo	normal	1		8441
+06-ew/dungeon/another_mount_rokkon-savage	1081.7	Enkyo	normal	1		8441
+06-ew/dungeon/another_mount_rokkon-savage	1181.4	Enkyo	normal	1		8441
+06-ew/dungeon/another_mount_rokkon-savage	2014.3	Unenlightenment	bleed	1		8534
+06-ew/dungeon/another_mount_rokkon-savage	2155.7	Unenlightenment	bleed	1		8534
+06-ew/dungeon/another_mount_rokkon-savage	2318.3	Unenlightenment	bleed	1		8534
+06-ew/dungeon/another_mount_rokkon-savage	3016.4	Kenki Release	normal	1		860C
+06-ew/dungeon/another_mount_rokkon-savage	3127.6	Kenki Release	normal	1		860C
+06-ew/dungeon/another_mount_rokkon-savage	3187.1	Kenki Release	normal	1		860C
+06-ew/dungeon/another_mount_rokkon-savage	3251.8	Kenki Release	normal	1		860C
+06-ew/dungeon/another_mount_rokkon-savage	3318.3	Kenki Release	normal	1		860C
+06-ew/dungeon/another_mount_rokkon-savage	3336.8	Kenki Release	normal	1		860C
+06-ew/dungeon/another_mount_rokkon	1012.0	Enkyo	normal	1		841A
+06-ew/dungeon/another_mount_rokkon	1081.7	Enkyo	normal	1		841A
+06-ew/dungeon/another_mount_rokkon	1181.4	Enkyo	normal	1		841A
+06-ew/dungeon/another_mount_rokkon	2014.3	Unenlightenment	bleed	1		8534
+06-ew/dungeon/another_mount_rokkon	2155.7	Unenlightenment	bleed	1		8534
+06-ew/dungeon/another_mount_rokkon	2318.3	Unenlightenment	bleed	1		8534
+06-ew/dungeon/another_mount_rokkon	3016.4	Kenki Release	normal	1		85E0
+06-ew/dungeon/another_mount_rokkon	3127.6	Kenki Release	normal	1		85E0
+06-ew/dungeon/another_mount_rokkon	3187.1	Kenki Release	normal	1		85E0
+06-ew/dungeon/another_mount_rokkon	3251.8	Kenki Release	normal	1		85E0
+06-ew/dungeon/another_mount_rokkon	3318.3	Kenki Release	normal	1		85E0
+06-ew/dungeon/another_mount_rokkon	3336.8	Kenki Release	normal	1		85E0
+06-ew/dungeon/another_sildihn_subterrane-savage	100.9	Total Wash	bleed	1		7773
+06-ew/dungeon/another_sildihn_subterrane-savage	160.1	Total Wash	bleed	1		7773
+06-ew/dungeon/another_sildihn_subterrane-savage	283.1	Total Wash	bleed	1		7773
+06-ew/dungeon/another_sildihn_subterrane-savage	1011.5	Flash of Steel	normal	1		77B3
+06-ew/dungeon/another_sildihn_subterrane-savage	1121.3	Flash of Steel	normal	1		77B3
+06-ew/dungeon/another_sildihn_subterrane-savage	1161.4	Flash of Steel	normal	1		77B3
+06-ew/dungeon/another_sildihn_subterrane-savage	1196.4	Flash of Steel	normal	1		77B3
+06-ew/dungeon/another_sildihn_subterrane-savage	1245.0	Flash of Steel	normal	1		77B3
+06-ew/dungeon/another_sildihn_subterrane-savage	1318.9	Flash of Steel	normal	1		77B3
+06-ew/dungeon/another_sildihn_subterrane-savage	2011.5	Show of Strength	normal	1		76C5
+06-ew/dungeon/another_sildihn_subterrane-savage	2126.8	Show of Strength	normal	1		76C5
+06-ew/dungeon/another_sildihn_subterrane-savage	2240.8	Show of Strength	normal	1		76C5
+06-ew/dungeon/another_sildihn_subterrane-savage	2323.6	Show of Strength	normal	1		76C5
+06-ew/dungeon/another_sildihn_subterrane	100.9	Total Wash	bleed	1		7750
+06-ew/dungeon/another_sildihn_subterrane	160.1	Total Wash	bleed	1		7750
+06-ew/dungeon/another_sildihn_subterrane	283.1	Total Wash	bleed	1		7750
+06-ew/dungeon/another_sildihn_subterrane	1011.5	Flash of Steel	normal	1		7671
+06-ew/dungeon/another_sildihn_subterrane	1121.3	Flash of Steel	normal	1		7671
+06-ew/dungeon/another_sildihn_subterrane	1161.4	Flash of Steel	normal	1		7671
+06-ew/dungeon/another_sildihn_subterrane	1196.4	Flash of Steel	normal	1		7671
+06-ew/dungeon/another_sildihn_subterrane	1245.0	Flash of Steel	normal	1		7671
+06-ew/dungeon/another_sildihn_subterrane	1318.9	Flash of Steel	normal	1		7671
+06-ew/dungeon/another_sildihn_subterrane	2011.5	Show of Strength	normal	1		74AF
+06-ew/dungeon/another_sildihn_subterrane	2126.8	Show of Strength	normal	1		74AF
+06-ew/dungeon/another_sildihn_subterrane	2240.8	Show of Strength	normal	1		74AF
+06-ew/dungeon/another_sildihn_subterrane	2323.6	Show of Strength	normal	1		74AF
+06-ew/dungeon/ktisis_hyperboreia	54.2	Frigid Stomp	normal	1		625D
+06-ew/dungeon/ktisis_hyperboreia	109.2	Frigid Stomp	normal	1		625D
+06-ew/dungeon/ktisis_hyperboreia	184.9	Frigid Stomp	normal	1		625D
+06-ew/dungeon/ktisis_hyperboreia	1099.1	Intimidation	normal	1		648D
+06-ew/dungeon/ktisis_hyperboreia	2013.1	Trismegistos	normal	1		651E
+06-ew/dungeon/ktisis_hyperboreia	2105.0	Trismegistos	normal	1		651E
+06-ew/dungeon/ktisis_hyperboreia	2186.5	Trismegistos	normal	1		651E
+06-ew/dungeon/ktisis_hyperboreia	2194.7	Trismegistos	normal	1		651E
+06-ew/dungeon/lapis_manalis	1037.4	Soul Nebula	normal	1		7A9E
+06-ew/dungeon/lapis_manalis	1111.1	Soul Nebula	normal	1		7A9E
+06-ew/dungeon/lapis_manalis	1182.3	Soul Nebula	normal	1		7A9E
+06-ew/dungeon/lapis_manalis	1264.0	Soul Nebula	normal	1		7A9E
+06-ew/dungeon/lapis_manalis	2015.6	Stygian Deluge	normal	1		79A3
+06-ew/dungeon/lapis_manalis	2513.0	Tsunami	big	1		79A1
+06-ew/dungeon/lapis_manalis	2597.9	Stygian Deluge	normal	1		79A3
+06-ew/dungeon/lapis_manalis	2642.6		normal	1		7986
+06-ew/dungeon/lapis_manalis	2710.3	Stygian Deluge	normal	1		79A3
+06-ew/dungeon/mount_rokkon	1484.9	Kuge Rantsui	normal	1		83AA
+06-ew/dungeon/mount_rokkon	1776.0	Kuge Rantsui	normal	1		83AA
+06-ew/dungeon/mount_rokkon	2011.9	Kenki Release	normal	1		85AD
+06-ew/dungeon/mount_rokkon	2124.2	Kenki Release	normal	1		85AD
+06-ew/dungeon/mount_rokkon	2311.5	Kenki Release	normal	1		85AD
+06-ew/dungeon/mount_rokkon	2389.5	Kenki Release	normal	1		85AD
+06-ew/dungeon/mount_rokkon	2609.0	Kenki Release	normal	1		85AD
+06-ew/dungeon/mount_rokkon	2675.2	Kenki Release	normal	1		85AD
+06-ew/dungeon/mount_rokkon	2918.6	Kenki Release	normal	1		85AD
+06-ew/dungeon/mount_rokkon	2996.6	Kenki Release	normal	1		85AD
+06-ew/dungeon/mount_rokkon	3218.5	Kenki Release	normal	1		85AD
+06-ew/dungeon/mount_rokkon	3284.6	Kenki Release	normal	1		85AD
+06-ew/dungeon/mount_rokkon	4129.8	Kuge Rantsui	normal	1		83AA
+06-ew/dungeon/mount_rokkon	4280.9	Kuge Rantsui	normal	1		83AA
+06-ew/dungeon/mount_rokkon	4474.3	Kuge Rantsui	normal	1		83AA
+06-ew/dungeon/mount_rokkon	5017.6	Unenlightenment	normal	1		8500
+06-ew/dungeon/mount_rokkon	5117.1	Fighting Spirits?	normal	1		84F8
+06-ew/dungeon/mount_rokkon	5417.1	Fighting Spirits	normal	1	30	84F8
+06-ew/dungeon/mount_rokkon	5447.4	Biwa Breaker	normal	5		84FD
+06-ew/dungeon/mount_rokkon	5610.9	Unenlightenment	normal	1		8500
+06-ew/dungeon/mount_rokkon	5676.8	Unenlightenment	normal	1		8500
+06-ew/dungeon/mount_rokkon	5708.8	Unenlightenment	normal	1		8500
+06-ew/dungeon/mount_rokkon	6278.0	Kuge Rantsui	normal	1		83AA
+06-ew/dungeon/mount_rokkon	6486.0	Kuge Rantsui	normal	1		83AA
+06-ew/dungeon/mount_rokkon	7015.7	Enkyo	normal	1		83F5
+06-ew/dungeon/mount_rokkon	7240.3	Enkyo	normal	1		83F5
+06-ew/dungeon/mount_rokkon	7334.4	Enkyo	normal	1		83F5
+06-ew/dungeon/mount_rokkon	7434.4	Enkyo	normal	1		83F5
+06-ew/dungeon/mount_rokkon	7634.4	Enkyo	normal	2		83F5
+06-ew/dungeon/mount_rokkon	7707.5	Enkyo	normal	1		83F5
+06-ew/dungeon/mount_rokkon	7750.2	Enkyo	normal	1		83F5
+06-ew/dungeon/mount_rokkon	7828.2	Enkyo	normal	1		83F5
+06-ew/dungeon/mount_rokkon	8013.0	Flagrant Combustion	normal	1		8042
+06-ew/dungeon/mount_rokkon	8179.9	Flagrant Combustion	normal	2		8042
+06-ew/dungeon/mount_rokkon	8222.7	Flagrant Combustion	normal	1		8042
+06-ew/dungeon/mount_rokkon	8248.0	Flagrant Combustion	normal	1		8042
+06-ew/dungeon/mount_rokkon	8291.1	Flagrant Combustion	normal	1		8042
+06-ew/dungeon/mount_rokkon	8300.2	Flagrant Combustion	normal	1		8042
+06-ew/dungeon/smileton	1054.6	Temper's Flare	normal	1		6743
+06-ew/dungeon/smileton	1140.2	Temper's Flare	normal	1		6743
+06-ew/dungeon/smileton	2011.0	Circular Saw	normal	1		6745
+06-ew/dungeon/smileton	3165.3	Violent Discharge	normal	1		6752
+06-ew/dungeon/smileton	3275.7	Violent Discharge	normal	1		6752
+06-ew/dungeon/stigma_dreamscape	1049.5	Atomic Flame	normal	1		63B4
+06-ew/dungeon/stigma_dreamscape	1119.6	Atomic Flame	normal	1		63B4
+06-ew/dungeon/stigma_dreamscape	2132.5	Atomic Ray	bleed	1		6436
+06-ew/dungeon/stigma_dreamscape	2217.6	Atomic Ray	bleed	1		6436
+06-ew/dungeon/the_aitiascope	1012.0	Frustration	normal	1		6448
+06-ew/dungeon/the_aitiascope	1105.6	Frustration	normal	1		6448
+06-ew/dungeon/the_aitiascope	1138.3	Frustration	normal	1		6448
+06-ew/dungeon/the_aitiascope	1180.8	Frustration	normal	1		6448
+06-ew/dungeon/the_aitiascope	1266.6	Frustration	normal	1		6448
+06-ew/dungeon/the_aitiascope	2012.0	Tartarean Impact	normal	1		6455
+06-ew/dungeon/the_aitiascope	2098.4	Tartarean Impact	normal	1		6455
+06-ew/dungeon/the_aitiascope	2142.4	Tartarean Impact	normal	1		6455
+06-ew/dungeon/the_aitiascope	2188.7	Tartarean Impact	normal	1		6455
+06-ew/dungeon/the_aitiascope	2200.9	Tartarean Impact	normal	1		6455
+06-ew/dungeon/the_aitiascope	3071.8	Entr'acte	normal	1		6465
+06-ew/dungeon/the_aitiascope	4195.1	Entr'acte	normal	1		6465
+06-ew/dungeon/the_aitiascope	4238.9	Entr'acte	normal	1		6465
+06-ew/dungeon/the_aitiascope	4255.1	Entr'acte	normal	1		6465
+06-ew/dungeon/the_aitiascope	5151.6	Entr'acte	normal	1		6465
+06-ew/dungeon/the_aitiascope	5238.9	Entr'acte	normal	1		6465
+06-ew/dungeon/the_aitiascope	5255.1	Entr'acte	normal	1		6465
+06-ew/dungeon/the_dead_ends	1018.1	Miasmata	normal	1		653C
+06-ew/dungeon/the_dead_ends	1080.8	Miasmata	normal	1		653C
+06-ew/dungeon/the_dead_ends	1181.0	Miasmata	normal	1		653C
+06-ew/dungeon/the_dead_ends	2012.0	Decimation	normal	1		6550
+06-ew/dungeon/the_dead_ends	2171.3	Decimation	normal	1		6550
+06-ew/dungeon/the_dead_ends	2194.6	Decimation	normal	1		6550
+06-ew/dungeon/the_dead_ends	3013.5	Warm Glow	normal	1		655E
+06-ew/dungeon/the_dead_ends	3055.2	Warm Glow	normal	1		655E
+06-ew/dungeon/the_dead_ends	3103.3	Warm Glow	normal	1		655E
+06-ew/dungeon/the_dead_ends	3183.1	Warm Glow	normal	1		655E
+06-ew/dungeon/the_dead_ends	3194.3	Warm Glow	normal	1		655E
+06-ew/dungeon/the_dead_ends	3284.4	Warm Glow	normal	1		655E
+06-ew/dungeon/the_dead_ends	3295.6	Warm Glow	normal	1		655E
+06-ew/dungeon/the_fell_court_of_troia	2016.5	Eye of Troia	normal	1		747A
+06-ew/dungeon/the_fell_court_of_troia	2089.4	Eye of Troia	normal	1		747A
+06-ew/dungeon/the_fell_court_of_troia	2179.6	Eye of Troia	normal	1		747A
+06-ew/dungeon/the_fell_court_of_troia	3005.1		bleed	1		7631
+06-ew/dungeon/the_fell_court_of_troia	3009.1	Cursed Echo	bleed	1		7631
+06-ew/dungeon/the_fell_court_of_troia	3301.5	Cursed Echo	bleed	1		7631
+06-ew/dungeon/the_lunar_subterrane	1120.6	Abyssal Outburst	normal	1		87DE
+06-ew/dungeon/the_lunar_subterrane	1129.7	Abyssal Outburst	normal	1		87DE
+06-ew/dungeon/the_lunar_subterrane	2014.5	Sandblast	normal	1		87FD
+06-ew/dungeon/the_lunar_subterrane	2083.0	Sandblast	normal	1		87FD
+06-ew/dungeon/the_lunar_subterrane	2143.3	Sandblast	normal	1		87FD
+06-ew/dungeon/the_lunar_subterrane	2203.6	Sandblast	normal	1		87FD
+06-ew/dungeon/the_lunar_subterrane	2263.9	Sandblast	normal	1		87FD
+06-ew/dungeon/the_lunar_subterrane	2324.2	Sandblast	normal	1		87FD
+06-ew/dungeon/the_lunar_subterrane	3012.3	Old Magic	normal	1		88C3
+06-ew/dungeon/the_lunar_subterrane	3123.2	Old Magic	normal	1		88C3
+06-ew/dungeon/the_lunar_subterrane	3212.3	Old Magic	normal	1		88C3
+06-ew/dungeon/the_sildihn_subterrane	1024.7	Exploding Catapult?	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	1224.7	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	1246.1	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	1265.7	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	1272.8	Subterranean Shudder	normal	1		74D2
+06-ew/dungeon/the_sildihn_subterrane	1292.7	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	1316.5	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	1347.4	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	1382.7	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	1389.8	Subterranean Shudder	normal	1		74D2
+06-ew/dungeon/the_sildihn_subterrane	1410.1	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	1456.7	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	1487.6	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	1522.9	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	1530.0	Subterranean Shudder	normal	1		74D2
+06-ew/dungeon/the_sildihn_subterrane	1550.3	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	2019.7	Subterranean Shudder	normal	1		74D2
+06-ew/dungeon/the_sildihn_subterrane	2042.3	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	2063.6	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	2083.2	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	2104.8	Subterranean Shudder	normal	1		74D2
+06-ew/dungeon/the_sildihn_subterrane	2136.3	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	2167.2	Subterranean Shudder	normal	1		74D2
+06-ew/dungeon/the_sildihn_subterrane	2190.7	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	2235.8	Subterranean Shudder	normal	1		74D2
+06-ew/dungeon/the_sildihn_subterrane	3019.1	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	3040.4	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	3060.0	Subterranean Shudder	normal	1		74D2
+06-ew/dungeon/the_sildihn_subterrane	3067.1	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	3260.0	Subterranean Shudder	normal	1		74D2
+06-ew/dungeon/the_sildihn_subterrane	3267.1	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	3285.2	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	3306.8	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	3343.5	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	3374.4	Subterranean Shudder	normal	1		74D2
+06-ew/dungeon/the_sildihn_subterrane	3381.5	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	3399.6	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	3442.8	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	3479.2	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	3510.1	Subterranean Shudder	normal	1		74D2
+06-ew/dungeon/the_sildihn_subterrane	3517.2	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	3535.3	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	4060.0	Subterranean Shudder	normal	1		74D2
+06-ew/dungeon/the_sildihn_subterrane	4067.1	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	4086.1	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	4109.8	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	4140.7	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	4174.9	Subterranean Shudder	normal	1		74D2
+06-ew/dungeon/the_sildihn_subterrane	4182.0	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	4201.1	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	4245.5	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	4276.4	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	4310.7	Subterranean Shudder	normal	1		74D2
+06-ew/dungeon/the_sildihn_subterrane	4317.8	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	4336.9	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	5020.1	Subterranean Shudder	normal	1		74D2
+06-ew/dungeon/the_sildihn_subterrane	5040.2	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	5061.5	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	5081.1	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	5102.7	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	5139.3	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	5170.2	Subterranean Shudder	normal	1		74D2
+06-ew/dungeon/the_sildihn_subterrane	5190.9	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	5234.3	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	5270.9	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	5301.8	Subterranean Shudder	normal	1		74D2
+06-ew/dungeon/the_sildihn_subterrane	5322.5	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	6020.1	Subterranean Shudder	normal	1		74D2
+06-ew/dungeon/the_sildihn_subterrane	6049.5	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	6070.8	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	6090.4	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	6116.2	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	6147.1	Subterranean Shudder	normal	1		74D2
+06-ew/dungeon/the_sildihn_subterrane	6176.4	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	6221.8	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	6252.7	Subterranean Shudder	normal	1		74D2
+06-ew/dungeon/the_sildihn_subterrane	6282.0	Exploding Catapult	normal	1		74C7
+06-ew/dungeon/the_sildihn_subterrane	7014.3	Total Wash	normal	1		772C
+06-ew/dungeon/the_sildihn_subterrane	7148.5	Total Wash	normal	1		772C
+06-ew/dungeon/the_sildihn_subterrane	7245.0	Total Wash	normal	1		772C
+06-ew/dungeon/the_sildihn_subterrane	7326.6	Total Wash	normal	1		772C
+06-ew/dungeon/the_sildihn_subterrane	7407.7	Total Wash	normal	1		772C
+06-ew/dungeon/the_sildihn_subterrane	8012.0	Flash of Steel	normal	1		7656
+06-ew/dungeon/the_sildihn_subterrane	8198.2	Flash of Steel	normal	1		7656
+06-ew/dungeon/the_sildihn_subterrane	8291.1	Flash of Steel	normal	1		7656
+06-ew/dungeon/the_sildihn_subterrane	9015.6	Show of Strength	normal	1		74AE
+06-ew/dungeon/the_sildihn_subterrane	10015.6	Show of Strength	normal	1		74AE
+06-ew/dungeon/the_sildihn_subterrane	10141.9	Show of Strength	normal	1		74AE
+06-ew/dungeon/the_sildihn_subterrane	10233.2	Show of Strength	normal	1		74AE
+06-ew/dungeon/the_sildihn_subterrane	10299.3	Show of Strength	normal	1		74AE
+06-ew/dungeon/the_sildihn_subterrane	10357.0	Show of Strength	normal	1		74AE
+06-ew/dungeon/the_sildihn_subterrane	11015.6	Show of Strength	normal	1		74AE
+06-ew/dungeon/the_sildihn_subterrane	11097.7	Show of Strength	normal	1		74AE
+06-ew/dungeon/the_sildihn_subterrane	11213.7	Show of Strength	normal	1		74AE
+06-ew/dungeon/the_sildihn_subterrane	11258.0	Show of Strength	normal	1		74AE
+06-ew/dungeon/the_sildihn_subterrane	11332.8	Show of Strength	normal	1		74AE
+06-ew/dungeon/the_sildihn_subterrane	11376.7	Show of Strength	normal	1		74AE
+06-ew/dungeon/the_sildihn_subterrane	12015.6	Show of Strength	normal	1		74AE
+06-ew/dungeon/the_sildihn_subterrane	12146.1	Show of Strength	normal	1		74AE
+06-ew/dungeon/the_sildihn_subterrane	12239.4	Show of Strength	normal	1		74AE
+06-ew/dungeon/the_sildihn_subterrane	12307.6	Show of Strength	normal	1		74AE
+06-ew/dungeon/the_sildihn_subterrane	12367.1	Show of Strength	normal	1		74AE
+06-ew/dungeon/the_sildihn_subterrane	13016.8	Cogwheel	normal	1		70EB
+06-ew/dungeon/the_sildihn_subterrane	13221.4	Cogwheel	normal	1		70EB
+06-ew/dungeon/the_sildihn_subterrane	13253.2	Cogwheel	normal	1		70EB
+06-ew/dungeon/the_sildihn_subterrane	13308.8	Cogwheel	normal	1		70EB
+06-ew/dungeon/the_tower_of_babil	1009.7	Thermal Suppression	normal	1		62FA
+06-ew/dungeon/the_tower_of_babil	1227.0	Thermal Suppression	normal	1		62FA
+06-ew/dungeon/the_tower_of_babil	1294.9	Thermal Suppression	normal	1		62FA
+06-ew/dungeon/the_tower_of_babil	2029.8	Mega Graviton	normal	1		6300
+06-ew/dungeon/the_tower_of_babil	2302.1	Mega Graviton	normal	1		6300
+06-ew/dungeon/the_tower_of_zot	2009.8	Samsara	normal	1		62B9
+06-ew/dungeon/the_tower_of_zot	2067.0	Samsara	normal	1		62B9
+06-ew/dungeon/the_tower_of_zot	2121.3	Samsara	normal	1		62B9
+06-ew/dungeon/vanaspati	12.1	Note of Despair	normal	1		6238
+06-ew/dungeon/vanaspati	72.1	Note of Despair	normal	1		6238
+06-ew/dungeon/vanaspati	149.3	Note of Despair	normal	1		6238
+06-ew/dungeon/vanaspati	1011.2	Meaningless Destruction	normal	1		6241
+06-ew/dungeon/vanaspati	1080.7	Meaningless Destruction	normal	1		6241
+06-ew/dungeon/vanaspati	1162.4	Meaningless Destruction	normal	1		6241
+06-ew/dungeon/vanaspati	2010.1	Flames of Decay	normal	1		6252
+06-ew/dungeon/vanaspati	2136.2	Flames of Decay	normal	1		6252
+06-ew/dungeon/vanaspati	2187.7	Flames of Decay	normal	1		6252
+06-ew/trial/asura	11.3	Lower Realm	normal	1		8CA1
+06-ew/trial/asura	228.8	Lower Realm	normal	1		8CA1
+06-ew/trial/asura	406.6	Lower Realm	normal	1		8CA1
+06-ew/trial/barbariccia-ex	15.1	Void Aero IV	normal	1		7570
+06-ew/trial/barbariccia-ex	85.8	Void Aero IV	normal	1	139	7570
+06-ew/trial/barbariccia-ex	130.7	Void Aero IV	normal	1	95	7570
+06-ew/trial/barbariccia-ex	225.2	Knuckle Drum	big	1	68	7598
+06-ew/trial/barbariccia-ex	293.3	Knuckle Drum	big	1		7598
+06-ew/trial/barbariccia-ex	373.8	Void Aero IV	normal	1	106	7570
+06-ew/trial/barbariccia-ex	439.9	Void Aero IV	normal	1	40	7570
+06-ew/trial/barbariccia-ex	479.4	Knuckle Drum	big	1	100	7598
+06-ew/trial/barbariccia-ex	579.2	Knuckle Drum	big	1		7598
+06-ew/trial/barbariccia-ex	658.6	Void Aero IV	normal	1		7570
+06-ew/trial/barbariccia	15.1	Void Aero IV	normal	1		75B6
+06-ew/trial/barbariccia	88.6	Void Aero IV	normal	1		75B6
+06-ew/trial/barbariccia	168.5	Void Aero IV	normal	1	127	75B6
+06-ew/trial/barbariccia	295.7	Knuckle Drum	big	1	36	7597
+06-ew/trial/barbariccia	331.3	Knuckle Drum	big	1	52	7597
+06-ew/trial/barbariccia	383.6	Knuckle Drum	big	1	44	7597
+06-ew/trial/barbariccia	428.0	Knuckle Drum	big	1	18	7597
+06-ew/trial/barbariccia	446.3	Knuckle Drum	big	1	47	7597
+06-ew/trial/barbariccia	493.0	Knuckle Drum	big	1	36	7597
+06-ew/trial/barbariccia	528.6	Knuckle Drum	big	1	53	7597
+06-ew/trial/barbariccia	581.5	Knuckle Drum	big	1	44	7597
+06-ew/trial/barbariccia	625.6	Knuckle Drum	big	1	18	7597
+06-ew/trial/barbariccia	643.9	Knuckle Drum	big	1	47	7597
+06-ew/trial/barbariccia	690.7	Knuckle Drum	big	1		7597
+06-ew/trial/endsinger-ex	11.7	Elegeia Unforgotten	normal	1	63	6FF6
+06-ew/trial/endsinger-ex	29.9	Elegeia Unforgotten	normal	1	45	6FF6
+06-ew/trial/endsinger-ex	74.5	Telos	big	1		702E
+06-ew/trial/endsinger-ex	96.8	Elegeia Unforgotten	normal	1		6FF6
+06-ew/trial/endsinger-ex	363.1	Telos	big	1		702E
+06-ew/trial/endsinger-ex	387.4	Elegeia Unforgotten	normal	1		6FF6
+06-ew/trial/endsinger-ex	599.8	Telos	big	1	47	702E
+06-ew/trial/endsinger-ex	647.2	Telos	big	1		702E
+06-ew/trial/endsinger	13.7	Elegeia	normal	1		662C/6682
+06-ew/trial/endsinger	36.9	Elegeia	normal	1		662C/6682
+06-ew/trial/endsinger	132.2	Elegeia Unforgotten	normal	1		6682/662C
+06-ew/trial/endsinger	185.6	Elegeia Unforgotten	normal	1		6682/662C
+06-ew/trial/endsinger	313.1	Elegeia Unforgotten	normal	1		6682/662C
+06-ew/trial/endsinger	332.3	Elegeia Unforgotten	normal	1		6682/662C
+06-ew/trial/endsinger	464.0	Elegeia	normal	1		662C/6682
+06-ew/trial/endsinger	576.7	Elegeia	normal	1		662C/6682
+06-ew/trial/golbez-ex	44.6	Binding Cold	bleed	1	92	84B3
+06-ew/trial/golbez-ex	99.7	Binding Cold	bleed	1	37	84B3
+06-ew/trial/golbez-ex	136.4	Black Fang	big	1		8471
+06-ew/trial/golbez-ex	548.5	Binding Cold	bleed	1		84B3
+06-ew/trial/golbez-ex	748.5	Binding Cold	bleed	1		84B3
+06-ew/trial/golbez-ex	1029.1	Binding Cold	bleed	1		84B3
+06-ew/trial/golbez-ex	1082.1	Binding Cold	bleed	1		84B3
+06-ew/trial/golbez-ex	1687.1	Binding Cold	bleed	1		84B3
+06-ew/trial/golbez-ex	2009.3	Binding Cold	bleed	1		84B3
+06-ew/trial/golbez-ex	2022.5	Binding Cold	bleed	1		84B3
+06-ew/trial/golbez	97.1	Binding Cold	bleed	1	36	84B2
+06-ew/trial/golbez	132.6	Black Fang	big	1		8471
+06-ew/trial/golbez	340.1	Binding Cold	bleed	1		84B2
+06-ew/trial/golbez	522.0	Binding Cold	bleed	1		84B2
+06-ew/trial/hydaelyn-ex	16.0	Heros's Radiance	normal	1		65C1
+06-ew/trial/hydaelyn-ex	56.4	Magos's Radiance/Mousa's Scorn?	normal	1		65C2/65C0
+06-ew/trial/hydaelyn-ex	156.4	Magos's Radiance	normal	1		65C2
+06-ew/trial/hydaelyn-ex	296.9	Magos's Radiance	normal	1		65C2
+06-ew/trial/hydaelyn-ex	1468.8	Halo	normal	1		65A5
+06-ew/trial/hydaelyn-ex	1544.6	Halo	normal	1		65A5
+06-ew/trial/hydaelyn-ex	1585.5	Mousa's Scorn/Magos's Radiance?	normal	1		65C0/65C2
+06-ew/trial/hydaelyn-ex	1743.6	Magos's Radiance	normal	1		65C2
+06-ew/trial/hydaelyn-ex	1976.3	Magos's Radiance	normal	1		65C2
+06-ew/trial/hydaelyn	16.1	Heros's Radiance	normal	1		65D7
+06-ew/trial/hydaelyn	74.2	Magos's Radiance	normal	1		65D8
+06-ew/trial/hydaelyn	129.5	Magos's Radiance?	normal	1		65D8
+06-ew/trial/hydaelyn	329.5	Magos's Radiance	normal	1		65D8
+06-ew/trial/hydaelyn	1000.0	Exodus	normal	1		65BB
+06-ew/trial/hydaelyn	2077.2	Magos's Radiance	normal	1		65D8
+06-ew/trial/hydaelyn	3136.9	Magos's Radiance	normal	1		65D8
+06-ew/trial/hydaelyn	3186.5	Radiant Halo	normal	1		65D0
+06-ew/trial/rubicante-ex	12.0	Inferno	normal	1		7D2C
+06-ew/trial/rubicante-ex	152.6	Inferno	normal	1		7D2C
+06-ew/trial/rubicante-ex	1009.8	Blazing Rapture	big	1		7D07
+06-ew/trial/rubicante-ex	1190.2	Inferno	normal	1		7D2C
+06-ew/trial/rubicante	12.0	Inferno	normal	1		7CEA
+06-ew/trial/rubicante	2000.0	Blazing Rapture	big	1		7CD2
+06-ew/trial/rubicante	2201.7	Inferno	normal	1		7CEA
+06-ew/trial/sephirot-un	11.2	Tiferet	normal	1		7695
+06-ew/trial/sephirot-un	17.4	Tiferet	normal	1		7695
+06-ew/trial/sephirot-un	29.7	Tiferet	normal	1		7695
+06-ew/trial/sephirot-un	49.2	Tiferet	normal	1		7695
+06-ew/trial/sephirot-un	53.3	Tiferet	normal	1		7695
+06-ew/trial/sephirot-un	70.9	Tiferet	normal	1		7695
+06-ew/trial/sephirot-un	85.5	Tiferet	normal	1		7695
+06-ew/trial/sephirot-un	89.6	Tiferet	normal	1		7695
+06-ew/trial/sephirot-un	106.0	Tiferet	normal	1		7695
+06-ew/trial/sephirot-un	125.5	Tiferet	normal	1		7695
+06-ew/trial/sephirot-un	129.6	Tiferet	normal	1		7695
+06-ew/trial/sephirot-un	147.2	Tiferet	normal	1		7695
+06-ew/trial/sephirot-un	161.8	Tiferet	normal	1		7695
+06-ew/trial/sephirot-un	165.9	Tiferet	normal	1		7695
+06-ew/trial/sephirot-un	182.3	Tiferet	normal	1		
+06-ew/trial/sephirot-un	201.8	Tiferet	normal	1		
+06-ew/trial/sephirot-un	205.9	Tiferet	normal	1		
+06-ew/trial/sophia-un	310.7	Cintamani	normal	2	51	7DBF
+06-ew/trial/sophia-un	361.5	Cintamani	normal	2	21	7DBF
+06-ew/trial/sophia-un	382.0	Cintamani	normal	3	47	7DBF
+06-ew/trial/sophia-un	429.3	Cintamani	normal	3	78	7DBF
+06-ew/trial/sophia-un	507.1	Cintamani	normal	3	74	7DBF
+06-ew/trial/sophia-un	581.5	Cintamani	normal	3	69	7DBF
+06-ew/trial/sophia-un	650.9	Cintamani	normal	3		
+06-ew/trial/thordan-un	63.3	Ancient Quaga	normal	1		89C4
+06-ew/trial/thordan-un	192.4	Holiest Of Holy	normal	1		89D4
+06-ew/trial/thordan-un	212.7	Holiest Of Holy	normal	1		89D4
+06-ew/trial/thordan-un	275.2	Holiest Of Holy	normal	1		89D4
+06-ew/trial/thordan-un	295.4	Holiest Of Holy	normal	1		89D4
+06-ew/trial/thordan-un	455.8	Ultimate End	big	1		89CD
+06-ew/trial/thordan-un	516.6	Ancient Quaga	normal	1		89C4
+06-ew/trial/thordan-un	656.8	Ancient Quaga	normal	1		89C4
+06-ew/trial/thordan-un	668.0	Ancient Quaga	normal	1		89C4
+06-ew/trial/thordan-un	693.4	Holiest Of Holy	normal	1		89D4
+06-ew/trial/thordan-un	724.6	Pure Of Soul	normal	1		89F0/89F1
+06-ew/trial/thordan-un	750.7	Ancient Quaga	normal	1		89C4
+06-ew/trial/ultima-un	115.9	Tank Purge	big	1	49	6EF9
+06-ew/trial/ultima-un	164.8	Tank Purge	big	1	48	6EF9
+06-ew/trial/ultima-un	212.5	Tank Purge	big	1	103	6EF9
+06-ew/trial/ultima-un	315.3	Tank Purge	big	1	62	6EF9
+06-ew/trial/ultima-un	377.2	Tank Purge	big	1	107	6EF9
+06-ew/trial/ultima-un	483.8	Tank Purge	big	1		6EF9
+06-ew/trial/ultima-un	658.7	Tank Purge?	big	1		6EF9
+06-ew/trial/ultima-un	810.6	Tank Purge	big	1		6EF9
+06-ew/trial/ultima-un	1045.9	Tank Purge	big	1		6EF9
+06-ew/trial/zeromus-ex	158.1	Big Bang	bleed	1		8B4C
+06-ew/trial/zeromus-ex	288.0	Big Crunch	bleed	1		8B4D
+06-ew/trial/zeromus-ex	1006.0	Rend the Rift	normal	1	17	8C0D
+06-ew/trial/zeromus-ex	1023.1	Nostalgia	big	1	92	8B6B
+06-ew/trial/zeromus-ex	1114.7	Nostalgia	big	1		8B6B
+06-ew/trial/zeromus	145.8	Big Bang	normal	1		8B03
+06-ew/trial/zeromus	319.9	Big Crunch	normal	1		8B04
+06-ew/trial/zeromus	1023.3	Nostalgia	big	1	59	8B1A
+06-ew/trial/zeromus	1082.1	Nostalgia	big	1		8B1A
+06-ew/trial/zodiark-ex	10.8	Kokytos	big	1		6C60
+06-ew/trial/zodiark-ex	106.1	Phobos	bleed	1		67F0
+06-ew/trial/zodiark-ex	693.9	Phobos	bleed	1		67F0
+07-dt/dungeon/alexandria	1111.5	Cytolysis	normal	1		8E23
+07-dt/dungeon/alexandria	2019.7	Disassembly	normal	1		8DE3
+07-dt/dungeon/alexandria	2063.7	Disassembly	normal	1		8DE3
+07-dt/dungeon/alexandria	2109.4	Disassembly	normal	1		8DE3
+07-dt/dungeon/alexandria	3010.1	Disruption	normal	1		8F9D
+07-dt/dungeon/alexandria	3147.4		normal	1		8FB5
+07-dt/dungeon/alexandria	3242.6	Disruption	normal	1		8F9D
+07-dt/dungeon/ihuykatumu	1010.1	Punutiy Press	normal	1		8E8C
+07-dt/dungeon/ihuykatumu	1165.2	Punutiy Press	normal	1		8E8C
+07-dt/dungeon/ihuykatumu	1234.0	Punutiy Press	normal	1		8E8C
+07-dt/dungeon/ihuykatumu	1246.2	Punutiy Press	normal	1		8E8C
+07-dt/dungeon/ihuykatumu	3040.2	High Wind	normal	1		8DF5
+07-dt/dungeon/ihuykatumu	3117.2	High Wind	normal	1		8DF5
+07-dt/dungeon/ihuykatumu	3223.0	High Wind	normal	1		8DF5
+07-dt/dungeon/meso-terminal	1009.1	Medicine Field	normal	1		AB16
+07-dt/dungeon/meso-terminal	1108.3	Medicine Field	normal	1		AB16
+07-dt/dungeon/meso-terminal	2011.8	Head-splitting Roar	normal	1		AA3B
+07-dt/dungeon/meso-terminal	2104.8	Head-splitting Roar	normal	1		AA3B
+07-dt/dungeon/meso-terminal	3010.1	Recollection	normal	1		AB31
+07-dt/dungeon/meso-terminal	3216.2	Recollection	normal	1		AB31
+07-dt/dungeon/mistwake	1011.1	Earthquake	normal	1		A93F
+07-dt/dungeon/mistwake	1040.2	Earthquake	normal	1		A93F
+07-dt/dungeon/mistwake	1115.9	Earthquake	normal	1		A93F
+07-dt/dungeon/mistwake	1124.0	Earthquake	normal	1		A93F
+07-dt/dungeon/mistwake	1182.6	Earthquake	normal	1		A93F
+07-dt/dungeon/mistwake	1211.6	Earthquake	normal	1		A93F
+07-dt/dungeon/mistwake	2041.9	Bio II	normal	1		B120
+07-dt/dungeon/mistwake	2068.8	Thunder IV	normal	1		B126
+07-dt/dungeon/mistwake	2127.2	Bio II	normal	1		B120
+07-dt/dungeon/mistwake	2154.2	Thunder IV	normal	1		B126
+07-dt/dungeon/mistwake	3011.1	Thunderspark	normal	1		B0EB
+07-dt/dungeon/mistwake	3092.5	Thunderspark	normal	1		B0EB
+07-dt/dungeon/mistwake	3181.6	Thunderspark	normal	1		B0EB
+07-dt/dungeon/origenics	1011.1	Strident Shriek	normal	1		8EA7
+07-dt/dungeon/origenics	1071.9	Strident Shriek	normal	1		8EA7
+07-dt/dungeon/origenics	1128.7	Strident Shriek	normal	1		8EA7
+07-dt/dungeon/origenics	2012.1	Electrowave	normal	1		8E13
+07-dt/dungeon/origenics	2209.0	Electrowave	normal	1		8E13
+07-dt/dungeon/origenics	3011.1	Psychic Wave	normal	1		8E54
+07-dt/dungeon/origenics	3173.7	Psychic Wave	normal	1		8E54
+07-dt/dungeon/origenics	3209.6	Psychic Wave	normal	1		8E54
+07-dt/dungeon/skydeep-cenote	1011.1	Immersion	normal	1		8F83
+07-dt/dungeon/skydeep-cenote	1136.1	Immersion	normal	1		8F83
+07-dt/dungeon/skydeep-cenote	2013.1	Dynamic Dominance	normal	1		8E60
+07-dt/dungeon/skydeep-cenote	2106.7	Dynamic Dominance	normal	1		8E60
+07-dt/dungeon/strayborough-deadwalk	1011.1	Malicious Mist	normal	1		8EB1
+07-dt/dungeon/strayborough-deadwalk	1151.3	Malicious Mist	normal	1		8EB1
+07-dt/dungeon/strayborough-deadwalk	1172.1	Malicious Mist	normal	1		8EB1
+07-dt/dungeon/strayborough-deadwalk	2140.5	Sordid Steam	normal	1		8F75
+07-dt/dungeon/strayborough-deadwalk	3070.4	Malicious Mist	bleed	1		9130
+07-dt/dungeon/the_underkeep	1010.1	Chilling Chirp	normal	1		A633
+07-dt/dungeon/the_underkeep	1050.4	Chilling Chirp	normal	1		A633
+07-dt/dungeon/the_underkeep	1128.6	Chilling Chirp	normal	1		A633
+07-dt/dungeon/the_underkeep	1195.2	Chilling Chirp	normal	1		A633
+07-dt/dungeon/the_underkeep	2010.1	Field of Scorn	normal	1		A653
+07-dt/dungeon/the_underkeep	2117.7	Field of Scorn	normal	1		A653
+07-dt/dungeon/the_underkeep	2151.7	Field of Scorn	normal	1		A653
+07-dt/dungeon/the_underkeep	3011.1	Entropic Sphere	normal	1		A61D
+07-dt/dungeon/the_underkeep	3117.8	Entropic Sphere	normal	1		A61D
+07-dt/dungeon/the_underkeep	3193.3	Entropic Sphere	normal	1		A61D
+07-dt/dungeon/the_underkeep	3270.7	Entropic Sphere	normal	1		A61D
+07-dt/dungeon/vanguard	1011.0	Electrowave	normal	1		8EDB
+07-dt/dungeon/vanguard	1053.9	Electrowave	normal	1		8EDB
+07-dt/dungeon/vanguard	1140.0	Electrowave	normal	1		8EDB
+07-dt/dungeon/vanguard	2011.1	Electrowave	normal	1		9129
+07-dt/dungeon/vanguard	2138.9	Electrowave	normal	1		9129
+07-dt/dungeon/vanguard	2213.3	Electrowave	normal	1		9129
+07-dt/dungeon/vanguard	3011.1	Electrothermia	normal	1		8EF2
+07-dt/dungeon/vanguard	3076.7	Electrothermia	normal	1		8EF2
+07-dt/dungeon/vanguard	3611.5	Screech	normal	1		8EF4
+07-dt/dungeon/worqor-zormor	1014.1	Frosting Fracas	normal	1		8DB8
+07-dt/dungeon/worqor-zormor	1145.5	Frosting Fracas	normal	1		8DB8
+07-dt/dungeon/worqor-zormor	1187.3	Frosting Fracas	normal	1		8DB8
+07-dt/dungeon/worqor-zormor	1197.9	Frosting Fracas	normal	1		8DB8
+07-dt/dungeon/worqor-zormor	2009.1	Wind Unbound	normal	1		8DBA
+07-dt/dungeon/worqor-zormor	2084.6	Wind Unbound	normal	1		8DBA
+07-dt/dungeon/worqor-zormor	2130.6	Wind Unbound	normal	1		8DBA
+07-dt/dungeon/worqor-zormor	2139.7	Wind Unbound	normal	1		8DBA
+07-dt/dungeon/worqor-zormor	2179.9	Wind Unbound	normal	1		8DBA
+07-dt/dungeon/worqor-zormor	2226.2	Wind Unbound	normal	1		8DBA
+07-dt/dungeon/worqor-zormor	3010.1	Heaving Haymaker	normal	1		8DAD
+07-dt/dungeon/worqor-zormor	3550.7	Enduring Glory	big	1		8DE0
+07-dt/dungeon/worqor-zormor	3640.8	Heaving Haymaker	normal	1		8DAD
+07-dt/dungeon/worqor-zormor	3668.2	Heaving Haymaker	normal	1		8DAD
+07-dt/dungeon/yuweyawata	1010.1	Electrical Overload	normal	1	100	9EBB
+07-dt/dungeon/yuweyawata	1071.0	Sparking Fissure	normal	1	40	A133/9EB7
+07-dt/dungeon/yuweyawata	1079.0	Sparking Fissure	normal	1	32	9EB7/A133
+07-dt/dungeon/yuweyawata	1088.1	Sparking Fissure	normal	1	22	9EB7/A133
+07-dt/dungeon/yuweyawata	1110.5	Sparking Fissure	big	1		A12A
+07-dt/dungeon/yuweyawata	1169.7	Electrical Overload	normal	1		9EBB
+07-dt/dungeon/yuweyawata	2019.0	Free Spirits	normal	1	68	9EC0/9EBF
+07-dt/dungeon/yuweyawata	2086.5	Necrohazard	big	1		9EC6
+07-dt/dungeon/yuweyawata	2096.8	Bloodburst	normal	1		9EC7
+07-dt/dungeon/yuweyawata	2106.9	Free Spirits	normal	1		9EC0/9EBF
+07-dt/dungeon/yuweyawata	2153.6	Bloodburst	normal	1		9EC7
+07-dt/dungeon/yuweyawata	2162.7	Bloodburst	normal	1		9EC7
+07-dt/dungeon/yuweyawata	3027.5	Leporine Loaf	normal	1		9E9B
+07-dt/dungeon/yuweyawata	3562.6	Sonic Howl	normal	1		9EAA
+07-dt/dungeon/yuweyawata	3571.7	Sonic Howl	normal	1		9EAA
+07-dt/trial/byakko-un	10.9	Storm Pulse	normal	1		9BFD
+07-dt/trial/byakko-un	65.8	Storm Pulse	normal	1		9BFD
+07-dt/trial/byakko-un	103.4	Storm Pulse	normal	1		9BFD
+07-dt/trial/byakko-un	133.0	Storm Pulse	normal	1	132	9BFD
+07-dt/trial/byakko-un	265.1	Fell Swoop	big	1	76	9C1B
+07-dt/trial/byakko-un	341.4	Storm Pulse	normal	2	95	9BFD
+07-dt/trial/byakko-un	436.5	Storm Pulse	normal	2	38	9BFD
+07-dt/trial/byakko-un	474.5	Storm Pulse	normal	2	70	9BFD
+07-dt/trial/byakko-un	544.5	Storm Pulse	normal	2	38	9BFD
+07-dt/trial/byakko-un	582.4	Storm Pulse	normal	2	44	9BFD
+07-dt/trial/byakko-un	626.2	Storm Pulse	normal	2	54	9BFD
+07-dt/trial/byakko-un	680.2	Storm Pulse	normal	4		9BFD
+07-dt/trial/enuo-ex	14.2	Meteorain	normal	1		C381
+07-dt/trial/enuo-ex	141.2	Meteorain	normal	1		C381
+07-dt/trial/enuo-ex	519.7	Almagest	normal	1		C334
+07-dt/trial/enuo-ex	664.2	Almagest	normal	1		C334
+07-dt/trial/enuo-ex	774.7	Almagest	normal	1		C334
+07-dt/trial/enuo-ex	862.3	Meteorain	normal	1		C381
+07-dt/trial/enuo-ex	872.4	Meteorain	normal	1		C381
+07-dt/trial/enuo	14.4	Meteorain	normal	1		C333
+07-dt/trial/enuo	148.6	Meteorain	normal	1		C333
+07-dt/trial/enuo	499.6	Lightless World	big	6		C327
+07-dt/trial/enuo	526.0	Almagest	normal	1		C308
+07-dt/trial/enuo	575.3	Almagest	normal	1		C308
+07-dt/trial/enuo	666.1	Meteorain	normal	1		C333
+07-dt/trial/enuo	723.3	Almagest	normal	1		C308
+07-dt/trial/enuo	773.4	Meteorain	normal	1		C333
+07-dt/trial/enuo	784.5	Almagest	normal	1		C308
+07-dt/trial/necron-ex	28.8	Fear of Death	normal	1	111	AE06
+07-dt/trial/necron-ex	92.7	Fear of Death	normal	1	47	AE06
+07-dt/trial/necron-ex	140.1	Grand Cross	big	1	111	AE18
+07-dt/trial/necron-ex	184.0	Neutron Ring	normal	1	67	AE1F
+07-dt/trial/necron-ex	250.7	Darkness of Eternity	big	1		AE24
+07-dt/trial/necron-ex	1217.2	Fear of Death	normal	1	72	AE06
+07-dt/trial/necron-ex	1289.2	Grand Cross	big	1		AE18
+07-dt/trial/necron-ex	1333.3	Neutron Ring	normal	1		AE1F
+07-dt/trial/queen-eternal-ex	59.7	Virtual Shift	big	1	99	A019/A01A/A01B
+07-dt/trial/queen-eternal-ex	100.9	World Shatter	normal	1	58	A01C/7692
+07-dt/trial/queen-eternal-ex	145.9	Royal Domain	normal	1	13	A04E
+07-dt/trial/queen-eternal-ex	159.1	Virtual Shift	big	1		A01A/A019/A01B
+07-dt/trial/queen-eternal-ex	241.8	World Shatter	normal	1	89	A01C/7692
+07-dt/trial/queen-eternal-ex	330.7	Virtual Shift	big	1		A01B/A019/A01A
+07-dt/trial/queen-eternal-ex	414.5	World Shatter	normal	1		A01C/7692
+07-dt/trial/queen-eternal-ex	443.6	Royal Domain	normal	1		A04E
+07-dt/trial/queen-eternal-ex	468.8	Royal Domain	normal	1		A04E
+07-dt/trial/queen-eternal-ex	1039.8	Radical Shift	big	1	19	A04F
+07-dt/trial/queen-eternal-ex	1058.9	Radical Shift	big	1	41	A04F
+07-dt/trial/queen-eternal-ex	1072.0	World Shatter	normal	1	27	7692/A01C
+07-dt/trial/queen-eternal-ex	1099.4	Dying Memory	normal	8	16	A059
+07-dt/trial/queen-eternal-ex	1115.2	Royal Banishment	normal	8	32	A05A
+07-dt/trial/queen-eternal-ex	1147.4	Radical Shift	big	1	19	A04F
+07-dt/trial/queen-eternal-ex	1166.5	Radical Shift	big	1		A04F
+07-dt/trial/queen-eternal-ex	1179.6	World Shatter	normal	1		7692/A01C
+07-dt/trial/queen-eternal	28.9	Aethertithe	normal	3		8EFC
+07-dt/trial/queen-eternal	112.9	Virtual Shift	normal	1	82	8EFE/8EFF/8F00
+07-dt/trial/queen-eternal	178.5	Virtual Shift	normal	1	16	8F00/8EFE/8EFF
+07-dt/trial/queen-eternal	194.8	Aethertithe	normal	3		8EFC
+07-dt/trial/queen-eternal	245.7	Virtual Shift?	normal	1		8EFF/8EFE/8F00
+07-dt/trial/queen-eternal	404.7	Virtual Shift	normal	1		8EFF/8EFE/8F00
+07-dt/trial/queen-eternal	468.5	Virtual Shift	normal	1		8F00/8EFE/8EFF
+07-dt/trial/queen-eternal	600.0	Absolute Authority	normal	1	63	9A6B
+07-dt/trial/queen-eternal	662.8	Aethertithe	normal	3	110	8EFC
+07-dt/trial/queen-eternal	772.9	Aethertithe	normal	3		8EFC
+07-dt/trial/queen-eternal	918.7	Absolute Authority	normal	1	109	9A6B
+07-dt/trial/queen-eternal	1028.1	Royal Banishment AoE	normal	5	19	8F24
+07-dt/trial/queen-eternal	1047.4	Royal Banishment AoE	normal	5	47	8F24
+07-dt/trial/queen-eternal	1093.9	Royal Banishment AoE	normal	5	19	8F24
+07-dt/trial/queen-eternal	1113.2	Royal Banishment AoE	normal	5		8F24
+07-dt/trial/seiryu-un	12.5	Fifth Element	normal	1		ABBA
+07-dt/trial/seiryu-un	466.5	Fifth Element	normal	1		ABBA
+07-dt/trial/seiryu-un	558.6	Fifth Element	normal	1		ABBA
+07-dt/trial/seiryu-un	599.0	Fifth Element	normal	1		ABBA
+07-dt/trial/seiryu-un	633.3	Fifth Element	normal	1		ABBA
+07-dt/trial/seiryu-un	697.1	Fifth Element	normal	1		ABBA
+07-dt/trial/seiryu-un	777.6	Fifth Element	normal	1		ABBA
+07-dt/trial/seiryu-un	817.0	Fifth Element	normal	1		ABBA
+07-dt/trial/seiryu-un	857.6	Fifth Element	normal	1		ABBA
+07-dt/trial/seiryu-un	876.9	Fifth Element	normal	1		ABBA
+07-dt/trial/seiryu-un	883.9	Fifth Element	normal	1		ABBA
+07-dt/trial/suzaku-un	9.5	Screams Of The Damned	normal	1		A7FC
+07-dt/trial/suzaku-un	90.8	Screams Of The Damned	normal	1		A7FC
+07-dt/trial/suzaku-un	187.7	Southron Star	normal	1		A807
+07-dt/trial/suzaku-un	383.7	Southron Star	normal	1		A807
+07-dt/trial/suzaku-un	428.2	Southron Star	normal	1		A807
+07-dt/trial/suzaku-un	570.3	Southron Star	normal	1		A807
+07-dt/trial/suzaku-un	624.8	Southron Star	normal	1		A807
+07-dt/trial/suzaku-un	650.8	Southron Star	normal	1		A807
+07-dt/trial/suzaku-un	707.6	Southron Star	normal	1		A807
+07-dt/trial/tsukuyomi-un	15.4	Reprimand	normal	1		B12E
+07-dt/trial/tsukuyomi-un	246.8	Reprimand	normal	1		B12E
+07-dt/trial/tsukuyomi-un	546.5	Reprimand	normal	1		B12E
+07-dt/trial/tsukuyomi-un	1222.9	Reprimand	normal	1		B12E
+07-dt/trial/tsukuyomi-un	1404.0	Reprimand	normal	1		B12E
+07-dt/trial/tsukuyomi-un	1471.7	Reprimand	normal	1		B12E
+07-dt/trial/tsukuyomi-un	1478.7	Reprimand	normal	1		B12E
+07-dt/trial/tsukuyomi-un	1547.2	Reprimand	normal	1		B12E
+07-dt/trial/tsukuyomi-un	1554.4	Reprimand	normal	1		B12E
+07-dt/trial/valigarmanda-ex	40.7		bleed	1		95C4
+07-dt/trial/valigarmanda-ex	54.8	Triscourge	normal	1		8FE7
+07-dt/trial/valigarmanda-ex	195.0	Ruin Foretold	normal	1		9692
+07-dt/trial/valigarmanda-ex	1006.7	Tulidisaster	normal	1		9008
+07-dt/trial/valigarmanda-ex	2005.7		bleed	1		95C3
+07-dt/trial/valigarmanda-ex	2019.8	Triscourge	normal	1		8FE7
+07-dt/trial/valigarmanda-ex	3005.7		bleed	1		8FD1
+07-dt/trial/valigarmanda-ex	3019.8	Triscourge	normal	1		8FE7
+07-dt/trial/valigarmanda-ex	4007.0	Wrath Unfurled	normal	1		9945
+07-dt/trial/valigarmanda	582.8	Disaster Zone	normal	1		8D46/8D44
+07-dt/trial/valigarmanda	686.7	Disaster Zone	normal	1		8D44/8D46
+07-dt/trial/valigarmanda	695.8	Ruin Foretold	normal	1		9691
+07-dt/trial/valigarmanda	1094.5	Disaster Zone	normal	1		8D44/8D46
+07-dt/trial/valigarmanda	1173.0	Disaster Zone	normal	1		8D46/8D44
+07-dt/trial/valigarmanda	1195.8	Ruin Foretold	normal	1		9691
+07-dt/trial/valigarmanda	2091.2	Disaster Zone	normal	1		8D46/8D44
+07-dt/trial/valigarmanda	2197.1	Disaster Zone	normal	1		8D44/8D46
+07-dt/trial/valigarmanda	2588.3	Disaster Zone	normal	1		8D44/8D46
+07-dt/trial/valigarmanda	2698.3	Disaster Zone	normal	1		8D46/8D44
+07-dt/trial/zelenia-ex	11.4	Thorned Catharsis	normal	1	145	A89E
+07-dt/trial/zelenia-ex	155.9	Perfumed Quietus	big	1		A8CD
+07-dt/trial/zelenia-ex	207.0	Thorned Catharsis	normal	1		A89E
+07-dt/trial/zelenia-ex	286.2	Thorned Catharsis	normal	1		A89E
+07-dt/trial/zelenia-ex	390.1	Thorned Catharsis	normal	1		A89E
+07-dt/trial/zelenia-ex	569.9	Thorned Catharsis	normal	1		A89E
+07-dt/trial/zoraal-ja-ex	16.0	Actualize	normal	1		9398
+07-dt/trial/zoraal-ja-ex	74.2	Dawn Of An Age	normal	1		9397
+07-dt/trial/zoraal-ja-ex	151.4	Actualize	normal	1		9398
+07-dt/trial/zoraal-ja-ex	202.4	Actualize	normal	1		9398
+07-dt/trial/zoraal-ja-ex	286.3	Dawn Of An Age	normal	1		9397
+07-dt/trial/zoraal-ja-ex	390.5	Actualize	normal	1		9398
+07-dt/trial/zoraal-ja-ex	526.8	Dawn Of An Age	normal	1		9397
+07-dt/trial/zoraal-ja-ex	616.9	Actualize	normal	1		9398
+07-dt/trial/zoraal-ja	13.8	Soul Overflow	normal	1		934B
+07-dt/trial/zoraal-ja	47.2	Soul Overflow	normal	1		934B
+07-dt/trial/zoraal-ja	64.3	Calamity's Edge	normal	1		934C
+07-dt/trial/zoraal-ja	115.4	Soul Overflow	normal	1		934B
+07-dt/trial/zoraal-ja	126.5	Calamity's Edge	normal	1		934C
+07-dt/trial/zoraal-ja	175.3	Calamity's Edge	normal	1	125	934C
+07-dt/trial/zoraal-ja	300.0	Soul Overflow	big	1		9370
+07-dt/trial/zoraal-ja	433.3	Dawn Of An Age	normal	1		9354
+07-dt/trial/zoraal-ja	549.0	Actualize	normal	1		9356
+07-dt/trial/zoraal-ja	602.3	Dawn Of An Age	normal	1		9354
+07-dt/trial/zoraal-ja	735.9	Actualize	normal	1		9356
+07-dt/trial/zoraal-ja	789.7	Dawn Of An Age	normal	1		9354

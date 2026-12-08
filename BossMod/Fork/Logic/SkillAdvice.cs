@@ -6,13 +6,15 @@ namespace BossMod.Fork;
 public enum IncomingKind { Raidwide, Tankbuster }
 
 // TargetName: who a tankbuster is on (null = unknown or everyone). Hits: how many hits in a row (1 = single).
-public readonly record struct IncomingHit(IncomingKind Kind, double SecondsLeft, string? TargetName = null, bool TargetIsMe = false, int Hits = 1);
+// Big / Bleed / NextBigIn come from the fight data (RaidwideProfile): NextBigIn = seconds until the next big or multi-hit raidwide, 0 = none known.
+public readonly record struct IncomingHit(IncomingKind Kind, double SecondsLeft, string? TargetName = null, bool TargetIsMe = false, int Hits = 1, bool Big = false, bool Bleed = false, float NextBigIn = 0);
 
 public readonly record struct PartyHp(string Name, float HpFraction, bool IsMe);
 
 public readonly record struct SkillSuggestion(uint ActionId, string Text, double? SecondsLeft);
 
-public readonly record struct Skill(uint ActionId, string Name, int MinLevel);
+// Cooldown: seconds; Strong: worth saving for a big or multi-hit raidwide
+public readonly record struct Skill(uint ActionId, string Name, int MinLevel, float Cooldown = 0, bool Strong = false);
 
 public static class SkillAdvice
 {
@@ -22,13 +24,13 @@ public static class SkillAdvice
     public static class Whm
     {
         public static readonly Skill Benediction = new(140, "BENEDICTION", 50);
-        public static readonly Skill Asylum = new(3569, "ASYLUM", 52);
+        public static readonly Skill Asylum = new(3569, "ASYLUM", 52, 90);
         public static readonly Skill Tetragrammaton = new(3570, "TETRAGRAMMATON", 60);
         public static readonly Skill DivineBenison = new(7432, "DIVINE BENISON", 66);
-        public static readonly Skill PlenaryIndulgence = new(7433, "PLENARY INDULGENCE", 70);
-        public static readonly Skill Temperance = new(16536, "TEMPERANCE", 80);
+        public static readonly Skill PlenaryIndulgence = new(7433, "PLENARY INDULGENCE", 70, 60);
+        public static readonly Skill Temperance = new(16536, "TEMPERANCE", 80, 120, Strong: true);
         public static readonly Skill Aquaveil = new(25861, "AQUAVEIL", 86);
-        public static readonly Skill LiturgyOfTheBell = new(25862, "LITURGY OF THE BELL", 90);
+        public static readonly Skill LiturgyOfTheBell = new(25862, "LITURGY OF THE BELL", 90, 180, Strong: true);
 
         public static readonly Skill[] All = [Benediction, Asylum, Tetragrammaton, DivineBenison, PlenaryIndulgence, Temperance, Aquaveil, LiturgyOfTheBell];
 
@@ -37,6 +39,8 @@ public static class SkillAdvice
         private static readonly Skill[] MultiHit = [LiturgyOfTheBell, Temperance, Asylum, PlenaryIndulgence];
         // One hit: Temperance (less damage taken, more healing), then Plenary Indulgence (bonus on your next heals).
         private static readonly Skill[] SingleHit = [Temperance, PlenaryIndulgence, LiturgyOfTheBell];
+        // Raidwide that leaves a bleed: healing over time first (bleed ticks don't set off Liturgy).
+        private static readonly Skill[] Bleed = [Asylum, Temperance, PlenaryIndulgence];
         // Tankbuster on another player: shields and mitigation on them.
         private static readonly Skill[] Buster = [Aquaveil, DivineBenison];
 
@@ -83,16 +87,22 @@ public static class SkillAdvice
             }
             if (raidwide is { } rw)
             {
+                bool big = false, bleed = false;
                 foreach (var h in hits)
                 {
                     if (h.Kind == IncomingKind.Raidwide && h.SecondsLeft >= rw.SecondsLeft - 0.5 && h.SecondsLeft <= rw.SecondsLeft + MultiHitWindow)
                     {
                         raidwideHits += Math.Max(1, h.Hits);
+                        big |= h.Big;
+                        bleed |= h.Bleed;
                     }
                 }
-                foreach (var s in raidwideHits > 1 ? MultiHit : SingleHit)
+                var heavy = big || raidwideHits > 1;
+                // a plain raidwide with a big or multi-hit one coming before a strong cooldown would be back: save it
+                bool Saved(Skill s) => s.Strong && !heavy && rw.NextBigIn > 0 && rw.NextBigIn < s.Cooldown;
+                foreach (var s in raidwideHits > 1 ? MultiHit : bleed ? Bleed : SingleHit)
                 {
-                    if (Usable(s))
+                    if (Usable(s) && !Saved(s))
                     {
                         return new(s.ActionId, s.Name, rw.SecondsLeft);
                     }
