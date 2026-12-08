@@ -148,6 +148,33 @@ public sealed class CalloutOverlay : IDisposable
             }
         }
 
+        // casts the module wants interrupted, for jobs that have an interrupt (tanks: Interject; Bard/Machinist/Dancer: Head Graze)
+        if (pc.Role == Role.Tank || pc.Class.GetClassCategory() == ClassCategory.PhysRanged)
+        {
+            foreach (var e in hints.PotentialTargets)
+            {
+                if (e.ShouldBeInterrupted && e.Actor.CastInfo is { Interruptible: true } cast && !e.Actor.IsDead && e.Actor.IsTargetable)
+                {
+                    _signals.Add(new(CalloutId.Interrupt, cast.NPCRemainingTime));
+                    break;
+                }
+            }
+        }
+
+        // a priority add the module wants killed first (higher priority than the boss), unless you're already on it
+        AIHints.Enemy? kill = null;
+        foreach (var e in hints.PotentialTargets)
+        {
+            if (e.Priority > 0 && e.Actor != module.PrimaryActor && !e.Actor.IsDead && e.Actor.IsTargetable && (kill == null || e.Priority > kill.Priority))
+            {
+                kill = e;
+            }
+        }
+        if (kill != null && pc.TargetID != kill.Actor.InstanceID)
+        {
+            _signals.Add(new(CalloutId.KillAdds, null, $"KILL: {CalloutLogic.Shorten(kill.Actor.Name, 18)}"));
+        }
+
         var slotOrZero = slot < 0 ? 0 : slot;
         foreach (var c in module.Components)
         {

@@ -28,6 +28,18 @@ public enum CalloutId
     BaitAway, // a baited AoE is on you: take it away from the party
     StopEverything, // pyretic-style debuff: no moving, casting or attacking when it goes off
     DontMove, // don't move when it goes off (attacking is fine)
+    GrabTether, // take a tether onto yourself
+    StretchTether, // move away from the tether's other end until it's safe
+    PassTether, // give your tether to someone else
+    BreakTether, // move far enough apart to snap it
+    Interrupt, // an interruptible cast that should be stopped (only for jobs that have an interrupt)
+    Provoke, // tank swap: provoke the boss
+    PassAggro, // tank swap: let the other tank take it (Shirk)
+    HealToFull, // Doom and similar: you (or someone) must be at full HP before it runs out
+    CleanseYourself, // a debuff you have to get cleansed
+    KillAdds, // a priority target is up (text carries its name); off by default
+    Hide, // line of sight: get behind something
+    Kite, // something chases you: keep moving and lead it away
     Esuna, // a party member has a debuff you can cleanse (text carries their name)
     Custom, // free text from a module hint we couldn't map; shown but not spoken
 }
@@ -62,6 +74,18 @@ public static class CalloutLogic
         CalloutId.Hit => "HIT!",
         CalloutId.BaitAway => "AWAY FROM PARTY",
         CalloutId.Esuna => "ESUNA",
+        CalloutId.GrabTether => "GRAB TETHER",
+        CalloutId.StretchTether => "STRETCH TETHER",
+        CalloutId.PassTether => "PASS TETHER",
+        CalloutId.BreakTether => "BREAK TETHER",
+        CalloutId.Interrupt => "INTERRUPT",
+        CalloutId.Provoke => "PROVOKE",
+        CalloutId.PassAggro => "PASS AGGRO",
+        CalloutId.HealToFull => "HEAL TO FULL",
+        CalloutId.CleanseYourself => "CLEANSE YOURSELF",
+        CalloutId.KillAdds => "KILL ADDS",
+        CalloutId.Hide => "HIDE",
+        CalloutId.Kite => "KITE",
         _ => "",
     };
 
@@ -69,7 +93,7 @@ public static class CalloutLogic
     {
         CalloutId.Stack or CalloutId.StackOnYou or CalloutId.GetIn or CalloutId.Tower => CalloutKind.Stack,
         CalloutId.Spread or CalloutId.BaitAway => CalloutKind.Spread,
-        CalloutId.LookAway or CalloutId.LookAt or CalloutId.StopEverything or CalloutId.DontMove or CalloutId.Esuna or CalloutId.Knockback or CalloutId.Tankbuster or CalloutId.Raidwide => CalloutKind.Special,
+        CalloutId.LookAway or CalloutId.LookAt or CalloutId.StopEverything or CalloutId.DontMove or CalloutId.Esuna or CalloutId.GrabTether or CalloutId.StretchTether or CalloutId.PassTether or CalloutId.BreakTether or CalloutId.Interrupt or CalloutId.Provoke or CalloutId.PassAggro or CalloutId.HealToFull or CalloutId.CleanseYourself or CalloutId.KillAdds or CalloutId.Knockback or CalloutId.Tankbuster or CalloutId.Raidwide => CalloutKind.Special,
         _ => CalloutKind.Move,
     };
 
@@ -80,12 +104,19 @@ public static class CalloutLogic
         CalloutId.GetOut => 90,
         CalloutId.StopEverything or CalloutId.DontMove or CalloutId.Move => 85, // getting these wrong usually kills you
         CalloutId.LookAway or CalloutId.LookAt => 80,
+        CalloutId.Hide => 78, // line of sight mechanics usually kill
         CalloutId.Knockback => 75,
         CalloutId.Behind or CalloutId.Front or CalloutId.Sides or CalloutId.GetIn => 70,
+        CalloutId.Kite => 70,
+        CalloutId.GrabTether or CalloutId.StretchTether or CalloutId.PassTether or CalloutId.BreakTether => 68,
+        CalloutId.Provoke or CalloutId.PassAggro => 66,
         CalloutId.Spread or CalloutId.StackOnYou or CalloutId.BaitAway => 65,
+        CalloutId.HealToFull or CalloutId.CleanseYourself => 62,
         CalloutId.Stack or CalloutId.Tower => 60,
+        CalloutId.Interrupt => 56,
         CalloutId.Esuna => 55,
         CalloutId.Custom => 50,
+        CalloutId.KillAdds => 45,
         CalloutId.Tankbuster => 40,
         CalloutId.Raidwide => 30,
         _ => 0,
@@ -97,16 +128,30 @@ public static class CalloutLogic
     [
         // "GTFO from spreads/stacks/baited aoe!" means get out of someone else's, so it must win over the words after it
         (["gtfo"], CalloutId.GetOut),
-        (["stop everything", "stop moving", "stop casting", "stop all"], CalloutId.StopEverything),
+        (["stop everything", "stop moving", "stop casting", "stop all", "pyretic", "heatstroke", "boiling"], CalloutId.StopEverything),
         (["don't move", "dont move", "do not move", "stand still", "stay still"], CalloutId.DontMove),
-        (["keep moving", "move!"], CalloutId.Move),
+        (["keep moving", "move!", "freezing", "cold sweats"], CalloutId.Move),
+        (["grab the tether", "grab tether", "take the tether", "take tether", "go far to bait tether"], CalloutId.GrabTether),
+        (["stretch", "further apart"], CalloutId.StretchTether),
+        (["pass tether", "pass the tether", "give tether", "give the tether"], CalloutId.PassTether),
+        (["break tether", "break the tether", "break the chain", "break chain", "aim to break"], CalloutId.BreakTether),
+        (["bait away"], CalloutId.BaitAway), // "Bait away or interrupt!": the bait is the part everyone must do
+        (["interrupt"], CalloutId.Interrupt),
+        (["provoke", "taunt"], CalloutId.Provoke),
+        (["pass aggro", "shirk"], CalloutId.PassAggro),
+        (["heal to full", "healed to full", "heal yourself to full", "(doom)"], CalloutId.HealToFull),
+        (["cleanse yourself", "get cleansed", "use esuna on yourself"], CalloutId.CleanseYourself),
+        (["use esuna on", "cleanse "], CalloutId.Esuna),
+        (["hide behind", "hide "], CalloutId.Hide),
+        (["kite"], CalloutId.Kite),
+        (["target ", "swap target", "focus on", "kill "], CalloutId.KillAdds),
         (["bait away", "away from raid", "away from party"], CalloutId.BaitAway),
         (["look away", "gaze", "face away", "turn away", "don't look", "dont look"], CalloutId.LookAway),
         (["look at", "face the", "face boss"], CalloutId.LookAt),
         (["knockback", "knock back", "knocked"], CalloutId.Knockback),
         (["tower", "soak"], CalloutId.Tower),
         (["spread"], CalloutId.Spread),
-        (["stack"], CalloutId.Stack),
+        (["stack", "share damage", "share the"], CalloutId.Stack),
         (["go behind", "get behind", "behind boss", "move behind"], CalloutId.Behind),
         (["go front", "get in front", "in front of boss"], CalloutId.Front),
         (["go to sides", "go sides", "to the side", "flank"], CalloutId.Sides),
@@ -129,7 +174,7 @@ public static class CalloutLogic
             {
                 if (lower.Contains(w, StringComparison.Ordinal))
                 {
-                    return new(id, null);
+                    return new(id, null, id is CalloutId.KillAdds or CalloutId.Esuna ? Shorten(hint) : null);
                 }
             }
         }

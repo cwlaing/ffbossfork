@@ -8,14 +8,15 @@ All automation is removed: no AI movement, no rotations, no auto-actions, no aut
 
 - **AoEs coloured by time left:** faint grey outline when far off, then yellow, orange and red (with an optional flash) as they're about to go off.
 - **Where to go:** green ground that's safe from the next wave, brighter green that stays safe for the next few waves, and an arrow to the nearest bright spot. Can be drawn on the floor.
-- **Big callouts** in the middle of the screen, Cactbot style: GET OUT, GO BEHIND, GO TO SIDES, GET IN, STACK, SPREAD, AWAY FROM PARTY, LOOK AWAY, KNOCKBACK, TAKE TOWER, TANKBUSTER, RAIDWIDE, ESUNA: NAME. Each type has its own colour, size, sound and volume, and can be turned off.
+- **Big callouts** in the middle of the screen, Cactbot style: GET OUT, GO BEHIND, GO TO SIDES, GET IN, STACK, SPREAD, AWAY FROM PARTY, LOOK AWAY, KNOCKBACK, TAKE TOWER, TANKBUSTER, RAIDWIDE, STOP EVERYTHING / DON'T MOVE / MOVE (with a countdown), GRAB / STRETCH / PASS / BREAK TETHER, HIDE, KITE, PROVOKE, PASS AGGRO, INTERRUPT, HEAL TO FULL, CLEANSE YOURSELF, ESUNA: NAME and KILL: ADD (off by default).
+- **Callout list** (`/bmc calls`): every callout grouped like BossMod's config, with a tick box to turn it on or off, what it means and what to do, and its own colour, size, sound and volume.
 - **Sounds:** a different alert sound per callout group, or spoken words. Works under Wine/Proton without a speech engine.
 - **Next up:** an optional small line with the next mechanics from the fight timeline ("Raidwide 8s · Stack 14s").
 - **Fights BossMod doesn't cover:** basic callouts from a built-in list of boss abilities (taken from Cactbot's trigger IDs).
 - **Practice drills:** `/bmc practice 1`–`6` spawns fake AoEs around you; drill 5 runs through every callout type while you stand still, with a label saying what's being tested.
 - **Presets:** save your settings under a name and copy them to another machine.
 
-Commands: `/bmc` (settings), `/bmc help`.
+Commands: `/bmc` (settings), `/bmc calls` (callout list), `/bmc help`.
 
 ## Install
 

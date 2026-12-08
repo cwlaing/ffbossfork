@@ -93,7 +93,7 @@ public static class PracticeScenarios
                     void Step(string caption, Action<PracticeTimed> setup)
                     {
                         var start = 1 + step * i++;
-                        module.Captions.Add((T(start), T(start + step), $"Testing {i}/16: {caption}"));
+                        module.Captions.Add((T(start), T(start + step), $"Testing {i}/28: {caption}"));
                         setup(new(T(start + 0.5), T(start + 5.5)));
                     }
                     Step("RAIDWIDE - damage to the whole party", t => module.Damage.Raidwides.Add(t));
@@ -116,6 +116,20 @@ public static class PracticeScenarios
                     Step("DON'T MOVE - stand still at 0 (attacking is fine)", t => module.StayMove.OnMe.Add((Components.StayMove.Requirement.Stay2, t)));
                     Step("MOVE - keep moving at 0", t => module.StayMove.OnMe.Add((Components.StayMove.Requirement.Move, t)));
                     Step("ESUNA - a party member has a cleansable debuff", t => callouts.Inject(new(CalloutId.Esuna, null, "ESUNA: TEST"), t0, 4.5, (t.Show - t0).TotalSeconds));
+                    // the rest come from fight text or the AI hints; shown here the same way they look in a real fight
+                    void Say(string caption, CalloutId id, string? text = null) => Step(caption, t => callouts.Inject(new(id, null, text), t0, 4.5, (t.Show - t0).TotalSeconds));
+                    Say("GRAB TETHER - take a tether onto yourself", CalloutId.GrabTether);
+                    Say("STRETCH TETHER - move away from its other end", CalloutId.StretchTether);
+                    Say("PASS TETHER - give your tether to someone else", CalloutId.PassTether);
+                    Say("BREAK TETHER - get far enough apart to snap it", CalloutId.BreakTether);
+                    Say("HIDE - get behind something (line of sight)", CalloutId.Hide);
+                    Say("KITE - lead the thing chasing you away", CalloutId.Kite);
+                    Say("PROVOKE - tank swap, take the boss", CalloutId.Provoke);
+                    Say("PASS AGGRO - tank swap, let the other tank take it", CalloutId.PassAggro);
+                    Say("INTERRUPT - real fights: tanks and Bard/Machinist/Dancer only", CalloutId.Interrupt);
+                    Say("HEAL TO FULL - Doom: be at 100% HP before it ends", CalloutId.HealToFull);
+                    Say("CLEANSE YOURSELF - get this debuff removed", CalloutId.CleanseYourself);
+                    Say("KILL ADDS - off by default; turn it on in /bmc calls to see it", CalloutId.KillAdds, "KILL: TEST ADD");
                     waves.EndAt = T(1 + step * i);
                 }
                 break;

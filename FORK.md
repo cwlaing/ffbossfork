@@ -183,3 +183,14 @@ See `research/CACTBOT-COMPARISON.md`.
 | `Fork/Logic/ChimeSynth.cs` | New Tick sound. |
 | `Fork/Practice/*` | Drill 5 now has 16 steps, including all three. |
 | new `Fork/Voice/StopEverything.wav`, `DontMove.wav` | Same voice as the others. |
+
+## Tethers, tank swaps, interrupts, Doom, kill adds, hide, kite; callout list window; line-stack fix
+
+| File | What |
+|---|---|
+| `Fork/Logic/CalloutLogic.cs` | New callouts GRAB / STRETCH / PASS / BREAK TETHER, INTERRUPT, PROVOKE, PASS AGGRO, HEAL TO FULL, CLEANSE YOURSELF, KILL ADDS, HIDE, KITE, mapped from module hint text. "share damage" counts as STACK; "pyretic"/"freezing" text as STOP/MOVE. Checked against every hint text in the modules so existing mappings didn't get worse. |
+| `Fork/Callouts/CalloutOverlay.cs` | INTERRUPT from the AI hints (enemy flagged ShouldBeInterrupted and casting something interruptible), only for tanks and physical ranged. KILL: NAME for an add the module ranks above the boss, unless you're already targeting it. Line stacks (GenericBaitStack, a GenericBaitAway subclass) now say STACK ON YOU / STACK instead of AWAY FROM PARTY. |
+| new `Fork/Logic/CalloutCatalog.cs` | Every callout with its group, what it means, what to do, and whether it's on by default (KILL ADDS is off). Unit tested: every CalloutId is listed and every spoken one has a clip. |
+| new `Fork/Callouts/CalloutListWindow.cs` | `/bmc calls` window (also on the "Callouts: each type" settings page, which it replaces): groups you can open and close, tick box per callout, search, all on/off, reset, and per callout its description, sound, volume, size, colour and a Test button. |
+| `Fork/Practice/PracticeScenarios.cs` | Drill 5 has 28 steps, covering the new callouts. |
+| new `Fork/Voice/*.wav` | 12 new clips in the same voice. |

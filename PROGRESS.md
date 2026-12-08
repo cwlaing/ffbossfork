@@ -183,6 +183,10 @@ Do these in game with BossMod Reborn disabled.
 - [ ] As WHM, a cleansable debuff on someone shows ESUNA: NAME.
 - [ ] `/bmc practice 5`, steps 13-15: STOP EVERYTHING, DON'T MOVE and MOVE each say the words, count down from about 5 and tick at 3, 2, 1.
 - [ ] Sphene (The Interphos): Authority's Hold shows STOP EVERYTHING with a countdown before it goes off.
+- [ ] `/bmc calls`: the window opens; groups open and close; untick a callout and it stops showing; Test works; what-to-do text reads well.
+- [ ] Origenics / Alexandria line stacks say STACK (or STACK ON YOU), not AWAY FROM PARTY.
+- [ ] As a tank or Bard/Machinist/Dancer, an interruptible cast shows INTERRUPT.
+- [ ] `/bmc practice 5`, steps 17-28: each new callout is said out loud.
 
 ## 5. Where to pick up next
 

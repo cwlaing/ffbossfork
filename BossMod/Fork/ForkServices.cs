@@ -88,6 +88,9 @@ public sealed class ForkServices : IDisposable
                 _callouts.RunTest(_ws.CurrentTime);
                 Print("Callout test: GET OUT, STACK, SPREAD, LOOK AWAY.");
                 return true;
+            case "calls" or "list" or "callout" or "callouts":
+                CalloutListWindow.Open();
+                return true;
             case "preset" or "presets":
                 var verb = args.Length > 1 ? args[1].ToLowerInvariant() : "list";
                 var name = string.Join(' ', args.Skip(2));
