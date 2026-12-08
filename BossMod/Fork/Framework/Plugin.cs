@@ -198,7 +198,7 @@ public sealed class Plugin : IAsyncDalamudPlugin
 
     private static void PrintHelp()
     {
-        Service.ChatGui.Print($"[BMC] {Command}: settings | {Command} practice [1-6|stop]: practice mode (5 = every callout type, 6 = typed mechanics) | {Command} calls: list of every callout (turn on/off, what to do) | {Command} callout test: one callout of each colour | {Command} preset [list|save|load] <name> | {Command} radar [on|off|reset] | {Command} r [on|off]: replays | {Command} resetcolors");
+        Service.ChatGui.Print($"[BMC] {Command}: settings | {Command} practice [1-6|stop]: practice mode (5 = every callout type, 6 = typed mechanics) | {Command} calls: list of every callout (turn on/off, what to do) | {Command} callout test: one callout of each colour | {Command} skill test: preview the cooldown suggestion line | {Command} preset [list|save|load] <name> | {Command} radar [on|off|reset] | {Command} r [on|off]: replays | {Command} resetcolors");
     }
 
     private void HandleReplayCommand(string[] messageData)

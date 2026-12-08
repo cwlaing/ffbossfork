@@ -151,6 +151,8 @@ See `research/CACTBOT-COMPARISON.md`.
 | `Fork/ForkConfig.cs` | "Call tankbusters on other players too", default on. |
 | new `Fork/Voice/BaitAway.wav` | "Away from party", same voice as the others. |
 | `Fork/Callouts/CalloutOverlay.cs` | Also reads the fight timeline (`StateHint.Raidwide` / `Tankbuster`) so timeline fights get RAIDWIDE / TANKBUSTER. |
+| `Fork/Callouts/CalloutOverlay.cs`, new `Fork/Logic/MustKillAdds.cs` | KILL: NAME xN (on by default) for a hand-checked list of adds that wipe the party if they live. |
+| `Fork/Callouts/CalloutOverlay.cs`, new `Fork/Logic/SkillAdvice.cs` | Job cooldown suggestions (White Mage): a second line under the big callout with the skill icon. Reads raidwides from the callout signals, tankbuster targets from `PredictedDamage`, readiness from `ActionDefinitions` and the client cooldowns. `/bmc skill test` previews it. RAIDWIDE is now only called for healers and tanks by default (setting). |
 | `Modules/Dawntrail/Raid/M09NVampFatale/*` | `// FORK`: `HardcoreTankbuster` component (the Hardcore circles are tankbusters; upstream only had them as spreads). On upstream merges, keep it unless upstream fixes this itself. |
 | `Fork/Callouts/CalloutOverlay.cs` | Baits that only land on tanks count as tankbusters (many tank cleaves are set up as baits flagged as party damage). |
 | new `Fork/Callouts/FallbackCallouts.cs` | Callouts from boss casts, finished abilities (with a delay) and head markers, by zone. Used for fights with no BossMod module, and for gap-fill rows (`FillsGap`) on top of a module. |

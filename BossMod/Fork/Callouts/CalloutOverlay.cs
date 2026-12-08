@@ -18,6 +18,9 @@ public sealed class CalloutOverlay : IDisposable
     private readonly BossComponent.TextHints _hintScratch = [];
     private DateTime _now;
     private int _lastTick; // stop/move countdown: last whole second we ticked
+    private SkillSuggestion? _advice; // job cooldown suggestion, drawn under the big callout
+    private readonly List<IncomingHit> _hits = [];
+    private readonly List<PartyHp> _party = [];
 
     // how far ahead we start calling things out; anything later is ignored
     private const double LookAheadSeconds = 6;
@@ -77,6 +80,36 @@ public sealed class CalloutOverlay : IDisposable
         }
         _nextUp = _config.ShowNextUp && module?.StateMachine.ActivePhase != null ? BuildNextUp(module.StateMachine) : "";
 
+        // job cooldown suggestion: worked out before RAIDWIDE is dropped for roles that don't want it
+        _advice = null;
+        if (_config.Enabled && _config.SkillSuggestions && pc != null && !pc.IsDead && pc.Class == Class.WHM)
+        {
+            try
+            {
+                _advice = BuildAdvice(ws, hints, pc);
+            }
+            catch (Exception ex)
+            {
+                Service.Logger.Warning($"[Fork] skill suggestion: {ex.Message}");
+            }
+        }
+        _skillTests.RemoveAll(x => x.End <= _now);
+        if (_advice == null && _config.Enabled)
+        {
+            foreach (var (adv, start, end) in _skillTests)
+            {
+                if (start <= _now)
+                {
+                    _advice = adv with { SecondsLeft = (end - _now).TotalSeconds };
+                    break;
+                }
+            }
+        }
+
+        if (pc == null || !RaidwideWanted(pc))
+        {
+            _signals.RemoveAll(s => s.Id == CalloutId.Raidwide);
+        }
         _signals.RemoveAll(s => !_styles.For(s.Id).Show);
         var wanted = _config.Enabled ? CalloutLogic.Pick(_signals) : null;
         _tracker.Update(wanted, (_now - DateTime.UnixEpoch).TotalSeconds, _config.MinDisplayTime);
@@ -86,6 +119,70 @@ public sealed class CalloutOverlay : IDisposable
         {
             PlayTone(ChimeTone.Tick, cur.Id);
         }
+    }
+
+    private bool RaidwideWanted(Actor pc) => _config.RaidwideCalls switch
+    {
+        CalloutConfig.RaidwideMode.Everyone => true,
+        CalloutConfig.RaidwideMode.HealersAndTanks => pc.Role is Role.Healer or Role.Tank,
+        _ => false,
+    };
+
+    private SkillSuggestion? BuildAdvice(WorldState ws, AIHints hints, Actor pc)
+    {
+        // a boss cast known to start several raidwide hits in a row
+        var multi = 1;
+        foreach (var a in ws.Actors)
+        {
+            if (!a.IsAlly && a.CastInfo is { } ci && SkillAdvice.MultiHitCasts.TryGetValue(ci.Action.ID, out var n))
+            {
+                multi = Math.Max(multi, n);
+            }
+        }
+
+        _hits.Clear();
+        // raidwides from every source (module, timeline, built-in list) are already in the signals
+        foreach (var s in _signals)
+        {
+            if (s.Id == CalloutId.Raidwide && s.SecondsLeft is { } t)
+            {
+                _hits.Add(new(IncomingKind.Raidwide, t, Hits: multi));
+            }
+        }
+        // tankbusters with a known target
+        foreach (var p in hints.PredictedDamage)
+        {
+            if (p.Type != AIHints.PredictedDamageType.Tankbuster || SecondsUntil(p.Activation) is not { } t)
+            {
+                continue;
+            }
+            foreach (var (slot, member) in ws.Party.WithSlot())
+            {
+                if (p.Players[slot])
+                {
+                    _hits.Add(new(IncomingKind.Tankbuster, t, member.Name, member.InstanceID == pc.InstanceID));
+                }
+            }
+        }
+
+        _party.Clear();
+        if (pc.InCombat)
+        {
+            foreach (var (_, member) in ws.Party.WithSlot())
+            {
+                if (!member.IsDead && member.HPMP.MaxHP > 0)
+                {
+                    _party.Add(new(member.Name, member.HPRatio, member.InstanceID == pc.InstanceID));
+                }
+            }
+        }
+
+        bool Ready(uint id)
+        {
+            var def = ActionDefinitions.Instance[new ActionID(ActionType.Spell, id)];
+            return def != null && def.ReadyIn(ws.Client.Cooldowns, ws.Client.DutyActions) <= 0.5f;
+        }
+        return SkillAdvice.Whm.Advise(_hits, _party, pc.Level, Ready, _config.SkillSuggestionEmergency);
     }
 
     private double? SecondsUntil(DateTime activation) => activation == default || activation == DateTime.MinValue || activation == DateTime.MaxValue ? null : (activation - _now).TotalSeconds;
@@ -427,6 +524,10 @@ public sealed class CalloutOverlay : IDisposable
             var d = ImGui.GetIO().DisplaySize;
             DrawCentered(ImGui.GetForegroundDrawList(), ImGui.GetFont(), _config.NextUpFontSize, new(d.X * _config.PositionX, d.Y * _config.NextUpPositionY), _nextUp, _config.NextUpColor.ABGR);
         }
+        if (_advice is { } adv)
+        {
+            DrawAdvice(adv);
+        }
         if (_tracker.Current is not { } c || string.IsNullOrEmpty(c.Text))
         {
             return;
@@ -442,6 +543,43 @@ public sealed class CalloutOverlay : IDisposable
         {
             DrawCentered(dl, font, size * 0.5f, new(center.X, y + size * 0.3f), t.ToString("0.0"), 0xFFFFFFFF);
         }
+    }
+
+    // the skill suggestion: its own line at a fixed spot right under the big callout (and its countdown), icon on the left
+    private void DrawAdvice(SkillSuggestion adv)
+    {
+        var dl = ImGui.GetForegroundDrawList();
+        var display = ImGui.GetIO().DisplaySize;
+        var font = ImGui.GetFont();
+        var size = _config.FontSize * _config.SkillSuggestionSize;
+        var top = new Vector2(display.X * _config.PositionX, display.Y * _config.PositionY + _config.FontSize * 1.9f);
+        var text = adv.SecondsLeft is { } t && t > 0 ? $"{adv.Text}  {t:0.0}" : adv.Text;
+        const uint color = 0xFFFFD080; // light blue: "do this", apart from the move/stack/spread colours
+
+        var icon = _config.SkillSuggestionIcon ? IconFor(adv.ActionId) : null;
+        if (icon == null)
+        {
+            DrawCentered(dl, font, size, top, text, color);
+            return;
+        }
+        var iconSize = size * 1.3f;
+        var gap = size * 0.3f;
+        var textSize = ImGui.CalcTextSizeA(font, size, float.MaxValue, float.MaxValue, text, out _);
+        var left = top.X - (iconSize + gap + textSize.X) * 0.5f;
+        var iconMin = new Vector2(left, top.Y + (textSize.Y - iconSize) * 0.5f);
+        dl.AddRectFilled(iconMin - new Vector2(2), iconMin + new Vector2(iconSize + 2), 0xC0000000, 4f);
+        dl.AddImage(icon.Handle, iconMin, iconMin + new Vector2(iconSize));
+        DrawCentered(dl, font, size, new(left + iconSize + gap + textSize.X * 0.5f, top.Y), text, color);
+    }
+
+    private static Dalamud.Interface.Textures.TextureWraps.IDalamudTextureWrap? IconFor(uint actionId)
+    {
+        var row = Service.LuminaRow<Lumina.Excel.Sheets.Action>(actionId);
+        if (row == null || row.Value.Icon == 0 || !Service.Texture.TryGetFromGameIcon((uint)row.Value.Icon, out var tex))
+        {
+            return null;
+        }
+        return tex.GetWrapOrDefault();
     }
 
     // draws text centred horizontally on `top.X` with its top at `top.Y` and a black outline; returns the bottom y
@@ -463,6 +601,18 @@ public sealed class CalloutOverlay : IDisposable
         }
         dl.AddText(font, size, pos, color, text);
         return pos.Y + sz.Y;
+    }
+
+    // "/bmc skill test": the suggestion line under a RAIDWIDE, then under a TANKBUSTER
+    private readonly List<(SkillSuggestion Advice, DateTime Start, DateTime End)> _skillTests = [];
+
+    public void RunSkillTest(DateTime now)
+    {
+        _skillTests.Clear();
+        Inject(new(CalloutId.Raidwide, null), now, 4);
+        _skillTests.Add((new(SkillAdvice.Whm.LiturgyOfTheBell.ActionId, SkillAdvice.Whm.LiturgyOfTheBell.Name, null), now, now.AddSeconds(4)));
+        Inject(new(CalloutId.Tankbuster, null), now, 4, 4.5);
+        _skillTests.Add((new(SkillAdvice.Whm.Aquaveil.ActionId, $"{SkillAdvice.Whm.Aquaveil.Name} ON TANK", null), now.AddSeconds(4.5), now.AddSeconds(8.5)));
     }
 
     // "/bmc callout test": one of each colour, two seconds apart

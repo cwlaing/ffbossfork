@@ -191,6 +191,10 @@ Do these in game with BossMod Reborn disabled.
 - [ ] Alexandria, last boss: Holo Ark shows RAIDWIDE about 5 s before the hit (no cast bar).
 - [ ] Origenics, last boss: Psychokinetic Charge shows KNOCKBACK.
 - [ ] In a fight with a module, nothing doubles up badly (one callout at a time, no flicker between two calls).
+- [ ] `/bmc skill test`: RAIDWIDE with the Liturgy of the Bell icon and name right under it, then TANKBUSTER with AQUAVEIL ON TANK.
+- [ ] As WHM in a real fight: suggestions appear about 6 s before raidwides/tankbusters, only for skills off cooldown, and go away when used.
+- [ ] Alexandria adds phase: KILL: LIGHTNING GENERATOR x6 counts down as they die.
+- [ ] As a DPS, RAIDWIDE no longer shows (setting "Call RAIDWIDE for").
 
 ## 5. Where to pick up next
 

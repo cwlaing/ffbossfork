@@ -88,6 +88,10 @@ public sealed class ForkServices : IDisposable
                 _callouts.RunTest(_ws.CurrentTime);
                 Print("Callout test: GET OUT, STACK, SPREAD, LOOK AWAY.");
                 return true;
+            case "skill" or "skills" when args.Length > 1 && args[1].Equals("test", StringComparison.OrdinalIgnoreCase):
+                _callouts.RunSkillTest(_ws.CurrentTime);
+                Print("Skill suggestion test: RAIDWIDE with LITURGY OF THE BELL under it, then AQUAVEIL ON a tank.");
+                return true;
             case "calls" or "list" or "callout" or "callouts":
                 CalloutListWindow.Open();
                 return true;

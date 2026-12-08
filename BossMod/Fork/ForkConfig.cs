@@ -202,6 +202,32 @@ public sealed class CalloutConfig : ConfigNode
     [PropertyDisplay("Call tankbusters on other players too", tooltip: "Handy as a healer: TANKBUSTER shows whoever it's on, so you can get a shield or mitigation ready.", depends: nameof(Enabled))]
     public bool TankbustersOnOthers = true;
 
+    [PropertyDisplay("Call RAIDWIDE for", tooltip: "Raidwides hit everyone and you can't dodge them, so the call is mostly for healers and tanks (mitigation and shields). DPS can turn it on too.", depends: nameof(Enabled))]
+    public RaidwideMode RaidwideCalls = RaidwideMode.HealersAndTanks;
+
+    public enum RaidwideMode
+    {
+        [PropertyDisplay("Healers and tanks")]
+        HealersAndTanks,
+        [PropertyDisplay("Everyone")]
+        Everyone,
+        [PropertyDisplay("Nobody")]
+        Off,
+    }
+
+    [PropertyDisplay("Suggest my job's big cooldowns (White Mage for now)", tooltip: "A second line right under the big callout, with the skill's icon: LITURGY OF THE BELL before multi-hit raidwides, TEMPERANCE before big ones, AQUAVEIL ON NAME before a tankbuster, BENEDICTION when someone is about to die. Only skills that are ready and that your level has.", separator: true, depends: nameof(Enabled))]
+    public bool SkillSuggestions = true;
+
+    [PropertyDisplay("Also suggest emergency heals (Benediction, Tetragrammaton)", depends: nameof(SkillSuggestions))]
+    public bool SkillSuggestionEmergency = true;
+
+    [PropertyDisplay("Show the skill's icon", depends: nameof(SkillSuggestions))]
+    public bool SkillSuggestionIcon = true;
+
+    [PropertyDisplay("Skill suggestion size (times the callout size)", depends: nameof(SkillSuggestions))]
+    [PropertySlider(0.2f, 1f, Speed = 0.01f)]
+    public float SkillSuggestionSize = 0.5f;
+
     [PropertyDisplay("Warn about STOP EVERYTHING / DON'T MOVE / MOVE debuffs this early (seconds)", tooltip: "Pyretic, acceleration bombs, freezing and the like. The callout shows this long before the debuff goes off, with a countdown, and stays up while it's active.", depends: nameof(Enabled))]
     [PropertySlider(1, 15, Speed = 0.1f)]
     public float StopMoveWarnSeconds = 6;
