@@ -92,14 +92,28 @@ public sealed class PracticeController(WorldState ws, BossModuleManager bossmod,
         dl.AddRectFilled(pos - new Vector2(8, 4), pos + sz + new Vector2(8, 4), 0xA0000000, 6f);
         dl.AddText(font, size, pos, 0xFFFFFFFF, text);
 
+        var y = pos.Y + sz.Y + 14f;
+
         // what drill 5 is testing right now
         if (_current.CaptionAt(ws.CurrentTime) is { } caption)
         {
-            const float csize = 30f;
-            var csz = ImGui.CalcTextSizeA(font, csize, float.MaxValue, float.MaxValue, caption, out _);
-            var cpos = new Vector2((ImGui.GetIO().DisplaySize.X - csz.X) * 0.5f, pos.Y + sz.Y + 14f);
-            dl.AddRectFilled(cpos - new Vector2(10, 5), cpos + csz + new Vector2(10, 5), 0xC0000000, 6f);
-            dl.AddText(font, csize, cpos, 0xFF80FFFF, caption);
+            y = DrawBox(dl, font, 30f, y, caption, 0xFF80FFFF) + 12f;
         }
+
+        // practice only: what to do for the callout on screen, so you learn it before a real fight
+        if (callouts.Current is { } c && CalloutCatalog.Get(c.Id) is { } info && c.Id != CalloutId.Custom)
+        {
+            DrawBox(dl, font, 24f, y, "What to do: " + string.Join("\n", CalloutCatalog.Wrap(info.WhatToDo, 70)), 0xFFFFFFFF);
+        }
+    }
+
+    // text block centred horizontally on a dark box; returns the bottom y
+    private static float DrawBox(ImDrawListPtr dl, ImFontPtr font, float size, float top, string text, uint color)
+    {
+        var tsz = ImGui.CalcTextSizeA(font, size, float.MaxValue, float.MaxValue, text, out _);
+        var tpos = new Vector2((ImGui.GetIO().DisplaySize.X - tsz.X) * 0.5f, top);
+        dl.AddRectFilled(tpos - new Vector2(10, 5), tpos + tsz + new Vector2(10, 5), 0xC0000000, 6f);
+        dl.AddText(font, size, tpos, color, text);
+        return tpos.Y + tsz.Y + 5f;
     }
 }

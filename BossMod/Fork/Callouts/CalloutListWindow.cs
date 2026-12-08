@@ -19,7 +19,7 @@ public static class CalloutListUI
             return;
         }
 
-        ImGui.TextWrapped("Tick a callout to turn it on. Click its name to see what it means, what to do, and its sound, size and colour.");
+        ImGui.TextWrapped("Tick a callout to turn it on or off. Each one says what it means and what to do. Open \"Sound, size and colour\" under it to change how it looks and sounds. Practice drills show the same what-to-do text under each callout.");
         ImGui.SetNextItemWidth(220);
         ImGui.InputTextWithHint("##filter", "Search...", ref _filter, 64);
         ImGui.SameLine();
@@ -101,27 +101,33 @@ public static class CalloutListUI
         ImGui.SameLine();
 
         var colour = s.OwnColor ? s.Color : main.ColorFor(CalloutLogic.Kind(id)).ABGR;
-        bool open;
         using (ImRaii.PushColor(ImGuiCol.Text, show ? colour : 0xFF808080))
         {
-            open = ImGui.TreeNodeEx($"{Label(id)}###node", ImGuiTreeNodeFlags.SpanAvailWidth);
+            ImGui.TextUnformatted(Label(id));
         }
         ImGui.SameLine();
         using (ImRaii.PushColor(ImGuiCol.Text, 0xFFB0B0B0))
         {
-            ImGui.TextUnformatted(info.Summary);
-        }
-        if (!open)
-        {
-            return changed;
+            ImGui.TextWrapped(info.Summary);
         }
 
-        using (ImRaii.PushColor(ImGuiCol.Text, 0xFF80FF80))
+        // what to do: always visible, so you can read up on everything here before a fight
+        using (ImRaii.PushIndent(30))
         {
-            ImGui.TextUnformatted("What to do:");
+            using (ImRaii.PushColor(ImGuiCol.Text, 0xFF80FF80))
+            {
+                ImGui.TextUnformatted("What to do:");
+            }
+            ImGui.SameLine();
+            ImGui.TextWrapped(info.WhatToDo);
         }
-        ImGui.SameLine();
-        ImGui.TextWrapped(info.WhatToDo);
+
+        using var indent = ImRaii.PushIndent(30);
+        if (!ImGui.TreeNodeEx("Sound, size and colour###settings", ImGuiTreeNodeFlags.None))
+        {
+            ImGui.Spacing();
+            return changed;
+        }
 
         var sound = s.Sound;
         if (ImGui.Checkbox("Sound", ref sound))

@@ -91,3 +91,14 @@ public class CatalogAndNewCalloutTests
         throw new DirectoryNotFoundException("BossMod/Fork/Voice");
     }
 }
+
+public class WrapTests
+{
+    [Fact]
+    public void WrapsAtSpacesWithinWidth()
+    {
+        var lines = CalloutCatalog.Wrap("Walk out of the coloured shape before the countdown ends.", 20);
+        Assert.All(lines, l => Assert.True(l.Length <= 20, l));
+        Assert.Equal("Walk out of the coloured shape before the countdown ends.", string.Join(" ", lines));
+    }
+}

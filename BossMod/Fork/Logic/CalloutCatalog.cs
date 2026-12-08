@@ -98,4 +98,28 @@ public static class CalloutCatalog
     public static bool OnByDefault(CalloutId id) => Get(id)?.OnByDefault ?? true;
 
     public static IEnumerable<string> Groups => All.Select(i => i.Group).Distinct();
+
+    // splits text into lines of at most `width` characters, breaking at spaces
+    public static List<string> Wrap(string text, int width)
+    {
+        var lines = new List<string>();
+        var line = "";
+        foreach (var word in text.Split(' ', StringSplitOptions.RemoveEmptyEntries))
+        {
+            if (line.Length > 0 && line.Length + 1 + word.Length > width)
+            {
+                lines.Add(line);
+                line = word;
+            }
+            else
+            {
+                line = line.Length == 0 ? word : line + " " + word;
+            }
+        }
+        if (line.Length > 0)
+        {
+            lines.Add(line);
+        }
+        return lines;
+    }
 }
