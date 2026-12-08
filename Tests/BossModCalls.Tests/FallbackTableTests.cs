@@ -38,6 +38,8 @@ public class FallbackTableTests
     [InlineData(1208, 0x988F, FallbackTrigger.Cast, CalloutId.Knockback)] // Origenics, Ambrose: Psychokinetic Charge
     [InlineData(1257, 0xA770, FallbackTrigger.Cast, CalloutId.Raidwide)] // R5S: Let's Pose
     [InlineData(1082, 0x784A, FallbackTrigger.Cast, CalloutId.Tankbuster)] // P5S: Toxic Crunch (hand-added)
+    [InlineData(1202, 0x8F24, FallbackTrigger.Cast, CalloutId.Raidwide)] // Interphos: Royal Banishment (hand-added)
+    [InlineData(1199, 0x8FBB, FallbackTrigger.Cast, CalloutId.Raidwide)] // Alexandria, Eliminator: Elimination (hand-added)
     public void KnownGapsAreFilled(int zone, int id, FallbackTrigger trigger, CalloutId callout)
     {
         var row = Table.SingleOrDefault(e => e.Zone == zone && e.Id == id && e.Trigger == trigger);

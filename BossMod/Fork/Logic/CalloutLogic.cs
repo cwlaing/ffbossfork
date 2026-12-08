@@ -38,6 +38,7 @@ public enum CalloutId
     HealToFull, // Doom and similar: you (or someone) must be at full HP before it runs out
     CleanseYourself, // a debuff you have to get cleansed
     KillAdds, // a priority target is up (text carries its name); off by default
+    KillNow, // an add that wipes the party if it lives (text carries its name and count); on by default
     Hide, // line of sight: get behind something
     Kite, // something chases you: keep moving and lead it away
     Esuna, // a party member has a debuff you can cleanse (text carries their name)
@@ -84,6 +85,7 @@ public static class CalloutLogic
         CalloutId.HealToFull => "HEAL TO FULL",
         CalloutId.CleanseYourself => "CLEANSE YOURSELF",
         CalloutId.KillAdds => "KILL ADDS",
+        CalloutId.KillNow => "KILL ADDS NOW",
         CalloutId.Hide => "HIDE",
         CalloutId.Kite => "KITE",
         _ => "",
@@ -93,7 +95,7 @@ public static class CalloutLogic
     {
         CalloutId.Stack or CalloutId.StackOnYou or CalloutId.GetIn or CalloutId.Tower => CalloutKind.Stack,
         CalloutId.Spread or CalloutId.BaitAway => CalloutKind.Spread,
-        CalloutId.LookAway or CalloutId.LookAt or CalloutId.StopEverything or CalloutId.DontMove or CalloutId.Esuna or CalloutId.GrabTether or CalloutId.StretchTether or CalloutId.PassTether or CalloutId.BreakTether or CalloutId.Interrupt or CalloutId.Provoke or CalloutId.PassAggro or CalloutId.HealToFull or CalloutId.CleanseYourself or CalloutId.KillAdds or CalloutId.Knockback or CalloutId.Tankbuster or CalloutId.Raidwide => CalloutKind.Special,
+        CalloutId.LookAway or CalloutId.LookAt or CalloutId.StopEverything or CalloutId.DontMove or CalloutId.Esuna or CalloutId.GrabTether or CalloutId.StretchTether or CalloutId.PassTether or CalloutId.BreakTether or CalloutId.Interrupt or CalloutId.Provoke or CalloutId.PassAggro or CalloutId.HealToFull or CalloutId.CleanseYourself or CalloutId.KillAdds or CalloutId.KillNow or CalloutId.Knockback or CalloutId.Tankbuster or CalloutId.Raidwide => CalloutKind.Special,
         _ => CalloutKind.Move,
     };
 
@@ -105,6 +107,7 @@ public static class CalloutLogic
         CalloutId.StopEverything or CalloutId.DontMove or CalloutId.Move => 85, // getting these wrong usually kills you
         CalloutId.LookAway or CalloutId.LookAt => 80,
         CalloutId.Hide => 78, // line of sight mechanics usually kill
+        CalloutId.KillNow => 76, // the party wipes if these live
         CalloutId.Knockback => 75,
         CalloutId.Behind or CalloutId.Front or CalloutId.Sides or CalloutId.GetIn => 70,
         CalloutId.Kite => 70,

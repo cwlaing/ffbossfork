@@ -14,6 +14,10 @@ const gaps = new Set(auditFile ? JSON.parse(fs.readFileSync(auditFile, 'utf8')).
 const MANUAL = [
   // P5S: BossMod only counts the second buster (ToxicCrunchAOE, no cast); Cactbot hides it from the off-tank only
   { fight: '06-ew/raid/p5s', trigger: 'Cast', id: '784A', callout: 'Tankbuster' },
+  // Interphos: Royal Banishment hits everyone 5 times; BossMod's RoyalBanishmentRaidwide is written but never switched on
+  { fight: '07-dt/trial/queen-eternal', trigger: 'Cast', id: '8F24', callout: 'Raidwide' },
+  // Alexandria, Eliminator: Elimination is a raidwide (no-cast hit) before the lasers; nothing calls it
+  { fight: '07-dt/dungeon/alexandria', trigger: 'Cast', id: '8FBB', callout: 'Raidwide' },
 ];
 // a trigger with its own condition (other than "is it on me") depends on fight state we don't track
 // (a bare "return;" in its output means it sometimes says nothing, which is the same thing)

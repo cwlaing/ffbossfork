@@ -81,6 +81,8 @@ public static class CalloutCatalog
             "Get healed to 100% HP (or heal yourself) before the debuff timer ends. Healers: top up the named player first."),
         new(CalloutId.CleanseYourself, "Job roles", "You have a debuff that must be cleansed.",
             "Ask for Esuna, or cleanse yourself if your job can. Some fights give you a special cleansing spot instead."),
+        new(CalloutId.KillNow, "Mechanics", "Adds that wipe the party if they are still alive when a timer or gauge runs out (shows the name and how many are left).",
+            "Everyone switches to the named adds and kills them all, then goes back to the boss. This one is on even though KILL ADDS is off."),
         new(CalloutId.KillAdds, "Job roles", "A priority target is up (shows its name). Off by default because it can be noisy.",
             "Switch your target to the named add and kill it before going back to the boss.", OnByDefault: false),
 

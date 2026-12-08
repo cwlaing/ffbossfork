@@ -2849,6 +2849,7 @@ internal static class FallbackCalloutTable
         new(1199, 0x8E23, FallbackTrigger.Cast, CalloutId.Raidwide, false), // 07-dt/dungeon/alexandria
         new(1199, 0x8F9D, FallbackTrigger.Cast, CalloutId.Raidwide, false), // 07-dt/dungeon/alexandria
         new(1199, 0x8FBA, FallbackTrigger.Cast, CalloutId.Knockback, false), // 07-dt/dungeon/alexandria
+        new(1199, 0x8FBB, FallbackTrigger.Cast, CalloutId.Raidwide, false, true), // 07-dt/dungeon/alexandria
         new(1199, 0x98E0, FallbackTrigger.Cast, CalloutId.GetOut, false), // 07-dt/dungeon/alexandria
         new(1199, 0x9955, FallbackTrigger.Cast, CalloutId.GetOut, false), // 07-dt/dungeon/alexandria
         new(1199, 0x9AC0, FallbackTrigger.Cast, CalloutId.GetIn, false), // 07-dt/dungeon/alexandria
@@ -2881,6 +2882,7 @@ internal static class FallbackCalloutTable
         new(1202, 0x8F01, FallbackTrigger.Cast, CalloutId.Knockback, false), // 07-dt/trial/queen-eternal
         new(1202, 0x8F03, FallbackTrigger.Cast, CalloutId.Knockback, false), // 07-dt/trial/queen-eternal
         new(1202, 0x8F19, FallbackTrigger.Cast, CalloutId.GetIn, false), // 07-dt/trial/queen-eternal
+        new(1202, 0x8F24, FallbackTrigger.Cast, CalloutId.Raidwide, false, true), // 07-dt/trial/queen-eternal
         new(1202, 0x9A6B, FallbackTrigger.Cast, CalloutId.Raidwide, false), // 07-dt/trial/queen-eternal
         new(1202, 0x9C7A, FallbackTrigger.Cast, CalloutId.GetIn, false), // 07-dt/trial/queen-eternal
         new(1202, 0x37, FallbackTrigger.HeadMarker, CalloutId.Stack, true), // 07-dt/trial/queen-eternal

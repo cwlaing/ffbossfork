@@ -175,6 +175,22 @@ public sealed class CalloutOverlay : IDisposable
             _signals.Add(new(CalloutId.KillAdds, null, $"KILL: {CalloutLogic.Shorten(kill.Actor.Name, 18)}"));
         }
 
+        // adds that wipe the party if they live: always called while any are up, even if you're already hitting one
+        Actor? mustKill = null;
+        var mustKillCount = 0;
+        foreach (var a in module.WorldState.Actors)
+        {
+            if (MustKillAdds.Contains(a.OID) && !a.IsDead && a.IsTargetable && !a.IsAlly)
+            {
+                mustKill ??= a;
+                ++mustKillCount;
+            }
+        }
+        if (mustKill != null)
+        {
+            _signals.Add(new(CalloutId.KillNow, null, MustKillAdds.Text(mustKill.Name, mustKillCount)));
+        }
+
         var slotOrZero = slot < 0 ? 0 : slot;
         foreach (var c in module.Components)
         {
