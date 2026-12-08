@@ -139,3 +139,28 @@ public sealed class PracticeDamage(BossModule module) : BossComponent(module)
         }
     }
 }
+
+// stop everything / don't move / move debuffs on you; the callout warns early and counts down to `At`, then holds briefly
+public sealed class PracticeStayMove(BossModule module) : Components.StayMove(module)
+{
+    public readonly List<(Requirement Need, PracticeTimed Time)> OnMe = [];
+
+    public override void Update()
+    {
+        var slot = Raid.Player() is { } pc ? Raid.FindSlot(pc.InstanceID) : -1;
+        if (slot < 0)
+        {
+            return;
+        }
+        var now = WorldState.CurrentTime;
+        PlayerStates[slot] = default;
+        foreach (var (need, t) in OnMe)
+        {
+            var finish = t.At.AddSeconds(0.8);
+            if (now >= t.Show && now < finish)
+            {
+                PlayerStates[slot] = new(need, t.At, 0, finish);
+            }
+        }
+    }
+}

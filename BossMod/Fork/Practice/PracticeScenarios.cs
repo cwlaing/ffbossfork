@@ -93,7 +93,7 @@ public static class PracticeScenarios
                     void Step(string caption, Action<PracticeTimed> setup)
                     {
                         var start = 1 + step * i++;
-                        module.Captions.Add((T(start), T(start + step), $"Testing {i}/13: {caption}"));
+                        module.Captions.Add((T(start), T(start + step), $"Testing {i}/16: {caption}"));
                         setup(new(T(start + 0.5), T(start + 5.5)));
                     }
                     Step("RAIDWIDE - damage to the whole party", t => module.Damage.Raidwides.Add(t));
@@ -112,6 +112,9 @@ public static class PracticeScenarios
                     });
                     Step("GET IN - donut around the boss", t => waves.Add(new AOEShapeDonut(5f, 30f), boss, default, t.Show, t.At));
                     Step("GET OUT - circle around the boss", t => waves.Add(new AOEShapeCircle(13f), boss, default, t.Show, t.At));
+                    Step("STOP EVERYTHING - don't move, cast or attack when it hits 0", t => module.StayMove.OnMe.Add((Components.StayMove.Requirement.Stay, t)));
+                    Step("DON'T MOVE - stand still at 0 (attacking is fine)", t => module.StayMove.OnMe.Add((Components.StayMove.Requirement.Stay2, t)));
+                    Step("MOVE - keep moving at 0", t => module.StayMove.OnMe.Add((Components.StayMove.Requirement.Move, t)));
                     Step("ESUNA - a party member has a cleansable debuff", t => callouts.Inject(new(CalloutId.Esuna, null, "ESUNA: TEST"), t0, 4.5, (t.Show - t0).TotalSeconds));
                     waves.EndAt = T(1 + step * i);
                 }

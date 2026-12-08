@@ -30,7 +30,7 @@ public class SoundAndTimerTests
         Assert.Equal(ChimeTone.Special, ChimeSynth.ToneFor(CalloutId.LookAway));
         Assert.Equal(ChimeTone.Hit, ChimeSynth.ToneFor(CalloutId.Hit));
         var all = Enum.GetValues<ChimeTone>().Select(t => Convert.ToBase64String(ChimeSynth.Wav(t))).ToHashSet();
-        Assert.Equal(5, all.Count);
+        Assert.Equal(Enum.GetValues<ChimeTone>().Length, all.Count); // every tone sounds different
     }
 
     [Fact]

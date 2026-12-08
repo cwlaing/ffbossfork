@@ -15,6 +15,7 @@ public sealed class PracticeModule : BossModule
     public readonly PracticeKnockback Knockbacks;
     public readonly PracticeTowers Towers;
     public readonly PracticeDamage Damage;
+    public readonly PracticeStayMove StayMove;
     public readonly List<(DateTime From, DateTime To, string Text)> Captions = []; // "what is being tested right now"
     public bool Finished { get; private set; }
 
@@ -32,6 +33,7 @@ public sealed class PracticeModule : BossModule
         Components.Add(Knockbacks = new(this));
         Components.Add(Towers = new(this));
         Components.Add(Damage = new(this));
+        Components.Add(StayMove = new(this));
         PracticeScenarios.Build(scenario, this, Waves, callouts, ws.CurrentTime, new Random());
     }
 

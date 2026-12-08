@@ -202,6 +202,13 @@ public sealed class CalloutConfig : ConfigNode
     [PropertyDisplay("Call tankbusters on other players too", tooltip: "Handy as a healer: TANKBUSTER shows whoever it's on, so you can get a shield or mitigation ready.", depends: nameof(Enabled))]
     public bool TankbustersOnOthers = true;
 
+    [PropertyDisplay("Warn about STOP EVERYTHING / DON'T MOVE / MOVE debuffs this early (seconds)", tooltip: "Pyretic, acceleration bombs, freezing and the like. The callout shows this long before the debuff goes off, with a countdown, and stays up while it's active.", depends: nameof(Enabled))]
+    [PropertySlider(1, 15, Speed = 0.1f)]
+    public float StopMoveWarnSeconds = 6;
+
+    [PropertyDisplay("Tick for the last 3 seconds of STOP / MOVE countdowns", depends: nameof(Enabled))]
+    public bool StopMoveTicks = true;
+
     [PropertyDisplay("Mechanic timer: hide the 'Enrage in 9999s' placeholder and far-off mechanics", tooltip: "The 'Cur: ... in Ns' line in the hints window. Fights without a real timeline only have a fake 'Enrage' timer; that is always hidden while this is on.", separator: true)]
     public bool HideFarTimers = true;
 

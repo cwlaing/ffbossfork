@@ -26,6 +26,8 @@ public enum CalloutId
     Move,
     Hit,
     BaitAway, // a baited AoE is on you: take it away from the party
+    StopEverything, // pyretic-style debuff: no moving, casting or attacking when it goes off
+    DontMove, // don't move when it goes off (attacking is fine)
     Esuna, // a party member has a debuff you can cleanse (text carries their name)
     Custom, // free text from a module hint we couldn't map; shown but not spoken
 }
@@ -55,6 +57,8 @@ public static class CalloutLogic
         CalloutId.Front => "GO FRONT",
         CalloutId.Sides => "GO TO SIDES",
         CalloutId.Move => "MOVE",
+        CalloutId.StopEverything => "STOP EVERYTHING",
+        CalloutId.DontMove => "DON'T MOVE",
         CalloutId.Hit => "HIT!",
         CalloutId.BaitAway => "AWAY FROM PARTY",
         CalloutId.Esuna => "ESUNA",
@@ -65,7 +69,7 @@ public static class CalloutLogic
     {
         CalloutId.Stack or CalloutId.StackOnYou or CalloutId.GetIn or CalloutId.Tower => CalloutKind.Stack,
         CalloutId.Spread or CalloutId.BaitAway => CalloutKind.Spread,
-        CalloutId.LookAway or CalloutId.LookAt or CalloutId.Esuna or CalloutId.Knockback or CalloutId.Tankbuster or CalloutId.Raidwide => CalloutKind.Special,
+        CalloutId.LookAway or CalloutId.LookAt or CalloutId.StopEverything or CalloutId.DontMove or CalloutId.Esuna or CalloutId.Knockback or CalloutId.Tankbuster or CalloutId.Raidwide => CalloutKind.Special,
         _ => CalloutKind.Move,
     };
 
@@ -74,13 +78,14 @@ public static class CalloutLogic
     {
         CalloutId.Hit => 100,
         CalloutId.GetOut => 90,
+        CalloutId.StopEverything or CalloutId.DontMove or CalloutId.Move => 85, // getting these wrong usually kills you
         CalloutId.LookAway or CalloutId.LookAt => 80,
         CalloutId.Knockback => 75,
         CalloutId.Behind or CalloutId.Front or CalloutId.Sides or CalloutId.GetIn => 70,
         CalloutId.Spread or CalloutId.StackOnYou or CalloutId.BaitAway => 65,
         CalloutId.Stack or CalloutId.Tower => 60,
         CalloutId.Esuna => 55,
-        CalloutId.Move or CalloutId.Custom => 50,
+        CalloutId.Custom => 50,
         CalloutId.Tankbuster => 40,
         CalloutId.Raidwide => 30,
         _ => 0,
@@ -92,6 +97,9 @@ public static class CalloutLogic
     [
         // "GTFO from spreads/stacks/baited aoe!" means get out of someone else's, so it must win over the words after it
         (["gtfo"], CalloutId.GetOut),
+        (["stop everything", "stop moving", "stop casting", "stop all"], CalloutId.StopEverything),
+        (["don't move", "dont move", "do not move", "stand still", "stay still"], CalloutId.DontMove),
+        (["keep moving", "move!"], CalloutId.Move),
         (["bait away", "away from raid", "away from party"], CalloutId.BaitAway),
         (["look away", "gaze", "face away", "turn away", "don't look", "dont look"], CalloutId.LookAway),
         (["look at", "face the", "face boss"], CalloutId.LookAt),

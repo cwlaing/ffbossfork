@@ -46,7 +46,9 @@ public sealed class CalloutStyleConfig : ConfigNode
         (CalloutId.Tankbuster, "tankbuster"),
         (CalloutId.Raidwide, "raidwide"),
         (CalloutId.Esuna, "cleansable debuff"),
-        (CalloutId.Move, "keep moving"),
+        (CalloutId.StopEverything, "stop everything (pyretic / acceleration bomb)"),
+        (CalloutId.DontMove, "don't move (attacking is fine)"),
+        (CalloutId.Move, "keep moving (freezing debuffs)"),
         (CalloutId.Hit, "practice: you got hit"),
         (CalloutId.Custom, "other text from the fight"),
     ];

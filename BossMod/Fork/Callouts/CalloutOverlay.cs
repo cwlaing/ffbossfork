@@ -17,6 +17,7 @@ public sealed class CalloutOverlay : IDisposable
     private readonly List<CalloutSignal> _signals = [];
     private readonly BossComponent.TextHints _hintScratch = [];
     private DateTime _now;
+    private int _lastTick; // stop/move countdown: last whole second we ticked
 
     // how far ahead we start calling things out; anything later is ignored
     private const double LookAheadSeconds = 6;
@@ -79,6 +80,12 @@ public sealed class CalloutOverlay : IDisposable
         _signals.RemoveAll(s => !_styles.For(s.Id).Show);
         var wanted = _config.Enabled ? CalloutLogic.Pick(_signals) : null;
         _tracker.Update(wanted, (_now - DateTime.UnixEpoch).TotalSeconds, _config.MinDisplayTime);
+
+        // 3-2-1 ticks under STOP EVERYTHING / DON'T MOVE / MOVE
+        if (_tracker.Current is { } cur && StayMoveLogic.IsStayMove(cur.Id) && _config.StopMoveTicks && StayMoveLogic.Tick(cur.SecondsLeft, ref _lastTick) > 0)
+        {
+            PlayTone(ChimeTone.Tick, cur.Id);
+        }
     }
 
     private double? SecondsUntil(DateTime activation) => activation == default || activation == DateTime.MinValue || activation == DateTime.MaxValue ? null : (activation - _now).TotalSeconds;
@@ -145,7 +152,7 @@ public sealed class CalloutOverlay : IDisposable
         foreach (var c in module.Components)
         {
             // module hint text ("Go behind!", "GTFO from puddle!"), except components we read as typed data below
-            if (c is not Components.GenericStackSpread and not Components.GenericGaze and not Components.GenericKnockback and not Components.GenericTowers)
+            if (c is not Components.GenericStackSpread and not Components.GenericGaze and not Components.GenericKnockback and not Components.GenericTowers and not Components.StayMove)
             {
                 _hintScratch.Clear();
                 c.AddHints(slotOrZero, pc, _hintScratch);
@@ -219,6 +226,22 @@ public sealed class CalloutOverlay : IDisposable
                         }
                     }
                     break;
+                case Components.StayMove sm when slot >= 0:
+                    ref readonly var st2 = ref sm.PlayerStates[slot];
+                    var need = st2.Requirement switch
+                    {
+                        Components.StayMove.Requirement.Stay => StayMoveLogic.Need.StopEverything,
+                        Components.StayMove.Requirement.Stay2 => StayMoveLogic.Need.DontMove,
+                        Components.StayMove.Requirement.Move => StayMoveLogic.Need.Move,
+                        _ => StayMoveLogic.Need.None,
+                    };
+                    var untilActive = st2.Activation == default ? 0 : (st2.Activation - _now).TotalSeconds;
+                    double? untilFinish = st2.Finish == default ? null : (st2.Finish - _now).TotalSeconds;
+                    if (StayMoveLogic.Signal(need, untilActive, untilFinish, _config.StopMoveWarnSeconds) is { } sig)
+                    {
+                        _signals.Add(sig);
+                    }
+                    break;
                 case Components.GenericTowers tw:
                     foreach (var tower in tw.Towers)
                     {
@@ -235,6 +258,7 @@ public sealed class CalloutOverlay : IDisposable
 
     private void OnStarted(Callout c)
     {
+        _lastTick = c.SecondsLeft is { } t0 && StayMoveLogic.IsStayMove(c.Id) ? (int)Math.Ceiling(t0) : 0;
         var style = _styles.For(c.Id);
         if (c.Id == CalloutId.None || _config.Sound == CalloutConfig.SoundMode.Off || !style.Sound)
         {
@@ -246,12 +270,21 @@ public sealed class CalloutOverlay : IDisposable
             _voice.Play(c.Id, volume);
             return;
         }
-        var tone = ChimeSynth.ToneFor(c.Id);
+        PlayTone(ChimeSynth.ToneFor(c.Id), c.Id);
+    }
+
+    private void PlayTone(ChimeTone tone, CalloutId forId)
+    {
+        var style = _styles.For(forId);
+        if (_config.Sound == CalloutConfig.SoundMode.Off || !style.Sound)
+        {
+            return;
+        }
         if (!_chimes.TryGetValue(tone, out var wav))
         {
             _chimes[tone] = wav = ChimeSynth.Wav(tone);
         }
-        _voice.PlayWav(wav, volume);
+        _voice.PlayWav(wav, _config.VoiceVolume * Math.Clamp(style.Volume, 0, 100) / 100);
     }
 
     // GO BEHIND / GO TO SIDES / GET IN / GET OUT, from where the nearest safe ground is compared to the boss

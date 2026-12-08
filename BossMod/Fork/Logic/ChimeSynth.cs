@@ -3,7 +3,7 @@ namespace BossMod.Fork;
 // FORK: short alert sounds for callouts, synthesised in code (no files needed).
 // Each colour of callout gets its own pattern so you can tell them apart without looking.
 
-public enum ChimeTone { Move, Stack, Spread, Special, Hit }
+public enum ChimeTone { Move, Stack, Spread, Special, Hit, Tick }
 
 public static class ChimeSynth
 {
@@ -26,6 +26,7 @@ public static class ChimeSynth
         ChimeTone.Spread => [(1047, 0.10f), (698, 0.16f)], // high, falling: split apart
         ChimeTone.Special => [(880, 0.09f), (1175, 0.09f), (880, 0.14f)], // up and back: look / knockback / buster
         ChimeTone.Hit => [(196, 0.22f)], // low buzz: you got hit
+        ChimeTone.Tick => [(1568, 0.05f)], // one short click: countdown 3, 2, 1
         _ => [],
     };
 

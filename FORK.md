@@ -172,3 +172,14 @@ See `research/CACTBOT-COMPARISON.md`.
 | new `Fork/Voice/Esuna.wav` | Same voice as the others. |
 | new `.github/workflows/release.yml`, `repo.json` | Release build: push a tag like `1.0.1.0` and GitHub builds the plugin, publishes `latest.zip` and bumps `repo.json`, which Dalamud reads as a custom plugin repository. |
 | `README.md`, `BossMod/BossModCalls.json`, `THIRD_PARTY_NOTICES.md` | Public-facing description, clearly marked as an unofficial fork; Cactbot attribution. |
+
+## STOP EVERYTHING / DON'T MOVE / MOVE
+
+| File | What |
+|---|---|
+| new `Fork/Logic/StayMoveLogic.cs` | Reads upstream's `Components.StayMove` state for you (pyretic, acceleration bombs, freezing, Sphene's Authority's Hold and ~50 other fights). Warns a few seconds early (setting, default 6 s) with a countdown, stays up while the debuff is active, ticks at 3-2-1 (setting). Unit tested. |
+| `Fork/Logic/CalloutLogic.cs` | New ids StopEverything and DontMove (MOVE already existed); priority just under GET OUT; hint text "Stop everything!", "Don't move!", "Move!" from other components maps onto them. |
+| `Fork/Callouts/CalloutOverlay.cs` | Reads StayMove as typed data (its own hint text is skipped so it isn't called twice); countdown ticks. |
+| `Fork/Logic/ChimeSynth.cs` | New Tick sound. |
+| `Fork/Practice/*` | Drill 5 now has 16 steps, including all three. |
+| new `Fork/Voice/StopEverything.wav`, `DontMove.wav` | Same voice as the others. |

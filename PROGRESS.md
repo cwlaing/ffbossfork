@@ -181,6 +181,8 @@ Do these in game with BossMod Reborn disabled.
 - [ ] Presets: save one, change something, load it back; copy it and paste on the other machine.
 - [ ] In a fight with a timeline (any trial), the "next up" line shows the next one or two mechanics.
 - [ ] As WHM, a cleansable debuff on someone shows ESUNA: NAME.
+- [ ] `/bmc practice 5`, steps 13-15: STOP EVERYTHING, DON'T MOVE and MOVE each say the words, count down from about 5 and tick at 3, 2, 1.
+- [ ] Sphene (The Interphos): Authority's Hold shows STOP EVERYTHING with a countdown before it goes off.
 
 ## 5. Where to pick up next
 
