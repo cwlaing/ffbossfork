@@ -12,7 +12,7 @@ All automation is removed: no AI movement, no rotations, no auto-actions, no aut
 - **Callout list** (`/bmc calls`): every callout grouped like BossMod's config, with a tick box to turn it on or off, what it means and what to do, and its own colour, size, sound and volume.
 - **Sounds:** a different alert sound per callout group, or spoken words. Works under Wine/Proton without a speech engine.
 - **Next up:** an optional small line with the next mechanics from the fight timeline ("Raidwide 8s · Stack 14s").
-- **Fights BossMod doesn't cover:** basic callouts from a built-in list of boss abilities (taken from Cactbot's trigger IDs).
+- **Fights BossMod doesn't cover, and the calls it misses:** basic callouts from a built-in list of boss abilities, taken from Cactbot's trigger IDs. A per-fight audit (`research/AUDIT.md`) marks the mechanics BossMod's own modules don't call, and those rows also run on top of the module.
 - **Practice drills:** `/bmc practice 1`–`6` spawns fake AoEs around you; drill 5 runs through every callout type while you stand still, with a label saying what's being tested.
 - **Presets:** save your settings under a name and copy them to another machine.
 

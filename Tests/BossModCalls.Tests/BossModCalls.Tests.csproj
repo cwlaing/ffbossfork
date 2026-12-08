@@ -11,6 +11,8 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="../../BossMod/Fork/Logic/**/*.cs" Link="Logic/%(RecursiveDir)%(Filename)%(Extension)" />
+    <!-- the generated callout table is plain data -->
+    <Compile Include="../../BossMod/Fork/Callouts/FallbackCalloutTable.g.cs" Link="Callouts/FallbackCalloutTable.g.cs" />
   </ItemGroup>
   <ItemGroup>
     <Using Include="System.Numerics" />

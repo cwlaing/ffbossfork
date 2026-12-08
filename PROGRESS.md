@@ -51,6 +51,7 @@ The repo is a fork of BossMod Reborn, on branch `main`, with one commit per step
   - The drills run through exactly the same code as a real fight: a fake boss module whose AoEs are real BossMod Reborn AoEs.
   - A HIT! callout appears when a wave goes off on you. The status line and chat show waves and hits.
 - **Tests:** 41 unit tests (colour timing, safe-ground grid, callout logic) in `Tests/BossModCalls.Tests`. All pass.
+- **Callout audit (0.1.3.0):** every Cactbot trigger was checked against BossMod's modules, fight by fight (`research/AUDIT.md`). The misses now come from the built-in list on top of the module: 340 rows. Examples: Alexandria Holo Ark, Origenics Psychokinetic Charge, R5S Let's Pose, R9S towers, Doomtrain towers.
 - **Docs:** `FORK.md`, `UPDATING.md`, `NOTES.md` and this file.
 
 ### Commands
@@ -187,6 +188,9 @@ Do these in game with BossMod Reborn disabled.
 - [ ] Origenics / Alexandria line stacks say STACK (or STACK ON YOU), not AWAY FROM PARTY.
 - [ ] As a tank or Bard/Machinist/Dancer, an interruptible cast shows INTERRUPT.
 - [ ] `/bmc practice 5`, steps 17-28: each new callout is said out loud.
+- [ ] Alexandria, last boss: Holo Ark shows RAIDWIDE about 5 s before the hit (no cast bar).
+- [ ] Origenics, last boss: Psychokinetic Charge shows KNOCKBACK.
+- [ ] In a fight with a module, nothing doubles up badly (one callout at a time, no flicker between two calls).
 
 ## 5. Where to pick up next
 

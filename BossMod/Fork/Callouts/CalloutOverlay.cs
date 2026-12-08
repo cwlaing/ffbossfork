@@ -149,7 +149,7 @@ public sealed class CalloutOverlay : IDisposable
         }
 
         // casts the module wants interrupted, for jobs that have an interrupt (tanks: Interject; Bard/Machinist/Dancer: Head Graze)
-        if (pc.Role == Role.Tank || pc.Class.GetClassCategory() == ClassCategory.PhysRanged)
+        if (CanInterrupt(pc))
         {
             foreach (var e in hints.PotentialTargets)
             {
@@ -195,6 +195,16 @@ public sealed class CalloutOverlay : IDisposable
                         _signals.Add(s);
                     }
                 }
+            }
+
+            // cast hints ("Stack together", "Stand still!", "Soak the towers!") show at the top of BossMod's hint window
+            // while the boss casts; raidwide/tankbuster/interrupt casts are already read above from the AI hints
+            if (c is Components.CastHint { Active: true } ch && ch.Hint.Length > 0 && c is not (Components.RaidwideCast or Components.SingleTargetCast or Components.CastInterruptHint)
+                && CalloutLogic.FromHint(ch.Hint, true) is { Id: not (CalloutId.Custom or CalloutId.None) } gs
+                && (gs.Id != CalloutId.Tankbuster || _config.TankbustersOnOthers || pc.Role == Role.Tank)
+                && (gs.Id != CalloutId.Interrupt || CanInterrupt(pc)))
+            {
+                _signals.Add(gs with { SecondsLeft = ch.Casters[0].CastInfo?.NPCRemainingTime });
             }
 
             switch (c)
@@ -337,6 +347,9 @@ public sealed class CalloutOverlay : IDisposable
     }
 
     private static bool CanCleanse(Actor pc) => pc.Role == Role.Healer || pc.Class == Class.BRD;
+
+    // tanks have Interject; Bard, Machinist and Dancer have Head Graze
+    internal static bool CanInterrupt(Actor pc) => pc.Role == Role.Tank || pc.Class.GetClassCategory() == ClassCategory.PhysRanged;
 
     private void GatherEsuna(WorldState ws, Actor pc)
     {

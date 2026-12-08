@@ -186,14 +186,14 @@ public sealed class CalloutConfig : ConfigNode
         Voice,
     }
 
-    [PropertyDisplay("Basic callouts for fights BossMod doesn't cover", tooltip: "Call raidwides, tankbusters, spreads, stacks, knockbacks, look-aways, towers and in/out/behind from a built-in list of boss abilities (taken from Cactbot's trigger IDs). No AoE drawing or safe ground for these, just the text and sound.", depends: nameof(Enabled))]
+    [PropertyDisplay("Extra callouts from a built-in list", tooltip: "Call raidwides, tankbusters, spreads, stacks, knockbacks, look-aways, towers and in/out/behind from a built-in list of boss abilities (taken from Cactbot's trigger IDs). Used for fights BossMod doesn't cover, and for the calls an audit found BossMod's own fight module misses. No AoE drawing or safe ground for these, just the text and sound.", depends: nameof(Enabled))]
     public FallbackMode FallbackCallouts = FallbackMode.WhenNoModule;
 
     public enum FallbackMode
     {
         [PropertyDisplay("Off")]
         Off,
-        [PropertyDisplay("Only when no BossMod fight module is running")]
+        [PropertyDisplay("Fights without a BossMod module, plus calls a module is known to miss")]
         WhenNoModule,
         [PropertyDisplay("Always, also on top of BossMod fight modules (more calls, may double up)")]
         Always,
