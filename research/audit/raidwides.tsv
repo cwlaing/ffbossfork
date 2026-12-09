@@ -188,6 +188,7 @@ fight	time	name	kind	hits	next big in	ids
 03-hw/dungeon/xelphatol	2150.7	Ixali Aero III	normal	1		19D5
 03-hw/dungeon/xelphatol	2168.1	Ixali Aero III	normal	1		19D5
 03-hw/dungeon/xelphatol	2188.5	Ixali Aero III	normal	1		19D5
+03-hw/trial/ravana-ex	400.0	Chandrahas	big	1		EB5
 03-hw/trial/sephirot-ex	11.2	Tiferet	normal	1		1568
 03-hw/trial/sephirot-ex	17.4	Tiferet	normal	1		1568
 03-hw/trial/sephirot-ex	29.7	Tiferet	normal	1		1568
@@ -205,6 +206,7 @@ fight	time	name	kind	hits	next big in	ids
 03-hw/trial/sephirot-ex	182.3	Tiferet	normal	1		
 03-hw/trial/sephirot-ex	201.8	Tiferet	normal	1		
 03-hw/trial/sephirot-ex	205.9	Tiferet	normal	1		
+03-hw/trial/sephirot-ex	1000.0	Ein Sof Ohr	big	1		1571
 03-hw/trial/sephirot-ex	1028.4	Chesed Gevurah	normal	1		1578/1579
 03-hw/trial/sephirot-ex	1060.3	Chesed Gevurah	normal	1		1578/1579
 03-hw/trial/sephirot-ex	1092.2	Chesed Gevurah	normal	1		1578/1579
@@ -219,6 +221,8 @@ fight	time	name	kind	hits	next big in	ids
 03-hw/trial/sephirot-ex	1356.0	Chesed Gevurah	normal	1		1578/1579
 03-hw/trial/sephirot-ex	1369.5	Chesed Gevurah	normal	1		1578/1579
 03-hw/trial/sephirot-ex	1385.7	Chesed Gevurah	normal	1		1578/1579
+03-hw/trial/sophia-ex	250.0	The Scales Of Wisdom	big	1	18	1981
+03-hw/trial/sophia-ex	267.5	The Scales Of Wisdom	big	1	43	1AE1
 03-hw/trial/sophia-ex	310.7	Cintamani	normal	2	51	19C5
 03-hw/trial/sophia-ex	361.5	Cintamani	normal	2	21	19C5
 03-hw/trial/sophia-ex	382.0	Cintamani	normal	3	47	19C5
@@ -238,6 +242,7 @@ fight	time	name	kind	hits	next big in	ids
 03-hw/trial/thordan-ex	693.4	Holiest Of Holy	normal	1		1495
 03-hw/trial/thordan-ex	724.6	Pure Of Soul	normal	1		14B1/14B2
 03-hw/trial/thordan-ex	750.7	Ancient Quaga	normal	1		1485
+03-hw/trial/zurvan-ex	1000.0	Ahura Mazda	big	1		1C60
 04-sb/dungeon/ala_mhigo	9.6	Electromagnetic Field	normal	1		204D
 04-sb/dungeon/ala_mhigo	56.7	Electromagnetic Field	normal	1		204D
 04-sb/dungeon/ala_mhigo	101.6	Electromagnetic Field	normal	1		204D

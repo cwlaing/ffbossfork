@@ -212,6 +212,26 @@ public class SkillAdviceTests
         Assert.Equal(hpTo1, p.Value.HpTo1);
     }
 
+    // Heavensward, checked against the Console Games Wiki (research/RAIDWIDES-HEAVENSWARD.md)
+    [Theory]
+    [InlineData(0x7C9Cu, false, true, 1)] // Aetherochemical Research Facility: Universal Manipulation bleeds
+    [InlineData(0x8100u, true, false, 1)] // Aetherochemical Research Facility: Annihilation, heavy damage
+    [InlineData(0x17F9u, true, false, 1)] // Hullbreaker Isle (Hard): Bullet Hell
+    [InlineData(0xEB5u, true, false, 1)] // Ravana Ex: Chandrahas
+    [InlineData(0x1571u, true, false, 1)] // Sephirot Ex: Ein Sof Ohr, massive damage
+    [InlineData(0x17AAu, true, false, 1)] // Nidhogg Ex: Final Chorus
+    [InlineData(0x1AE1u, true, false, 1)] // Sophia Ex: The Scales of Wisdom
+    [InlineData(0x19C5u, false, false, 2)] // Sophia Ex: Cintamani, back-to-back casts
+    [InlineData(0x1C60u, true, false, 1)] // Zurvan Ex: Ahura Mazda
+    public void HeavenswardRaidwidesAreClassified(uint id, bool big, bool bleed, int hits)
+    {
+        var p = RaidwideProfile.Find(id);
+        Assert.NotNull(p);
+        Assert.Equal(big, p.Value.Big);
+        Assert.Equal(bleed, p.Value.Bleed);
+        Assert.Equal(hits, p.Value.Hits);
+    }
+
     [Fact]
     public void BarbaricciaUpbraidIsNotARaidwide() => Assert.Null(RaidwideProfile.Find(0x75A8)); // a pair stack next to Knuckle Drum on the timeline
 

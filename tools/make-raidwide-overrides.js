@@ -99,6 +99,18 @@ const rows = [
   ['SB Ex4 Tsukuyomi', 'Dispersivity', [11212], { big: true }, `${W}: every 6 s, "repeatedly cast ... dealing high damage to the entire party"`],
   ['SB Ex4 Tsukuyomi', 'Dance of the Dead', [11472, 11261], { big: true }, `${W}: "heavy unavoidable party-wide damage"`],
   ['SB Ex6 Byakko', 'Vacuum Blade', [10218], { big: true }, `${W}: "high unavoidable party-wide damage"`],
+
+  // Heavensward
+  ['HW D06 Aetherochemical Research Facility, Ascian Prime', 'Universal Manipulation', [31900], { bleed: true }, `${W}: room-wide damage plus Bleeding and four other debuffs`],
+  ['HW D06 Aetherochemical Research Facility, Ascian Prime', 'Annihilation', [31927, 33024], { big: true }, `${W}: "Heavy raid-wide damage"`],
+  ['HW D14 Hullbreaker Isle (Hard), Slafyrsyn and Mistbeard', 'Bullet Hell', [6137], { big: true }, `${W}: "high-damaging room-wide AoE"`],
+  ['HW Ex2 Ravana', 'Bloody Fuller', [3763], { big: true }, `${W}: phase 3, "dealing high damage to the party"`],
+  ['HW Ex2 Ravana', 'Chandrahas', [3765], { big: true }, `${W}: phase 3, "dealing high damage to the party"`],
+  ['HW Ex4 Sephirot', 'Ein Sof Ohr', [5488, 5489], { big: true }, `${W}: "dealing massive unavoidable damage to the entire party"`],
+  ['HW Ex5 Nidhogg', 'Final Chorus', [6057, 6058], { big: true }, `${W}: party-wide, "much higher damage" than Mortal Chorus`],
+  ['HW Ex6 Sophia', 'The Scales of Wisdom', [6529, 6881], { big: true }, `${W}: "high magic damage" to the party`],
+  ['HW Ex6 Sophia', 'Cintamani', [6597], { hits: 2 }, `${W}: "Always cast three times in quick succession" (Cactbot's timeline has x2 early on)`],
+  ['HW Ex7 Zurvan', 'Ahura Mazda', [7264], { big: true }, `${W}: party-wide, "high physical damage"`],
 ];
 const out = { _about: 'Hand-checked raidwide corrections, keyed by hex action ID. Read by tools/gen-raidwide-profiles.js. Fields: big, bleed, hits, hpTo1, nextBigIn, exclude, name, fight, note. fight starts with the expansion (DT, EW, ...).' };
 for (const [fight, name, ids, props, note] of rows)

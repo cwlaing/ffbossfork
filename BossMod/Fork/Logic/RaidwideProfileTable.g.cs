@@ -30,7 +30,8 @@ internal static class RaidwideProfileTable
         new(0xE6B, false, false, 1, 0f), // Heavensward/Dungeon/D01DuskVigil: Brain Drain
         new(0xE93, false, false, 1, 0f), // Heavensward/Trial/T01Ravana: Bloody Fuller
         new(0xE9A, false, false, 1, 0f), // Heavensward/Trial/T01Ravana: Pillars Of Heaven
-        new(0xEB3, false, false, 1, 0f), // Heavensward/Extreme/Ex2Ravana: Bloody Fuller
+        new(0xEB3, true, false, 1, 0f), // Heavensward/Extreme/Ex2Ravana: Bloody Fuller
+        new(0xEB5, true, false, 1, 0f), // 03-hw/trial/ravana-ex: Chandrahas
         new(0xED6, false, false, 1, 0f), // 03-hw/dungeon/sohm_al: Leafstorm
         new(0xEE2, false, false, 1, 0f), // 03-hw/dungeon/sohm_al: Primordial Roar
         new(0xEE4, false, false, 1, 0f), // 03-hw/dungeon/sohm_al: Dark Star
@@ -59,6 +60,8 @@ internal static class RaidwideProfileTable
         new(0x14D1, false, false, 1, 0f), // Heavensward/Dungeon/D10PharosSiriusHard: Blue Flame
         new(0x14D3, false, false, 1, 0f), // Heavensward/Dungeon/D10PharosSiriusHard: Big Burst
         new(0x1568, false, false, 1, 0f), // 03-hw/trial/sephirot-ex: Tiferet
+        new(0x1570, true, false, 1, 0f), // HW Ex4 Sephirot: Ein Sof Ohr
+        new(0x1571, true, false, 1, 0f), // 03-hw/trial/sephirot-ex: Ein Sof Ohr
         new(0x1578, false, false, 1, 0f), // 03-hw/trial/sephirot-ex: Chesed Gevurah
         new(0x1579, false, false, 1, 0f), // 03-hw/trial/sephirot-ex: Chesed Gevurah
         new(0x15C5, false, false, 1, 0f), // 03-hw/dungeon/the_lost_city_of_amdapor_hard: Neuro Squama
@@ -66,20 +69,25 @@ internal static class RaidwideProfileTable
         new(0x15E0, false, false, 1, 0f), // 03-hw/dungeon/the_lost_city_of_amdapor_hard: Cure IV
         new(0x167D, false, false, 1, 0f), // 03-hw/dungeon/the_lost_city_of_amdapor_hard: Ancient Libra
         new(0x1784, false, false, 1, 0f), // Heavensward/Dungeon/D13SohrKhai: Pom Holy
+        new(0x17A9, true, false, 1, 0f), // HW Ex5 Nidhogg: Final Chorus
+        new(0x17AA, true, false, 1, 0f), // HW Ex5 Nidhogg: Final Chorus
         new(0x17DB, false, false, 1, 0f), // Heavensward/Dungeon/D13SohrKhai: Breath Wing
         new(0x17E7, false, false, 1, 0f), // Heavensward/Dungeon/D14HullbreakerIsleHard: Flash Freeze
         new(0x17EC, false, false, 1, 0f), // Heavensward/Dungeon/D14HullbreakerIsleHard: Blanket Thunder
-        new(0x17F9, false, false, 1, 0f), // Heavensward/Dungeon/D14HullbreakerIsleHard: Bullet Hell
+        new(0x17F9, true, false, 1, 0f), // Heavensward/Dungeon/D14HullbreakerIsleHard: Bullet Hell
         new(0x1945, false, false, 1, 0f), // 03-hw/dungeon/gubal_library_hard: Bibliocide
         new(0x1955, false, false, 1, 0f), // 03-hw/dungeon/gubal_library_hard: Properties Of Darkness II
         new(0x1980, false, false, 1, 0f), // Heavensward/Trial/T06Sophia: Cloudy Heavens
+        new(0x1981, true, false, 1, 18f), // 03-hw/trial/sophia-ex: The Scales of Wisdom
         new(0x19C5, false, false, 2, 21f), // 03-hw/trial/sophia-ex: Cintamani
         new(0x19C8, false, false, 1, 0f), // 03-hw/dungeon/xelphatol: Long Burst
         new(0x19D5, false, false, 1, 0f), // 03-hw/dungeon/xelphatol: Ixali Aero III
         new(0x19DE, false, false, 1, 0f), // 03-hw/dungeon/xelphatol: Aerial Blast
         new(0x19E5, false, false, 1, 0f), // Heavensward/Dungeon/D15Xelphatol: Ixali Aero III
+        new(0x1AE1, true, false, 1, 43f), // 03-hw/trial/sophia-ex: The Scales of Wisdom
         new(0x1C30, false, false, 1, 0f), // 03-hw/dungeon/sohm_al_hard: Inflammable Fumes
         new(0x1C31, false, false, 1, 0f), // 03-hw/dungeon/sohm_al_hard: Inflammable Fumes
+        new(0x1C60, true, false, 1, 0f), // 03-hw/trial/zurvan-ex: Ahura Mazda
         new(0x1CBC, false, false, 1, 0f), // 03-hw/dungeon/baelsars_wall: Launcher
         new(0x1CC3, false, false, 1, 0f), // 03-hw/dungeon/baelsars_wall: Beak Of The Griffin
         new(0x1CCA, false, false, 1, 0f), // 03-hw/dungeon/baelsars_wall: Lionshead
@@ -438,9 +446,10 @@ internal static class RaidwideProfileTable
         new(0x7A9E, false, false, 1, 0f), // 06-ew/dungeon/lapis_manalis: Soul Nebula
         new(0x7C5B, false, false, 1, 0f), // Heavensward/Dungeon/D11Antitower: Gyrating Glare
         new(0x7C8D, false, false, 1, 0f), // Heavensward/Dungeon/D06AetherochemicalResearchFacility: Shadow Flare
-        new(0x7C9C, false, false, 1, 0f), // Heavensward/Dungeon/D06AetherochemicalResearchFacility: Universal Manipulation
+        new(0x7C9C, false, true, 1, 0f), // Heavensward/Dungeon/D06AetherochemicalResearchFacility: Universal Manipulation
         new(0x7CA6, false, false, 1, 0f), // Heavensward/Dungeon/D06AetherochemicalResearchFacility: Shadow Flare1
         new(0x7CB5, false, false, 1, 0f), // Heavensward/Dungeon/D06AetherochemicalResearchFacility: Shadow Flare2
+        new(0x7CB7, true, false, 1, 0f), // HW D06 Aetherochemical Research Facility, Ascian Prime: Annihilation
         new(0x7CD2, true, true, 1, 0f), // 06-ew/trial/rubicante: Blazing Rapture
         new(0x7CD4, false, true, 1, 0f), // 06-ew/trial/rubicante: Ghastly Torch
         new(0x7CEA, false, false, 1, 0f), // 06-ew/trial/rubicante: Inferno
@@ -453,7 +462,7 @@ internal static class RaidwideProfileTable
         new(0x7DBF, false, false, 2, 21f), // 06-ew/trial/sophia-un: Cintamani
         new(0x8011, false, false, 1, 0f), // 06-ew/dungeon/lapis_manalis: Lapis Manalis Albus Griffin Winds of Winter
         new(0x8042, false, false, 1, 0f), // 06-ew/dungeon/mount_rokkon: Flagrant Combustion
-        new(0x8100, false, false, 1, 0f), // Heavensward/Dungeon/D06AetherochemicalResearchFacility: Annihilation AOE
+        new(0x8100, true, false, 1, 0f), // Heavensward/Dungeon/D06AetherochemicalResearchFacility: Annihilation
         new(0x8237, false, false, 1, 0f), // 06-ew/dungeon/aetherfont: Body Slam
         new(0x823A, false, false, 1, 0f), // 06-ew/dungeon/aetherfont: Upsweep
         new(0x824C, false, false, 1, 0f), // 06-ew/dungeon/aetherfont: Tidal Roar

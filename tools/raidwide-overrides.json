@@ -1,4 +1,22 @@
 {
+  "1570": {
+    "fight": "HW Ex4 Sephirot",
+    "name": "Ein Sof Ohr",
+    "big": true,
+    "note": "Console Games Wiki: \"dealing massive unavoidable damage to the entire party\""
+  },
+  "1571": {
+    "fight": "HW Ex4 Sephirot",
+    "name": "Ein Sof Ohr",
+    "big": true,
+    "note": "Console Games Wiki: \"dealing massive unavoidable damage to the entire party\""
+  },
+  "1981": {
+    "fight": "HW Ex6 Sophia",
+    "name": "The Scales of Wisdom",
+    "big": true,
+    "note": "Console Games Wiki: \"high magic damage\" to the party"
+  },
   "2032": {
     "fight": "SB Ex1 Susano",
     "name": "Ame-no-Murakumo",
@@ -80,6 +98,12 @@
     "name": "Corruptor's Pitch",
     "hits": 8,
     "note": "Console Games Wiki: \"seven weak hits in a row, followed by a much stronger eighth hit\""
+  },
+  "8100": {
+    "fight": "HW D06 Aetherochemical Research Facility, Ascian Prime",
+    "name": "Annihilation",
+    "big": true,
+    "note": "Console Games Wiki: \"Heavy raid-wide damage\""
   },
   "9007": {
     "fight": "DT Ex1 Valigarmanda",
@@ -967,5 +991,65 @@
     "name": "Vacuum Blade",
     "big": true,
     "note": "Console Games Wiki: \"high unavoidable party-wide damage\""
+  },
+  "7C9C": {
+    "fight": "HW D06 Aetherochemical Research Facility, Ascian Prime",
+    "name": "Universal Manipulation",
+    "bleed": true,
+    "note": "Console Games Wiki: room-wide damage plus Bleeding and four other debuffs"
+  },
+  "7CB7": {
+    "fight": "HW D06 Aetherochemical Research Facility, Ascian Prime",
+    "name": "Annihilation",
+    "big": true,
+    "note": "Console Games Wiki: \"Heavy raid-wide damage\""
+  },
+  "17F9": {
+    "fight": "HW D14 Hullbreaker Isle (Hard), Slafyrsyn and Mistbeard",
+    "name": "Bullet Hell",
+    "big": true,
+    "note": "Console Games Wiki: \"high-damaging room-wide AoE\""
+  },
+  "EB3": {
+    "fight": "HW Ex2 Ravana",
+    "name": "Bloody Fuller",
+    "big": true,
+    "note": "Console Games Wiki: phase 3, \"dealing high damage to the party\""
+  },
+  "EB5": {
+    "fight": "HW Ex2 Ravana",
+    "name": "Chandrahas",
+    "big": true,
+    "note": "Console Games Wiki: phase 3, \"dealing high damage to the party\""
+  },
+  "17A9": {
+    "fight": "HW Ex5 Nidhogg",
+    "name": "Final Chorus",
+    "big": true,
+    "note": "Console Games Wiki: party-wide, \"much higher damage\" than Mortal Chorus"
+  },
+  "17AA": {
+    "fight": "HW Ex5 Nidhogg",
+    "name": "Final Chorus",
+    "big": true,
+    "note": "Console Games Wiki: party-wide, \"much higher damage\" than Mortal Chorus"
+  },
+  "1AE1": {
+    "fight": "HW Ex6 Sophia",
+    "name": "The Scales of Wisdom",
+    "big": true,
+    "note": "Console Games Wiki: \"high magic damage\" to the party"
+  },
+  "19C5": {
+    "fight": "HW Ex6 Sophia",
+    "name": "Cintamani",
+    "hits": 2,
+    "note": "Console Games Wiki: \"Always cast three times in quick succession\" (Cactbot's timeline has x2 early on)"
+  },
+  "1C60": {
+    "fight": "HW Ex7 Zurvan",
+    "name": "Ahura Mazda",
+    "big": true,
+    "note": "Console Games Wiki: party-wide, \"high physical damage\""
   }
 }

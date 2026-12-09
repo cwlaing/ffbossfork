@@ -12,13 +12,18 @@ fight	id	name	big	bleed	hits	next big in	source	checked	cactbot
 03-hw/dungeon/fractal_continuum	F8A	Unholy			1		cactbot		03-hw/dungeon/fractal_continuum
 03-hw/dungeon/the_lost_city_of_amdapor_hard	15E0	Cure IV			1		cactbot		03-hw/dungeon/the_lost_city_of_amdapor_hard
 03-hw/dungeon/xelphatol	19C8	Long Burst			1		cactbot		03-hw/dungeon/xelphatol
+03-hw/trial/ravana-ex	EB5	Chandrahas	big		1		cactbot	Console Games Wiki: phase 3, "dealing high damage to the party"	03-hw/trial/ravana-ex
 03-hw/trial/sephirot-ex	1568	Tiferet			1		cactbot		03-hw/trial/sephirot-ex
+03-hw/trial/sephirot-ex	1571	Ein Sof Ohr	big		1		cactbot	Console Games Wiki: "dealing massive unavoidable damage to the entire party"	03-hw/trial/sephirot-ex
 03-hw/trial/sephirot-ex	1578	Chesed Gevurah			1		cactbot		03-hw/trial/sephirot-ex
-03-hw/trial/sophia-ex	19C5	Cintamani			2	21	cactbot		03-hw/trial/sophia-ex
+03-hw/trial/sophia-ex	1981	The Scales of Wisdom	big		1	18	cactbot	Console Games Wiki: "high magic damage" to the party	03-hw/trial/sophia-ex
+03-hw/trial/sophia-ex	19C5	Cintamani			2	21	cactbot	Console Games Wiki: "Always cast three times in quick succession" (Cactbot's timeline has x2 early on)	03-hw/trial/sophia-ex
+03-hw/trial/sophia-ex	1AE1	The Scales of Wisdom	big		1	43	cactbot	Console Games Wiki: "high magic damage" to the party	03-hw/trial/sophia-ex
 03-hw/trial/thordan-ex	1485	Ancient Quaga			1		cactbot		03-hw/trial/thordan-ex
 03-hw/trial/thordan-ex	148E	Ultimate End	big		1		cactbot		03-hw/trial/thordan-ex
 03-hw/trial/thordan-ex	14B1	Pure Of Soul			1		cactbot		03-hw/trial/thordan-ex
 03-hw/trial/thordan-ex	14B2	Pure Of Soul			1		cactbot		03-hw/trial/thordan-ex
+03-hw/trial/zurvan-ex	1C60	Ahura Mazda	big		1		cactbot	Console Games Wiki: party-wide, "high physical damage"	03-hw/trial/zurvan-ex
 04-sb/dungeon/sirensong_sea	1F5C	Bloodburst			1		cactbot		04-sb/dungeon/sirensong_sea
 04-sb/dungeon/swallows_compass	2BA3	Mythmaker			1		cactbot		04-sb/dungeon/swallows_compass
 04-sb/dungeon/temple_of_the_fist	1FDA	Cardinal Shift			1		cactbot		04-sb/dungeon/temple_of_the_fist
@@ -435,10 +440,10 @@ Heavensward/Dungeon/D04TheVault/D043SerCharibert.cs	1035	Altar Pyre			1		both		0
 Heavensward/Dungeon/D05GreatGubalLibrary/D051DemonTome.cs	F79	Words Of Winter			1		bossmod		
 Heavensward/Dungeon/D06AetherochemicalResearchFacility/D061Regula.cs	10E3	Self-detonate?			1		both		03-hw/dungeon/aetherochemical_research_facility
 Heavensward/Dungeon/D06AetherochemicalResearchFacility/D063LahabreaIgeyorhm.cs	7C8D	Shadow Flare			1		bossmod		
-Heavensward/Dungeon/D06AetherochemicalResearchFacility/D064AscianPrime.cs	7C9C	Universal Manipulation			1		bossmod		
+Heavensward/Dungeon/D06AetherochemicalResearchFacility/D064AscianPrime.cs	7C9C	Universal Manipulation		bleed	1		bossmod	Console Games Wiki: room-wide damage plus Bleeding and four other debuffs	
 Heavensward/Dungeon/D06AetherochemicalResearchFacility/D064AscianPrime.cs	7CA6	Shadow Flare1			1		bossmod		
 Heavensward/Dungeon/D06AetherochemicalResearchFacility/D064AscianPrime.cs	7CB5	Shadow Flare2			1		bossmod		
-Heavensward/Dungeon/D06AetherochemicalResearchFacility/D064AscianPrime.cs	8100	Annihilation AOE			1		bossmod		
+Heavensward/Dungeon/D06AetherochemicalResearchFacility/D064AscianPrime.cs	8100	Annihilation	big		1		bossmod	Console Games Wiki: "Heavy raid-wide damage"	
 Heavensward/Dungeon/D07Neverreap/D073Waukkeon.cs	1014	Turbine			1		bossmod		
 Heavensward/Dungeon/D09SaintMociannesArboretum/D093Belladonna.cs	1465	Soul Vacuum			1		bossmod		
 Heavensward/Dungeon/D10PharosSiriusHard/D102BeGu.cs	14C6	Corrupture			1		bossmod		
@@ -455,7 +460,7 @@ Heavensward/Dungeon/D13SohrKhai/D133Hraesvelgr.cs	7D7F	Holy Storm			1		bossmod
 Heavensward/Dungeon/D13SohrKhai/D133Hraesvelgr.cs	7D80	Diamond Storm			1		bossmod		
 Heavensward/Dungeon/D14HullbreakerIsleHard/D142Ymir.cs	17E7	Flash Freeze			1		bossmod		
 Heavensward/Dungeon/D14HullbreakerIsleHard/D142Ymir.cs	17EC	Blanket Thunder			1		bossmod		
-Heavensward/Dungeon/D14HullbreakerIsleHard/D143Slafyrsyn.cs	17F9	Bullet Hell			1		bossmod		
+Heavensward/Dungeon/D14HullbreakerIsleHard/D143Slafyrsyn.cs	17F9	Bullet Hell	big		1		bossmod	Console Games Wiki: "high-damaging room-wide AoE"	
 Heavensward/Dungeon/D15Xelphatol/D150XelphatolSkycaller.cs	19E5	Ixali Aero III			1		bossmod		
 Heavensward/Dungeon/D15Xelphatol/D153TozolHuatotl.cs	19D5	Ixali Aero III			1		both		03-hw/dungeon/xelphatol
 Heavensward/Dungeon/D15Xelphatol/D153TozolHuatotl.cs	19DE	Aerial Blast			1		both		03-hw/dungeon/xelphatol
@@ -468,7 +473,7 @@ Heavensward/Dungeon/D18SohmAlHard/D181Leightonward.cs	1C30	Inflammable Fumes			1
 Heavensward/Dungeon/D18SohmAlHard/D181Leightonward.cs	1C31	Inflammable Fumes			1		both		03-hw/dungeon/sohm_al_hard
 Heavensward/Extreme/Ex2Bismarck/Ex2Bismarck.cs	FAA	Cetacean Rage First			1		bossmod		
 Heavensward/Extreme/Ex2Bismarck/Ex2Bismarck.cs	1336	Cetacean Rage			1		bossmod		
-Heavensward/Extreme/Ex2Ravana/Ex2Ravana.cs	EB3	Bloody Fuller			1		bossmod		
+Heavensward/Extreme/Ex2Ravana/Ex2Ravana.cs	EB3	Bloody Fuller	big		1		bossmod	Console Games Wiki: phase 3, "dealing high damage to the party"	
 Heavensward/Extreme/Ex3Thordan/Intermission2.cs	1495	Holiest Of Holy			1		both		03-hw/trial/thordan-ex
 Heavensward/Trial/T01Ravana/T01Ravana.cs	E93	Bloody Fuller			1		bossmod		
 Heavensward/Trial/T01Ravana/T01Ravana.cs	E9A	Pillars Of Heaven			1		bossmod		
@@ -476,6 +481,10 @@ Heavensward/Trial/T03Thordan/T03Thordan.cs	1066	Ancient Quaga			1		bossmod
 Heavensward/Trial/T03Thordan/T03Thordan.cs	106D	Sacred Cross			1		bossmod		
 Heavensward/Trial/T04Sephirot/T04Sephirot.cs	1579	Chesed Gevurah			1		both		03-hw/trial/sephirot-ex
 Heavensward/Trial/T06Sophia/T06Sophia.cs	1980	Cloudy Heavens			1		bossmod		
+HW D06 Aetherochemical Research Facility, Ascian Prime	7CB7	Annihilation	big		1		manual	Console Games Wiki: "Heavy raid-wide damage"	
+HW Ex4 Sephirot	1570	Ein Sof Ohr	big		1		manual	Console Games Wiki: "dealing massive unavoidable damage to the entire party"	
+HW Ex5 Nidhogg	17A9	Final Chorus	big		1		manual	Console Games Wiki: party-wide, "much higher damage" than Mortal Chorus	
+HW Ex5 Nidhogg	17AA	Final Chorus	big		1		manual	Console Games Wiki: party-wide, "much higher damage" than Mortal Chorus	
 RealmReborn/Dungeon/D08Qarn/D082TempleGuardian.cs	A4FE	Obliterate			1		bossmod		
 RealmReborn/Dungeon/D08Qarn/D083Adjudicator.cs	A502	Self Destruct			1		bossmod		
 RealmReborn/Dungeon/D08Qarn/D083Adjudicator.cs	A507	Creeping Darkness			1		bossmod		
