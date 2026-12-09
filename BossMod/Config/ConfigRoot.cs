@@ -280,7 +280,7 @@ public sealed class ConfigRoot
         selectedField = null;
         if (args.Length == 0)
         {
-            result.Add("Usage: /bmr cfg <config-type> <field> <value>");
+            result.Add("Usage: /bmc cfg <config-type> <field> <value>");
             result.Add("Both config-type and field can be shortened. Valid config-types:");
             foreach (var type in _nodes.Keys)
                 result.Add($"- {type.Name}");
@@ -321,7 +321,7 @@ public sealed class ConfigRoot
         var fields = GeneratedConfigMetadata.Get(selectedNode).DisplayFields;
         if (args.Length == 1)
         {
-            result.Add("Usage: /bmr cfg <config-type> <field> <value>");
+            result.Add("Usage: /bmc cfg <config-type> <field> <value>");
             result.Add($"Valid fields for {selectedNode.GetType().Name}:");
             foreach (var field in fields)
                 result.Add($"- {field.Name}");

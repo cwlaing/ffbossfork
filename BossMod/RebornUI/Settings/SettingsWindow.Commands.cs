@@ -7,37 +7,27 @@ namespace BossMod.RebornUI;
 
 internal sealed partial class SettingsWindow
 {
-    private static readonly (string, string)[] _autorotationCommands =
+    private static readonly (string, string)[] _commands =
     [
-        ( "ar clear", "Clear current preset; autorotation will do nothing unless plan is active" ),
-        ( "ar disable", "Force disable autorotation; no actions will be executed automatically even if plan is active." ),
-        ( "ar set Preset", "Start executing specified preset." ),
-        ( "ar toggle", "Force disable autorotation if not already; otherwise clear overrides." ),
-        ( "ar toggle Preset", "Start executing specified preset unless it's already active; clear otherwise" ),
-        ( "ar ui", "Toggle autorotation ui." ),
-    ];
-
-    private static readonly (string, string)[] _availableOtherCommands =
-    [
-        ( "", "Opens this window." ),
-        ( "restorerotation", "Toggle restore character orientation after action use setting." ),
-        ( "resetcolors", "Resets all colors to their default values." ),
-        ( "d", "Opens the debug menu." ),
-        ( "r", "Opens the replay menu." ),
-        ( "r on/off", "Starts/stops recording a replay." ),
-        ( "gc", "Triggers the garbage collection." ),
-        ( "radar", "Toggles radar display." ),
-        ( "radar on/off", "Sets radar display to on or off." ),
+        ( "", "Opens the settings." ),
+        ( "practice 1-6", "Practice mode: fake mechanics to try the callouts on (5 = every callout type, 6 = typed mechanics)." ),
+        ( "practice stop", "Stops practice mode." ),
+        ( "calls", "The list of every callout: turn each on or off, and what to do for it." ),
+        ( "callout test", "Shows one callout of each colour." ),
+        ( "skill test", "Previews the cooldown suggestion line under a callout." ),
+        ( "preset list", "Lists your saved setting presets." ),
+        ( "preset save Name", "Saves your settings as a preset." ),
+        ( "preset load Name", "Loads a saved preset." ),
+        ( "radar", "Turns the radar on or off." ),
+        ( "radar on/off", "Sets the radar on or off." ),
         ( "radar reset", "Moves the radar window back to the middle of the screen." ),
-        ( "cfg", "Lists all configs; /bmr cfg <config> <field> <value> changes a setting." )
+        ( "r", "Opens the replay window." ),
+        ( "r on/off", "Starts or stops recording a replay." ),
+        ( "resetcolors", "Resets every colour to its default." ),
+        ( "cfg", "Lists all settings; /bmc cfg <config> <field> <value> changes one." ),
     ];
 
-    private static void DrawCommands()
-    {
-        DrawCommandCard("cmd_general", "General", FontAwesomeIcon.Terminal, "/bmr", _availableOtherCommands, 0);
-        DrawCommandCard("cmd_ai", "Automovement", FontAwesomeIcon.Robot, "/bmrai", AI.AIManager.Commands, 1);
-        DrawCommandCard("cmd_ar", "Autorotation", FontAwesomeIcon.Bolt, "/bmr", _autorotationCommands, 2);
-    }
+    private static void DrawCommands() => DrawCommandCard("cmd_general", "Commands", FontAwesomeIcon.Terminal, "/bmc", _commands, 0);
 
     private static void DrawCommandCard(string id, string title, FontAwesomeIcon icon, string prefix, (string, string)[] commands, int index)
     {

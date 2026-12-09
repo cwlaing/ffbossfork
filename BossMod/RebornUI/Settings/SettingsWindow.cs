@@ -32,9 +32,8 @@ internal sealed partial class SettingsWindow : RebornFoldWindow
 
     private static readonly M3WindowAction[] _windowActions =
     [
-        new("##window_discord", FontAwesomeIcon.Comments, "Combat Reborn Discord"),
-        new("##window_github", FontAwesomeIcon.CodeBranch, "BossMod Reborn on GitHub"),
-        new("##window_wiki", FontAwesomeIcon.Book, "BossMod wiki"),
+        new("##window_github", FontAwesomeIcon.CodeBranch, "BossMod Calls on GitHub"),
+        new("##window_upstream", FontAwesomeIcon.Book, "BossMod Reborn (original) on GitHub"),
     ];
 
     private sealed class UINode(ConfigNode? node)
@@ -100,7 +99,7 @@ internal sealed partial class SettingsWindow : RebornFoldWindow
 
     private bool RailSearchOpen => _railSearch || Searching;
 
-    public SettingsWindow(ConfigRoot config, WorldState ws, DirectoryInfo? replayDir, RotationDatabase? rotationDB) : base("BossMod Reborn###BMRConfig", "BossMod Reborn", DefaultSize, DefaultSizeConstraints)
+    public SettingsWindow(ConfigRoot config, WorldState ws, DirectoryInfo? replayDir, RotationDatabase? rotationDB) : base("BossMod Calls###BMRConfig", "BossMod Calls", DefaultSize, DefaultSizeConstraints)
     {
         _root = config;
         _ws = ws;
@@ -171,7 +170,6 @@ internal sealed partial class SettingsWindow : RebornFoldWindow
     {
         "About" => HomePageId,
         "Supported fights" => FightsPage,
-        "Autorotation presets" => PresetsPage,
         "Slash commands" => CommandsPage,
         _ => tab,
     };
@@ -208,9 +206,8 @@ internal sealed partial class SettingsWindow : RebornFoldWindow
     {
         var error = index switch
         {
-            0 => HomePage.OpenLink(HomePage.DiscordUrl),
-            1 => HomePage.OpenLink(HomePage.GitHubUrl),
-            2 => HomePage.OpenLink(HomePage.WikiUrl),
+            0 => HomePage.OpenLink(HomePage.GitHubUrl),
+            1 => HomePage.OpenLink(HomePage.UpstreamUrl),
             _ => ""
         };
         if (error.Length > 0)
@@ -221,13 +218,13 @@ internal sealed partial class SettingsWindow : RebornFoldWindow
 
     private void BuildPages()
     {
-        AddPage(new(HomePageId, "Home", FontAwesomeIcon.Home, SectionGeneral, "What BossMod Reborn does, and where to get help", _home.Draw));
+        AddPage(new(HomePageId, "Home", FontAwesomeIcon.Home, SectionGeneral, "What BossMod Calls does, and where to get help", _home.Draw));
         AddNodePage(typeof(InterfaceConfig), SectionGeneral);
         Fork.ForkSettingsPages.Add(AddNodePage, SectionGeneral); // FORK: our settings pages; ActionTweaksConfig page removed
-        AddPage(new(CommandsPage, "Slash commands", FontAwesomeIcon.Terminal, SectionGeneral, "Chat commands for controlling BossMod Reborn", DrawCommands));
+        AddPage(new(CommandsPage, "Slash commands", FontAwesomeIcon.Terminal, SectionGeneral, "Chat commands, all starting with /bmc", DrawCommands));
 
         AddNodePage(typeof(BossModuleConfig), SectionBossModules);
-        AddPage(new(FightsPage, "Supported fights", FontAwesomeIcon.Dungeon, SectionBossModules, "Every encounter with a module; turn modules on or off, open their settings and cooldown plans", () => _mv.DrawMaterial(_ws), scrolls: false));
+        AddPage(new(FightsPage, "Supported fights", FontAwesomeIcon.Dungeon, SectionBossModules, "Every encounter with a module; turn modules on or off and open their settings", () => _mv.DrawMaterial(_ws), scrolls: false));
         AddNodePage(typeof(ModuleConfig), SectionBossModules);
         AddNodePage(typeof(PartyRolesConfig), SectionBossModules);
         AddNodePage(typeof(ColorConfig), SectionBossModules);
@@ -390,7 +387,7 @@ internal sealed partial class SettingsWindow : RebornFoldWindow
             string title, version;
             using (ImRaii.PushFont(M3.TitleMedium))
             {
-                title = M3Navigation.Truncate("BossMod Reborn", textWidth);
+                title = M3Navigation.Truncate("BossMod Calls", textWidth);
                 titleHeight = ImGui.CalcTextSize(title).Y;
             }
             using (ImRaii.PushFont(M3.LabelSmall))

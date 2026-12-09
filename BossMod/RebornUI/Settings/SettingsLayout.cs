@@ -148,7 +148,7 @@ internal static class SettingsLayout
             SectionExtras = static (node, section, _, _) =>
             {
                 if (section == "Radar window" && M3Widgets.RowButton("Radar window position###recenter", "Recenter",
-                    "Moves the radar window back to the middle of the screen. Also available as /bmr radar reset.", icon: FontAwesomeIcon.Crosshairs))
+                    "Moves the radar window back to the middle of the screen. Also available as /bmc radar reset.", icon: FontAwesomeIcon.Crosshairs))
                 {
                     Service.BossModWindow?.RecenterWindow();
                 }
@@ -188,7 +188,7 @@ internal static class SettingsLayout
         {
             Name = "Colors",
             Icon = FontAwesomeIcon.Palette,
-            Description = "Colors used on the radar, in the cooldown planner and in debug views. Every color can be reset to its default",
+            Description = "Colors used on the radar and in debug views. Every color can be reset to its default",
             Tags = ["color scheme", "colour"],
             Sections =
             [
@@ -211,11 +211,6 @@ internal static class SettingsLayout
                     nameof(ColorConfig.Waymark2), nameof(ColorConfig.Waymark3), nameof(ColorConfig.Waymark4), nameof(ColorConfig.CardinalN), nameof(ColorConfig.CardinalE),
                     nameof(ColorConfig.CardinalS), nameof(ColorConfig.CardinalW), nameof(ColorConfig.PositionalColors),
                 ]),
-                new("Cooldown planner", FontAwesomeIcon.CalendarAlt,
-                [
-                    nameof(ColorConfig.PlannerBackground), nameof(ColorConfig.PlannerBackgroundHighlight), nameof(ColorConfig.PlannerCooldown), nameof(ColorConfig.PlannerFallback),
-                    nameof(ColorConfig.PlannerEffect), nameof(ColorConfig.PlannerWindow),
-                ], "Planner: "),
                 new("Interface and debug", FontAwesomeIcon.Bug,
                 [
                     nameof(ColorConfig.ButtonPushColor), nameof(ColorConfig.TextColors), nameof(ColorConfig.CollisionColors), nameof(ColorConfig.PathfindingColors),
@@ -243,7 +238,7 @@ internal static class SettingsLayout
         [typeof(ReplayManagementConfig)] = new()
         {
             Icon = FontAwesomeIcon.Film,
-            Description = "Recording fights for bug reports, module development and cooldown planning",
+            Description = "Recording fights for bug reports and module development",
             Tags = ["record", "log"],
             Sections =
             [

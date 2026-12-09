@@ -532,14 +532,7 @@ public sealed partial class ModuleViewer(PlanDatabase? planDB, WorldState ws) : 
                                 }
                             }
 
-                            ImGui.SameLine();
-                            using (ImRaii.Disabled(mod.Info.PlanLevel == 0))
-                            {
-                                if (UIMisc.IconButton(FontAwesomeIcon.ClipboardList, mod.PlansID))
-                                {
-                                    ImGui.OpenPopup(mod.PopupID);
-                                }
-                            }
+                            // FORK: cooldown plans button removed (plans only ran through the removed autorotation)
 
                             ImGui.SameLine();
                             DrawModuleHelpMarker(mod.Info, mod.HelpText);
@@ -550,13 +543,6 @@ public sealed partial class ModuleViewer(PlanDatabase? planDB, WorldState ws) : 
                                 ImGui.TextUnformatted(mod.DisplayName);
                             }
 
-                            using (var popup = ImRaii.Popup(mod.PopupID))
-                            {
-                                if (popup)
-                                {
-                                    ModulePlansPopup(mod.Info);
-                                }
-                            }
                         }
                     }
                 }
@@ -787,10 +773,7 @@ public sealed partial class ModuleViewer(PlanDatabase? planDB, WorldState ws) : 
 
     private static string BuildModuleHelpText(BossModuleRegistry.Info info)
     {
-        var planning = info.PlanLevel > 0 ? $"L{info.PlanLevel}" : "not supported";
-        return info.Contributors.Length > 0
-            ? $"Cooldown planning: {planning}\nContributors: {info.Contributors}\n"
-            : $"Cooldown planning: {planning}\n";
+        return info.Contributors.Length > 0 ? $"Contributors: {info.Contributors}\n" : "";
     }
 
     private void ModulePlansPopup(BossModuleRegistry.Info info)

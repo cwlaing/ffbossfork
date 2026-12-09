@@ -10,7 +10,6 @@ public sealed class AboutTab(DirectoryInfo? replayDir)
     private static readonly Color TitleColor = Color.FromComponents(255u, 165u, default);
     private static readonly Color SectionBgColor = Color.FromComponents(38u, 38u, 38u);
     private static readonly Color BorderColor = Color.FromComponents(178u, 178u, 178u, 204u);
-    private static readonly Color DiscordColor = Color.FromComponents(88u, 101u, 242u);
 
     private string _lastErrorMessage = "";
 
@@ -18,70 +17,44 @@ public sealed class AboutTab(DirectoryInfo? replayDir)
     {
         using var wrap = ImRaii.TextWrapPos(0);
 
-        ImGui.TextUnformatted("BossModReborn (BMR) provides boss fight radar, auto-rotation, cooldown planning, and AI. All of its modules can be toggled individually. Support for it can be found in the Discord server linked at the bottom of this tab.");
-        ImGui.TextUnformatted("This is a FORK of the original BossMod (VBM). Only ask for support on the Combat Reborn Discord.");
-        ImGui.TextUnformatted("Please also make sure to not load VBM and this fork at the same time. The consequences of doing that are unexplored and unsupported.");
+        ImGui.TextUnformatted("BossMod Calls tells you what to do in a fight: callouts, a radar, safe ground and cooldown suggestions. It never presses buttons or moves your character for you.");
+        ImGui.TextUnformatted("This is a fork of BossMod Reborn with all automation taken out. Ask about it on its own GitHub, not the Combat Reborn Discord, and don't load it together with BossMod Reborn or VBM.");
+        ImGui.Spacing();
+        DrawSection("Callouts",
+        [
+            "Big text in the middle of the screen telling you what to do: GET OUT, STACK, SPREAD, LOOK AWAY and more.",
+            "'/bmc calls' lists every callout type, to turn each on or off.",
+        ]);
+        ImGui.Spacing();
+        DrawSection("Cooldown suggestions",
+        [
+            "A line under the callout naming the skill to press, with its icon (White Mage for now). You press it yourself.",
+        ]);
         ImGui.Spacing();
         DrawSection("Radar",
         [
-            "Provides an on-screen window that contains an area mini-map showing player positions, boss position(s), various imminent AOEs, and other mechanics.",
-            "Useful because you don't have to remember what ability names mean.",
-            "See exactly whether you're getting clipped by incoming AOEs or not.",
-            "Enabled for supported bosses, visible in the \"Supported bosses\" tab.",
-        ]);
-        ImGui.Spacing();
-        DrawSection("Autorotation",
-        [
-            "Executes fully optimal rotations to the best of its ability.",
-            "Go to the \"Autorotation presets\" tab to create a preset.",
-            "Maturity of each rotation module is present in a tooltip.",
-            "Guide for using this feature can be found on the wiki.",
-        ]);
-        ImGui.Spacing();
-        DrawSection("Cooldown planner",
-        [
-            "Creates a CD plan for supported bosses.",
-            "Replaces autorotations in specific fights.",
-            "Allows you to time specific abilities to cast at specific times.",
-            "Guide for using this feature can be found on the wiki.",
-        ]);
-        ImGui.Spacing();
-        DrawSection("Automovement system",
-        [
-            "Automatically moves your character based on safe zones determined by a fight's module, visible on the radar.",
-            "Positional only mode just moves you to your target's flank or rear and leaves mechanics to you.",
-            "Should not be used in when playing with unknown players.",
-            "Can be hooked by other plugins to automate entire duties.",
+            "An on-screen mini-map of the arena showing players, bosses, imminent AOEs and other mechanics.",
+            "Enabled for supported bosses, visible in the \"Supported fights\" tab.",
         ]);
         ImGui.Spacing();
         DrawSection("Replays",
         [
-            "Useful for creating fight modules, analyzing problems with them, and making CD plans.",
+            "Records fights so a problem with a callout can be looked at later.",
             "When asking for help, make sure to provide a replay! Please note that replays will contain your player name!",
-            "Enabled in Settings > Show replay management UI (or enable auto recording).",
             $"Files are located in '{replayDir}'.",
         ]);
         ImGui.Spacing();
         ImGui.Spacing();
 
-        using (ImRaii.PushColor(ImGuiCol.Button, DiscordColor.ABGR))
+        if (ImGui.Button("BossMod Calls GitHub", new(220, 0)))
         {
-            if (ImGui.Button("Combat Reborn Discord", new(220, 0)))
-            {
-                _lastErrorMessage = OpenLink("https://discord.gg/p54TZMPnC9");
-            }
+            _lastErrorMessage = OpenLink("https://github.com/cwlaing/ffbossfork");
         }
 
         ImGui.SameLine();
-        if (ImGui.Button("BossModReborn GitHub", new(220, 0)))
+        if (ImGui.Button("BossMod Reborn (original)", new(220, 0)))
         {
             _lastErrorMessage = OpenLink("https://github.com/FFXIV-CombatReborn/BossmodReborn");
-        }
-
-        ImGui.SameLine();
-        if (ImGui.Button("BossMod Wiki", new(130, 0)))
-        {
-            _lastErrorMessage = OpenLink("https://github.com/awgil/ffxiv_bossmod/wiki");
         }
 
         ImGui.SameLine();

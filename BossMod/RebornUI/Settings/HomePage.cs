@@ -9,50 +9,48 @@ namespace BossMod.RebornUI;
 
 internal sealed class HomePage(DirectoryInfo? replayDir, Action<string> navigate)
 {
-    public const string DiscordUrl = "https://discord.gg/p54TZMPnC9";
-    public const string GitHubUrl = "https://github.com/FFXIV-CombatReborn/BossmodReborn";
-    public const string WikiUrl = "https://github.com/awgil/ffxiv_bossmod/wiki";
-
-    private static readonly Vector4 DiscordColor = Color.FromComponents(88u, 101u, 242u).ToFloat4();
+    public const string GitHubUrl = "https://github.com/cwlaing/ffbossfork";
+    public const string UpstreamUrl = "https://github.com/FFXIV-CombatReborn/BossmodReborn"; // the plugin this is a fork of
 
     private readonly record struct Feature(string Title, FontAwesomeIcon Icon, string Page, string Action, string[] Points);
 
     private readonly Feature[] _features =
     [
+        new("Callouts", FontAwesomeIcon.Bullhorn, nameof(Fork.CalloutConfig), "Callout settings",
+        [
+            "Big text in the middle of the screen telling you what to do: GET OUT, STACK, SPREAD, LOOK AWAY and more.",
+            "Each callout type can be turned on or off; '/bmc calls' lists them all with what to do.",
+        ]),
+        new("Cooldown suggestions", FontAwesomeIcon.Lightbulb, nameof(Fork.CalloutConfig), "Callout settings",
+        [
+            "A line under the callout naming the skill to press, with its icon (White Mage for now).",
+            "Knows which raidwides are big, multi-hit or leave a bleed in every dungeon and trial. You press the button yourself.",
+        ]),
         new("Radar", FontAwesomeIcon.Bullseye, nameof(BossModuleConfig), "Radar settings",
         [
             "An on-screen mini-map of the arena showing players, bosses, imminent AOEs and other mechanics.",
-            "No need to remember what every ability does: see whether an incoming AOE will clip you.",
             "Works in every fight listed under Supported fights.",
         ]),
-        new("Autorotation (Unsupported)", FontAwesomeIcon.Bolt, SettingsWindow.PresetsPage, "Edit presets",
+        new("Where to go", FontAwesomeIcon.MapMarkerAlt, nameof(Fork.SafeGroundConfig), "Safe ground settings",
         [
-            "VBM's autorotation system.",
-            "Unsupported by the Combat Reborn team but kept up to date with VBM for compatibility with other plugins.",
+            "Marks the safe ground in the world and points an arrow at it.",
+            "It only shows you; it never moves your character.",
         ]),
-        new("Cooldown planner", FontAwesomeIcon.CalendarAlt, SettingsWindow.FightsPage, "Supported fights",
+        new("Practice mode", FontAwesomeIcon.GraduationCap, SettingsWindow.CommandsPage, "Slash commands",
         [
-            "Creates cooldown plans for supported bosses.",
-            "Times specific abilities to be used at specific moments with special compatibility with Rotation Solver Reborn.",
-        ]),
-        new("Automovement", FontAwesomeIcon.Robot, nameof(AI.AIConfig), "Automovement settings",
-        [
-            "Moves your character to the safe spots that a fight module shows on the radar.",
-            "Positional only mode just moves you to your target's flank or rear and ignores mechanics.",
-            "Shouldn't be used when playing with players you don't know.",
+            "'/bmc practice 1' to '/bmc practice 6' play fake mechanics anywhere, to get used to the callouts.",
         ]),
         new("Replays", FontAwesomeIcon.Film, nameof(ReplayManagementConfig), "Replay settings",
         [
-            "Used to create fight modules, analyse problems with them and make cooldown plans.",
-            "When asking for help, include a replay. Replays contain your character's name unless anonymised.",
-            "Turn on the replay management window or automatic recording in Replays.",
+            "Records fights so a problem with a callout can be looked at later.",
+            "Replays contain your character's name unless anonymised.",
         ]),
     ];
 
     public void Draw()
     {
         var s = M3.Scheme;
-        using (M3Card.Begin("home_intro", "BossMod Reborn", FontAwesomeIcon.None, s.Primary, M3CardStyle.Elevated))
+        using (M3Card.Begin("home_intro", "BossMod Calls", FontAwesomeIcon.None, s.Primary, M3CardStyle.Elevated))
         {
             var logoSize = 64f * M3.Scale;
             ImGui.Dummy(new(logoSize));
@@ -60,10 +58,10 @@ internal sealed class HomePage(DirectoryInfo? replayDir, Action<string> navigate
             ImGui.SameLine(0f, M3.Space3);
             using (ImRaii.Group())
             {
-                M3Text.Draw("BossMod Reborn (BMR) provides fight radars, automovement, and cooldown planning. Each feature can be turned on and off on its own, and support is available on the Combat Reborn Discord.", M3TextStyle.Body, true);
+                M3Text.Draw("BossMod Calls tells you what to do in a fight: callouts, a radar, safe ground and cooldown suggestions. It never presses buttons or moves your character for you. Each feature can be turned on and off on its own.", M3TextStyle.Body, true);
             }
             ImGui.Dummy(new(0f, M3.Space1));
-            M3Widgets.Banner("##home_fork", "This is a fork of the original BossMod (VBM). Only ask for support on the Combat Reborn Discord, and don't load VBM and BMR at the same time: the consequences are unexplored and unsupported.",
+            M3Widgets.Banner("##home_fork", "This is a fork of BossMod Reborn with all automation taken out. Ask about it on its own GitHub, not the Combat Reborn Discord, and don't load it together with BossMod Reborn or VBM.",
                 M3Severity.Warning, FontAwesomeIcon.ExclamationTriangle);
         }
 
@@ -104,22 +102,16 @@ internal sealed class HomePage(DirectoryInfo? replayDir, Action<string> navigate
         var error = "";
         var flow = new M3Flow();
 
-        flow.Next(M3Widgets.ButtonWidth(FontAwesomeIcon.Comments, "Combat Reborn Discord"));
-        if (M3Widgets.Button("##home_discord", "Combat Reborn Discord", M3ButtonStyle.Filled, FontAwesomeIcon.Comments, accent: DiscordColor))
-        {
-            error = OpenLink(DiscordUrl);
-        }
-
         flow.Next(M3Widgets.ButtonWidth(FontAwesomeIcon.CodeBranch, "GitHub"));
-        if (M3Widgets.Button("##home_github", "GitHub", M3ButtonStyle.Tonal, FontAwesomeIcon.CodeBranch))
+        if (M3Widgets.Button("##home_github", "GitHub", M3ButtonStyle.Filled, FontAwesomeIcon.CodeBranch))
         {
             error = OpenLink(GitHubUrl);
         }
 
-        flow.Next(M3Widgets.ButtonWidth(FontAwesomeIcon.Book, "BossMod wiki"));
-        if (M3Widgets.Button("##home_wiki", "BossMod wiki", M3ButtonStyle.Tonal, FontAwesomeIcon.Book))
+        flow.Next(M3Widgets.ButtonWidth(FontAwesomeIcon.Book, "BossMod Reborn (original)"));
+        if (M3Widgets.Button("##home_upstream", "BossMod Reborn (original)", M3ButtonStyle.Tonal, FontAwesomeIcon.Book))
         {
-            error = OpenLink(WikiUrl);
+            error = OpenLink(UpstreamUrl);
         }
 
         flow.Next(M3Widgets.ButtonWidth(FontAwesomeIcon.FolderOpen, "Open replay folder"));

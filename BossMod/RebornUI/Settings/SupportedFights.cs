@@ -284,22 +284,7 @@ public sealed partial class ModuleViewer
             _ = new EncounterSettingsWindow(mod.Info, ws);
         }
 
-        x += height;
-        ImGui.SetCursorScreenPos(new(x, start.Y));
-        var hasPlans = mod.Info.PlanLevel > 0 && _planDB != null;
-        if (M3Widgets.IconButton(mod.PlansID, FontAwesomeIcon.ClipboardList, hasPlans ? "Cooldown plans" : "This module doesn't support cooldown planning", diameter: height, enabled: hasPlans))
-        {
-            ImGui.OpenPopup(mod.PopupID);
-        }
-
-        using (var popup = ImRaii.Popup(mod.PopupID))
-        {
-            if (popup)
-            {
-                ModulePlansPopup(mod.Info);
-            }
-        }
-
+        // FORK: cooldown plans button removed (plans only ran through the removed autorotation)
         x += height + M3.Space1;
         var drawList = ImGui.GetWindowDrawList();
         var maturity = mod.Info.Maturity;

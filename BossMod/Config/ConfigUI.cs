@@ -90,6 +90,7 @@ public sealed class ConfigUI : IDisposable
             (hintNode.Parent?.Children ?? _roots).Add(hintNode);
         }
 
+        _roots.RemoveAll(n => !Fork.ForkSettingsFilter.ShowNode(n.Node)); // FORK: hide automation leftovers
         SortByOrder(_roots);
         ResolvePaths(_roots, []);
     }
@@ -134,56 +135,34 @@ public sealed class ConfigUI : IDisposable
         DrawNodes(_roots);
     }
 
-    private static readonly (string, string)[] _autorotationCommands =
+    private static readonly (string, string)[] _commands =
     [
-        ( "ar clear", "Clear current preset; autorotation will do nothing unless plan is active" ),
-        ( "ar disable", "Force disable autorotation; no actions will be executed automatically even if plan is active." ),
-        ( "ar set Preset", "Start executing specified preset." ),
-        ( "ar toggle", "Force disable autorotation if not already; otherwise clear overrides." ),
-        ( "ar toggle Preset", "Start executing specified preset unless it's already active; clear otherwise" ),
-        ( "ar ui", "Toggle autorotation ui." ),
-    ];
-
-    private static readonly (string, string)[] _availableOtherCommands =
-    [
-        ( "restorerotation", "Toggle restore character orientation after action use setting." ),
-        ( "resetcolors", "Resets all colors to their default values." ),
-        ( "d", "Opens the debug menu." ),
-        ( "r", "Opens the replay menu." ),
-        ( "r on/off", "Starts/stops recording a replay." ),
-        ( "gc", "Triggers the garbage collection." ),
-        ( "radar", "toggles radar display" ),
-        ( "radar on/off", "Sets radar display to on or off." ),
-        ( "cfg", "Lists all configs." )
+        ( "", "Opens the settings." ),
+        ( "practice 1-6", "Practice mode: fake mechanics to try the callouts on (5 = every callout type, 6 = typed mechanics)." ),
+        ( "practice stop", "Stops practice mode." ),
+        ( "calls", "The list of every callout: turn each on or off, and what to do for it." ),
+        ( "callout test", "Shows one callout of each colour." ),
+        ( "skill test", "Previews the cooldown suggestion line under a callout." ),
+        ( "preset list", "Lists your saved setting presets." ),
+        ( "preset save Name", "Saves your settings as a preset." ),
+        ( "preset load Name", "Loads a saved preset." ),
+        ( "radar", "Turns the radar on or off." ),
+        ( "radar on/off", "Sets the radar on or off." ),
+        ( "radar reset", "Moves the radar window back to the middle of the screen." ),
+        ( "r", "Opens the replay window." ),
+        ( "r on/off", "Starts or stops recording a replay." ),
+        ( "resetcolors", "Resets every colour to its default." ),
+        ( "cfg", "Lists all settings; /bmc cfg <config> <field> <value> changes one." ),
     ];
 
     private static void DrawAvailableCommands()
     {
         ImGui.Text("Available Commands:");
         ImGui.Separator();
-        ImGui.Text("Automovement:");
-        ImGui.Separator();
-        var aiCommands = AI.AIManager.Commands;
-        for (var i = 0; i < aiCommands.Length; ++i)
+        for (var i = 0; i < _commands.Length; ++i)
         {
-            ref readonly var text = ref aiCommands[i];
-            ImGui.Text($"/bmrai {text.Item1}: {text.Item2}");
-        }
-        ImGui.Separator();
-        ImGui.Text("Autorotation commands:");
-        ImGui.Separator();
-        for (var i = 0; i < 6; ++i)
-        {
-            ref var text = ref _autorotationCommands[i];
-            ImGui.Text($"/bmr {text.Item1}: {text.Item2}");
-        }
-        ImGui.Separator();
-        ImGui.Text("Other commands:");
-        ImGui.Separator();
-        for (var i = 0; i < 9; ++i)
-        {
-            ref var text = ref _availableOtherCommands[i];
-            ImGui.Text($"/bmr {text.Item1}: {text.Item2}");
+            ref readonly var text = ref _commands[i];
+            ImGui.Text(text.Item1.Length > 0 ? $"/bmc {text.Item1}: {text.Item2}" : $"/bmc: {text.Item2}");
         }
     }
 
