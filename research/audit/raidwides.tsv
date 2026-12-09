@@ -251,16 +251,16 @@ fight	time	name	kind	hits	next big in	ids
 04-sb/dungeon/ala_mhigo	1658.5	Mana Burst	normal	1		204F
 04-sb/dungeon/ala_mhigo	1688.9	Mana Burst	normal	1		204F
 04-sb/dungeon/ala_mhigo	1702.1	Mana Burst	normal	1		204F
-04-sb/dungeon/ala_mhigo	2341.7	Concentrativity	normal	1		206D
+04-sb/dungeon/ala_mhigo	2341.7	Concentrativity	normal	1	25	206D
 04-sb/dungeon/ala_mhigo	2366.5	Concentrativity	normal	1		206D
-04-sb/dungeon/ala_mhigo	2527.0	Concentrativity	normal	1		206D
-04-sb/dungeon/ala_mhigo	2551.4	Concentrativity	normal	1		206D
-04-sb/dungeon/ala_mhigo	2627.0	Concentrativity	normal	1		206D
+04-sb/dungeon/ala_mhigo	2527.0	Concentrativity	normal	1	24	206D
+04-sb/dungeon/ala_mhigo	2551.4	Concentrativity	normal	1	76	206D
+04-sb/dungeon/ala_mhigo	2627.0	Concentrativity	normal	1	25	206D
 04-sb/dungeon/ala_mhigo	2651.8	Concentrativity	normal	1		206D
-04-sb/dungeon/ala_mhigo	2843.1	Storm, Swell, Sword	normal	1		2070
-04-sb/dungeon/ala_mhigo	2855.9	Concentrativity	normal	1		206D
-04-sb/dungeon/ala_mhigo	2866.1	Concentrativity	normal	1		206D
-04-sb/dungeon/ala_mhigo	2876.3	Concentrativity	normal	1		206D
+04-sb/dungeon/ala_mhigo	2843.1	Storm, Swell, Sword	normal	1	13	2070
+04-sb/dungeon/ala_mhigo	2855.9	Concentrativity	normal	1	10	206D
+04-sb/dungeon/ala_mhigo	2866.1	Concentrativity	normal	1	10	206D
+04-sb/dungeon/ala_mhigo	2876.3	Concentrativity	normal	1	10	206D
 04-sb/dungeon/ala_mhigo	2886.5	Concentrativity	normal	1		206D
 04-sb/dungeon/bardams_mettle	2015.2	Wind Unbound	normal	1		1F0A
 04-sb/dungeon/bardams_mettle	2042.2	Wind Unbound	normal	1		1F0A
@@ -365,16 +365,18 @@ fight	time	name	kind	hits	next big in	ids
 04-sb/dungeon/temple_of_the_fist	2175.8	Spirit Wave	normal	1		1FE7
 04-sb/dungeon/temple_of_the_fist	2210.5	Spirit Wave	normal	1		1FE7
 04-sb/dungeon/temple_of_the_fist	2261.0	Spirit Wave	normal	1		1FE7
-04-sb/dungeon/the_burn	1012.7	Aetherochemical Flame	normal	1		2D73
+04-sb/dungeon/the_burn	62.0	Dissonance	big	1	64	3192
+04-sb/dungeon/the_burn	126.1	Dissonance	big	1		3192
+04-sb/dungeon/the_burn	1012.7	Aetherochemical Flame	normal	1	68	2D73
 04-sb/dungeon/the_burn	1080.4	Aetherochemical Flame	normal	1		2D73
-04-sb/dungeon/the_burn	2013.2	Rime Wreath	normal	1		314B
-04-sb/dungeon/the_burn	2050.9	Rime Wreath	normal	1		314B
-04-sb/dungeon/the_burn	2137.9	Rime Wreath	normal	1		314B
-04-sb/dungeon/the_burn	2196.2	Rime Wreath	normal	1		314B
-04-sb/dungeon/the_burn	2205.4	Rime Wreath	normal	1		314B
-04-sb/dungeon/the_burn	2214.6	Rime Wreath	normal	1		314B
-04-sb/dungeon/the_burn	2254.3	Rime Wreath	normal	1		314B
-04-sb/dungeon/the_burn	2263.5	Rime Wreath	normal	1		314B
+04-sb/dungeon/the_burn	2013.2	Rime Wreath	normal	1	38	314B
+04-sb/dungeon/the_burn	2050.9	Rime Wreath	normal	1	87	314B
+04-sb/dungeon/the_burn	2137.9	Rime Wreath	normal	1	58	314B
+04-sb/dungeon/the_burn	2196.2	Rime Wreath	normal	1	9	314B
+04-sb/dungeon/the_burn	2205.4	Rime Wreath	normal	1	9	314B
+04-sb/dungeon/the_burn	2214.6	Rime Wreath	normal	1	40	314B
+04-sb/dungeon/the_burn	2254.3	Rime Wreath	normal	1	9	314B
+04-sb/dungeon/the_burn	2263.5	Rime Wreath	normal	1	54	314B
 04-sb/dungeon/the_burn	2317.7	Rime Wreath	normal	1		314B
 04-sb/trial/byakko-ex	10.9	Storm Pulse	normal	1		27DC
 04-sb/trial/byakko-ex	65.8	Storm Pulse	normal	1		27DC
@@ -389,14 +391,21 @@ fight	time	name	kind	hits	next big in	ids
 04-sb/trial/byakko-ex	626.2	Storm Pulse	normal	2	54	27DC
 04-sb/trial/byakko-ex	680.2	Storm Pulse	normal	4		27DC
 04-sb/trial/byakko	11.4	Storm Pulse	normal	1		2A2F
-04-sb/trial/byakko	72.3	Storm Pulse	normal	1		2A2F
-04-sb/trial/byakko	173.4	The Roar Of Thunder	normal	1		2A4B
+04-sb/trial/byakko	72.3	Storm Pulse	normal	1	101	2A2F
+04-sb/trial/byakko	173.4	The Roar Of Thunder	big	1	101	2A4B
+04-sb/trial/byakko	274.3	Fell Swoop	big	1	136	2A4D
 04-sb/trial/byakko	409.8	Storm Pulse	normal	2	46	2A2F
 04-sb/trial/byakko	455.7	Storm Pulse	normal	2	18	2A2F
 04-sb/trial/byakko	474.0	Storm Pulse	normal	2	36	2A2F
 04-sb/trial/byakko	509.6	Storm Pulse	normal	2		2A2F
-04-sb/trial/lakshmi-ex	601.8	Divine Denial	normal	1		2149
+04-sb/trial/lakshmi-ex	16.0	Stotram	big	1		2147
+04-sb/trial/lakshmi-ex	517.4	Stotram	big	1	46	2147
+04-sb/trial/lakshmi-ex	563.4	Stotram	big	1	107	2147
+04-sb/trial/lakshmi-ex	601.8	Divine Denial	normal	1	69	2149
+04-sb/trial/lakshmi-ex	670.6	Stotram	big	1		2147
 04-sb/trial/lakshmi-ex	2000.0	Jagadishwari	normal	1		2342
+04-sb/trial/lakshmi-ex	2169.0	Stotram	big	1	129	2147
+04-sb/trial/lakshmi-ex	2297.9	Stotram	big	1		2147
 04-sb/trial/lakshmi	13.0	Stotram	normal	1		2483
 04-sb/trial/lakshmi	1065.7	Stotram	normal	1		2483
 04-sb/trial/lakshmi	1069.9	Jagadishwari	normal	1		2342
@@ -405,7 +414,7 @@ fight	time	name	kind	hits	next big in	ids
 04-sb/trial/lakshmi	1302.6	Stotram	normal	1		249E
 04-sb/trial/lakshmi	1392.1	Stotram	normal	1		2483
 04-sb/trial/seiryu-ex	12.5	Fifth Element	normal	1		37C3
-04-sb/trial/seiryu-ex	400.0	Strength of Spirit	normal	1		37C9
+04-sb/trial/seiryu-ex	400.0	Strength of Spirit	big	1		37C9
 04-sb/trial/seiryu-ex	466.5	Fifth Element	normal	1		37C3
 04-sb/trial/seiryu-ex	558.6	Fifth Element	normal	1		37C3
 04-sb/trial/seiryu-ex	599.0	Fifth Element	normal	1		37C3
@@ -417,7 +426,7 @@ fight	time	name	kind	hits	next big in	ids
 04-sb/trial/seiryu-ex	876.9	Fifth Element	normal	1		37C3
 04-sb/trial/seiryu-ex	883.9	Fifth Element	normal	1		37C3
 04-sb/trial/seiryu	12.7	Fifth Element	normal	1		37FE
-04-sb/trial/seiryu	205.0	Strength Of Spirit	normal	1		37C9
+04-sb/trial/seiryu	205.0	Strength Of Spirit	big	1		37C9
 04-sb/trial/seiryu	232.1	Dragon's Wake	normal	1		3800
 04-sb/trial/seiryu	309.8	Fifth Element	normal	1		37FE
 04-sb/trial/seiryu	356.8	Fifth Element	normal	1		37FE
@@ -427,15 +436,18 @@ fight	time	name	kind	hits	next big in	ids
 04-sb/trial/seiryu	558.8	Fifth Element	normal	1		37FE
 04-sb/trial/seiryu	588.5	Fifth Element	normal	1		37FE
 04-sb/trial/seiryu	595.6	Fifth Element	normal	1		37FE
-04-sb/trial/shinryu-ex	21.3	Earthen Fury	normal	1		25DE
-04-sb/trial/shinryu-ex	94.8	Ice Storm	normal	1		25F1
-04-sb/trial/shinryu-ex	123.3	Judgment Bolt / Hellfire	normal	1		25FA/25DC
-04-sb/trial/shinryu-ex	164.5	Ice Storm	normal	1		25F1
-04-sb/trial/shinryu-ex	194.0	Ice Storm	normal	1		25F1
-04-sb/trial/shinryu-ex	321.9	Ice Storm	normal	1		25F1
+04-sb/trial/shinryu-ex	21.3	Earthen Fury	big	1	23	25DE
+04-sb/trial/shinryu-ex	44.5	Tidal Wave	big	1	79	25F9
+04-sb/trial/shinryu-ex	94.8	Ice Storm	normal	1	29	25F1
+04-sb/trial/shinryu-ex	123.3	Judgment Bolt / Hellfire	big	1	85	25FA/25DC
+04-sb/trial/shinryu-ex	164.5	Ice Storm	normal	1	44	25F1
+04-sb/trial/shinryu-ex	194.0	Ice Storm	normal	1	14	25F1
+04-sb/trial/shinryu-ex	208.2	Diamond Dust	big	1		25FC
+04-sb/trial/shinryu-ex	321.9	Ice Storm	normal	1	62	25F1
+04-sb/trial/shinryu-ex	384.3	Tidal Wave	big	1		25F9
 04-sb/trial/shinryu-ex	394.8	Dark Matter	normal	1		25E7
 04-sb/trial/shinryu-ex	503.0	Dark Matter	normal	1		25E7
-04-sb/trial/shinryu-ex	806.0	Protostar	normal	1		25E4
+04-sb/trial/shinryu-ex	806.0	Protostar	big	1		25E4
 04-sb/trial/shinryu-ex	885.9	Ice Storm	normal	1		2722
 04-sb/trial/shinryu-ex	983.8	Ice Storm	normal	1		2722
 04-sb/trial/shinryu-ex	1116.0	Tidal Wave	normal	1		264E
@@ -450,6 +462,7 @@ fight	time	name	kind	hits	next big in	ids
 04-sb/trial/shinryu	377.8	Ice Storm	normal	1		1FA2
 04-sb/trial/shinryu	466.4	Ice Storm	normal	1		1FA2
 04-sb/trial/shinryu	548.9	Ice Storm	normal	1		1FA2
+04-sb/trial/susano-ex	400.0	Ame-No-Murakumo	big	1	59	2032
 04-sb/trial/susano-ex	458.9	Ukehi	normal	2	62	2036
 04-sb/trial/susano-ex	521.1	Ukehi	normal	3	72	2036
 04-sb/trial/susano-ex	592.6	Ukehi	normal	3	77	2036
@@ -484,16 +497,21 @@ fight	time	name	kind	hits	next big in	ids
 04-sb/trial/suzaku	554.2	Southron Star	normal	1		3234
 04-sb/trial/suzaku	596.9	Southron Star	normal	1		3234
 04-sb/trial/tsukuyomi-ex	15.4	Reprimand	normal	1		2BBA
-04-sb/trial/tsukuyomi-ex	246.8	Reprimand	normal	1		2BBA
-04-sb/trial/tsukuyomi-ex	260.8	Nightbloom	normal	1		2BC7
-04-sb/trial/tsukuyomi-ex	546.5	Reprimand	normal	1		2BBA
-04-sb/trial/tsukuyomi-ex	560.5	Nightbloom	normal	1		2BC7
-04-sb/trial/tsukuyomi-ex	805.9	Nightbloom	normal	1		2BC7
-04-sb/trial/tsukuyomi-ex	1114.1	Nightbloom	normal	1		2CAF
+04-sb/trial/tsukuyomi-ex	246.8	Reprimand	normal	1	14	2BBA
+04-sb/trial/tsukuyomi-ex	260.8	Nightbloom	big	1		2BC7
+04-sb/trial/tsukuyomi-ex	546.5	Reprimand	normal	1	14	2BBA
+04-sb/trial/tsukuyomi-ex	560.5	Nightbloom	big	1		2BC7
+04-sb/trial/tsukuyomi-ex	805.9	Nightbloom	big	1		2BC7
+04-sb/trial/tsukuyomi-ex	1023.7	Dispersivity	big	1	6	2BCC
+04-sb/trial/tsukuyomi-ex	1029.8	Dispersivity	big	1	6	2BCC
+04-sb/trial/tsukuyomi-ex	1035.9	Dispersivity	big	1	6	2BCC
+04-sb/trial/tsukuyomi-ex	1042.0	Dispersivity	big	1	6	2BCC
+04-sb/trial/tsukuyomi-ex	1048.1	Dispersivity	big	1	66	2BCC
+04-sb/trial/tsukuyomi-ex	1114.1	Nightbloom	big	1		2CAF
 04-sb/trial/tsukuyomi-ex	1207.8	Antitwilight/Perilune	normal	1		2BD7/2BD8
-04-sb/trial/tsukuyomi-ex	1222.9	Reprimand	normal	1		2BBA
-04-sb/trial/tsukuyomi-ex	1346.7	Antitwilight/Perilune	normal	1		2BD7/2BD8
-04-sb/trial/tsukuyomi-ex	1362.2	Dance Of The Dead	normal	1		2CD0
+04-sb/trial/tsukuyomi-ex	1222.9	Reprimand	normal	1	139	2BBA
+04-sb/trial/tsukuyomi-ex	1346.7	Antitwilight/Perilune	normal	1	16	2BD7/2BD8
+04-sb/trial/tsukuyomi-ex	1362.2	Dance Of The Dead	big	1		2CD0
 04-sb/trial/tsukuyomi-ex	1404.0	Reprimand	normal	1		2BBA
 04-sb/trial/tsukuyomi-ex	1471.7	Reprimand	normal	1		2BBA
 04-sb/trial/tsukuyomi-ex	1478.7	Reprimand	normal	1		2BBA
@@ -502,8 +520,8 @@ fight	time	name	kind	hits	next big in	ids
 04-sb/trial/tsukuyomi	49.9	Reprimand	normal	1		2BE2
 04-sb/trial/tsukuyomi	107.0	Nightbloom	normal	1		2BEE
 04-sb/trial/tsukuyomi	504.0	Nightbloom	normal	1		2CB0
-04-sb/trial/tsukuyomi	565.3	Antitwilight	normal	1		2BF8
-04-sb/trial/tsukuyomi	683.2	Dance Of The Dead	normal	1		2E79
+04-sb/trial/tsukuyomi	565.3	Antitwilight	normal	1	118	2BF8
+04-sb/trial/tsukuyomi	683.2	Dance Of The Dead	big	1		2BFD/2E79
 04-sb/trial/tsukuyomi	709.0	Reprimand	normal	1		2BE2
 04-sb/trial/tsukuyomi	738.8	Reprimand	normal	1		2BE2
 04-sb/trial/tsukuyomi	758.2	Reprimand	normal	1		2BE2

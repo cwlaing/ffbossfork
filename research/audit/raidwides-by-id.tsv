@@ -22,12 +22,20 @@ fight	id	name	big	bleed	hits	next big in	source	checked	cactbot
 04-sb/dungeon/sirensong_sea	1F5C	Bloodburst			1		cactbot		04-sb/dungeon/sirensong_sea
 04-sb/dungeon/swallows_compass	2BA3	Mythmaker			1		cactbot		04-sb/dungeon/swallows_compass
 04-sb/dungeon/temple_of_the_fist	1FDA	Cardinal Shift			1		cactbot		04-sb/dungeon/temple_of_the_fist
+04-sb/dungeon/the_burn	3192	Dissonance	big		1	64	cactbot	Console Games Wiki: arena-wide, "high damage"	04-sb/dungeon/the_burn
+04-sb/trial/byakko	2A4D	Fell Swoop	big		1	136	cactbot	Console Games Wiki: a "big raidwide" after the free-fall landing	04-sb/trial/byakko
 04-sb/trial/byakko-ex	27DC	Storm Pulse			1	38	cactbot		04-sb/trial/byakko-ex
 04-sb/trial/byakko-ex	27FB	Fell Swoop	big		1	76	cactbot		04-sb/trial/byakko-ex
-04-sb/trial/shinryu-ex	25FA	Judgment Bolt / Hellfire			1		cactbot		04-sb/trial/shinryu-ex
+04-sb/trial/lakshmi-ex	2147	Stotram	big	bleed	1	46	cactbot	Console Games Wiki: "High unavoidable party-wide damage", stronger version "inflicts Bleeding"	04-sb/trial/lakshmi-ex
+04-sb/trial/shinryu-ex	25F9	Tidal Wave	big		1	79	cactbot	Console Games Wiki: "high damage and major directional knockback ... to all players"	04-sb/trial/shinryu-ex
+04-sb/trial/shinryu-ex	25FA	Hellfire	big	bleed	1	85	cactbot	Console Games Wiki: "extreme Fire Damage to all players", Burns for 20 s	04-sb/trial/shinryu-ex
+04-sb/trial/shinryu-ex	25FC	Diamond Dust	big		1		cactbot	Console Games Wiki: "high damage to all players"	04-sb/trial/shinryu-ex
+04-sb/trial/susano-ex	2032	Ame-no-Murakumo	big		1	59	cactbot	Console Games Wiki: "extreme unavoidable damage to the party"	04-sb/trial/susano-ex
 04-sb/trial/suzaku-ex	32D2	Screams Of The Damned			1		cactbot		04-sb/trial/suzaku-ex
 04-sb/trial/suzaku-ex	32DF	Southron Star			1		cactbot		04-sb/trial/suzaku-ex
-04-sb/trial/tsukuyomi-ex	2BD7	Antitwilight/Perilune			1		cactbot		04-sb/trial/tsukuyomi-ex
+04-sb/trial/tsukuyomi	2BFD	Dance of the Dead	big		1		cactbot	Console Games Wiki: "heavy unavoidable party-wide damage"	04-sb/trial/tsukuyomi
+04-sb/trial/tsukuyomi-ex	2BCC	Dispersivity	big		1	6	cactbot	Console Games Wiki: every 6 s, "repeatedly cast ... dealing high damage to the entire party"	04-sb/trial/tsukuyomi-ex
+04-sb/trial/tsukuyomi-ex	2BD7	Antitwilight/Perilune			1	16	cactbot		04-sb/trial/tsukuyomi-ex
 05-shb/dungeon/matoyas_relict	5491	Stone Age			1		cactbot		05-shb/dungeon/matoyas_relict
 05-shb/dungeon/mt_gulg	3CFC	Cyclone Wing			1		cactbot		05-shb/dungeon/mt_gulg
 05-shb/trial/emerald_weapon	5556	Optimized Ultima			1		cactbot		05-shb/trial/emerald_weapon
@@ -505,6 +513,13 @@ RealmReborn/Trial/T06GarudaH/T06GarudaH.cs	569	Aerial Blast			1		bossmod
 RealmReborn/Trial/T08ThornmarchH/T08ThornmarchH.cs	721A	Pom Holy Boss			1		bossmod		
 RealmReborn/Trial/T08ThornmarchH/T08ThornmarchH.cs	721B	Pom Holy			1		bossmod		
 RealmReborn/Trial/T08ThornmarchH/T08ThornmarchH.cs	7221	Memento Moogle			1		bossmod		
+SB Ex1 Susano	21C7	Ame-no-Murakumo	big		1		manual	Console Games Wiki: "extreme unavoidable damage to the party"	
+SB Ex3 Shinryu	25DA	Tidal Wave	big		1		manual	Console Games Wiki: "high damage and major directional knockback ... to all players"	
+SB Ex3 Shinryu	25FB	Judgment Bolt	big		1		manual	Console Games Wiki: "high Lightning Damage to all players"	
+SB Ex3 Shinryu	25FD	Earthen Fury	big		1		manual	Console Games Wiki: "high unavoidable party-wide damage"	
+SB Ex3 Shinryu	25FF	Protostar	big		1		manual	Console Games Wiki: "dealing high damage to all players"	
+SB Ex6 Byakko	27EA	Vacuum Blade	big		1		manual	Console Games Wiki: "high unavoidable party-wide damage"	
+SB T04 Tsukuyomi	2D1F	Dance of the Dead	big		1		manual	Console Games Wiki: "heavy raid-wide damage"	
 Shadowbringers/Dungeon/D01Holminster/D011ForgivenDissonance.cs	3DC5	The Path Of Light			1		both		05-shb/dungeon/holminster_switch
 Shadowbringers/Dungeon/D01Holminster/D012TesleentheForgiven.cs	3DD0	Scold's Bridle			1		both		05-shb/dungeon/holminster_switch
 Shadowbringers/Dungeon/D01Holminster/D013Philia.cs	3DD8	Scavenger's Daughter			1		both		05-shb/dungeon/holminster_switch
@@ -621,8 +636,8 @@ Stormblood/Dungeon/D05CastrumAbania/D052SubjectNumberXXIV.cs	82AC	Elemental Over
 Stormblood/Dungeon/D05CastrumAbania/D052SubjectNumberXXIV.cs	82AD	Elemental Overload4			1		bossmod		
 Stormblood/Dungeon/D06AlaMhigo/D061MagitekScorpion.cs	204D	Electromagnetic Field			1		both		04-sb/dungeon/ala_mhigo
 Stormblood/Dungeon/D06AlaMhigo/D062AulusMalAsina.cs	204F	Mana Burst			1		both		04-sb/dungeon/ala_mhigo
-Stormblood/Dungeon/D06AlaMhigo/D063ZenosYaeGalvus.cs	206D	Concentrativity			1		both		04-sb/dungeon/ala_mhigo
-Stormblood/Dungeon/D06AlaMhigo/D063ZenosYaeGalvus.cs	2070	Storm, Swell, Sword			1		both		04-sb/dungeon/ala_mhigo
+Stormblood/Dungeon/D06AlaMhigo/D063ZenosYaeGalvus.cs	206D	Concentrativity	big		1	10	both	Console Games Wiki: "Area-wide AoE, high damage"	04-sb/dungeon/ala_mhigo
+Stormblood/Dungeon/D06AlaMhigo/D063ZenosYaeGalvus.cs	2070	Storm, Swell, Sword			1	13	both		04-sb/dungeon/ala_mhigo
 Stormblood/Dungeon/D07KuganeCastle/D071ZuikoMaru.cs	1E93	Kenki Release			1		both		04-sb/dungeon/kugane_castle
 Stormblood/Dungeon/D07KuganeCastle/D072DojunMaru.cs	1E9F	Harakiri?			1		both		04-sb/dungeon/kugane_castle
 Stormblood/Dungeon/D07KuganeCastle/D073Yojimbo.cs	1EA3	Metta-Giri			1		both		04-sb/dungeon/kugane_castle
@@ -638,14 +653,14 @@ Stormblood/Dungeon/D10HellsLid/D102Kamaitachi.cs	27CB	Reaper's Gale			1		both		0
 Stormblood/Dungeon/D10HellsLid/D103Genbu.cs	27D3	Hell Of Waves			1		both		04-sb/dungeon/hells_lid
 Stormblood/Dungeon/D10HellsLid/D103Genbu.cs	2A7E	Hell Of Waves Visual			1		bossmod		
 Stormblood/Dungeon/D11FractalContinuumHard/D112TheUltimaWarrior.cs	2794	Ceruleum Vent			1		both		04-sb/dungeon/fractal_continuum_hard
-Stormblood/Dungeon/D11FractalContinuumHard/D113TheUltimaBeast.cs	27B2	Demi Ultima			1		both		04-sb/dungeon/fractal_continuum_hard
+Stormblood/Dungeon/D11FractalContinuumHard/D113TheUltimaBeast.cs	27B2	Demi Ultima	big		1		both	Console Games Wiki: "High raidwide damage"	04-sb/dungeon/fractal_continuum_hard
 Stormblood/Dungeon/D12SwallowsCompass/D121Otengu.cs	2B95	Clout Of The Tengu			1		both		04-sb/dungeon/swallows_compass
 Stormblood/Dungeon/D12SwallowsCompass/D122Daidarabotchi.cs	2BA4	Mythmaker			1		both		04-sb/dungeon/swallows_compass
 Stormblood/Dungeon/D12SwallowsCompass/D123QitianDasheng.cs	2BAA	Mount Huaguo			1		both		04-sb/dungeon/swallows_compass
 Stormblood/Dungeon/D12SwallowsCompass/D123QitianDasheng.cs	2BB1	Second Heaven			1		both		04-sb/dungeon/swallows_compass
 Stormblood/Dungeon/D12SwallowsCompass/D123QitianDasheng.cs	2D08	Mount Huaguo			1		both		04-sb/dungeon/swallows_compass
-Stormblood/Dungeon/D13Burn/D132DefectiveDrone.cs	2D73	Aetherochemical Flame			1		both		04-sb/dungeon/the_burn
-Stormblood/Dungeon/D13Burn/D133MistDragon.cs	314B	Rime Wreath			1		both		04-sb/dungeon/the_burn
+Stormblood/Dungeon/D13Burn/D132DefectiveDrone.cs	2D73	Aetherochemical Flame	big		1	68	both	Console Games Wiki: "High party-wide damage"	04-sb/dungeon/the_burn
+Stormblood/Dungeon/D13Burn/D133MistDragon.cs	314B	Rime Wreath	big		1	9	both	Console Games Wiki: "High party-wide damage"	04-sb/dungeon/the_burn
 Stormblood/Dungeon/D14SaintMociannesArboretumHard/D142Lakhamu.cs	312C	Tectonics			1		both		04-sb/dungeon/st_mocianne_hard
 Stormblood/Dungeon/D14SaintMociannesArboretumHard/D143Tokkapchi.cs	338D	Corrupture1			1		bossmod		
 Stormblood/Dungeon/D14SaintMociannesArboretumHard/D143Tokkapchi.cs	33A0	Corrupture2			1		bossmod		
@@ -654,27 +669,27 @@ Stormblood/Dungeon/D15GhimlytDark/D152Prometheus.cs	3455	Nitrospin			1		both		04
 Stormblood/Dungeon/D15GhimlytDark/D153SoranusDuo.cs	3727	Artificial Plasma			1		both		04-sb/dungeon/ghimlyt_dark
 Stormblood/Dungeon/D15GhimlytDark/D153SoranusDuo.cs	3728	Artificial Plasma			1		both		04-sb/dungeon/ghimlyt_dark
 Stormblood/Extreme/Ex1Susano/Ex1Susano.cs	2036	Ukehi			2	62	both		04-sb/trial/susano-ex
-Stormblood/Extreme/Ex2Lakshmi/Ex2LakshmiStates.cs	2149	Divine Denial			1		both		04-sb/trial/lakshmi-ex
-Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25DB	Hellfire			1		bossmod		
-Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25DC	Judgment Bolt / Hellfire			1		both		04-sb/trial/shinryu-ex
-Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25DD	Diamond Dust			1		bossmod		
-Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25DE	Earthen Fury			1		both		04-sb/trial/shinryu-ex
-Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25E4	Protostar			1		both		04-sb/trial/shinryu-ex
+Stormblood/Extreme/Ex2Lakshmi/Ex2LakshmiStates.cs	2149	Divine Denial			1	69	both		04-sb/trial/lakshmi-ex
+Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25DB	Hellfire	big	bleed	1		bossmod	Console Games Wiki: "extreme Fire Damage to all players", Burns for 20 s	
+Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25DC	Judgment Bolt	big		1	85	both	Console Games Wiki: "high Lightning Damage to all players"	04-sb/trial/shinryu-ex
+Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25DD	Diamond Dust	big		1		bossmod	Console Games Wiki: "high damage to all players"	
+Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25DE	Earthen Fury	big		1	23	both	Console Games Wiki: "high unavoidable party-wide damage"	04-sb/trial/shinryu-ex
+Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25E4	Protostar	big		1		both	Console Games Wiki: "dealing high damage to all players"	04-sb/trial/shinryu-ex
 Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25E7	Dark Matter			1		both		04-sb/trial/shinryu-ex
-Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25F1	Ice Storm			1		both		04-sb/trial/shinryu-ex
+Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	25F1	Ice Storm			1	14	both		04-sb/trial/shinryu-ex
 Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	2616	Tail Spit			1		bossmod		
 Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	264E	Tidal Wave			1		both		04-sb/trial/shinryu-ex
 Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	2718	Judgment Bolt Enrage			1		bossmod		
 Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	2719	Hellfire Enrage			1		bossmod		
 Stormblood/Extreme/Ex3Shinryu/Ex3Shinryu.cs	2722	Ice Storm			1		both		04-sb/trial/shinryu-ex
-Stormblood/Extreme/Ex4Tsukuyomi/Ex4Tsukuyomi.cs	2BBA	Reprimand			1		both		04-sb/trial/tsukuyomi-ex
-Stormblood/Extreme/Ex4Tsukuyomi/Ex4Tsukuyomi.cs	2BC7	Nightbloom			1		both		04-sb/trial/tsukuyomi-ex
-Stormblood/Extreme/Ex4Tsukuyomi/Ex4Tsukuyomi.cs	2BD8	Antitwilight/Perilune			1		both		04-sb/trial/tsukuyomi-ex
-Stormblood/Extreme/Ex4Tsukuyomi/Ex4Tsukuyomi.cs	2CAF	Nightbloom			1		both		04-sb/trial/tsukuyomi-ex
-Stormblood/Extreme/Ex4Tsukuyomi/Ex4Tsukuyomi.cs	2CD0	Dance Of The Dead			1		both		04-sb/trial/tsukuyomi-ex
+Stormblood/Extreme/Ex4Tsukuyomi/Ex4Tsukuyomi.cs	2BBA	Reprimand			1	14	both		04-sb/trial/tsukuyomi-ex
+Stormblood/Extreme/Ex4Tsukuyomi/Ex4Tsukuyomi.cs	2BC7	Nightbloom	big		1		both	Console Games Wiki: "dealing high damage to all players"	04-sb/trial/tsukuyomi-ex
+Stormblood/Extreme/Ex4Tsukuyomi/Ex4Tsukuyomi.cs	2BD8	Antitwilight/Perilune			1	16	both		04-sb/trial/tsukuyomi-ex
+Stormblood/Extreme/Ex4Tsukuyomi/Ex4Tsukuyomi.cs	2CAF	Nightbloom	big		1		both	Console Games Wiki: "dealing high damage to all players"	04-sb/trial/tsukuyomi-ex
+Stormblood/Extreme/Ex4Tsukuyomi/Ex4Tsukuyomi.cs	2CD0	Dance of the Dead	big		1		both	Console Games Wiki: "heavy unavoidable party-wide damage"	04-sb/trial/tsukuyomi-ex
 Stormblood/Extreme/Ex8Seiryu/Cursekeeper.cs	37D3	Karmic Curse			1		bossmod		
 Stormblood/Extreme/Ex8Seiryu/Ex8Seiryu.cs	37C3	Fifth Element			1		both		04-sb/trial/seiryu-ex
-Stormblood/Extreme/Ex8Seiryu/Intermission.cs	37C9	Strength of Spirit			1		both		04-sb/trial/seiryu-ex
+Stormblood/Extreme/Ex8Seiryu/Intermission.cs	37C9	Strength of Spirit	big		1		both	Console Games Wiki: "Knockback + heavy damage and stun"	04-sb/trial/seiryu-ex
 Stormblood/Trial/T01Susano/T01Susano.cs	2021	Sheer Force			1		bossmod		
 Stormblood/Trial/T01Susano/T01Susano.cs	2022	Ame-No-Murakumo			1		both		04-sb/trial/susano
 Stormblood/Trial/T01Susano/T01Susano.cs	2026	Ukehi			1		both		04-sb/trial/susano
@@ -692,14 +707,14 @@ Stormblood/Trial/T03Shinryu/T03Shinryu.cs	1FA2	Ice Storm			1		both		04-sb/trial/
 Stormblood/Trial/T04Tsukuyomi/T04Tsukuyomi.cs	2BE2	Reprimand			1		both		04-sb/trial/tsukuyomi
 Stormblood/Trial/T04Tsukuyomi/T04Tsukuyomi.cs	2BEB	To Ashes			1		bossmod		
 Stormblood/Trial/T04Tsukuyomi/T04Tsukuyomi.cs	2BEE	Nightbloom			1		both		04-sb/trial/tsukuyomi
-Stormblood/Trial/T04Tsukuyomi/T04Tsukuyomi.cs	2BF8	Antitwilight			1		both		04-sb/trial/tsukuyomi
+Stormblood/Trial/T04Tsukuyomi/T04Tsukuyomi.cs	2BF8	Antitwilight			1	118	both		04-sb/trial/tsukuyomi
 Stormblood/Trial/T04Tsukuyomi/T04Tsukuyomi.cs	2CB0	Nightbloom			1		both		04-sb/trial/tsukuyomi
-Stormblood/Trial/T04Tsukuyomi/T04Tsukuyomi.cs	2E79	Dance Of The Dead			1		both		04-sb/trial/tsukuyomi
+Stormblood/Trial/T04Tsukuyomi/T04Tsukuyomi.cs	2E79	Dance of the Dead	big		1		both	Console Games Wiki: "heavy raid-wide damage"	04-sb/trial/tsukuyomi
 Stormblood/Trial/T05Yojimbo/T05Yojimbo.cs	3828	Metta-giri			1		both		04-sb/trial/yojimbo
 Stormblood/Trial/T05Yojimbo/T05Yojimbo.cs	383D	Ame-no-Murakumo			1		both		04-sb/trial/yojimbo
-Stormblood/Trial/T05Yojimbo/T05Yojimbo.cs	3844	Zanma Zanmai			1		both		04-sb/trial/yojimbo
+Stormblood/Trial/T05Yojimbo/T05Yojimbo.cs	3844	Zanma Zanmai	hp1		1		both	Console Games Wiki: "Drops all players to 1 HP"	04-sb/trial/yojimbo
 Stormblood/Trial/T07Byakko/T07Byakko.cs	2A2F	Storm Pulse			1	18	both		04-sb/trial/byakko
-Stormblood/Trial/T07Byakko/T07Byakko.cs	2A4B	The Roar Of Thunder			1		both		04-sb/trial/byakko
+Stormblood/Trial/T07Byakko/T07Byakko.cs	2A4B	The Roar of Thunder	big		1	101	both	Console Games Wiki: "tremendous damage", less the lower Hakutei's HP	04-sb/trial/byakko
 Stormblood/Trial/T08Suzaku/T08Suzaku.cs	321F	Ashes To Ashes?			1		both		04-sb/trial/suzaku
 Stormblood/Trial/T08Suzaku/T08Suzaku.cs	3221	Screams Of The Damned			1		both		04-sb/trial/suzaku
 Stormblood/Trial/T08Suzaku/T08Suzaku.cs	322C	Scarlet Fever			1		both		04-sb/trial/suzaku

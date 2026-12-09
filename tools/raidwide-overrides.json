@@ -1,4 +1,29 @@
 {
+  "2032": {
+    "fight": "SB Ex1 Susano",
+    "name": "Ame-no-Murakumo",
+    "big": true,
+    "note": "Console Games Wiki: \"extreme unavoidable damage to the party\""
+  },
+  "2147": {
+    "fight": "SB Ex2 Lakshmi",
+    "name": "Stotram",
+    "big": true,
+    "bleed": true,
+    "note": "Console Games Wiki: \"High unavoidable party-wide damage\", stronger version \"inflicts Bleeding\""
+  },
+  "3192": {
+    "fight": "SB D13 Burn, Hedetet",
+    "name": "Dissonance",
+    "big": true,
+    "note": "Console Games Wiki: arena-wide, \"high damage\""
+  },
+  "3844": {
+    "fight": "SB T05 Yojimbo",
+    "name": "Zanma Zanmai",
+    "hpTo1": true,
+    "note": "Console Games Wiki: \"Drops all players to 1 HP\""
+  },
   "4177": {
     "fight": "ShB T03 Hades",
     "name": "The Dark Devours",
@@ -772,5 +797,175 @@
     "name": "Terror Unleashed",
     "hpTo1": true,
     "note": "Console Games Wiki: \"All players are set to 1 HP\""
+  },
+  "206D": {
+    "fight": "SB D06 Ala Mhigo, Zenos",
+    "name": "Concentrativity",
+    "big": true,
+    "note": "Console Games Wiki: \"Area-wide AoE, high damage\""
+  },
+  "27B2": {
+    "fight": "SB D11 Fractal Continuum (Hard), Ultima Beast",
+    "name": "Demi Ultima",
+    "big": true,
+    "note": "Console Games Wiki: \"High raidwide damage\""
+  },
+  "2D73": {
+    "fight": "SB D13 Burn, Defective Drone",
+    "name": "Aetherochemical Flame",
+    "big": true,
+    "note": "Console Games Wiki: \"High party-wide damage\""
+  },
+  "314B": {
+    "fight": "SB D13 Burn, Mist Dragon",
+    "name": "Rime Wreath",
+    "big": true,
+    "note": "Console Games Wiki: \"High party-wide damage\""
+  },
+  "2D1F": {
+    "fight": "SB T04 Tsukuyomi",
+    "name": "Dance of the Dead",
+    "big": true,
+    "note": "Console Games Wiki: \"heavy raid-wide damage\""
+  },
+  "2E79": {
+    "fight": "SB T04 Tsukuyomi",
+    "name": "Dance of the Dead",
+    "big": true,
+    "note": "Console Games Wiki: \"heavy raid-wide damage\""
+  },
+  "2A4B": {
+    "fight": "SB T07 Byakko",
+    "name": "The Roar of Thunder",
+    "big": true,
+    "note": "Console Games Wiki: \"tremendous damage\", less the lower Hakutei's HP"
+  },
+  "2A4D": {
+    "fight": "SB T07 Byakko",
+    "name": "Fell Swoop",
+    "big": true,
+    "note": "Console Games Wiki: a \"big raidwide\" after the free-fall landing"
+  },
+  "37C9": {
+    "fight": "SB T09 Seiryu",
+    "name": "Strength of Spirit",
+    "big": true,
+    "note": "Console Games Wiki: \"Knockback + heavy damage and stun\""
+  },
+  "21C7": {
+    "fight": "SB Ex1 Susano",
+    "name": "Ame-no-Murakumo",
+    "big": true,
+    "note": "Console Games Wiki: \"extreme unavoidable damage to the party\""
+  },
+  "25DE": {
+    "fight": "SB Ex3 Shinryu",
+    "name": "Earthen Fury",
+    "big": true,
+    "note": "Console Games Wiki: \"high unavoidable party-wide damage\""
+  },
+  "25FD": {
+    "fight": "SB Ex3 Shinryu",
+    "name": "Earthen Fury",
+    "big": true,
+    "note": "Console Games Wiki: \"high unavoidable party-wide damage\""
+  },
+  "25DA": {
+    "fight": "SB Ex3 Shinryu",
+    "name": "Tidal Wave",
+    "big": true,
+    "note": "Console Games Wiki: \"high damage and major directional knockback ... to all players\""
+  },
+  "25F9": {
+    "fight": "SB Ex3 Shinryu",
+    "name": "Tidal Wave",
+    "big": true,
+    "note": "Console Games Wiki: \"high damage and major directional knockback ... to all players\""
+  },
+  "25DB": {
+    "fight": "SB Ex3 Shinryu",
+    "name": "Hellfire",
+    "big": true,
+    "bleed": true,
+    "note": "Console Games Wiki: \"extreme Fire Damage to all players\", Burns for 20 s"
+  },
+  "25FA": {
+    "fight": "SB Ex3 Shinryu",
+    "name": "Hellfire",
+    "big": true,
+    "bleed": true,
+    "note": "Console Games Wiki: \"extreme Fire Damage to all players\", Burns for 20 s"
+  },
+  "25DC": {
+    "fight": "SB Ex3 Shinryu",
+    "name": "Judgment Bolt",
+    "big": true,
+    "note": "Console Games Wiki: \"high Lightning Damage to all players\""
+  },
+  "25FB": {
+    "fight": "SB Ex3 Shinryu",
+    "name": "Judgment Bolt",
+    "big": true,
+    "note": "Console Games Wiki: \"high Lightning Damage to all players\""
+  },
+  "25DD": {
+    "fight": "SB Ex3 Shinryu",
+    "name": "Diamond Dust",
+    "big": true,
+    "note": "Console Games Wiki: \"high damage to all players\""
+  },
+  "25FC": {
+    "fight": "SB Ex3 Shinryu",
+    "name": "Diamond Dust",
+    "big": true,
+    "note": "Console Games Wiki: \"high damage to all players\""
+  },
+  "25E4": {
+    "fight": "SB Ex3 Shinryu",
+    "name": "Protostar",
+    "big": true,
+    "note": "Console Games Wiki: \"dealing high damage to all players\""
+  },
+  "25FF": {
+    "fight": "SB Ex3 Shinryu",
+    "name": "Protostar",
+    "big": true,
+    "note": "Console Games Wiki: \"dealing high damage to all players\""
+  },
+  "2BC7": {
+    "fight": "SB Ex4 Tsukuyomi",
+    "name": "Nightbloom",
+    "big": true,
+    "note": "Console Games Wiki: \"dealing high damage to all players\""
+  },
+  "2CAF": {
+    "fight": "SB Ex4 Tsukuyomi",
+    "name": "Nightbloom",
+    "big": true,
+    "note": "Console Games Wiki: \"dealing high damage to all players\""
+  },
+  "2BCC": {
+    "fight": "SB Ex4 Tsukuyomi",
+    "name": "Dispersivity",
+    "big": true,
+    "note": "Console Games Wiki: every 6 s, \"repeatedly cast ... dealing high damage to the entire party\""
+  },
+  "2CD0": {
+    "fight": "SB Ex4 Tsukuyomi",
+    "name": "Dance of the Dead",
+    "big": true,
+    "note": "Console Games Wiki: \"heavy unavoidable party-wide damage\""
+  },
+  "2BFD": {
+    "fight": "SB Ex4 Tsukuyomi",
+    "name": "Dance of the Dead",
+    "big": true,
+    "note": "Console Games Wiki: \"heavy unavoidable party-wide damage\""
+  },
+  "27EA": {
+    "fight": "SB Ex6 Byakko",
+    "name": "Vacuum Blade",
+    "big": true,
+    "note": "Console Games Wiki: \"high unavoidable party-wide damage\""
   }
 }

@@ -112,24 +112,33 @@ internal static class RaidwideProfileTable
         new(0x2021, false, false, 1, 0f), // Stormblood/Trial/T01Susano: Sheer Force
         new(0x2022, false, false, 1, 0f), // 04-sb/trial/susano: Ame-No-Murakumo
         new(0x2026, false, false, 1, 0f), // 04-sb/trial/susano: Ukehi
+        new(0x2032, true, false, 1, 59f), // 04-sb/trial/susano-ex: Ame-no-Murakumo
         new(0x2036, false, false, 2, 62f), // 04-sb/trial/susano-ex: Ukehi
         new(0x204D, false, false, 1, 0f), // 04-sb/dungeon/ala_mhigo: Electromagnetic Field
         new(0x204F, false, false, 1, 0f), // 04-sb/dungeon/ala_mhigo: Mana Burst
-        new(0x206D, false, false, 1, 0f), // 04-sb/dungeon/ala_mhigo: Concentrativity
-        new(0x2070, false, false, 1, 0f), // 04-sb/dungeon/ala_mhigo: Storm, Swell, Sword
-        new(0x2149, false, false, 1, 0f), // 04-sb/trial/lakshmi-ex: Divine Denial
+        new(0x206D, true, false, 1, 10f), // 04-sb/dungeon/ala_mhigo: Concentrativity
+        new(0x2070, false, false, 1, 13f), // 04-sb/dungeon/ala_mhigo: Storm, Swell, Sword
+        new(0x2147, true, true, 1, 46f), // 04-sb/trial/lakshmi-ex: Stotram
+        new(0x2149, false, false, 1, 69f), // 04-sb/trial/lakshmi-ex: Divine Denial
+        new(0x21C7, true, false, 1, 0f), // SB Ex1 Susano: Ame-no-Murakumo
         new(0x22D3, false, false, 1, 0f), // 05-shb/dungeon/dohn_mheg: Tiiimbeeer
         new(0x2342, false, false, 1, 0f), // 04-sb/trial/lakshmi-ex: Jagadishwari
         new(0x2483, false, false, 1, 0f), // 04-sb/trial/lakshmi: Stotram
         new(0x249E, false, false, 1, 0f), // 04-sb/trial/lakshmi: Stotram
-        new(0x25DB, false, false, 1, 0f), // Stormblood/Extreme/Ex3Shinryu: Hellfire
-        new(0x25DC, false, false, 1, 0f), // 04-sb/trial/shinryu-ex: Judgment Bolt / Hellfire
-        new(0x25DD, false, false, 1, 0f), // Stormblood/Extreme/Ex3Shinryu: Diamond Dust
-        new(0x25DE, false, false, 1, 0f), // 04-sb/trial/shinryu-ex: Earthen Fury
-        new(0x25E4, false, false, 1, 0f), // 04-sb/trial/shinryu-ex: Protostar
+        new(0x25DA, true, false, 1, 0f), // SB Ex3 Shinryu: Tidal Wave
+        new(0x25DB, true, true, 1, 0f), // Stormblood/Extreme/Ex3Shinryu: Hellfire
+        new(0x25DC, true, false, 1, 85f), // 04-sb/trial/shinryu-ex: Judgment Bolt
+        new(0x25DD, true, false, 1, 0f), // Stormblood/Extreme/Ex3Shinryu: Diamond Dust
+        new(0x25DE, true, false, 1, 23f), // 04-sb/trial/shinryu-ex: Earthen Fury
+        new(0x25E4, true, false, 1, 0f), // 04-sb/trial/shinryu-ex: Protostar
         new(0x25E7, false, false, 1, 0f), // 04-sb/trial/shinryu-ex: Dark Matter
-        new(0x25F1, false, false, 1, 0f), // 04-sb/trial/shinryu-ex: Ice Storm
-        new(0x25FA, false, false, 1, 0f), // 04-sb/trial/shinryu-ex: Judgment Bolt / Hellfire
+        new(0x25F1, false, false, 1, 14f), // 04-sb/trial/shinryu-ex: Ice Storm
+        new(0x25F9, true, false, 1, 79f), // 04-sb/trial/shinryu-ex: Tidal Wave
+        new(0x25FA, true, true, 1, 85f), // 04-sb/trial/shinryu-ex: Hellfire
+        new(0x25FB, true, false, 1, 0f), // SB Ex3 Shinryu: Judgment Bolt
+        new(0x25FC, true, false, 1, 0f), // 04-sb/trial/shinryu-ex: Diamond Dust
+        new(0x25FD, true, false, 1, 0f), // SB Ex3 Shinryu: Earthen Fury
+        new(0x25FF, true, false, 1, 0f), // SB Ex3 Shinryu: Protostar
         new(0x2616, false, false, 1, 0f), // Stormblood/Extreme/Ex3Shinryu: Tail Spit
         new(0x264E, false, false, 1, 0f), // 04-sb/trial/shinryu-ex: Tidal Wave
         new(0x2650, false, false, 1, 0f), // 04-sb/dungeon/drowned_city_of_skalla: Rising Seas
@@ -139,35 +148,41 @@ internal static class RaidwideProfileTable
         new(0x2719, false, false, 1, 0f), // Stormblood/Extreme/Ex3Shinryu: Hellfire Enrage
         new(0x2722, false, false, 1, 0f), // 04-sb/trial/shinryu-ex: Ice Storm
         new(0x2794, false, false, 1, 0f), // 04-sb/dungeon/fractal_continuum_hard: Ceruleum Vent
-        new(0x27B2, false, false, 1, 0f), // 04-sb/dungeon/fractal_continuum_hard: Demi Ultima
+        new(0x27B2, true, false, 1, 0f), // 04-sb/dungeon/fractal_continuum_hard: Demi Ultima
         new(0x27CB, false, false, 1, 0f), // 04-sb/dungeon/hells_lid: Reaper's Gale
         new(0x27D3, false, false, 1, 0f), // 04-sb/dungeon/hells_lid: Hell Of Waves
         new(0x27DC, false, false, 1, 38f), // 04-sb/trial/byakko-ex: Storm Pulse
+        new(0x27EA, true, false, 1, 0f), // SB Ex6 Byakko: Vacuum Blade
         new(0x27FB, true, false, 1, 76f), // 04-sb/trial/byakko-ex: Fell Swoop
         new(0x2A2F, false, false, 1, 18f), // 04-sb/trial/byakko: Storm Pulse
-        new(0x2A4B, false, false, 1, 0f), // 04-sb/trial/byakko: The Roar Of Thunder
+        new(0x2A4B, true, false, 1, 101f), // 04-sb/trial/byakko: The Roar of Thunder
+        new(0x2A4D, true, false, 1, 136f), // 04-sb/trial/byakko: Fell Swoop
         new(0x2A7E, false, false, 1, 0f), // Stormblood/Dungeon/D10HellsLid: Hell Of Waves Visual
         new(0x2B95, false, false, 1, 0f), // 04-sb/dungeon/swallows_compass: Clout Of The Tengu
         new(0x2BA3, false, false, 1, 0f), // 04-sb/dungeon/swallows_compass: Mythmaker
         new(0x2BA4, false, false, 1, 0f), // 04-sb/dungeon/swallows_compass: Mythmaker
         new(0x2BAA, false, false, 1, 0f), // 04-sb/dungeon/swallows_compass: Mount Huaguo
         new(0x2BB1, false, false, 1, 0f), // 04-sb/dungeon/swallows_compass: Second Heaven
-        new(0x2BBA, false, false, 1, 0f), // 04-sb/trial/tsukuyomi-ex: Reprimand
-        new(0x2BC7, false, false, 1, 0f), // 04-sb/trial/tsukuyomi-ex: Nightbloom
-        new(0x2BD7, false, false, 1, 0f), // 04-sb/trial/tsukuyomi-ex: Antitwilight/Perilune
-        new(0x2BD8, false, false, 1, 0f), // 04-sb/trial/tsukuyomi-ex: Antitwilight/Perilune
+        new(0x2BBA, false, false, 1, 14f), // 04-sb/trial/tsukuyomi-ex: Reprimand
+        new(0x2BC7, true, false, 1, 0f), // 04-sb/trial/tsukuyomi-ex: Nightbloom
+        new(0x2BCC, true, false, 1, 6f), // 04-sb/trial/tsukuyomi-ex: Dispersivity
+        new(0x2BD7, false, false, 1, 16f), // 04-sb/trial/tsukuyomi-ex: Antitwilight/Perilune
+        new(0x2BD8, false, false, 1, 16f), // 04-sb/trial/tsukuyomi-ex: Antitwilight/Perilune
         new(0x2BE2, false, false, 1, 0f), // 04-sb/trial/tsukuyomi: Reprimand
         new(0x2BEB, false, false, 1, 0f), // Stormblood/Trial/T04Tsukuyomi: To Ashes
         new(0x2BEE, false, false, 1, 0f), // 04-sb/trial/tsukuyomi: Nightbloom
-        new(0x2BF8, false, false, 1, 0f), // 04-sb/trial/tsukuyomi: Antitwilight
-        new(0x2CAF, false, false, 1, 0f), // 04-sb/trial/tsukuyomi-ex: Nightbloom
+        new(0x2BF8, false, false, 1, 118f), // 04-sb/trial/tsukuyomi: Antitwilight
+        new(0x2BFD, true, false, 1, 0f), // 04-sb/trial/tsukuyomi: Dance of the Dead
+        new(0x2CAF, true, false, 1, 0f), // 04-sb/trial/tsukuyomi-ex: Nightbloom
         new(0x2CB0, false, false, 1, 0f), // 04-sb/trial/tsukuyomi: Nightbloom
-        new(0x2CD0, false, false, 1, 0f), // 04-sb/trial/tsukuyomi-ex: Dance Of The Dead
+        new(0x2CD0, true, false, 1, 0f), // 04-sb/trial/tsukuyomi-ex: Dance of the Dead
         new(0x2D08, false, false, 1, 0f), // 04-sb/dungeon/swallows_compass: Mount Huaguo
-        new(0x2D73, false, false, 1, 0f), // 04-sb/dungeon/the_burn: Aetherochemical Flame
-        new(0x2E79, false, false, 1, 0f), // 04-sb/trial/tsukuyomi: Dance Of The Dead
+        new(0x2D1F, true, false, 1, 0f), // SB T04 Tsukuyomi: Dance of the Dead
+        new(0x2D73, true, false, 1, 68f), // 04-sb/dungeon/the_burn: Aetherochemical Flame
+        new(0x2E79, true, false, 1, 0f), // 04-sb/trial/tsukuyomi: Dance of the Dead
         new(0x312C, false, false, 1, 0f), // 04-sb/dungeon/st_mocianne_hard: Tectonics
-        new(0x314B, false, false, 1, 0f), // 04-sb/dungeon/the_burn: Rime Wreath
+        new(0x314B, true, false, 1, 9f), // 04-sb/dungeon/the_burn: Rime Wreath
+        new(0x3192, true, false, 1, 64f), // 04-sb/dungeon/the_burn: Dissonance
         new(0x321F, false, false, 1, 0f), // 04-sb/trial/suzaku: Ashes To Ashes?
         new(0x3221, false, false, 1, 0f), // 04-sb/trial/suzaku: Screams Of The Damned
         new(0x322C, false, false, 1, 0f), // 04-sb/trial/suzaku: Scarlet Fever
@@ -182,13 +197,13 @@ internal static class RaidwideProfileTable
         new(0x3728, false, false, 1, 0f), // 04-sb/dungeon/ghimlyt_dark: Artificial Plasma
         new(0x3773, false, false, 1, 0f), // 04-sb/dungeon/ghimlyt_dark: Ceruleum Vent
         new(0x37C3, false, false, 1, 0f), // 04-sb/trial/seiryu-ex: Fifth Element
-        new(0x37C9, false, false, 1, 0f), // 04-sb/trial/seiryu-ex: Strength of Spirit
+        new(0x37C9, true, false, 1, 0f), // 04-sb/trial/seiryu-ex: Strength of Spirit
         new(0x37D3, false, false, 1, 0f), // Stormblood/Extreme/Ex8Seiryu: Karmic Curse
         new(0x37FE, false, false, 1, 0f), // 04-sb/trial/seiryu: Fifth Element
         new(0x3800, false, false, 1, 0f), // 04-sb/trial/seiryu: Dragon's Wake
         new(0x3828, false, false, 1, 0f), // 04-sb/trial/yojimbo: Metta-giri
         new(0x383D, false, false, 1, 0f), // 04-sb/trial/yojimbo: Ame-no-Murakumo
-        new(0x3844, false, false, 1, 0f), // 04-sb/trial/yojimbo: Zanma Zanmai
+        new(0x3844, false, false, 1, 0f, HpTo1: true), // 04-sb/trial/yojimbo: Zanma Zanmai
         new(0x3C8B, false, false, 1, 0f), // 05-shb/dungeon/qitana_ravel: Lozatl's Scorn
         new(0x3C92, false, false, 1, 0f), // 05-shb/dungeon/qitana_ravel: Soundwave
         new(0x3C93, false, false, 1, 0f), // 05-shb/dungeon/qitana_ravel: Subsonics

@@ -75,6 +75,30 @@ const rows = [
   ['ShB Ex3 Hades', 'Quadrastrike', [18420, 18421], { hits: 2, bleed: true }, `${W}: two party-wide hits, then "a painful 30 second incurable Bleeding"`],
   ['ShB Ex4 Ruby Weapon', 'Dalamud Impact', [19211], { big: true }, `${W}: "extreme party-wide damage"`],
   ['ShB Ex6 Warrior of Light', 'Terror Unleashed', [20233], { hpTo1: true }, `${W}: "All players are set to 1 HP"`],
+
+  // Stormblood
+  ['SB D06 Ala Mhigo, Zenos', 'Concentrativity', [8301], { big: true }, `${W}: "Area-wide AoE, high damage"`],
+  ['SB D11 Fractal Continuum (Hard), Ultima Beast', 'Demi Ultima', [10162], { big: true }, `${W}: "High raidwide damage"`],
+  ['SB D13 Burn, Hedetet', 'Dissonance', [12690], { big: true }, `${W}: arena-wide, "high damage"`],
+  ['SB D13 Burn, Defective Drone', 'Aetherochemical Flame', [11635], { big: true }, `${W}: "High party-wide damage"`],
+  ['SB D13 Burn, Mist Dragon', 'Rime Wreath', [12619], { big: true }, `${W}: "High party-wide damage"`],
+  ['SB T04 Tsukuyomi', 'Dance of the Dead', [11551, 11897], { big: true }, `${W}: "heavy raid-wide damage"`],
+  ['SB T05 Yojimbo', 'Zanma Zanmai', [14404], { hpTo1: true }, `${W}: "Drops all players to 1 HP"`],
+  ['SB T07 Byakko', 'The Roar of Thunder', [10827], { big: true }, `${W}: "tremendous damage", less the lower Hakutei's HP`],
+  ['SB T07 Byakko', 'Fell Swoop', [10829], { big: true }, `${W}: a "big raidwide" after the free-fall landing`],
+  ['SB T09 Seiryu', 'Strength of Spirit', [14281], { big: true }, `${W}: "Knockback + heavy damage and stun"`],
+  ['SB Ex1 Susano', 'Ame-no-Murakumo', [8242, 8647], { big: true }, `${W}: "extreme unavoidable damage to the party"`],
+  ['SB Ex2 Lakshmi', 'Stotram', [8519], { big: true, bleed: true }, `${W}: "High unavoidable party-wide damage", stronger version "inflicts Bleeding"`],
+  ['SB Ex3 Shinryu', 'Earthen Fury', [9694, 9725], { big: true }, `${W}: "high unavoidable party-wide damage"`],
+  ['SB Ex3 Shinryu', 'Tidal Wave', [9690, 9721], { big: true }, `${W}: "high damage and major directional knockback ... to all players"`],
+  ['SB Ex3 Shinryu', 'Hellfire', [9691, 9722], { big: true, bleed: true }, `${W}: "extreme Fire Damage to all players", Burns for 20 s`],
+  ['SB Ex3 Shinryu', 'Judgment Bolt', [9692, 9723], { big: true }, `${W}: "high Lightning Damage to all players"`],
+  ['SB Ex3 Shinryu', 'Diamond Dust', [9693, 9724], { big: true }, `${W}: "high damage to all players"`],
+  ['SB Ex3 Shinryu', 'Protostar', [9700, 9727], { big: true }, `${W}: "dealing high damage to all players"`],
+  ['SB Ex4 Tsukuyomi', 'Nightbloom', [11207, 11439], { big: true }, `${W}: "dealing high damage to all players"`],
+  ['SB Ex4 Tsukuyomi', 'Dispersivity', [11212], { big: true }, `${W}: every 6 s, "repeatedly cast ... dealing high damage to the entire party"`],
+  ['SB Ex4 Tsukuyomi', 'Dance of the Dead', [11472, 11261], { big: true }, `${W}: "heavy unavoidable party-wide damage"`],
+  ['SB Ex6 Byakko', 'Vacuum Blade', [10218], { big: true }, `${W}: "high unavoidable party-wide damage"`],
 ];
 const out = { _about: 'Hand-checked raidwide corrections, keyed by hex action ID. Read by tools/gen-raidwide-profiles.js. Fields: big, bleed, hits, hpTo1, nextBigIn, exclude, name, fight, note. fight starts with the expansion (DT, EW, ...).' };
 for (const [fight, name, ids, props, note] of rows)

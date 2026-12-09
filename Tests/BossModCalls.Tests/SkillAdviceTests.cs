@@ -192,6 +192,26 @@ public class SkillAdviceTests
         Assert.Equal(hpTo1, p.Value.HpTo1);
     }
 
+    // Stormblood, checked against the Console Games Wiki (research/RAIDWIDES-STORMBLOOD.md)
+    [Theory]
+    [InlineData(0x206Du, true, false, false)] // Ala Mhigo: Concentrativity, high damage
+    [InlineData(0x314Bu, true, false, false)] // The Burn: Rime Wreath, high damage
+    [InlineData(0x3844u, false, false, true)] // Yojimbo: Zanma Zanmai drops everyone to 1 HP
+    [InlineData(0x2147u, true, true, false)] // Lakshmi Ex: Stotram, high damage and Bleeding
+    [InlineData(0x25DBu, true, true, false)] // Shinryu Ex: Hellfire, extreme damage and Burns
+    [InlineData(0x25DCu, true, false, false)] // Shinryu Ex: Judgment Bolt
+    [InlineData(0x2BCCu, true, false, false)] // Tsukuyomi Ex: Dispersivity
+    [InlineData(0x27EAu, true, false, false)] // Byakko Ex: Vacuum Blade
+    [InlineData(0x37C9u, true, false, false)] // Seiryu: Strength of Spirit, heavy damage
+    public void StormbloodRaidwidesAreClassified(uint id, bool big, bool bleed, bool hpTo1)
+    {
+        var p = RaidwideProfile.Find(id);
+        Assert.NotNull(p);
+        Assert.Equal(big, p.Value.Big);
+        Assert.Equal(bleed, p.Value.Bleed);
+        Assert.Equal(hpTo1, p.Value.HpTo1);
+    }
+
     [Fact]
     public void BarbaricciaUpbraidIsNotARaidwide() => Assert.Null(RaidwideProfile.Find(0x75A8)); // a pair stack next to Knuckle Drum on the timeline
 
