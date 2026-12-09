@@ -7,44 +7,35 @@ using System.IO;
 
 namespace BossMod.RebornUI;
 
+// FORK: the home page is BossMod Calls' own: buttons to try every feature, then a shortcut to each of its settings pages.
 internal sealed class HomePage(DirectoryInfo? replayDir, Action<string> navigate)
 {
     public const string GitHubUrl = "https://github.com/cwlaing/ffbossfork";
     public const string UpstreamUrl = "https://github.com/FFXIV-CombatReborn/BossmodReborn"; // the plugin this is a fork of
 
-    private readonly record struct Feature(string Title, FontAwesomeIcon Icon, string Page, string Action, string[] Points);
+    private readonly record struct Shortcut(string Title, FontAwesomeIcon Icon, string Page, string What);
 
-    private readonly Feature[] _features =
+    private static readonly Shortcut[] _shortcuts =
     [
-        new("Callouts", FontAwesomeIcon.Bullhorn, nameof(Fork.CalloutConfig), "Callout settings",
-        [
-            "Big text in the middle of the screen telling you what to do: GET OUT, STACK, SPREAD, LOOK AWAY and more.",
-            "Each callout type can be turned on or off; '/bmc calls' lists them all with what to do.",
-        ]),
-        new("Cooldown suggestions", FontAwesomeIcon.Lightbulb, nameof(Fork.CalloutConfig), "Callout settings",
-        [
-            "A line under the callout naming the skill to press, with its icon (White Mage for now).",
-            "Knows which raidwides are big, multi-hit or leave a bleed in every dungeon and trial. You press the button yourself.",
-        ]),
-        new("Radar", FontAwesomeIcon.Bullseye, nameof(BossModuleConfig), "Radar settings",
-        [
-            "An on-screen mini-map of the arena showing players, bosses, imminent AOEs and other mechanics.",
-            "Works in every fight listed under Supported fights.",
-        ]),
-        new("Where to go", FontAwesomeIcon.MapMarkerAlt, nameof(Fork.SafeGroundConfig), "Safe ground settings",
-        [
-            "Marks the safe ground in the world and points an arrow at it.",
-            "It only shows you; it never moves your character.",
-        ]),
-        new("Practice mode", FontAwesomeIcon.GraduationCap, SettingsWindow.CommandsPage, "Slash commands",
-        [
-            "'/bmc practice 1' to '/bmc practice 6' play fake mechanics anywhere, to get used to the callouts.",
-        ]),
-        new("Replays", FontAwesomeIcon.Film, nameof(ReplayManagementConfig), "Replay settings",
-        [
-            "Records fights so a problem with a callout can be looked at later.",
-            "Replays contain your character's name unless anonymised.",
-        ]),
+        new("Callouts", FontAwesomeIcon.Bullhorn, nameof(Fork.CalloutConfig), "The big text: size, position, who gets which calls, and the cooldown suggestion line under it."),
+        new("Callouts: each type", FontAwesomeIcon.ListUl, nameof(Fork.CalloutStyleConfig), "Turn single callouts on or off and change their colour or size."),
+        new("Where to go", FontAwesomeIcon.MapMarkerAlt, nameof(Fork.SafeGroundConfig), "The green safe ground and the arrow that points to it."),
+        new("AoE timing colours", FontAwesomeIcon.Palette, nameof(Fork.AoeTimingConfig), "Ground AoEs change colour as they're about to go off."),
+        new("Radar", FontAwesomeIcon.Bullseye, nameof(BossModuleConfig), "The mini-map of the arena, and drawing its shapes on the floor."),
+        new("Supported fights", FontAwesomeIcon.Dungeon, SettingsWindow.FightsPage, "Every fight BossMod Calls knows, with settings per fight."),
+        new("Presets", FontAwesomeIcon.Save, nameof(Fork.PresetConfig), "Save your settings under a name and load them again."),
+        new("Slash commands", FontAwesomeIcon.Terminal, SettingsWindow.CommandsPage, "Everything /bmc can do from chat."),
+    ];
+
+    // practice drills, as "/bmc practice N"
+    private static readonly (int N, string Label)[] _drills =
+    [
+        (5, "Every callout type"),
+        (6, "Follow the calls: boss cleaves"),
+        (1, "Circle waves"),
+        (2, "Line, donut, then cones"),
+        (3, "Step into the spot that just went off"),
+        (4, "Callouts only"),
     ];
 
     public void Draw()
@@ -58,40 +49,62 @@ internal sealed class HomePage(DirectoryInfo? replayDir, Action<string> navigate
             ImGui.SameLine(0f, M3.Space3);
             using (ImRaii.Group())
             {
-                M3Text.Draw("BossMod Calls tells you what to do in a fight: callouts, a radar, safe ground and cooldown suggestions. It never presses buttons or moves your character for you. Each feature can be turned on and off on its own.", M3TextStyle.Body, true);
+                M3Text.Draw("Tells you what to do in a fight: big callouts, the safe ground with an arrow to it, ground AoE timing, a radar and which cooldown to press. It never presses buttons or moves your character for you.", M3TextStyle.Body, true);
             }
-            ImGui.Dummy(new(0f, M3.Space1));
-            M3Widgets.Banner("##home_fork", "This is a fork of BossMod Reborn with all automation taken out. Ask about it on its own GitHub, not the Combat Reborn Discord, and don't load it together with BossMod Reborn or VBM.",
-                M3Severity.Warning, FontAwesomeIcon.ExclamationTriangle);
         }
 
-        DrawFeatures();
+        DrawTryIt();
+        DrawShortcuts();
         DrawLinks();
     }
 
-    private void DrawFeatures()
+    private static void DrawTryIt()
+    {
+        using var card = M3Card.Begin("home_try", "Try it", FontAwesomeIcon.Play, M3.AccentFor(0), subtitle: "Works anywhere, no fight needed");
+        M3Text.Draw("Previews", M3TextStyle.Muted);
+        var flow = new M3Flow();
+        TestButton(ref flow, "##try_callouts", "Callout test", FontAwesomeIcon.Bullhorn, "callout test", "One callout of each colour: GET OUT, STACK, SPREAD, LOOK AWAY.", M3ButtonStyle.Filled);
+        TestButton(ref flow, "##try_skill", "Cooldown suggestion test", FontAwesomeIcon.Lightbulb, "skill test", "A RAIDWIDE with LITURGY OF THE BELL under it, then AQUAVEIL ON a tank.", M3ButtonStyle.Filled);
+        TestButton(ref flow, "##try_list", "List of every callout", FontAwesomeIcon.ListUl, "calls", "Turn each callout on or off, and what to do for it.", M3ButtonStyle.Tonal);
+
+        ImGui.Dummy(new(0f, M3.Space1));
+        M3Text.Draw("Practice: fake mechanics around you, to get used to dodging with the callouts", M3TextStyle.Muted);
+        flow = new M3Flow();
+        foreach (var (n, label) in _drills)
+        {
+            TestButton(ref flow, $"##try_practice_{n}", label, FontAwesomeIcon.Running, $"practice {n}", $"/bmc practice {n}", M3ButtonStyle.Tonal);
+        }
+        TestButton(ref flow, "##try_practice_stop", "Stop practice", FontAwesomeIcon.Stop, "practice stop", "/bmc practice stop", M3ButtonStyle.Outlined);
+    }
+
+    private static void TestButton(ref M3Flow flow, string id, string label, FontAwesomeIcon icon, string args, string tooltip, M3ButtonStyle style)
+    {
+        flow.Next(M3Widgets.ButtonWidth(icon, label));
+        if (M3Widgets.Button(id, label, style, icon, tooltip: tooltip))
+        {
+            Service.CommandManager.ProcessCommand($"{Plugin.Command} {args}");
+        }
+    }
+
+    private void DrawShortcuts()
     {
         var columns = ImGui.GetContentRegionAvail().X >= 620f * M3.Scale ? 2 : 1;
-        using var table = ImRaii.Table("##home_features", columns, ImGuiTableFlags.SizingStretchSame);
+        using var table = ImRaii.Table("##home_shortcuts", columns, ImGuiTableFlags.SizingStretchSame);
         if (!table)
         {
             return;
         }
 
-        for (var i = 0; i < _features.Length; ++i)
+        for (var i = 0; i < _shortcuts.Length; ++i)
         {
             ImGui.TableNextColumn();
-            ref readonly var feature = ref _features[i];
-            using var card = M3Card.Begin($"home_feature_{i}", feature.Title, feature.Icon, M3.AccentFor(i));
-            foreach (var point in feature.Points)
-            {
-                M3Text.Bullet(point, M3TextStyle.Muted, dot: M3.AccentFor(i));
-            }
-
+            ref readonly var sc = ref _shortcuts[i];
+            using var card = M3Card.Begin($"home_shortcut_{i}", sc.Title, sc.Icon, M3.AccentFor(i + 1));
+            M3Text.Draw(sc.What, M3TextStyle.Muted, true);
             ImGui.Dummy(new(0f, M3.Space1));
-            if (M3Widgets.Button($"##home_open_{i}", feature.Action, M3ButtonStyle.Tonal, FontAwesomeIcon.ArrowRight))
+            if (M3Widgets.Button($"##home_open_{i}", "Open", M3ButtonStyle.Tonal, FontAwesomeIcon.ArrowRight))
             {
-                navigate(feature.Page);
+                navigate(sc.Page);
             }
         }
     }
@@ -102,8 +115,8 @@ internal sealed class HomePage(DirectoryInfo? replayDir, Action<string> navigate
         var error = "";
         var flow = new M3Flow();
 
-        flow.Next(M3Widgets.ButtonWidth(FontAwesomeIcon.CodeBranch, "GitHub"));
-        if (M3Widgets.Button("##home_github", "GitHub", M3ButtonStyle.Filled, FontAwesomeIcon.CodeBranch))
+        flow.Next(M3Widgets.ButtonWidth(FontAwesomeIcon.CodeBranch, "BossMod Calls on GitHub"));
+        if (M3Widgets.Button("##home_github", "BossMod Calls on GitHub", M3ButtonStyle.Filled, FontAwesomeIcon.CodeBranch))
         {
             error = OpenLink(GitHubUrl);
         }

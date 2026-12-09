@@ -577,23 +577,32 @@ public sealed class CalloutOverlay : IDisposable
         var display = ImGui.GetIO().DisplaySize;
         var font = ImGui.GetFont();
         var size = _config.FontSize * _config.SkillSuggestionSize;
-        var top = new Vector2(display.X * _config.PositionX, display.Y * _config.PositionY + _config.FontSize * 1.9f);
+        var top = new Vector2(display.X * _config.PositionX, display.Y * _config.PositionY + _config.FontSize * 1.95f + size * 0.45f); // clear of the countdown, panel included
         var text = adv.SecondsLeft is { } t && t > 0 ? $"{adv.Text}  {t:0.0}" : adv.Text;
         const uint color = 0xFFFFD080; // light blue: "do this", apart from the move/stack/spread colours
 
         var icon = _config.SkillSuggestionIcon ? IconFor(adv.ActionId) : null;
-        if (icon == null)
-        {
-            DrawCentered(dl, font, size, top, text, color);
-            return;
-        }
-        var iconSize = size * 1.3f;
-        var gap = size * 0.3f;
         var textSize = ImGui.CalcTextSizeA(font, size, float.MaxValue, float.MaxValue, text, out _);
-        var left = top.X - (iconSize + gap + textSize.X) * 0.5f;
-        var iconMin = new Vector2(left, top.Y + (textSize.Y - iconSize) * 0.5f);
-        dl.AddRectFilled(iconMin - new Vector2(2), iconMin + new Vector2(iconSize + 2), 0xC0000000, 4f);
-        dl.AddImage(icon.Handle, iconMin, iconMin + new Vector2(iconSize));
+        var iconSize = icon != null ? size * 1.5f : 0f;
+        var gap = icon != null ? size * 0.35f : 0f;
+        var width = iconSize + gap + textSize.X;
+        var height = MathF.Max(iconSize, textSize.Y);
+        var left = top.X - width * 0.5f;
+        var midY = top.Y + textSize.Y * 0.5f;
+
+        // the panel: dark, rounded, outlined in the suggestion colour
+        var pad = new Vector2(size * 0.35f, size * 0.2f);
+        var panelMin = new Vector2(left, midY - height * 0.5f) - pad;
+        var panelMax = new Vector2(left + width, midY + height * 0.5f) + pad;
+        var rounding = size * 0.25f;
+        dl.AddRectFilled(panelMin, panelMax, 0xB0000000, rounding);
+        dl.AddRect(panelMin, panelMax, color, rounding, ImDrawFlags.None, MathF.Max(2f, size / 18f));
+
+        if (icon != null)
+        {
+            var iconMin = new Vector2(left, midY - iconSize * 0.5f);
+            dl.AddImage(icon.Handle, iconMin, iconMin + new Vector2(iconSize));
+        }
         DrawCentered(dl, font, size, new(left + iconSize + gap + textSize.X * 0.5f, top.Y), text, color);
     }
 

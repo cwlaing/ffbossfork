@@ -225,8 +225,8 @@ public sealed class CalloutConfig : ConfigNode
     public bool SkillSuggestionIcon = true;
 
     [PropertyDisplay("Skill suggestion size (times the callout size)", depends: nameof(SkillSuggestions))]
-    [PropertySlider(0.2f, 1f, Speed = 0.01f)]
-    public float SkillSuggestionSize = 0.5f;
+    [PropertySlider(0.2f, 1.2f, Speed = 0.01f)]
+    public float SkillSuggestionSize = 0.75f;
 
     [PropertyDisplay("Warn about STOP EVERYTHING / DON'T MOVE / MOVE debuffs this early (seconds)", tooltip: "Pyretic, acceleration bombs, freezing and the like. The callout shows this long before the debuff goes off, with a countdown, and stays up while it's active.", depends: nameof(Enabled))]
     [PropertySlider(1, 15, Speed = 0.1f)]

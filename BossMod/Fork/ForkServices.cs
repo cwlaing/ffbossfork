@@ -11,7 +11,7 @@ public sealed class ForkStateConfig : ConfigNode
 // Owns everything the fork adds on top of upstream. Created once by Plugin.
 public sealed class ForkServices : IDisposable
 {
-    private const int CurrentFirstRunVersion = 1;
+    private const int CurrentFirstRunVersion = 2;
 
     private readonly WorldState _ws;
     private readonly BossModuleManager _bossmod;
@@ -51,9 +51,19 @@ public sealed class ForkServices : IDisposable
         {
             return;
         }
-        var bmc = Service.Config.Get<BossModuleConfig>();
-        bmc.ProjectRadarInto3DWorld = true;
-        bmc.Modified.Fire();
+        if (state.FirstRunVersion < 1)
+        {
+            var bmc = Service.Config.Get<BossModuleConfig>();
+            bmc.ProjectRadarInto3DWorld = true;
+            bmc.Modified.Fire();
+        }
+        // v2: the cooldown suggestion line got bigger; raise it for anyone still on the old 0.5 default
+        var callouts = Service.Config.Get<CalloutConfig>();
+        if (callouts.SkillSuggestionSize <= 0.5f)
+        {
+            callouts.SkillSuggestionSize = 0.75f;
+            callouts.Modified.Fire();
+        }
         state.FirstRunVersion = CurrentFirstRunVersion;
         state.Modified.Fire();
     }
