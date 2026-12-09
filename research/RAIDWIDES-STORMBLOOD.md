@@ -203,13 +203,13 @@ No raidwides known.
 | Attack | Kind | Next big | Skill | Source | IDs |
 |---|---|---|---|---|---|
 | Ame-no-Murakumo | big | 59 s | Plenary Indulgence | cactbot+manual; checked: Console Games Wiki: "extreme unavoidable damage to the party" | 0x2032 0x21C7 |
-| Ukehi | 2 hits | 62 s | Plenary Indulgence | both | 0x2036 |
+| Ukehi | 2 hits | 62 s | Asylum | both | 0x2036 |
 
 ## Lakshmi
 
 | Attack | Kind | Next big | Skill | Source | IDs |
 |---|---|---|---|---|---|
-| Stotram | big, bleed/DoT | 46 s | Plenary Indulgence (then Asylum for the DoT) | cactbot; checked: Console Games Wiki: "High unavoidable party-wide damage", stronger version "inflicts Bleeding" | 0x2147 |
+| Stotram | big, bleed/DoT | 46 s | Asylum | cactbot; checked: Console Games Wiki: "High unavoidable party-wide damage", stronger version "inflicts Bleeding" | 0x2147 |
 | Divine Denial | plain | 69 s | Plenary Indulgence | both | 0x2149 |
 
 ## Shinryu
@@ -217,7 +217,7 @@ No raidwides known.
 | Attack | Kind | Next big | Skill | Source | IDs |
 |---|---|---|---|---|---|
 | Tidal Wave | big | 79 s | Plenary Indulgence | cactbot+manual+both; checked: Console Games Wiki: "high damage and major directional knockback ... to all players" | 0x25F9 0x25DA 0x264E |
-| Hellfire | big, bleed/DoT | 85 s | Plenary Indulgence (then Asylum for the DoT) | cactbot+bossmod; checked: Console Games Wiki: "extreme Fire Damage to all players", Burns for 20 s | 0x25FA 0x25DB |
+| Hellfire | big, bleed/DoT | 85 s | Asylum | cactbot+bossmod; checked: Console Games Wiki: "extreme Fire Damage to all players", Burns for 20 s | 0x25FA 0x25DB |
 | Diamond Dust | big |  | Plenary Indulgence | cactbot+bossmod; checked: Console Games Wiki: "high damage to all players" | 0x25FC 0x25DD |
 | Judgment Bolt | big | 85 s | Plenary Indulgence | manual+both; checked: Console Games Wiki: "high Lightning Damage to all players" | 0x25FB 0x25DC |
 | Earthen Fury | big | 23 s | Plenary Indulgence | manual+both; checked: Console Games Wiki: "high unavoidable party-wide damage" | 0x25FD 0x25DE |

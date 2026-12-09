@@ -111,6 +111,17 @@ const rows = [
   ['HW Ex6 Sophia', 'The Scales of Wisdom', [6529, 6881], { big: true }, `${W}: "high magic damage" to the party`],
   ['HW Ex6 Sophia', 'Cintamani', [6597], { hits: 2 }, `${W}: "Always cast three times in quick succession" (Cactbot's timeline has x2 early on)`],
   ['HW Ex7 Zurvan', 'Ahura Mazda', [7264], { big: true }, `${W}: party-wide, "high physical damage"`],
+
+  // A Realm Reborn
+  ['ARR D12 Aurum Vale, Locksmith', 'Gold Rush', [45214], { bleed: true }, `${W}: "places a damage over time debuff named Gold Lung on all players", stacking`],
+  ['ARR D13 Castrum Meridianum, Black Eft', 'Incendiary Support', [29268, 29269], { hits: 3 }, `${W}: "3 hits of moderate raidwide damage"`],
+  ['ARR D13 Castrum Meridianum, Livia', 'Artificial Plasma (boosted)', [29352, 29353], { hits: 4 }, `${W}: below 18%, "four instances of unavoidable raidwide damage"`],
+  ['ARR T04 Porta Decumana', 'Tank Purge', [29022], { big: true }, `${W}: "unavoidable heavy damage-attack"`],
+  ['ARR T04 Porta Decumana', 'Earthen Fury', [28977, 28998], { big: true }, `${W}: "heavy-damage ultimate attack"`],
+  ['ARR T04 Porta Decumana', 'Aerial Blast', [28976, 28996], { big: true }, `${W}: "heavy-damage ultimate attack"`],
+  ['ARR T05 Ifrit (Hard)', 'Hellfire', [1357], { big: true }, `${W}: "heavy damage to all players" once the nails are down`],
+  ['ARR T06 Garuda (Hard)', 'Aerial Blast', [1385], { big: true }, `${W}: "massive amount of damage to your entire party"`],
+  ['ARR T08 Thornmarch (Hard)', 'Memento Moogle', [29217], { big: true }, `${W}: "hard unavoidable damage"`],
 ];
 const out = { _about: 'Hand-checked raidwide corrections, keyed by hex action ID. Read by tools/gen-raidwide-profiles.js. Fields: big, bleed, hits, hpTo1, nextBigIn, exclude, name, fight, note. fight starts with the expansion (DT, EW, ...).' };
 for (const [fight, name, ids, props, note] of rows)

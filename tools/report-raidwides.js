@@ -1,5 +1,5 @@
 // FORK: writes research/RAIDWIDES-<EXPANSION>.md from research/audit/raidwides-by-id.tsv (made by gen-raidwide-profiles.js):
-// every dungeon and trial of one expansion, every raidwide, what kind it is and which White Mage skill the suggestion picks at level 100.
+// every dungeon and trial of one expansion, every raidwide, what kind it is and which White Mage skill the suggestion picks at the expansion's level cap.
 // usage: node tools/report-raidwides.js Dawntrail research/audit/raidwides-by-id.tsv research/RAIDWIDES-DAWNTRAIL.md
 const fs = require('fs'), path = require('path');
 const [exp, inFile, outFile] = process.argv.slice(2);
@@ -83,16 +83,27 @@ const clean = (n, f) => {
   return x.replace(/(^|\s)\w/g, c => c.toUpperCase()).replace(/\b(Of|On|An|The)\b/g, w => w.toLowerCase()).replace(/^\w/, c => c.toUpperCase());
 };
 
-// the White Mage pick with everything ready, as SkillAdvice.Whm.Advise does it (Liturgy needs 90, Temperance 80)
+// the White Mage pick with everything ready, as SkillAdvice.Whm.Advise does it: the first skill of the
+// matching list the level allows (Asylum 52, Plenary Indulgence 70, Temperance 80, Liturgy 90)
+const LV = { 'Asylum': 52, 'Plenary Indulgence': 70, 'Temperance': 80, 'Liturgy of the Bell': 90 };
+const STRONG = { 'Temperance': 120, 'Liturgy of the Bell': 180 };
 const pick = a => {
-  const liturgy = EXP.level >= 90, temperance = EXP.level >= 80;
-  const temp = temperance ? 'Temperance' : 'Plenary Indulgence';
-  if (a.hp1) return 'Plenary Indulgence (everyone drops to 1 HP: heal after)';
-  if (a.hits > 1) return liturgy ? 'Liturgy of the Bell' : temp;
-  if (a.big) return a.bleed ? `${temp} (then Asylum for the DoT)` : temp;
-  if (a.bleed) return 'Asylum';
-  if (temperance && a.next > 0 && a.next < 120) return `Plenary Indulgence (big raidwide ${a.next.toFixed(0)} s later: Temperance saved)`;
-  return temp;
+  const order = a.hp1 ? ['Plenary Indulgence', 'Temperance', 'Asylum']
+    : a.hits > 1 ? ['Liturgy of the Bell', 'Temperance', 'Asylum', 'Plenary Indulgence']
+    : a.bleed ? (a.big ? ['Temperance', 'Asylum', 'Plenary Indulgence'] : ['Asylum', 'Temperance', 'Plenary Indulgence'])
+    : ['Temperance', 'Plenary Indulgence', 'Liturgy of the Bell'];
+  const heavy = a.big || a.hits > 1;
+  const saved = [];
+  for (const s of order) {
+    if (EXP.level < LV[s]) continue;
+    if (STRONG[s] && !heavy && !a.hp1 && a.next > 0 && a.next < STRONG[s]) { saved.push(s); continue; }
+    let why = '';
+    if (a.hp1 && s === 'Plenary Indulgence') why = ' (everyone drops to 1 HP: heal after)';
+    else if (saved.length) why = ` (big raidwide ${a.next.toFixed(0)} s later: ${saved.join(', ')} saved)`;
+    else if (a.big && a.bleed && s === 'Temperance' && EXP.level >= LV['Asylum']) why = ' (then Asylum for the DoT)';
+    return s + why;
+  }
+  return `none (no raid cooldown at level ${EXP.level})`;
 };
 
 let md = `# ${exp} raidwides and White Mage cooldowns

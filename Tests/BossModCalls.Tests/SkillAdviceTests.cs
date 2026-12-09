@@ -232,6 +232,24 @@ public class SkillAdviceTests
         Assert.Equal(hits, p.Value.Hits);
     }
 
+    // A Realm Reborn, checked against the Console Games Wiki (research/RAIDWIDES-REALMREBORN.md)
+    [Theory]
+    [InlineData(0xB09Eu, false, true, 1)] // Aurum Vale: Gold Rush, stacking damage over time on everyone
+    [InlineData(0x7255u, false, false, 3)] // Castrum Meridianum: Incendiary Support, 3 hits
+    [InlineData(0x72A9u, false, false, 4)] // Castrum Meridianum: boosted Artificial Plasma, 4 hits
+    [InlineData(0x715Eu, true, false, 1)] // Porta Decumana: Tank Purge, heavy damage
+    [InlineData(0x54Du, true, false, 1)] // Ifrit (Hard): Hellfire
+    [InlineData(0x569u, true, false, 1)] // Garuda (Hard): Aerial Blast, massive damage
+    [InlineData(0x7221u, true, false, 1)] // Thornmarch (Hard): Memento Moogle
+    public void RealmRebornRaidwidesAreClassified(uint id, bool big, bool bleed, int hits)
+    {
+        var p = RaidwideProfile.Find(id);
+        Assert.NotNull(p);
+        Assert.Equal(big, p.Value.Big);
+        Assert.Equal(bleed, p.Value.Bleed);
+        Assert.Equal(hits, p.Value.Hits);
+    }
+
     [Fact]
     public void BarbaricciaUpbraidIsNotARaidwide() => Assert.Null(RaidwideProfile.Find(0x75A8)); // a pair stack next to Knuckle Drum on the timeline
 

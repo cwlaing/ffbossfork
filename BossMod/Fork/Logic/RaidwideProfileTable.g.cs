@@ -10,9 +10,10 @@ internal static class RaidwideProfileTable
         new(0x401, false, false, 1, 0f), // RealmReborn/Dungeon/D10StoneVigil: Rime Wreath
         new(0x436, false, false, 1, 0f), // RealmReborn/Dungeon/D16Amdapor: Mind Melt
         new(0x440, false, false, 1, 0f), // RealmReborn/Dungeon/D16Amdapor: Obliterate
+        new(0x54D, true, false, 1, 0f), // ARR T05 Ifrit (Hard): Hellfire
         new(0x551, false, false, 2, 19f), // 02-arr/trial/titan-hm: Tumult
         new(0x568, false, false, 1, 0f), // RealmReborn/Extreme/Ex2Garuda: Mistral Shriek
-        new(0x569, false, false, 1, 0f), // RealmReborn/Trial/T06GarudaH: Aerial Blast
+        new(0x569, true, false, 1, 0f), // RealmReborn/Trial/T06GarudaH: Aerial Blast
         new(0x5B9, false, false, 4, 31f), // 02-arr/trial/titan-ex: Tumult
         new(0x5C4, false, false, 1, 67f), // 02-arr/trial/titan-ex: Gaoler Tumult
         new(0x5CD, false, false, 1, 0f), // RealmReborn/Dungeon/D17PharosSirius: Lunatic Voice
@@ -386,17 +387,21 @@ internal static class RaidwideProfileTable
         new(0x6FF6, false, false, 1, 45f), // 06-ew/trial/endsinger-ex: Elegeia Unforgotten
         new(0x702E, true, false, 1, 47f), // 06-ew/trial/endsinger-ex: Telos
         new(0x70EB, false, false, 1, 0f), // 06-ew/dungeon/the_sildihn_subterrane: Cogwheel
-        new(0x7144, false, false, 1, 0f), // RealmReborn/Trial/T04PortaDecumana: Aerial Blast AOE
-        new(0x7146, false, false, 1, 0f), // RealmReborn/Trial/T04PortaDecumana: Earthen Fury AOE
+        new(0x7130, true, false, 1, 0f), // ARR T04 Porta Decumana: Aerial Blast
+        new(0x7131, true, false, 1, 0f), // ARR T04 Porta Decumana: Earthen Fury
+        new(0x7144, true, false, 1, 0f), // RealmReborn/Trial/T04PortaDecumana: Aerial Blast
+        new(0x7146, true, false, 1, 0f), // RealmReborn/Trial/T04PortaDecumana: Earthen Fury
         new(0x714A, false, false, 1, 0f), // RealmReborn/Trial/T04PortaDecumana: Hellfire AOE
-        new(0x715E, false, false, 1, 0f), // RealmReborn/Trial/T04PortaDecumana: Tank Purge
+        new(0x715E, true, false, 1, 0f), // RealmReborn/Trial/T04PortaDecumana: Tank Purge
         new(0x721A, false, false, 1, 0f), // RealmReborn/Trial/T08ThornmarchH: Pom Holy Boss
         new(0x721B, false, false, 1, 0f), // RealmReborn/Trial/T08ThornmarchH: Pom Holy
-        new(0x7221, false, false, 1, 0f), // RealmReborn/Trial/T08ThornmarchH: Memento Moogle
-        new(0x7254, false, false, 1, 0f), // RealmReborn/Dungeon/D13CastrumMeridianum: Incendiary Support Visual
-        new(0x7255, false, false, 1, 0f), // RealmReborn/Dungeon/D13CastrumMeridianum: Incendiary Support
+        new(0x7221, true, false, 1, 0f), // RealmReborn/Trial/T08ThornmarchH: Memento Moogle
+        new(0x7254, false, false, 3, 0f), // RealmReborn/Dungeon/D13CastrumMeridianum: Incendiary Support
+        new(0x7255, false, false, 3, 0f), // RealmReborn/Dungeon/D13CastrumMeridianum: Incendiary Support
         new(0x7259, false, false, 1, 0f), // RealmReborn/Dungeon/D29KeeperOfTheLake: Aero Blast
         new(0x7261, false, false, 1, 0f), // RealmReborn/Dungeon/D29KeeperOfTheLake: Animadversion
+        new(0x72A8, false, false, 4, 0f), // ARR D13 Castrum Meridianum, Livia: Artificial Plasma (boosted)
+        new(0x72A9, false, false, 4, 0f), // ARR D13 Castrum Meridianum, Livia: Artificial Plasma (boosted)
         new(0x72C3, false, true, 5, 10f), // 06-ew/trial/endsinger-ex: Telomania
         new(0x72C4, false, true, 5, 0f), // EW Ex3 Endsinger: Telomania
         new(0x72C5, false, true, 5, 63f), // 06-ew/trial/endsinger-ex: Telomania
@@ -704,6 +709,7 @@ internal static class RaidwideProfileTable
         new(0xAEF9, false, false, 1, 0f), // Dawntrail/Extreme/Ex6GuardianArkveld: Forged Fury3
         new(0xB091, false, false, 1, 0f), // 07-dt/trial/arkveld: Roar
         new(0xB092, false, false, 1, 0f), // 07-dt/trial/arkveld-ex: Roar
+        new(0xB09E, false, true, 1, 0f), // ARR D12 Aurum Vale, Locksmith: Gold Rush
         new(0xB0EB, false, false, 1, 0f), // 07-dt/dungeon/mistwake: Thunderspark
         new(0xB120, false, false, 1, 0f), // 07-dt/dungeon/mistwake: Bio II
         new(0xB121, false, false, 1, 0f), // Dawntrail/Dungeon/D12Mistwake: Bio II

@@ -1,4 +1,10 @@
 {
+  "569": {
+    "fight": "ARR T06 Garuda (Hard)",
+    "name": "Aerial Blast",
+    "big": true,
+    "note": "Console Games Wiki: \"massive amount of damage to your entire party\""
+  },
   "1570": {
     "fight": "HW Ex4 Sephirot",
     "name": "Ein Sof Ohr",
@@ -53,6 +59,48 @@
     "name": "The Dark Devours",
     "big": true,
     "note": "Console Games Wiki: \"tremendous AoE damage\", cast repeatedly in the finale"
+  },
+  "7130": {
+    "fight": "ARR T04 Porta Decumana",
+    "name": "Aerial Blast",
+    "big": true,
+    "note": "Console Games Wiki: \"heavy-damage ultimate attack\""
+  },
+  "7131": {
+    "fight": "ARR T04 Porta Decumana",
+    "name": "Earthen Fury",
+    "big": true,
+    "note": "Console Games Wiki: \"heavy-damage ultimate attack\""
+  },
+  "7144": {
+    "fight": "ARR T04 Porta Decumana",
+    "name": "Aerial Blast",
+    "big": true,
+    "note": "Console Games Wiki: \"heavy-damage ultimate attack\""
+  },
+  "7146": {
+    "fight": "ARR T04 Porta Decumana",
+    "name": "Earthen Fury",
+    "big": true,
+    "note": "Console Games Wiki: \"heavy-damage ultimate attack\""
+  },
+  "7221": {
+    "fight": "ARR T08 Thornmarch (Hard)",
+    "name": "Memento Moogle",
+    "big": true,
+    "note": "Console Games Wiki: \"hard unavoidable damage\""
+  },
+  "7254": {
+    "fight": "ARR D13 Castrum Meridianum, Black Eft",
+    "name": "Incendiary Support",
+    "hits": 3,
+    "note": "Console Games Wiki: \"3 hits of moderate raidwide damage\""
+  },
+  "7255": {
+    "fight": "ARR D13 Castrum Meridianum, Black Eft",
+    "name": "Incendiary Support",
+    "hits": 3,
+    "note": "Console Games Wiki: \"3 hits of moderate raidwide damage\""
   },
   "7597": {
     "fight": "EW T04 Barbariccia",
@@ -1051,5 +1099,35 @@
     "name": "Ahura Mazda",
     "big": true,
     "note": "Console Games Wiki: party-wide, \"high physical damage\""
+  },
+  "B09E": {
+    "fight": "ARR D12 Aurum Vale, Locksmith",
+    "name": "Gold Rush",
+    "bleed": true,
+    "note": "Console Games Wiki: \"places a damage over time debuff named Gold Lung on all players\", stacking"
+  },
+  "72A8": {
+    "fight": "ARR D13 Castrum Meridianum, Livia",
+    "name": "Artificial Plasma (boosted)",
+    "hits": 4,
+    "note": "Console Games Wiki: below 18%, \"four instances of unavoidable raidwide damage\""
+  },
+  "72A9": {
+    "fight": "ARR D13 Castrum Meridianum, Livia",
+    "name": "Artificial Plasma (boosted)",
+    "hits": 4,
+    "note": "Console Games Wiki: below 18%, \"four instances of unavoidable raidwide damage\""
+  },
+  "715E": {
+    "fight": "ARR T04 Porta Decumana",
+    "name": "Tank Purge",
+    "big": true,
+    "note": "Console Games Wiki: \"unavoidable heavy damage-attack\""
+  },
+  "54D": {
+    "fight": "ARR T05 Ifrit (Hard)",
+    "name": "Hellfire",
+    "big": true,
+    "note": "Console Games Wiki: \"heavy damage to all players\" once the nails are down"
   }
 }

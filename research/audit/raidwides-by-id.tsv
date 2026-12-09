@@ -212,6 +212,12 @@ fight	id	name	big	bleed	hits	next big in	source	checked	cactbot
 07-dt/trial/zelenia-ex	A8C6	Valorous Ascension			3		cactbot	Console Games Wiki: raid-wide hits; Cactbot timeline: x3	07-dt/trial/zelenia-ex
 07-dt/trial/zoraal-ja-ex	9397	Dawn Of An Age			1		cactbot		07-dt/trial/zoraal-ja-ex
 07-dt/trial/zoraal-ja-ex	9398	Actualize			1		cactbot		07-dt/trial/zoraal-ja-ex
+ARR D12 Aurum Vale, Locksmith	B09E	Gold Rush		bleed	1		manual	Console Games Wiki: "places a damage over time debuff named Gold Lung on all players", stacking	
+ARR D13 Castrum Meridianum, Livia	72A8	Artificial Plasma (boosted)			4		manual	Console Games Wiki: below 18%, "four instances of unavoidable raidwide damage"	
+ARR D13 Castrum Meridianum, Livia	72A9	Artificial Plasma (boosted)			4		manual	Console Games Wiki: below 18%, "four instances of unavoidable raidwide damage"	
+ARR T04 Porta Decumana	7130	Aerial Blast	big		1		manual	Console Games Wiki: "heavy-damage ultimate attack"	
+ARR T04 Porta Decumana	7131	Earthen Fury	big		1		manual	Console Games Wiki: "heavy-damage ultimate attack"	
+ARR T05 Ifrit (Hard)	54D	Hellfire	big		1		manual	Console Games Wiki: "heavy damage to all players" once the nails are down	
 Dawntrail/Dungeon/D01Ihuykatumu/D011PrimePunutiy.cs	8E8C	Punutiy Press			1		both		07-dt/dungeon/ihuykatumu
 Dawntrail/Dungeon/D01Ihuykatumu/D013Apollyon.cs	8DF5	High Wind			1		both		07-dt/dungeon/ihuykatumu
 Dawntrail/Dungeon/D02WorqorZormor/D021RyoqorTerteh.cs	8DB8	Frosting Fracas			1		both		07-dt/dungeon/worqor-zormor
@@ -492,8 +498,8 @@ RealmReborn/Dungeon/D10StoneVigil/D103Isgebind.cs	401	Rime Wreath			1		bossmod
 RealmReborn/Dungeon/D11DzemaelDarkhold/D111AllSeeingEye.cs	B201	Eyes On Me			1		bossmod		
 RealmReborn/Dungeon/D12AurumVale/D121Locksmith.cs	B2AD	Gold Dust			1		bossmod		
 RealmReborn/Dungeon/D12AurumVale/D123MisersMistress.cs	B3AE	Burr Burrow			1		bossmod		
-RealmReborn/Dungeon/D13CastrumMeridianum/D131BlackEft.cs	7254	Incendiary Support Visual			1		bossmod		
-RealmReborn/Dungeon/D13CastrumMeridianum/D131BlackEft.cs	7255	Incendiary Support			1		bossmod		
+RealmReborn/Dungeon/D13CastrumMeridianum/D131BlackEft.cs	7254	Incendiary Support			3		bossmod	Console Games Wiki: "3 hits of moderate raidwide damage"	
+RealmReborn/Dungeon/D13CastrumMeridianum/D131BlackEft.cs	7255	Incendiary Support			3		bossmod	Console Games Wiki: "3 hits of moderate raidwide damage"	
 RealmReborn/Dungeon/D13CastrumMeridianum/D133Livia.cs	6D81	Artificial Plasma			1		bossmod		
 RealmReborn/Dungeon/D14Praetorium/D141Colossus.cs	6F3A	Ceruleum Vent			1		bossmod		
 RealmReborn/Dungeon/D14Praetorium/D143Gaius.cs	6F4F	Horrida Bella			1		bossmod		
@@ -514,14 +520,14 @@ RealmReborn/Dungeon/D29KeeperOfTheLake/D293Midgardsormr.cs	74C4	Disgust			1		bos
 RealmReborn/Extreme/Ex1Ultima/TankPurge.cs	5EA	Tank Purge	big		1	48	both		02-arr/trial/ultima-ex
 RealmReborn/Extreme/Ex2Garuda/Ex2Garuda.cs	568	Mistral Shriek			1		bossmod		
 RealmReborn/Extreme/Ex2Garuda/Ex2Garuda.cs	612	Aerial Blast			1		bossmod		
-RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana1.cs	7144	Aerial Blast AOE			1		bossmod		
-RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana1.cs	7146	Earthen Fury AOE			1		bossmod		
+RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana1.cs	7144	Aerial Blast	big		1		bossmod	Console Games Wiki: "heavy-damage ultimate attack"	
+RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana1.cs	7146	Earthen Fury	big		1		bossmod	Console Games Wiki: "heavy-damage ultimate attack"	
 RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana1.cs	714A	Hellfire AOE			1		bossmod		
-RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana2.cs	715E	Tank Purge			1		bossmod		
-RealmReborn/Trial/T06GarudaH/T06GarudaH.cs	569	Aerial Blast			1		bossmod		
+RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana2.cs	715E	Tank Purge	big		1		bossmod	Console Games Wiki: "unavoidable heavy damage-attack"	
+RealmReborn/Trial/T06GarudaH/T06GarudaH.cs	569	Aerial Blast	big		1		bossmod	Console Games Wiki: "massive amount of damage to your entire party"	
 RealmReborn/Trial/T08ThornmarchH/T08ThornmarchH.cs	721A	Pom Holy Boss			1		bossmod		
 RealmReborn/Trial/T08ThornmarchH/T08ThornmarchH.cs	721B	Pom Holy			1		bossmod		
-RealmReborn/Trial/T08ThornmarchH/T08ThornmarchH.cs	7221	Memento Moogle			1		bossmod		
+RealmReborn/Trial/T08ThornmarchH/T08ThornmarchH.cs	7221	Memento Moogle	big		1		bossmod	Console Games Wiki: "hard unavoidable damage"	
 SB Ex1 Susano	21C7	Ame-no-Murakumo	big		1		manual	Console Games Wiki: "extreme unavoidable damage to the party"	
 SB Ex3 Shinryu	25DA	Tidal Wave	big		1		manual	Console Games Wiki: "high damage and major directional knockback ... to all players"	
 SB Ex3 Shinryu	25FB	Judgment Bolt	big		1		manual	Console Games Wiki: "high Lightning Damage to all players"	
